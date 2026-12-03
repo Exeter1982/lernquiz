@@ -1,0 +1,477 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (tierisch)",
+  "material": {
+    "titel": "Tierische Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-17"
+  },
+  "fragen": [
+    {
+      "id": "lmt-fleisch-001",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "multi",
+      "frage": "Was kennzeichnet laut Vorlesung die moderne Zerlegung von Schlachtkörpern (Beispiel Tönnies)?",
+      "optionen": [
+        {
+          "text": "Sie läuft vollautomatisch ab",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Der Schlachtkörper wird vermessen und objektiv bewertet",
+          "korrekt": true,
+          "erklaerung": "Das führt zu einer optimalen Schnittzerlegung."
+        },
+        {
+          "text": "Die Hygienebedingungen sind sehr gut",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Zerlegt wird von Hand nach Augenmaß",
+          "korrekt": false,
+          "erklaerung": "Die Zerlegung ist vollautomatisch und beruht auf Vermessung."
+        },
+        {
+          "text": "Die Ausbeute ist geringer als bei Handzerlegung",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt hocheffiziente Zerlegeergebnisse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-002",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Welches Muskelgewebe ist als Fleisch im eigentlichen Sinne von Bedeutung?",
+      "optionen": [
+        {
+          "text": "Quergestreiftes Skelettmuskelgewebe",
+          "korrekt": true,
+          "erklaerung": "Es besteht aus Muskelfasern mit parallelen Myofibrillen."
+        },
+        {
+          "text": "Glatte Muskulatur der Organe",
+          "korrekt": false,
+          "erklaerung": "Sie ist eine der drei Muskelarten, aber nicht das Fleisch im eigentlichen Sinne."
+        },
+        {
+          "text": "Herzmuskelgewebe des Herzens",
+          "korrekt": false,
+          "erklaerung": "Sie ist eine der drei Muskelarten, aber nicht das Fleisch im eigentlichen Sinne."
+        },
+        {
+          "text": "Kollagenes Bindegewebe der Hüllen",
+          "korrekt": false,
+          "erklaerung": "Bindegewebe umhüllt die Fasern, ist aber kein Muskelgewebe."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-003",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Muskelfasern der Skelettmuskulatur treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie sind vielkernige Zellen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie sind 0,01–0,1 mm dick und 1–10 cm lang",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie enthalten parallel ausgerichtete Myofibrillen",
+          "korrekt": true,
+          "erklaerung": "Die Myofibrillen sind die kontraktilen Elementarsysteme."
+        },
+        {
+          "text": "Sie sind einkernig und 1–10 mm dick",
+          "korrekt": false,
+          "erklaerung": "Muskelfasern sind vielkernig und nur 0,01–0,1 mm dick."
+        },
+        {
+          "text": "Jede Faser ist von einer Fetthülle umgeben",
+          "korrekt": false,
+          "erklaerung": "Sie ist von feinsten Blutgefäßen und einer kollagenen Bindegewebshülle umgeben."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-004",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Wie funktioniert die Muskelkontraktion?",
+      "optionen": [
+        {
+          "text": "Aktin und Myosin gleiten ineinander, dabei wird ATP gespalten",
+          "korrekt": true,
+          "erklaerung": "Der „Myosin-Powerstroke“ verbraucht Energie aus ATP."
+        },
+        {
+          "text": "Aktin und Myosin gleiten ineinander, dabei wird ATP gebildet",
+          "korrekt": false,
+          "erklaerung": "Für die Kontraktion wird ATP verbraucht (gespalten), nicht gebildet."
+        },
+        {
+          "text": "Titin und Myosin gleiten auseinander, dabei wird ATP gespalten",
+          "korrekt": false,
+          "erklaerung": "Die Filamente gleiten ineinander; beteiligt sind Aktin und Myosin."
+        },
+        {
+          "text": "Lysozym und Lactalbumin gleiten auseinander, dabei wird ATP gespalten",
+          "korrekt": false,
+          "erklaerung": "Lysozym und Lactalbumin sind Ei- bzw. Milchproteine, keine Muskelproteine."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 50",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Klausur-Beispielfrage der Vorlesung (Folie 50). Die Lösung steht nicht auf den Folien, der Ablauf ist nur als Grafik zu sehen."
+    },
+    {
+      "id": "lmt-fleisch-005",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "multi",
+      "frage": "Wofür stehen die Abkürzungen der Fleischqualitäten?",
+      "optionen": [
+        {
+          "text": "PSE – pale, soft, exudative (blass, weich, wässrig)",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "DFD – dark, firm, dry (dunkel, fest, trocken)",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "RFN – reddish-pink, firm, non-exudative",
+          "korrekt": true,
+          "erklaerung": "Rötlich-rosa, fest, nicht wässrig: die normale Qualität."
+        },
+        {
+          "text": "PSE – pink, firm, normal",
+          "korrekt": false,
+          "erklaerung": "PSE steht für pale, soft, exudative."
+        },
+        {
+          "text": "DFD – dry, fat, dark",
+          "korrekt": false,
+          "erklaerung": "DFD steht für dark, firm, dry."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-006",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Aussage zur Fleischreifung und zu Fleischfehlern ist richtig?",
+      "optionen": [
+        {
+          "text": "DFD-Fleisch ist dunkel, fest und trocken, z. B. nach Stress bei Rindern vor der Schlachtung",
+          "korrekt": true,
+          "erklaerung": "Langanhaltender Stress leert die Glykogenspeicher, der pH sinkt kaum ab."
+        },
+        {
+          "text": "Fleisch ist richtig gereift, sobald sich die Totenstarre eingestellt hat",
+          "korrekt": false,
+          "erklaerung": "Die Reifung folgt erst, wenn sich die Totenstarre löst."
+        },
+        {
+          "text": "PSE-Fleisch ist blass, dunkel und wässrig und entsteht bei gestressten Rindern",
+          "korrekt": false,
+          "erklaerung": "PSE heißt blass, weich, wässrig und tritt typischerweise beim Schwein auf."
+        },
+        {
+          "text": "Die Reifung erfolgt kühl, damit das Fleisch möglichst schnell zart wird",
+          "korrekt": false,
+          "erklaerung": "Kühlung verhindert Verderb, verlangsamt die Reifung aber."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 51",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Klausur-Beispielfrage der Vorlesung (Folie 51). Die Lösung und die Ursachen von PSE/DFD stehen nicht als Text auf den Folien, bitte prüfen."
+    },
+    {
+      "id": "lmt-fleisch-007",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "In welchem Zeitraum erfolgt die konventionelle Mast für Schweine und Hühner?",
+      "optionen": [
+        {
+          "text": "Schweine etwa 115 Tage, Hühner etwa 32 Tage",
+          "korrekt": true,
+          "erklaerung": "Masthähnchen werden in wenigen Wochen schlachtreif."
+        },
+        {
+          "text": "Schweine etwa 90 Tage, Hühner etwa 60 Tage",
+          "korrekt": false,
+          "erklaerung": "Masthähnchen sind deutlich schneller schlachtreif."
+        },
+        {
+          "text": "Schweine etwa 365 Tage, Hühner etwa 60 Tage",
+          "korrekt": false,
+          "erklaerung": "Ein Jahr ist für die konventionelle Schweinemast viel zu lang."
+        },
+        {
+          "text": "Schweine etwa 230 Tage, Hühner etwa 30 Tage",
+          "korrekt": false,
+          "erklaerung": "Die Schweinemast dauert deutlich kürzer."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 48",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Klausur-Beispielfrage der Vorlesung (Folie 48). Die Lösung steht nicht auf den Folien; 115/32 Tage ist die übliche Angabe, bitte prüfen."
+    },
+    {
+      "id": "lmt-fleisch-008",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Wie ist das bindegewebseiweißfreie Fleischeiweiß (BEFFE) definiert?",
+      "optionen": [
+        {
+          "text": "Gesamteiweiß minus Fremdeiweiß, Nichteiweiß-N-Verbindungen und Bindegewebseiweiß",
+          "korrekt": true,
+          "erklaerung": "Definition aus den Leitsätzen für Fleisch und Fleischerzeugnisse."
+        },
+        {
+          "text": "Gesamteiweiß minus Bindegewebseiweiß, ohne Abzug von Fremdeiweiß",
+          "korrekt": false,
+          "erklaerung": "Auch Fremdeiweiß (z. B. Soja- oder Milcheiweiß) und Hydrolysate werden abgezogen."
+        },
+        {
+          "text": "Gesamteiweiß plus Bindegewebseiweiß, bezogen auf das Fleischgewicht",
+          "korrekt": false,
+          "erklaerung": "Bindegewebseiweiß wird abgezogen, nicht addiert."
+        },
+        {
+          "text": "Stickstoffgehalt der Probe multipliziert mit 6,25",
+          "korrekt": false,
+          "erklaerung": "Das ist das Gesamteiweiß, nicht BEFFE."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 41",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-009",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Bestimmung des BEFFE-Werts treffen zu?",
+      "optionen": [
+        {
+          "text": "Kjeldahl: Aufschluss mit konzentrierter Schwefelsäure bei 300–400 °C",
+          "korrekt": true,
+          "erklaerung": "Alle N-Verbindungen werden zu Ammoniumsulfat mineralisiert."
+        },
+        {
+          "text": "Bindegewebseiweiß = Hydroxyprolin × 8",
+          "korrekt": true,
+          "erklaerung": "Bindegewebe besteht zu 12,5 % aus Hydroxyprolin."
+        },
+        {
+          "text": "Fremdeiweiß und Hydrolysate rechnet der Hersteller nach Rezeptur ein",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Hydroxyprolin wird nach Kjeldahl bestimmt",
+          "korrekt": false,
+          "erklaerung": "Es wird nach Säurehydrolyse zu einer roten Verbindung umgesetzt und photometrisch bestimmt."
+        },
+        {
+          "text": "Der Stickstoffwert wird mit 8 multipliziert",
+          "korrekt": false,
+          "erklaerung": "Der Faktor für Stickstoff ist 6,25; mit 8 wird Hydroxyprolin multipliziert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-010",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Warum wird bei der Kjeldahl-Methode der Stickstoffgehalt mit 6,25 multipliziert?",
+      "optionen": [
+        {
+          "text": "Weil Protein rund 16 % Stickstoff enthält (100 : 16 = 6,25)",
+          "korrekt": true,
+          "erklaerung": "16 % × 6,25 = 100 %."
+        },
+        {
+          "text": "Weil Bindegewebe zu 12,5 % aus Hydroxyprolin besteht",
+          "korrekt": false,
+          "erklaerung": "Das begründet den Faktor 8 bei der Hydroxyprolinmethode."
+        },
+        {
+          "text": "Weil Ammoniumsulfat 6,25 % Stickstoff enthält",
+          "korrekt": false,
+          "erklaerung": "Der Faktor bezieht sich auf den Stickstoffanteil im Protein."
+        },
+        {
+          "text": "Weil Fleisch zu 6,25 % aus Fremdeiweiß besteht",
+          "korrekt": false,
+          "erklaerung": "Fremdeiweiß wird nach Rezeptur eingerechnet und hat mit dem Faktor nichts zu tun."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Auf Folie 43 steht „16,7 % × 6,25 = 100 %“. Rechnerisch passt 6,25 zu 16 % (16,7 % × 6,25 ≈ 104 %)."
+    },
+    {
+      "id": "lmt-fleisch-011",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Eine Brühwurst enthält 14 % Gesamtprotein, davon 1 % Sojaeiweiß, keine Hydrolysate. Die Hydroxyprolinbestimmung ergibt 0,2 %. Wie hoch ist der BEFFE-Wert?",
+      "optionen": [
+        {
+          "text": "11,4 %",
+          "korrekt": true,
+          "erklaerung": "Bindegewebseiweiß = 0,2 % × 8 = 1,6 %; BEFFE = 14 − 1 − 1,6 = 11,4 %."
+        },
+        {
+          "text": "12,8 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Hydroxyprolin (0,2 %) direkt abgezogen, ohne mit 8 zu multiplizieren."
+        },
+        {
+          "text": "12,4 %",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt der Abzug des Sojaeiweißes (Fremdeiweiß)."
+        },
+        {
+          "text": "13,0 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur das Fremdeiweiß abgezogen, das Bindegewebseiweiß fehlt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 42–43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-012",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Wo sind Mindestwerte für BEFFE und BEFFE im Fleischeiweiß festgelegt?",
+      "optionen": [
+        {
+          "text": "In den Leitsätzen des Deutschen Lebensmittelbuches",
+          "korrekt": true,
+          "erklaerung": "Sie enthalten die Qualitätskriterien für Fleisch und Fleischerzeugnisse."
+        },
+        {
+          "text": "In den Empfehlungen der DGE",
+          "korrekt": false,
+          "erklaerung": "Die DGE gibt Ernährungsempfehlungen, keine Qualitätskriterien für Produkte."
+        },
+        {
+          "text": "In der EU-Vermarktungsnorm für Obst und Gemüse",
+          "korrekt": false,
+          "erklaerung": "Diese gilt nicht für Fleisch."
+        },
+        {
+          "text": "In der Trinkwasserverordnung",
+          "korrekt": false,
+          "erklaerung": "Sie regelt Trinkwasser, nicht Fleischerzeugnisse."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 45",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-fleisch-013",
+      "einheit": "Fleisch und Fleischerzeugnisse",
+      "typ": "single",
+      "frage": "Welcher Geschmacksverstärker entsteht beim Fleischaroma aus dem Abbau von Fleischeiweiß?",
+      "optionen": [
+        {
+          "text": "Glutamat (Glutaminsäure)",
+          "korrekt": true,
+          "erklaerung": "Eine natürliche Aminosäure aus dem Abbau von Fleischeiweiß."
+        },
+        {
+          "text": "Laktat (Milchsäure)",
+          "korrekt": false,
+          "erklaerung": "Laktat entsteht post mortem aus Glykogen, nicht aus Eiweiß."
+        },
+        {
+          "text": "Natriumchlorid (Kochsalz)",
+          "korrekt": false,
+          "erklaerung": "Kochsalz wird zugesetzt und entsteht nicht beim Abbau."
+        },
+        {
+          "text": "Saccharose (Haushaltszucker)",
+          "korrekt": false,
+          "erklaerung": "Saccharose entsteht nicht aus Fleischeiweiß."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Fleischaroma“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

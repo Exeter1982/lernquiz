@@ -1,0 +1,302 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (tierisch)",
+  "material": {
+    "titel": "Tierische Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-27"
+  },
+  "fragen": [
+    {
+      "id": "lmt-system-001",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "multi",
+      "frage": "Welche Folgen hatte das Erhitzen von Nahrung (ca. 200.000 v. Chr.) laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Bessere Verwertbarkeit von Fleisch",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie, ebenso die Gehirnentwicklung."
+        },
+        {
+          "text": "Harte, faserige Produkte wurden genießbar",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Kleinerer Kiefer und kürzerer Darm",
+          "korrekt": true,
+          "erklaerung": "Anatomische Veränderungen laut Folie."
+        },
+        {
+          "text": "Besserer Nährwert pflanzlicher Produkte",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Größerer Kiefer und längerer Darm",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Der Kiefer wurde kleiner, der Darm kürzer."
+        },
+        {
+          "text": "Rückgang der Gehirnentwicklung",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt die Gehirnentwicklung als Folge, nicht ihren Rückgang."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Erhitzen von Nahrung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-system-002",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "single",
+      "frage": "Welchen Selbstversorgungsgrad hat das Münsterland laut Vorlesung bei Fleisch sowie bei Obst und Gemüse?",
+      "optionen": [
+        {
+          "text": "Fleisch etwa 700 %, Obst und Gemüse nur etwa 6 %",
+          "korrekt": true,
+          "erklaerung": "Das 7-Fache der Fleischmenge, aber nur 6 % des Obst und Gemüses (Masterarbeit Faist 2019)."
+        },
+        {
+          "text": "Fleisch etwa 100 %, Obst und Gemüse etwa 60 %",
+          "korrekt": false,
+          "erklaerung": "Bei Fleisch liegt der Wert weit über 100 %."
+        },
+        {
+          "text": "Fleisch etwa 70 %, Obst und Gemüse etwa 600 %",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Fleisch etwa 700 %, Obst und Gemüse etwa 6 %."
+        },
+        {
+          "text": "Fleisch sowie Obst und Gemüse je etwa 100 %",
+          "korrekt": false,
+          "erklaerung": "Die Region erzeugt viel mehr Fleisch und viel weniger Obst und Gemüse, als sie verbraucht."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie „Selbstversorgungsgrad im Münsterland“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-system-003",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Nutztieren weltweit treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Die Landwirtschaft wurde seit den 1950er-Jahren industrialisiert",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "14 Hochleistungsrassen liefern 90 % der tierischen Nahrungsmittel",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Die FAO listet 7.616 Rassen, davon sind 20 % gefährdet",
+          "korrekt": true,
+          "erklaerung": "Pro Monat verschwindet eine Art."
+        },
+        {
+          "text": "Der Trend geht vom Spezialisten hin zum Mehrzwecktier",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: weg vom Mehrzwecktier, hin zum Spezialisten."
+        },
+        {
+          "text": "Pro Jahr verschwindet etwa eine Nutztierrasse",
+          "korrekt": false,
+          "erklaerung": "Laut Folie verschwindet pro Monat eine."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 60",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-system-004",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "single",
+      "frage": "Welche drei Nachhaltigkeitsstrategien nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Effizienz, Konsistenz und Suffizienz",
+          "korrekt": true,
+          "erklaerung": "So stehen sie auf der Folie."
+        },
+        {
+          "text": "Ökologie, Ökonomie und Soziales",
+          "korrekt": false,
+          "erklaerung": "Das sind die drei Dimensionen der Nachhaltigkeit."
+        },
+        {
+          "text": "Vermeiden, Verringern und Verwerten",
+          "korrekt": false,
+          "erklaerung": "Diese Reihenfolge stammt aus der Abfallwirtschaft."
+        },
+        {
+          "text": "Regionalität, Saisonalität und Bio",
+          "korrekt": false,
+          "erklaerung": "Das sind Einkaufskriterien, nicht die drei Strategien."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Öko-Effizienz und Tierwohl“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-system-005",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "single",
+      "frage": "Was sind die drei Dimensionen der Nachhaltigkeit?",
+      "optionen": [
+        {
+          "text": "Ökologie, Ökonomie und Soziales",
+          "korrekt": true,
+          "erklaerung": "Das klassische Drei-Säulen-Modell."
+        },
+        {
+          "text": "Effizienz, Konsistenz und Suffizienz",
+          "korrekt": false,
+          "erklaerung": "Das sind Nachhaltigkeitsstrategien (Folie „Öko-Effizienz und Tierwohl“)."
+        },
+        {
+          "text": "Klima, Wasser und Boden",
+          "korrekt": false,
+          "erklaerung": "Das sind einzelne ökologische Bereiche, nicht die drei Dimensionen."
+        },
+        {
+          "text": "Produktion, Handel und Konsum",
+          "korrekt": false,
+          "erklaerung": "Das sind Stufen des Ernährungssystems."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Übungsfragen (letzte Folie)",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Übungsfrage der Vorlesung; die Antwort steht nicht als Text auf den Folien. Bitte mit deinen Notizen abgleichen."
+    },
+    {
+      "id": "lmt-system-006",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "single",
+      "frage": "Was unterscheidet „schwache“ (weiche) von „starker“ (harter) Nachhaltigkeit?",
+      "optionen": [
+        {
+          "text": "Schwache hält Naturkapital für ersetzbar, starke nicht",
+          "korrekt": true,
+          "erklaerung": "Schwache Nachhaltigkeit erlaubt, Naturkapital durch Sachkapital zu ersetzen, solange der Gesamtbestand bleibt; starke verlangt, das Naturkapital selbst zu erhalten."
+        },
+        {
+          "text": "Starke hält Naturkapital für ersetzbar, schwache nicht",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Schwache betrifft nur Ökonomie, starke nur Ökologie",
+          "korrekt": false,
+          "erklaerung": "Beide Konzepte betreffen das Verhältnis von Natur- zu Sachkapital."
+        },
+        {
+          "text": "Schwache gilt für Industrieländer, starke für Entwicklungsländer",
+          "korrekt": false,
+          "erklaerung": "Die Unterscheidung hat nichts mit Ländergruppen zu tun."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Übungsfragen (letzte Folie)",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Übungsfrage der Vorlesung; die Folie „Schwache und starke Nachhaltigkeit“ ist eine Grafik. Antwort nach der üblichen Definition, bitte prüfen."
+    },
+    {
+      "id": "lmt-system-007",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "single",
+      "frage": "Was versteht man unter dem „ökologischen Fußabdruck“?",
+      "optionen": [
+        {
+          "text": "Die produktive Fläche, die Konsum und CO₂-Aufnahme beanspruchen",
+          "korrekt": true,
+          "erklaerung": "Angegeben in globalen Hektar (gha) und verglichen mit der Biokapazität der Erde."
+        },
+        {
+          "text": "Die Menge an CO₂, die ein Produkt bei der Herstellung freisetzt",
+          "korrekt": false,
+          "erklaerung": "Das ist der CO₂- bzw. Klima-Fußabdruck."
+        },
+        {
+          "text": "Die Menge an Wasser, die für ein Produkt verbraucht wird",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wasser-Fußabdruck."
+        },
+        {
+          "text": "Der Anteil regionaler Lebensmittel am eigenen Einkauf",
+          "korrekt": false,
+          "erklaerung": "Das hat mit dem ökologischen Fußabdruck nichts zu tun."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Übungsfragen (letzte Folie)",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Übungsfrage der Vorlesung (Aufgabe: eigenen Fußabdruck in gha berechnen). Antwort nach der üblichen Definition, bitte prüfen."
+    },
+    {
+      "id": "lmt-system-008",
+      "einheit": "Tierische Produkte im Ernährungssystem",
+      "typ": "single",
+      "frage": "Welcher Anteil der menschengemachten Treibhausgase geht etwa auf das Ernährungssystem zurück?",
+      "optionen": [
+        {
+          "text": "etwa ein Drittel",
+          "korrekt": true,
+          "erklaerung": "Studien nennen rund 21–37 % (IPCC) bzw. 34 % (Crippa et al. 2021)."
+        },
+        {
+          "text": "etwa 5 %",
+          "korrekt": false,
+          "erklaerung": "Deutlich zu niedrig."
+        },
+        {
+          "text": "etwa zwei Drittel",
+          "korrekt": false,
+          "erklaerung": "Deutlich zu hoch."
+        },
+        {
+          "text": "etwa 90 %",
+          "korrekt": false,
+          "erklaerung": "Deutlich zu hoch."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Übungsfragen (letzte Folie)",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Übungsfrage der Vorlesung; die Zahl steht nicht als Text auf den Folien. Wert aus der Literatur (IPCC, Crippa et al. 2021), bitte mit der Vorlesung abgleichen."
+    }
+  ]
+}

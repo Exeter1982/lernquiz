@@ -570,6 +570,135 @@
       ],
       "ergaenzend": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
       "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261007  G01 Einfuehrung.pdf",
+      "onedrive_id": "9F60B120118A338F!s1997602d24dd43c6bea03d6ed1970e22",
+      "geaendert": "2026-10-07T12:39:51Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [],
+      "hinweis": "Organisatorisches, keine Fragen.",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261014 G01 Tierische LM - Ei.pdf",
+      "onedrive_id": "9F60B120118A338F!sbdb8e216a495446d9fbbcd417c1602a0",
+      "geaendert": "2026-10-07T12:40:12Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [],
+      "hinweis": "Folien sind fast nur Bilder (Buchscans), kein lesbarer Text; keine Fragen erzeugt. Transkript (.srt) kann der Connector nicht lesen.",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261021  G01 Tierische LM - Einfuehrung Tierische Produkte im Ernaehrungssystem.pdf",
+      "onedrive_id": "9F60B120118A338F!s890fb9049ed244d9a203c0379a6a3c90",
+      "geaendert": "2026-10-21T04:31:31Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [
+        {
+          "einheit": "Tierische Produkte im Ernährungssystem",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmt_ernaehrungssystem.json",
+          "id_praefix": "lmt-system"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261028  G01 Tierische LM - Einfuehrung Tierische Produkte im Ernaehrungssystem Nachgang.pdf",
+      "onedrive_id": "9F60B120118A338F!s712902f0ca1d4218a2a8ab81b9845bf7",
+      "geaendert": "2026-10-27T09:55:06Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [
+        {
+          "einheit": "Tierische Produkte im Ernährungssystem",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmt_ernaehrungssystem.json",
+          "id_praefix": "lmt-system"
+        }
+      ],
+      "hinweis": "Gekürzte Fassung von 261021, gleiche Fragendatei.",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261028  G01 Tierische LM - Sind tierische Produkte gesund.pdf",
+      "onedrive_id": "9F60B120118A338F!sd82ac0b7c3fd4a62a8bb2cf98429c1da",
+      "geaendert": "2026-10-27T09:55:41Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [
+        {
+          "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmt_gesund.json",
+          "id_praefix": "lmt-gesund"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261104 G01 Tierische LM - Fleisch und Fleischerzeugnisse.pdf",
+      "onedrive_id": "9F60B120118A338F!s328a27429988487099752676be5f92ac",
+      "geaendert": "2026-11-11T09:19:55Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [
+        {
+          "einheit": "Fleisch und Fleischerzeugnisse",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmt_fleisch.json",
+          "id_praefix": "lmt-fleisch"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261111 G01 Tierische LM - Fleisch Nachgang und Fleischerzeugnisse.pdf",
+      "onedrive_id": "9F60B120118A338F!s5622f9f8f2f543daa6bfb5df6f26ca31",
+      "geaendert": "2026-11-10T16:05:32Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [
+        {
+          "einheit": "Fleisch und Fleischerzeugnisse",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmt_fleisch.json",
+          "id_praefix": "lmt-fleisch"
+        }
+      ],
+      "hinweis": "Textteil identisch mit 261104, gleiche Fragendatei.",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261118 G01 Tierische LM -  Nachgang Fleischerzeugnisse.pdf",
+      "onedrive_id": "9F60B120118A338F!sb786c161d41e4cb78ab90849ac0fc151",
+      "geaendert": "2026-11-17T16:21:09Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [
+        {
+          "einheit": "Fleisch und Fleischerzeugnisse",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmt_fleisch.json",
+          "id_praefix": "lmt-fleisch"
+        }
+      ],
+      "hinweis": "Textteil identisch mit 261104, gleiche Fragendatei.",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261118 G01 Tierische LM - Milch und Milchprodukte.pdf",
+      "onedrive_id": "9F60B120118A338F!sd3d0e436f8eb4e39804f0481dbe1648c",
+      "geaendert": "2026-11-17T16:21:47Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [],
+      "hinweis": "Folien sind fast nur Bilder (Buchscans), kein lesbarer Text; keine Fragen erzeugt. Transkript (.srt) kann der Connector nicht lesen.",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/tierisch/Folien/261125 Milch und Milchprodukte Praesentation.pdf",
+      "onedrive_id": "9F60B120118A338F!s66c01c7ab9224172b63dde59c8db0a70",
+      "geaendert": "2026-11-24T14:48:50Z",
+      "teilbereich": "Lebensmittellehre (tierisch)",
+      "einheiten": [],
+      "hinweis": "Folien sind fast nur Bilder (Buchscans), kein lesbarer Text; keine Fragen erzeugt. Transkript (.srt) kann der Connector nicht lesen.",
+      "verarbeitet_am": "2026-12-03"
     }
   ]
 }

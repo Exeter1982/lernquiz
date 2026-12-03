@@ -1,0 +1,745 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (tierisch)",
+  "material": {
+    "titel": "Tierische Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-27"
+  },
+  "fragen": [
+    {
+      "id": "lmt-gesund-001",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Was zeigt das Beispiel „Schokoladenkonsum und Nobelpreisträger“ (Messerli 2012)?",
+      "optionen": [
+        {
+          "text": "Eine Korrelation beweist keinen ursächlichen Zusammenhang",
+          "korrekt": true,
+          "erklaerung": "„Nur Korrelation, kein Kausalitätsnachweis!“"
+        },
+        {
+          "text": "Schokolade verbessert nachweislich die geistige Leistung",
+          "korrekt": false,
+          "erklaerung": "Die Daten zeigen nur einen Zusammenhang, keine Ursache."
+        },
+        {
+          "text": "Ernährungsstudien sind grundsätzlich wertlos",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist nur: Korrelation ist nicht gleich Kausalität."
+        },
+        {
+          "text": "Länder mit vielen Nobelpreisen essen weniger Schokolade",
+          "korrekt": false,
+          "erklaerung": "Die Daten zeigen das Gegenteil: Beide Größen steigen gemeinsam."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Chocolate Consumption … Nobel Laureates“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-002",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Wie wird „Fleisch“ laut Vorlesung definiert?",
+      "optionen": [
+        {
+          "text": "Alle zum Verzehr bestimmten Teile geschlachteter oder erlegter Warmblüter",
+          "korrekt": true,
+          "erklaerung": "Sie müssen nach fleischhygienischen Vorschriften untersucht und als tauglich beurteilt sein."
+        },
+        {
+          "text": "Nur die Skelettmuskulatur von Schlachttieren",
+          "korrekt": false,
+          "erklaerung": "Die Definition umfasst alle Teile, also z. B. auch Innereien."
+        },
+        {
+          "text": "Alle Teile von Tieren einschließlich Fischen und Krebstieren",
+          "korrekt": false,
+          "erklaerung": "Die Definition gilt für warmblütige Tiere."
+        },
+        {
+          "text": "Nur das Muskelfleisch von Rind, Schwein und Schaf",
+          "korrekt": false,
+          "erklaerung": "Auch Geflügel und erlegtes Wild zählen dazu."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-003",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Was bestimmt laut Vorlesung die Fleischsorte?",
+      "optionen": [
+        {
+          "text": "Die verwendete Tierart",
+          "korrekt": true,
+          "erklaerung": "Z. B. Rind, Schwein oder Geflügel."
+        },
+        {
+          "text": "Der verwendete Fleischteil",
+          "korrekt": false,
+          "erklaerung": "Der Fleischteil bestimmt die Fleischart."
+        },
+        {
+          "text": "Der Myoglobingehalt",
+          "korrekt": false,
+          "erklaerung": "Er bestimmt die Färbung (rotes oder weißes Fleisch)."
+        },
+        {
+          "text": "Die Art der Haltbarmachung",
+          "korrekt": false,
+          "erklaerung": "Sie macht aus Fleisch Fleischerzeugnisse, bestimmt aber nicht die Sorte."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-004",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Welche Fleischsorte zählt laut Vorlesung zum weißen Fleisch?",
+      "optionen": [
+        {
+          "text": "Zuchtkaninchenfleisch",
+          "korrekt": true,
+          "erklaerung": "Weißes Fleisch sind Geflügel und Zuchtkaninchen; die Farbe hängt vom Myoglobingehalt ab."
+        },
+        {
+          "text": "Kalbfleisch aus Mastkälbern",
+          "korrekt": false,
+          "erklaerung": "Kalbfleisch zählt zum roten Fleisch."
+        },
+        {
+          "text": "Schweinefleisch vom Mastschwein",
+          "korrekt": false,
+          "erklaerung": "Schweinefleisch zählt zum roten Fleisch."
+        },
+        {
+          "text": "Lammfleisch aus der Weidehaltung",
+          "korrekt": false,
+          "erklaerung": "Lammfleisch zählt zum roten Fleisch."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-005",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Welcher Schritt folgt bei der Schlachtung direkt auf die Betäubung?",
+      "optionen": [
+        {
+          "text": "Entbluten",
+          "korrekt": true,
+          "erklaerung": "Reihenfolge: Nüchterung – Transport – Aufstallung – Betäubung – Entbluten – Brühen – Enthaaren – Eviszeration – Zerlegung."
+        },
+        {
+          "text": "Brühen",
+          "korrekt": false,
+          "erklaerung": "Brühen folgt erst nach dem Entbluten."
+        },
+        {
+          "text": "Ausnehmen (Eviszeration)",
+          "korrekt": false,
+          "erklaerung": "Das Ausnehmen folgt nach Brühen und Enthaaren."
+        },
+        {
+          "text": "Nüchterung",
+          "korrekt": false,
+          "erklaerung": "Die Nüchterung steht ganz am Anfang."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-006",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Totenstarre und Fleischreifung treffen zu?",
+      "optionen": [
+        {
+          "text": "In der Totenstarre wird Glykogen zu Laktat abgebaut, der pH fällt von 7 auf 5,5",
+          "korrekt": true,
+          "erklaerung": "Glykolyse nach dem Tod, dazu ATP-Abbau und andauernde Muskelkontraktion."
+        },
+        {
+          "text": "Beim Reifen machen Endopeptidasen wie Calpaine und Cathepsine das Fleisch zart",
+          "korrekt": true,
+          "erklaerung": "Teilweiser enzymatischer Abbau der Zellstruktur, dazu Aromabildung."
+        },
+        {
+          "text": "Die Totenstarre dauert beim Rind 10–24 h, beim Geflügel 2–4 h",
+          "korrekt": true,
+          "erklaerung": "Danach reift Rind mehrere Tage, Geflügel nur Stunden."
+        },
+        {
+          "text": "Während der Reifung nimmt das Wasserbindungsvermögen ab",
+          "korrekt": false,
+          "erklaerung": "Das geschieht in der Totenstarre."
+        },
+        {
+          "text": "Das Enzym Papain zum künstlichen Zartmachen stammt aus Mikroorganismen",
+          "korrekt": false,
+          "erklaerung": "Papain stammt aus der Papaya; Enzyme aus Mikroorganismen sind eine weitere Möglichkeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-007",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Ein Rind wurde vor wenigen Stunden geschlachtet, das Filet wird sofort gebraten und ist zäh. Was ist die wahrscheinlichste Ursache?",
+      "optionen": [
+        {
+          "text": "Totenstarre und Reifung waren noch nicht durchlaufen",
+          "korrekt": true,
+          "erklaerung": "Beim Rind dauert die Totenstarre 10–24 h, die Reifung mehrere Tage."
+        },
+        {
+          "text": "Das Filet enthält zu wenig Bindegewebe",
+          "korrekt": false,
+          "erklaerung": "Wenig Bindegewebe macht Fleisch eher zart."
+        },
+        {
+          "text": "Beim Braten wurde das Myoglobin zerstört",
+          "korrekt": false,
+          "erklaerung": "Der Myoglobinabbau verändert die Farbe, nicht die Zartheit."
+        },
+        {
+          "text": "Die Kühlkette wurde zu streng eingehalten",
+          "korrekt": false,
+          "erklaerung": "Kühlung ist notwendig und macht Fleisch nicht zäh."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-008",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Welches Fleisch hat laut Tabelle den höchsten Eiweißgehalt?",
+      "optionen": [
+        {
+          "text": "Hähnchenbrust (ohne Haut)",
+          "korrekt": true,
+          "erklaerung": "23,9 g/100 g."
+        },
+        {
+          "text": "Schweinefilet (mager)",
+          "korrekt": false,
+          "erklaerung": "22,0 g/100 g."
+        },
+        {
+          "text": "Rinderfilet (mager)",
+          "korrekt": false,
+          "erklaerung": "21,2 g/100 g."
+        },
+        {
+          "text": "Ente (Durchschnitt)",
+          "korrekt": false,
+          "erklaerung": "18,1 g/100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-009",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Fleisch als Eiweißquelle treffen zu?",
+      "optionen": [
+        {
+          "text": "Die biologische Wertigkeit beträgt bei Schweinefleisch 86, bei Rindfleisch 83",
+          "korrekt": true,
+          "erklaerung": "Sie bemisst sich nach dem Gehalt an essentiellen Aminosäuren."
+        },
+        {
+          "text": "Beim Zubereiten werden hitzeempfindliche Aminosäuren wie Lysin zerstört",
+          "korrekt": true,
+          "erklaerung": "Laut Folie Lysin, Arginin und Cystein."
+        },
+        {
+          "text": "Die biologische Wertigkeit richtet sich nach dem Gesamtproteingehalt",
+          "korrekt": false,
+          "erklaerung": "Sie richtet sich nach dem Gehalt an essentiellen Aminosäuren."
+        },
+        {
+          "text": "Rindfleisch hat eine höhere biologische Wertigkeit als Schweinefleisch",
+          "korrekt": false,
+          "erklaerung": "Schwein 86, Rind 83."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-010",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Proteinart und Beispiel im Fleisch sind richtig?",
+      "optionen": [
+        {
+          "text": "Myofibrilläre Proteine (ca. 11 %) – Myosin, Actin",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sarkoplasmaproteine (ca. 6 %) – Myoglobin, Hämoglobin",
+          "korrekt": true,
+          "erklaerung": "Dazu glykolytische Enzyme."
+        },
+        {
+          "text": "Bindegewebsproteine (ca. 3 %) – Kollagen, Elastin",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sarkoplasmaproteine – Kollagen, Elastin",
+          "korrekt": false,
+          "erklaerung": "Kollagen und Elastin sind Bindegewebsproteine."
+        },
+        {
+          "text": "Myofibrilläre Proteine – Myoglobin",
+          "korrekt": false,
+          "erklaerung": "Myoglobin ist ein Sarkoplasmaprotein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-011",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Was gibt der Qualitätsparameter BEFFE an?",
+      "optionen": [
+        {
+          "text": "Den Anteil an bindegewebseiweißfreiem Fleischeiweiß",
+          "korrekt": true,
+          "erklaerung": "Ein hoher Anteil im Muskelfleisch spricht für hohe Qualität."
+        },
+        {
+          "text": "Den Anteil an Bindegewebseiweiß am Gesamteiweiß",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist umgekehrt das Eiweiß ohne Bindegewebe."
+        },
+        {
+          "text": "Die biologische Wertigkeit des Fleischeiweißes",
+          "korrekt": false,
+          "erklaerung": "Die BW bemisst sich nach den essentiellen Aminosäuren."
+        },
+        {
+          "text": "Den Anteil an sichtbarem Fett im Fleisch",
+          "korrekt": false,
+          "erklaerung": "BEFFE bezieht sich auf das Eiweiß."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-012",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Wie viel Cholesterin enthält Fleisch laut Vorlesung etwa?",
+      "optionen": [
+        {
+          "text": "50–70 mg/100 g",
+          "korrekt": true,
+          "erklaerung": "Bei moderatem Fleischkonsum wird die Tagesgrenze von ca. 300 mg nicht überschritten."
+        },
+        {
+          "text": "5–7 mg/100 g",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig; laut Folie 50–70 mg/100 g."
+        },
+        {
+          "text": "500–700 mg/100 g",
+          "korrekt": false,
+          "erklaerung": "Zu hoch; laut Folie 50–70 mg/100 g."
+        },
+        {
+          "text": "300 mg/100 g",
+          "korrekt": false,
+          "erklaerung": "300 mg ist die empfohlene Höchstmenge pro Tag."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-013",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Warum sollten Menschen mit Gicht Innereien und Geflügelhaut meiden?",
+      "optionen": [
+        {
+          "text": "Sie enthalten besonders viele Purine",
+          "korrekt": true,
+          "erklaerung": "Purine werden beim Abbau der Nukleotide frei; angegeben werden sie als Harnsäure."
+        },
+        {
+          "text": "Sie enthalten besonders viel Myoglobin",
+          "korrekt": false,
+          "erklaerung": "Myoglobin bestimmt die Fleischfarbe, nicht das Gichtrisiko."
+        },
+        {
+          "text": "Sie enthalten besonders viel Linolsäure",
+          "korrekt": false,
+          "erklaerung": "Linolsäure ist eine mehrfach ungesättigte Fettsäure und kein Gichtauslöser."
+        },
+        {
+          "text": "Sie enthalten besonders viel Vitamin B₁",
+          "korrekt": false,
+          "erklaerung": "Vitamin B₁ ist kein Gichtauslöser."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-014",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Kann ein hoher Fleischkonsum laut Vorlesung den Tagesbedarf an mehrfach ungesättigten Fettsäuren decken?",
+      "optionen": [
+        {
+          "text": "Nein, Fleisch enthält nur wenig mehrfach ungesättigte Fettsäuren",
+          "korrekt": true,
+          "erklaerung": "Die Tabellen sind in Milligramm angegeben; selbst bei hohem Fleischkonsum wird der Bedarf nicht gedeckt."
+        },
+        {
+          "text": "Ja, schon 100 g Hähnchenbrust mit Haut decken ihn",
+          "korrekt": false,
+          "erklaerung": "Sie enthält 1.092 mg Linolsäure; der Bedarf liegt bei ca. 6,4 g."
+        },
+        {
+          "text": "Ja, weil Fleisch vor allem ungesättigte Fettsäuren enthält",
+          "korrekt": false,
+          "erklaerung": "Gesättigt zu ungesättigt liegt bei 1:1 bis 1:2; mehrfach ungesättigte sind nur ein kleiner Teil."
+        },
+        {
+          "text": "Nur bei Rindfleisch, weil es viel Linolensäure enthält",
+          "korrekt": false,
+          "erklaerung": "Rind enthält nur 20 mg Linolensäure/100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-015",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Laut DGE sollen etwa 2,5 % der Energie aus Linolsäure stammen. Wie viel Linolsäure ist das bei 2.300 kcal pro Tag?",
+      "optionen": [
+        {
+          "text": "ca. 6,4 g",
+          "korrekt": true,
+          "erklaerung": "2.300 kcal × 0,025 = 57,5 kcal; 57,5 kcal : 9 kcal/g ≈ 6,4 g."
+        },
+        {
+          "text": "ca. 57,5 g",
+          "korrekt": false,
+          "erklaerung": "Das sind die 57,5 kcal; die Umrechnung in Gramm (: 9 kcal/g) fehlt."
+        },
+        {
+          "text": "ca. 14,4 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 4 kcal/g gerechnet; Fett liefert 9 kcal/g."
+        },
+        {
+          "text": "ca. 1,3 g",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wert für Linolensäure (0,5 E%)."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-016",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Welches Fleisch ist laut Tabelle eine besonders gute Quelle für Vitamin B₁ (Thiamin)?",
+      "optionen": [
+        {
+          "text": "Schweinefleisch",
+          "korrekt": true,
+          "erklaerung": "900 µg/100 g; Thiamin ist durch seinen Schwefel auch eine Vorstufe für Fleischaroma."
+        },
+        {
+          "text": "Rindfleisch",
+          "korrekt": false,
+          "erklaerung": "Nur 57 µg/100 g."
+        },
+        {
+          "text": "Hähnchenbrust",
+          "korrekt": false,
+          "erklaerung": "Nur 70 µg/100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 30–31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-017",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Warum ist Eisen aus Fleisch gut verfügbar?",
+      "optionen": [
+        {
+          "text": "Häm-Eisen ist zweiwertig und wird ohne vorherige Reduktion aufgenommen",
+          "korrekt": true,
+          "erklaerung": "Es muss nicht erst durch die Ferrireduktase reduziert werden."
+        },
+        {
+          "text": "Häm-Eisen ist dreiwertig und wird besonders schnell reduziert",
+          "korrekt": false,
+          "erklaerung": "Häm-Eisen liegt zweiwertig vor."
+        },
+        {
+          "text": "Fleisch enthält Vitamin C, das das Eisen reduziert",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts auf der Folie; entscheidend ist die zweiwertige Form."
+        },
+        {
+          "text": "Fleischeisen liegt frei als Ion vor, nicht an Proteine gebunden",
+          "korrekt": false,
+          "erklaerung": "Es liegt als Hämoglobin-, Myoglobin- und Ferritin-Eisen vor."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-018",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Fleischerzeugnis und Gruppe sind richtig?",
+      "optionen": [
+        {
+          "text": "Salami – Rohwurst (schnittfest)",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Mettwurst – Rohwurst (streichfähig)",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Leberwurst – Kochwurst",
+          "korrekt": true,
+          "erklaerung": "Ebenso Blutwurst, Sülze und Pasteten."
+        },
+        {
+          "text": "Wiener Würstchen – Rohwurst",
+          "korrekt": false,
+          "erklaerung": "Wiener Würstchen sind Brühwürste (Fleischwürste)."
+        },
+        {
+          "text": "Kochschinken – Rohpökelware",
+          "korrekt": false,
+          "erklaerung": "Kochschinken ist Kochpökelware; Rohpökelware ist z. B. Rohschinken."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-019",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "multi",
+      "frage": "Was zeigt die Tabelle zur Zusammensetzung von Wurstwaren?",
+      "optionen": [
+        {
+          "text": "Viele Wurstwaren haben einen sehr hohen Fettgehalt",
+          "korrekt": true,
+          "erklaerung": "Z. B. Salami (Rind) 33,3 g/100 g."
+        },
+        {
+          "text": "Viele Wurstwaren enthalten sehr viel Kochsalz",
+          "korrekt": true,
+          "erklaerung": "Z. B. Rohschinken 2.473 mg Natrium/100 g."
+        },
+        {
+          "text": "Leberwurst hat einen sehr hohen Cholesteringehalt",
+          "korrekt": true,
+          "erklaerung": "173 mg/100 g."
+        },
+        {
+          "text": "Salami enthält mehr Wasser als Putenbrustaufschnitt",
+          "korrekt": false,
+          "erklaerung": "Salami 40–43 g, Putenbrust 71,2 g Wasser/100 g."
+        },
+        {
+          "text": "Putenbrustaufschnitt ist besonders fettreich",
+          "korrekt": false,
+          "erklaerung": "Nur 1,6 g Fett/100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-020",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "single",
+      "frage": "Wie hat die IARC verarbeitetes Fleisch eingestuft?",
+      "optionen": [
+        {
+          "text": "Kategorie 1: krebserregend beim Menschen",
+          "korrekt": true,
+          "erklaerung": "Ausreichende Beweise für (Dick-)Darmkrebs; Zusammenhang mit Magenkrebs."
+        },
+        {
+          "text": "Kategorie 2a: wahrscheinlich krebserregend",
+          "korrekt": false,
+          "erklaerung": "So ist rotes Fleisch eingestuft."
+        },
+        {
+          "text": "Kategorie 2b: möglicherweise krebserregend",
+          "korrekt": false,
+          "erklaerung": "Verarbeitetes Fleisch ist höher eingestuft (Kategorie 1)."
+        },
+        {
+          "text": "Kategorie 3: nicht einstufbar",
+          "korrekt": false,
+          "erklaerung": "Verarbeitetes Fleisch ist in Kategorie 1 eingestuft."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 34",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmt-gesund-021",
+      "einheit": "Sind tierische Produkte gesund? (Fleisch und Wurstwaren)",
+      "typ": "multi",
+      "frage": "Welche Stoffe in Fleisch und Wurst gelten laut Vorlesung als krebsfördernd?",
+      "optionen": [
+        {
+          "text": "Häm-Eisen, weil es die Bildung von Nitrosaminen fördert",
+          "korrekt": true,
+          "erklaerung": "Außerdem fördert es die Oxidation mehrfach ungesättigter Fettsäuren."
+        },
+        {
+          "text": "Oxidierte Fettsäuren aus der Lipidperoxidation",
+          "korrekt": true,
+          "erklaerung": "Reaktive Sauerstoffspezies wirken zyto- und genotoxisch."
+        },
+        {
+          "text": "Aromatische Amine und polyzyklische aromatische Kohlenwasserstoffe",
+          "korrekt": true,
+          "erklaerung": "Sie bilden nach Aktivierung DNA-Addukte."
+        },
+        {
+          "text": "Vitamin B₁₂, weil es DNA-Addukte bildet",
+          "korrekt": false,
+          "erklaerung": "B₁₂ wird auf der Folie nicht als krebsfördernd genannt."
+        },
+        {
+          "text": "Kollagen, weil es die Nitrosierung fördert",
+          "korrekt": false,
+          "erklaerung": "Das schreibt die Folie dem Häm-Eisen zu."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}
