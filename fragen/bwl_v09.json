@@ -1,0 +1,474 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v09-001",
+      "einheit": "V09 Projektmanagement",
+      "typ": "multi",
+      "frage": "Welche Merkmale eines Projektes nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Zielorientiert",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 162."
+        },
+        {
+          "text": "Inhaltlich und zeitlich begrenzt",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 162."
+        },
+        {
+          "text": "Aufgabe liegt außerhalb der betrieblichen Routine",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 162."
+        },
+        {
+          "text": "Erfordert interdisziplinäre Zusammenarbeit von Spezialisten",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 162."
+        },
+        {
+          "text": "Zeitlich unbegrenzte Daueraufgabe einer Abteilung",
+          "korrekt": false,
+          "erklaerung": "Projekte sind gerade zeitlich begrenzt."
+        },
+        {
+          "text": "Geringe Unsicherheit bei Kosten und Dauer",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt eine hohe Unsicherheit bezüglich Durchführungszeit und Kosten."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 162",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-002",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Welches Vorhaben einer Mensa ist nach den Merkmalen der Vorlesung ein Projekt?",
+      "optionen": [
+        {
+          "text": "Die einmalige Einführung eines neuen Kassensystems",
+          "korrekt": true,
+          "erklaerung": "Neuartig, zeitlich begrenzt, außerhalb der Routine und mit Risiko verbunden."
+        },
+        {
+          "text": "Die tägliche Ausgabe des Mittagessens an die Gäste",
+          "korrekt": false,
+          "erklaerung": "Das ist betriebliche Routine."
+        },
+        {
+          "text": "Die wöchentliche Bestellung von Obst und Gemüse",
+          "korrekt": false,
+          "erklaerung": "Das ist eine wiederkehrende Routineaufgabe."
+        },
+        {
+          "text": "Die monatliche Abrechnung der Löhne aller Beschäftigten",
+          "korrekt": false,
+          "erklaerung": "Das ist eine wiederkehrende Routineaufgabe."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 162",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-003",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Wie wird Projektmanagement nach DIN 69901 definiert?",
+      "optionen": [
+        {
+          "text": "Gesamtheit von Führungsaufgaben, -organisation, -techniken und -mitteln für die Projektabwicklung",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 162."
+        },
+        {
+          "text": "Planung und Steuerung der täglichen Routineaufgaben einer Abteilung durch die Leitung",
+          "korrekt": false,
+          "erklaerung": "Projekte liegen gerade außerhalb der Routine."
+        },
+        {
+          "text": "Gesamtheit aller Maßnahmen zur Positionierung des Unternehmens im Wettbewerb",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eine Strategie."
+        },
+        {
+          "text": "Hierarchische Strukturierung von Aufgaben, Kompetenzen und Verantwortlichkeiten",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Aufbauorganisation."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 162, 176",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-004",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Auf welche Größen bezieht sich das magische Dreieck im Projektmanagement?",
+      "optionen": [
+        {
+          "text": "Qualität, Kosten und Dauer",
+          "korrekt": true,
+          "erklaerung": "So steht es auf den Folien 164 und 176."
+        },
+        {
+          "text": "Qualität, Kosten und Risiko",
+          "korrekt": false,
+          "erklaerung": "Das Risiko ist ein Merkmal von Projekten, aber keine Ecke des Dreiecks."
+        },
+        {
+          "text": "Ziele, Stakeholder und Ressourcen",
+          "korrekt": false,
+          "erklaerung": "Diese Begriffe kommen in der Vorlesung vor, bilden aber nicht das Dreieck."
+        },
+        {
+          "text": "Kosten, Dauer und Mitarbeiterzahl",
+          "korrekt": false,
+          "erklaerung": "Statt der Mitarbeiterzahl gehört die Qualität ins Dreieck."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 164, 176",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-005",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Ein Abteilungsleiter stimmt dem Projekt im Meeting zu, lehnt es innerlich aber ab und blockiert es im Alltag. Wie wird er im Eisbergmodell eingeordnet?",
+      "optionen": [
+        {
+          "text": "Als verdeckter Opponent",
+          "korrekt": true,
+          "erklaerung": "Negative Einstellung bei äußerlich positivem Verhalten."
+        },
+        {
+          "text": "Als Promotor",
+          "korrekt": false,
+          "erklaerung": "Promotoren haben eine positive Einstellung und zeigen positives Verhalten."
+        },
+        {
+          "text": "Als potentieller Promotor",
+          "korrekt": false,
+          "erklaerung": "Potentielle Promotoren haben eine positive Einstellung, handeln aber (noch) nicht unterstützend."
+        },
+        {
+          "text": "Als offener Opponent",
+          "korrekt": false,
+          "erklaerung": "Er zeigt seine Ablehnung gerade nicht offen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 163",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Folie 163 nennt die vier Typen nur in einer Matrix aus Einstellung und Verhalten. Die Zuordnung der Felder ist Fachwissen, bitte mit der Grafik abgleichen."
+    },
+    {
+      "id": "bwl-v09-006",
+      "einheit": "V09 Projektmanagement",
+      "typ": "multi",
+      "frage": "Wer ist laut Vorlesung Stakeholder eines Projektes?",
+      "optionen": [
+        {
+          "text": "Wer am Projekt direkt beteiligt ist",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 165."
+        },
+        {
+          "text": "Wer von den Auswirkungen betroffen ist",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 165."
+        },
+        {
+          "text": "Wer Einfluss auf den Projektverlauf nehmen will",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 165."
+        },
+        {
+          "text": "Nur wer das Projekt finanziert und freigibt",
+          "korrekt": false,
+          "erklaerung": "Der Kreis ist viel weiter, Finanzierer sind nur eine Gruppe."
+        },
+        {
+          "text": "Nur wer im Projektteam mitarbeitet",
+          "korrekt": false,
+          "erklaerung": "Auch Betroffene und Interessierte außerhalb des Teams sind Stakeholder."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 165",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-007",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Mit welchen Schritten beginnt die Stakeholderanalyse laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Stakeholder erkennen → Ziele und Erwartungen feststellen → Einflussstärke einschätzen",
+          "korrekt": true,
+          "erklaerung": "Schritte 1 bis 3 auf Folie 166."
+        },
+        {
+          "text": "Einflussstärke einschätzen → Stakeholder erkennen → Ziele und Erwartungen feststellen",
+          "korrekt": false,
+          "erklaerung": "Zuerst müssen die Stakeholder erkannt werden."
+        },
+        {
+          "text": "Stakeholder erkennen → Maßnahmen planen → Konfliktpotential einschätzen",
+          "korrekt": false,
+          "erklaerung": "Maßnahmen zu planen ist der letzte, siebte Schritt."
+        },
+        {
+          "text": "Ziele und Erwartungen feststellen → Stakeholder erkennen → Konfliktpotential einschätzen",
+          "korrekt": false,
+          "erklaerung": "Erst erkennen, dann Ziele und Erwartungen feststellen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 166",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-008",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Nach welchen zwei Dimensionen ordnet die Stakeholder-Heatmap der Vorlesung die Stakeholder ein?",
+      "optionen": [
+        {
+          "text": "Potentielle Einflussnahme und potentieller Widerstand",
+          "korrekt": true,
+          "erklaerung": "Das sind die Achsen der Heatmap auf Folie 166."
+        },
+        {
+          "text": "Einstellung und Verhalten gegenüber dem Projekt",
+          "korrekt": false,
+          "erklaerung": "Das sind die Dimensionen der Promotoren-Opponenten-Matrix im Eisbergmodell."
+        },
+        {
+          "text": "Kosten und Dauer des Projektes",
+          "korrekt": false,
+          "erklaerung": "Das sind zwei Ecken des magischen Dreiecks."
+        },
+        {
+          "text": "Interesse am Projekt und Anzahl der Personen",
+          "korrekt": false,
+          "erklaerung": "Diese Dimensionen nennt die Folie nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 166",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-009",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Eine Mensa will ihr neues Kassensystem zu Beginn der KW 11 nutzen und berechnet davon ausgehend, wann das Projekt spätestens starten muss. Welche Rechnung wendet sie an?",
+      "optionen": [
+        {
+          "text": "Rückwärtsrechnung",
+          "korrekt": true,
+          "erklaerung": "Ausgehend vom gewünschten Endtermin wird der Starttermin errechnet."
+        },
+        {
+          "text": "Vorwärtsrechnung",
+          "korrekt": false,
+          "erklaerung": "Sie geht vom Projektbeginn aus und ermittelt daraus den Endtermin."
+        },
+        {
+          "text": "Stakeholderanalyse",
+          "korrekt": false,
+          "erklaerung": "Sie analysiert Beteiligte und Betroffene, keine Termine."
+        },
+        {
+          "text": "Break-even-Analyse",
+          "korrekt": false,
+          "erklaerung": "Sie ermittelt die Gewinnschwelle, keine Projekttermine."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 170",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-010",
+      "einheit": "V09 Projektmanagement",
+      "typ": "multi",
+      "frage": "Was gilt laut Vorlesung für Meilensteine?",
+      "optionen": [
+        {
+          "text": "Sie werden im Voraus festgelegt, eindeutig definiert und sind damit überprüfbar",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 171."
+        },
+        {
+          "text": "Zum Meilensteintermin werden Berichte abgegeben",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 171."
+        },
+        {
+          "text": "Oft wird erst nach Erreichen eines Meilensteins die nächste Phase freigegeben",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 171."
+        },
+        {
+          "text": "Sie werden erst nach Projektende rückblickend festgelegt",
+          "korrekt": false,
+          "erklaerung": "Meilensteine werden im Voraus festgelegt."
+        },
+        {
+          "text": "Sie sind beliebige Arbeitsschritte ohne festes Zwischenergebnis",
+          "korrekt": false,
+          "erklaerung": "Meilensteine sind wesentliche Projekt-Zwischenergebnisse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 171",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-011",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "In der Fallstudie Kassensystem: Wann darf frühestens mit dem Einholen der Angebote begonnen werden?",
+      "optionen": [
+        {
+          "text": "Wenn die Anforderungen mit dem Rechnungswesen abschließend geklärt sind",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Fallstudie; das ist bis Ende KW 3 geplant."
+        },
+        {
+          "text": "Sobald Herr Müller das Grobkonzept begonnen hat",
+          "korrekt": false,
+          "erklaerung": "Die Abstimmung mit dem Rechnungswesen läuft parallel zum Grobkonzept, die Angebote kommen erst danach."
+        },
+        {
+          "text": "Wenn die Investition durch den Projektsponsor freigegeben ist",
+          "korrekt": false,
+          "erklaerung": "Die Angebote werden vorher bewertet, damit über die Investition entschieden werden kann."
+        },
+        {
+          "text": "Wenn alle Mitarbeitenden für die neuen Kassen trainiert sind",
+          "korrekt": false,
+          "erklaerung": "Das Training findet erst in KW 10 statt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folien 172–173",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-012",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "In welcher Kalenderwoche werden in der Fallstudie die neuen Kassen eingebaut?",
+      "optionen": [
+        {
+          "text": "KW 10, während der Betriebsferien",
+          "korrekt": true,
+          "erklaerung": "Im Regelbetrieb kann das System nicht einfach ausgetauscht werden."
+        },
+        {
+          "text": "KW 7, direkt nach der Investitionsentscheidung",
+          "korrekt": false,
+          "erklaerung": "In KW 7 wird über die Investition entschieden und dann bestellt."
+        },
+        {
+          "text": "KW 11, zum Start des Regelbetriebs",
+          "korrekt": false,
+          "erklaerung": "Zu Beginn der KW 11 soll das System bereits im Regelbetrieb laufen."
+        },
+        {
+          "text": "KW 3, parallel zur Abstimmung mit dem Rechnungswesen",
+          "korrekt": false,
+          "erklaerung": "In KW 3 werden die Anforderungen abgestimmt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 172–174",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v09-013",
+      "einheit": "V09 Projektmanagement",
+      "typ": "single",
+      "frage": "Welche Projektarten sind laut Vorlesung am häufigsten?",
+      "optionen": [
+        {
+          "text": "Strategie-, Organisations- und IT-Projekte",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Zusammenfassung."
+        },
+        {
+          "text": "Bau-, Forschungs- und Marketingprojekte",
+          "korrekt": false,
+          "erklaerung": "Diese Arten nennt die Zusammenfassung nicht."
+        },
+        {
+          "text": "Personal-, Finanz- und Beschaffungsprojekte",
+          "korrekt": false,
+          "erklaerung": "Diese Arten nennt die Zusammenfassung nicht."
+        },
+        {
+          "text": "Produktions-, Absatz- und Logistikprojekte",
+          "korrekt": false,
+          "erklaerung": "Diese Arten nennt die Zusammenfassung nicht."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 176",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

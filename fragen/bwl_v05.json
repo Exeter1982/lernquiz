@@ -1,0 +1,361 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v05-001",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "single",
+      "frage": "Welche Zuordnung der Ebenen der Produktionsprogrammplanung (PPP) zu ihren Aufgaben nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Strategisch: Produkte; taktisch: Produktfelder; operativ: Mengen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 90."
+        },
+        {
+          "text": "Strategisch: Produktfelder; taktisch: Produkte; operativ: Mengen",
+          "korrekt": false,
+          "erklaerung": "Strategisch und taktisch sind vertauscht."
+        },
+        {
+          "text": "Strategisch: Mengen; taktisch: Produktfelder; operativ: Produkte",
+          "korrekt": false,
+          "erklaerung": "Strategisch und operativ sind vertauscht."
+        },
+        {
+          "text": "Strategisch: Produkte; taktisch: Mengen; operativ: Produktfelder",
+          "korrekt": false,
+          "erklaerung": "Taktisch und operativ sind vertauscht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 90",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-002",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "single",
+      "frage": "Woran orientiert sich laut Vorlesung die Produktionsplanung?",
+      "optionen": [
+        {
+          "text": "An der Absatzplanung",
+          "korrekt": true,
+          "erklaerung": "Produziert wird, was abgesetzt werden kann."
+        },
+        {
+          "text": "An der Beschaffungsplanung",
+          "korrekt": false,
+          "erklaerung": "Die Beschaffung richtet sich umgekehrt nach dem Produktionsprogramm (V04)."
+        },
+        {
+          "text": "An der Finanzplanung",
+          "korrekt": false,
+          "erklaerung": "Davon ist auf den Folien zu Produktion und Absatz nicht die Rede."
+        },
+        {
+          "text": "An der Personalplanung",
+          "korrekt": false,
+          "erklaerung": "Davon ist auf den Folien zu Produktion und Absatz nicht die Rede."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 88, 98",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-003",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "single",
+      "frage": "Wie berechnet sich die Deckungsspanne (Stückdeckungsbeitrag)?",
+      "optionen": [
+        {
+          "text": "Absatzpreis minus variable Stückkosten (p − k_v)",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Lösung der Fallstudie."
+        },
+        {
+          "text": "Absatzpreis minus Fixkosten je Stück",
+          "korrekt": false,
+          "erklaerung": "Fixkosten gehen erst bei der Gewinnberechnung ab."
+        },
+        {
+          "text": "Umsatz minus Gesamtkosten",
+          "korrekt": false,
+          "erklaerung": "Das ist der Gewinn, nicht der Stückdeckungsbeitrag."
+        },
+        {
+          "text": "Variable Stückkosten minus Absatzpreis",
+          "korrekt": false,
+          "erklaerung": "Die Reihenfolge ist umgekehrt, das Vorzeichen wäre falsch."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 92",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-004",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "multi",
+      "frage": "Ein Betrieb kann vier Produkte herstellen, die Kapazität reicht für alle. Preis und variable Stückkosten: A 12 € / 8 €, B 9 € / 10 €, C 15 € / 11 €, D 7 € / 5 €. Welche Produkte nimmt er nach dem Vorgehen der Fallstudie ins Programm?",
+      "optionen": [
+        {
+          "text": "Produkt A",
+          "korrekt": true,
+          "erklaerung": "Deckungsbeitrag 12 − 8 = 4 € ist positiv."
+        },
+        {
+          "text": "Produkt C",
+          "korrekt": true,
+          "erklaerung": "Deckungsbeitrag 15 − 11 = 4 € ist positiv."
+        },
+        {
+          "text": "Produkt D",
+          "korrekt": true,
+          "erklaerung": "Deckungsbeitrag 7 − 5 = 2 € ist positiv."
+        },
+        {
+          "text": "Produkt B",
+          "korrekt": false,
+          "erklaerung": "Deckungsbeitrag 9 − 10 = −1 €. Jedes Stück verschlechtert den Gewinn."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 92",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-005",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "single",
+      "frage": "Ein Betrieb verkauft 2.000 Stück von Produkt X (Preis 25 €, variable Stückkosten 15 €) und 3.000 Stück von Produkt Y (Preis 14 €, variable Stückkosten 8 €). Die Fixkosten betragen 25.000 €. Wie hoch ist der Gewinn?",
+      "optionen": [
+        {
+          "text": "13.000 €",
+          "korrekt": true,
+          "erklaerung": "(10 € · 2.000 + 6 € · 3.000) − 25.000 € = 38.000 € − 25.000 € = 13.000 €."
+        },
+        {
+          "text": "38.000 €",
+          "korrekt": false,
+          "erklaerung": "Das ist der Gesamtdeckungsbeitrag. Die Fixkosten fehlen."
+        },
+        {
+          "text": "67.000 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurden vom Umsatz (92.000 €) nur die Fixkosten abgezogen, die variablen Kosten fehlen."
+        },
+        {
+          "text": "55.000 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Stückdeckungsbeiträge addiert (16 €) und mit der Gesamtmenge 5.000 multipliziert."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 92",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-006",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "single",
+      "frage": "Warum muss in der Fallstudie CROP AG nicht nach Bearbeitungszeit priorisiert werden?",
+      "optionen": [
+        {
+          "text": "Die Produkte mit positivem Deckungsbeitrag brauchen 85.000 der 90.000 verfügbaren Zeiteinheiten",
+          "korrekt": true,
+          "erklaerung": "Die Kapazität reicht für alle lohnenden Produkte, es gibt keinen Engpass."
+        },
+        {
+          "text": "Alle Produkte haben die gleiche Bearbeitungszeit pro Stück, deshalb spielt sie keine Rolle",
+          "korrekt": false,
+          "erklaerung": "Die Bearbeitungszeiten liegen zwischen 3 und 9 Zeiteinheiten."
+        },
+        {
+          "text": "Die Fixkosten von 120.000 € begrenzen die Produktion stärker als die Fertigungszeit",
+          "korrekt": false,
+          "erklaerung": "Fixkosten fallen unabhängig von der Menge an und begrenzen die Kapazität nicht."
+        },
+        {
+          "text": "Produkte mit negativem Deckungsbeitrag brauchen die meiste Zeit und fallen deshalb weg",
+          "korrekt": false,
+          "erklaerung": "Sie fallen wegen des negativen Deckungsbeitrags weg, nicht wegen der Zeit."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folien 91–92",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-007",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "multi",
+      "frage": "Welche Determinanten des Absatzmarktes nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Das eigene Angebot",
+          "korrekt": true,
+          "erklaerung": "Steht in der Zusammenfassung auf Folie 98."
+        },
+        {
+          "text": "Das Angebot der Konkurrenten",
+          "korrekt": true,
+          "erklaerung": "Steht in der Zusammenfassung auf Folie 98."
+        },
+        {
+          "text": "Die Bedürfnisse der Nachfrager",
+          "korrekt": true,
+          "erklaerung": "Steht in der Zusammenfassung auf Folie 98."
+        },
+        {
+          "text": "Die Konditionen der Lieferanten",
+          "korrekt": false,
+          "erklaerung": "Lieferanten gehören zur Beschaffung, nicht zum Absatzmarkt."
+        },
+        {
+          "text": "Die Kapazität der Produktion",
+          "korrekt": false,
+          "erklaerung": "Die Kapazität betrifft die Produktion, sie ist keine Determinante des Absatzmarktes."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 98",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-008",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur grafischen Break-even-Analyse treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "p und k_v geben die Steigung der Umsatz- bzw. Kostengeraden an",
+          "korrekt": true,
+          "erklaerung": "Erkenntnis 1 auf Folie 95."
+        },
+        {
+          "text": "p muss größer als k_v sein, damit die Gewinnschwelle erreicht wird",
+          "korrekt": true,
+          "erklaerung": "Erkenntnis 2 auf Folie 95."
+        },
+        {
+          "text": "Absatzmengen rechts von x_break liegen in der Gewinnzone",
+          "korrekt": true,
+          "erklaerung": "Erkenntnis 3 auf Folie 95."
+        },
+        {
+          "text": "Absatzmengen links von x_break liegen in der Gewinnzone",
+          "korrekt": false,
+          "erklaerung": "Links von x_break liegt die Verlustzone."
+        },
+        {
+          "text": "Die Fixkosten bestimmen die Steigung der Kostengeraden",
+          "korrekt": false,
+          "erklaerung": "Die Fixkosten verschieben die Kostengerade nach oben, die Steigung gibt k_v an."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 95",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-009",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "single",
+      "frage": "Ein Hofladen verkauft Marmelade zu 12 € pro Glas. Die variablen Kosten betragen 7 € pro Glas, die Fixkosten 4.000 € pro Jahr. Ab welcher Menge erzielt er Gewinn?",
+      "optionen": [
+        {
+          "text": "800 Gläser",
+          "korrekt": true,
+          "erklaerung": "x_break = K_f / (p − k_v) = 4.000 / (12 − 7) = 800."
+        },
+        {
+          "text": "rund 333 Gläser",
+          "korrekt": false,
+          "erklaerung": "Hier wurde durch den Preis statt durch den Stückdeckungsbeitrag geteilt."
+        },
+        {
+          "text": "rund 571 Gläser",
+          "korrekt": false,
+          "erklaerung": "Hier wurde durch die variablen Stückkosten statt durch den Stückdeckungsbeitrag geteilt."
+        },
+        {
+          "text": "rund 211 Gläser",
+          "korrekt": false,
+          "erklaerung": "Hier wurden p und k_v addiert statt subtrahiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 96–97",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v05-010",
+      "einheit": "V05 Produktion und Absatz",
+      "typ": "single",
+      "frage": "Ein Hofladen verkauft 1.000 Gläser Marmelade zu je 12 €. Die variablen Kosten betragen 7 € pro Glas, die Fixkosten 4.000 €. Wie hoch ist der Gewinn?",
+      "optionen": [
+        {
+          "text": "1.000 €",
+          "korrekt": true,
+          "erklaerung": "G = (p − k_v) · x − K_f = 5 · 1.000 − 4.000 = 1.000 €."
+        },
+        {
+          "text": "5.000 €",
+          "korrekt": false,
+          "erklaerung": "Das ist der Gesamtdeckungsbeitrag, die Fixkosten fehlen."
+        },
+        {
+          "text": "8.000 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurden vom Umsatz nur die Fixkosten abgezogen, die variablen Kosten fehlen."
+        },
+        {
+          "text": "9.000 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Fixkosten addiert statt abgezogen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 96",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

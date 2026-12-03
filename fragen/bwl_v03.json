@@ -1,0 +1,513 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v03-001",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "multi",
+      "frage": "In welche Kategorien gliedert die Vorlesung Forschungsaktivitäten?",
+      "optionen": [
+        {
+          "text": "Grundlagenforschung",
+          "korrekt": true,
+          "erklaerung": "Erste der vier Kategorien: Ziel ist die Mehrung des Kenntnisstandes."
+        },
+        {
+          "text": "Angewandte Forschung",
+          "korrekt": true,
+          "erklaerung": "Zweite Kategorie: anwendungsbezogen, baut auf der Grundlagenforschung auf."
+        },
+        {
+          "text": "Entwicklung",
+          "korrekt": true,
+          "erklaerung": "Dritte Kategorie: Ziel sind produktions- und marktfähige Produkte und Verfahren."
+        },
+        {
+          "text": "Design",
+          "korrekt": true,
+          "erklaerung": "Vierte Kategorie: Technologie und Material sind vorgegeben, Output sind Anleitungen und Zeichnungen."
+        },
+        {
+          "text": "Vertragsforschung",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Form der Industrieforschung (Folie 57), keine Kategorie von Forschungsaktivitäten."
+        },
+        {
+          "text": "Marktforschung",
+          "korrekt": false,
+          "erklaerung": "Marktforschung wird in dieser Gliederung nicht genannt."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 52–53, 64",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-002",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Ein staatlich finanziertes Konsortium untersucht ohne konkrete Anwendung, warum Glas- und Quarzanteile die Eigenschaften von Emaille verändern. Welche Kategorie liegt vor?",
+      "optionen": [
+        {
+          "text": "Grundlagenforschung",
+          "korrekt": true,
+          "erklaerung": "Sehr theoretisch, unabhängig von einer Anwendung, oft durch Staat oder Konsortien finanziert, Output sind neue Erkenntnisse."
+        },
+        {
+          "text": "Angewandte Forschung",
+          "korrekt": false,
+          "erklaerung": "Angewandte Forschung ist anwendungsbezogen und zielgerichtet, hier fehlt die Anwendung."
+        },
+        {
+          "text": "Entwicklung",
+          "korrekt": false,
+          "erklaerung": "Entwicklung liefert konkrete Produkte und ist meist unternehmensfinanziert."
+        },
+        {
+          "text": "Design",
+          "korrekt": false,
+          "erklaerung": "Beim Design sind Technologie und Material vorgegeben, Output sind Anleitungen und Zeichnungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 53",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-003",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Welche Merkmale beschreiben laut Vorlesung die Kategorie „Entwicklung“?",
+      "optionen": [
+        {
+          "text": "Output sind konkrete Produkte oder Technologien, meist unternehmensfinanziert, unter Zeit- und Kostendruck",
+          "korrekt": true,
+          "erklaerung": "So beschreibt Folie 53 die Entwicklung."
+        },
+        {
+          "text": "Output sind neue Erkenntnisse, die Finanzierung erfolgt oft durch den Staat oder durch Konsortien",
+          "korrekt": false,
+          "erklaerung": "Das sind Merkmale der Grundlagenforschung."
+        },
+        {
+          "text": "Anwendungsbezogen, baut auf Grundlagenforschung auf und ist oft zeitlich eingeschränkte Projektarbeit",
+          "korrekt": false,
+          "erklaerung": "Das sind Merkmale der angewandten Forschung."
+        },
+        {
+          "text": "Technologie und Materialien sind vorgegeben, Output sind Anleitungen, Zeichnungen und Zeitpläne",
+          "korrekt": false,
+          "erklaerung": "Das sind Merkmale des Designs."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 53",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-004",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Ein Marktführer bringt eine leicht veränderte Rezeptur seines Hauptprodukts heraus, um seine Position gegen neue Konkurrenz zu halten. Um welche Art von Forschung handelt es sich?",
+      "optionen": [
+        {
+          "text": "Defensive Forschung",
+          "korrekt": true,
+          "erklaerung": "Weiterentwicklung auf Basis vorliegender Ergebnisse, um eine erreichte Marktposition zu verteidigen."
+        },
+        {
+          "text": "Offensive Forschung",
+          "korrekt": false,
+          "erklaerung": "Offensive Forschung zielt auf die Besetzung neuer Marktsegmente."
+        },
+        {
+          "text": "Grundlagenforschung",
+          "korrekt": false,
+          "erklaerung": "Grundlagenforschung ist unabhängig von einer Anwendung und Marktposition."
+        },
+        {
+          "text": "Vertragsforschung",
+          "korrekt": false,
+          "erklaerung": "Vertragsforschung betreiben Forschungsinstitute im Auftrag von Unternehmen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 54",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-005",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Für wie viele Jahre schützt ein Patent laut Vorlesung eine Erfindung?",
+      "optionen": [
+        {
+          "text": "20 Jahre",
+          "korrekt": true,
+          "erklaerung": "Ein Patent ist die amtliche Bescheinigung, dass die Erfindung für 20 Jahre geschützt ist."
+        },
+        {
+          "text": "8 Jahre",
+          "korrekt": false,
+          "erklaerung": "Diese Laufzeit nennt die Folie für das kleine Patent (Gebrauchsmuster)."
+        },
+        {
+          "text": "10 Jahre",
+          "korrekt": false,
+          "erklaerung": "Diese Laufzeit nennt die Folie nicht für das Patent."
+        },
+        {
+          "text": "25 Jahre",
+          "korrekt": false,
+          "erklaerung": "Diese Laufzeit nennt die Folie nicht."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 55",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Folie 55 nennt für das Gebrauchsmuster 8 Jahre; nach Gebrauchsmustergesetz sind es höchstens 10 Jahre. Außerdem steht „Gebrauchsmuster“ zweimal auf der Folie (das zweite meint wohl das Designrecht). Mit dem Skript bzw. Dozenten klären."
+    },
+    {
+      "id": "bwl-v03-006",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Ein Start-up möchte einen neuen Küchenhelfer, also einen technischen Gebrauchsgegenstand, schneller und günstiger schützen als mit einem Patent. Was passt laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Kleines Patent (Gebrauchsmuster)",
+          "korrekt": true,
+          "erklaerung": "Es schützt technische Erfindungen und Gebrauchsgegenstände bei geringeren Kosten als ein Patent."
+        },
+        {
+          "text": "Patent",
+          "korrekt": false,
+          "erklaerung": "Das Patent schützt ebenfalls, ist aber teurer als das kleine Patent."
+        },
+        {
+          "text": "Marken- und Warenzeichen",
+          "korrekt": false,
+          "erklaerung": "Diese schützen Wort- und Bildkombinationen zur Warenbezeichnung, nicht die Technik."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 55",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-007",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "multi",
+      "frage": "Welche Formen nennt die Vorlesung bei der Klassifizierung von Industrieforschung?",
+      "optionen": [
+        {
+          "text": "Unternehmenseigene Forschung",
+          "korrekt": true,
+          "erklaerung": "Steht als erste Form auf Folie 57."
+        },
+        {
+          "text": "Industrielle Gemeinschaftsforschung durch Forschungsvereinigungen von Branchen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 57."
+        },
+        {
+          "text": "Vertragsforschung durch Forschungsinstitute im Auftrag von Unternehmen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 57."
+        },
+        {
+          "text": "Lizenzvergabe und Spezialisierungsabkommen zur Arbeitsteilung",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 57."
+        },
+        {
+          "text": "Defensive Forschung zur Verteidigung der Marktposition",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Begriff aus dem F&E-Bereich (Folie 54), keine Form der Industrieforschung."
+        },
+        {
+          "text": "Grundlagenforschung durch staatlich finanzierte Konsortien",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Kategorie von Forschungsaktivitäten (Folie 53)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 57",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-008",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Mehrere Brauereien finanzieren über ihren Branchenverband gemeinsam ein Forschungsprojekt zur Haltbarkeit von Bier. Welche Form der Industrieforschung liegt vor?",
+      "optionen": [
+        {
+          "text": "Industrielle Gemeinschaftsforschung",
+          "korrekt": true,
+          "erklaerung": "Forschungsvereinigungen einer Branche forschen gemeinsam für ihre Mitglieder."
+        },
+        {
+          "text": "Vertragsforschung",
+          "korrekt": false,
+          "erklaerung": "Hier forscht ein Institut im Auftrag eines einzelnen Unternehmens."
+        },
+        {
+          "text": "Unternehmenseigene Forschung",
+          "korrekt": false,
+          "erklaerung": "Hier forscht jedes Unternehmen für sich allein."
+        },
+        {
+          "text": "Lizenzvergabe",
+          "korrekt": false,
+          "erklaerung": "Hier wird ein Nutzungsrecht vergeben, es wird nicht gemeinsam geforscht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 57",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-009",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "multi",
+      "frage": "Welche Folgen nicht koordinierter Informationen in der F&E nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Verspätung in der Markteinführung",
+          "korrekt": true,
+          "erklaerung": "Steht als Folge auf Folie 58."
+        },
+        {
+          "text": "Höhere Materialkosten wegen der Einzigartigkeit der Komponenten",
+          "korrekt": true,
+          "erklaerung": "Steht als Folge auf Folie 58."
+        },
+        {
+          "text": "Hohe Kosten für Service und Ersatzteile",
+          "korrekt": true,
+          "erklaerung": "Steht als Folge auf Folie 58."
+        },
+        {
+          "text": "Niedrigere Planungskosten, weil weniger abgestimmt werden muss",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Die Folie nennt höhere Planungskosten wegen höherer Gesamtkomplexität."
+        },
+        {
+          "text": "Kürzere Lieferzeiten durch häufige Konstruktionsänderungen",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Zu viele Konstruktionsänderungen führen zu Lieferzeitmängeln."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 58",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-010",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Auf welche drei generischen Prozessschritte beziehen sich Ansätze im Innovationsmanagement?",
+      "optionen": [
+        {
+          "text": "Initiation, Adoption und Implementation",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Zusammenfassung auf Folie 64."
+        },
+        {
+          "text": "Ideengenerierung, Ideenevaluation und Portfoliomanagement",
+          "korrekt": false,
+          "erklaerung": "Das sind Bausteine aus dem Überblick zum Innovationsmanagement (Folie 60)."
+        },
+        {
+          "text": "Grundlagenforschung, Entwicklung und Design",
+          "korrekt": false,
+          "erklaerung": "Das sind Kategorien von Forschungsaktivitäten."
+        },
+        {
+          "text": "Grobkonzept, Detailkonzept und Entwicklung",
+          "korrekt": false,
+          "erklaerung": "Das sind Phasen des Gate-Modells."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 59, 64",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-011",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Welche Phase wird im Gate-Modell an Gate III freigegeben?",
+      "optionen": [
+        {
+          "text": "Die Entwicklungsphase (Development Phase)",
+          "korrekt": true,
+          "erklaerung": "Gate III fragt: Will the development phase be pursued?"
+        },
+        {
+          "text": "Die Detailkonzeptphase (Detail Concept Phase)",
+          "korrekt": false,
+          "erklaerung": "Über sie entscheidet Gate II."
+        },
+        {
+          "text": "Die Markteinführung (Market Introduction)",
+          "korrekt": false,
+          "erklaerung": "Über sie entscheidet Gate IV."
+        },
+        {
+          "text": "Die Grobkonzeptphase (Rough Concept Phase)",
+          "korrekt": false,
+          "erklaerung": "Über sie entscheidet Gate I."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 62",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-012",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "In welcher Phase des Gate-Modells werden unter anderem Wettbewerb, Marktgröße, Eintrittsbarrieren und Preisgestaltung zum ersten Mal geprüft?",
+      "optionen": [
+        {
+          "text": "Grobkonzeptphase (Rough Concept Phase)",
+          "korrekt": true,
+          "erklaerung": "Dort stehen Chancen und Risiken, Kundennutzen, Marktgröße, Eintrittsbarrieren, Wettbewerb und Pricing."
+        },
+        {
+          "text": "Detailkonzeptphase (Detail Concept Phase)",
+          "korrekt": false,
+          "erklaerung": "Dort geht es um Rohstoffkosten, USPs, technische Machbarkeit und Vertriebskonzept."
+        },
+        {
+          "text": "Entwicklungsphase (Development Phase)",
+          "korrekt": false,
+          "erklaerung": "Dort geht es um Rezepturentwicklung, Produzierbarkeit und Produktfreigabe."
+        },
+        {
+          "text": "Markteinführung (Market Introduction)",
+          "korrekt": false,
+          "erklaerung": "Dort geht es um Packungsgröße, Preisliste und Schulung des Vertriebs."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 62",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-013",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "multi",
+      "frage": "Auf welchen Ebenen ordnet der Literaturüberblick Beschleuniger von Innovationsaktivitäten ein?",
+      "optionen": [
+        {
+          "text": "Individuum: Persönlichkeit, Motivation, Kognition",
+          "korrekt": true,
+          "erklaerung": "Erste Ebene auf Folie 63."
+        },
+        {
+          "text": "Gruppe: Teamstruktur, Teamklima, Führung",
+          "korrekt": true,
+          "erklaerung": "Zweite Ebene auf Folie 63."
+        },
+        {
+          "text": "Unternehmen: Strategie, Struktur, Kultur",
+          "korrekt": true,
+          "erklaerung": "Dritte Ebene (Corporate) auf Folie 63."
+        },
+        {
+          "text": "Markt: Wettbewerb, Preise, Nachfrage",
+          "korrekt": false,
+          "erklaerung": "Eine Marktebene enthält der Überblick nicht."
+        },
+        {
+          "text": "Staat: Förderprogramme, Patentrecht",
+          "korrekt": false,
+          "erklaerung": "Eine staatliche Ebene enthält der Überblick nicht."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 63",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v03-014",
+      "einheit": "V03 Forschung und Entwicklung",
+      "typ": "single",
+      "frage": "Ein Unternehmen unterstützt Experimente ausdrücklich und toleriert Fehlschläge. Wo ordnet der Literaturüberblick diesen Innovationsbeschleuniger ein?",
+      "optionen": [
+        {
+          "text": "Unternehmensebene, Aspekt Kultur",
+          "korrekt": true,
+          "erklaerung": "Support for experimentation und Tolerance of failure stehen unter Corporate / Culture."
+        },
+        {
+          "text": "Gruppenebene, Aspekt Teamklima",
+          "korrekt": false,
+          "erklaerung": "Zum Teamklima gehören Unterstützung für Innovation, Normen und Vision."
+        },
+        {
+          "text": "Individuelle Ebene, Aspekt Motivation",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Erfolgswille und Eigeninitiative."
+        },
+        {
+          "text": "Unternehmensebene, Aspekt Struktur",
+          "korrekt": false,
+          "erklaerung": "Zur Struktur gehören Dezentralisierung, Komplexität und Ambidextrie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 63",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

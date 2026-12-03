@@ -1,0 +1,502 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v08-001",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "multi",
+      "frage": "Auf welche Fragen gibt eine Strategie laut Vorlesung Antwort?",
+      "optionen": [
+        {
+          "text": "In welchen Geschäftsfeldern wollen wir tätig sein?",
+          "korrekt": true,
+          "erklaerung": "Erste der drei Fragen."
+        },
+        {
+          "text": "Wie wollen wir den Wettbewerb in diesen Geschäftsfeldern bestreiten?",
+          "korrekt": true,
+          "erklaerung": "Zweite der drei Fragen."
+        },
+        {
+          "text": "Was ist unsere längerfristige Erfolgsbasis (Kernkompetenz)?",
+          "korrekt": true,
+          "erklaerung": "Dritte der drei Fragen."
+        },
+        {
+          "text": "Wie viel Gewinn schütten wir an die Eigentümer aus?",
+          "korrekt": false,
+          "erklaerung": "Diese Frage gehört nicht zu den drei Strategiefragen."
+        },
+        {
+          "text": "Wie viele Mitarbeitende stellen wir im nächsten Quartal ein?",
+          "korrekt": false,
+          "erklaerung": "Das ist eine operative Frage der Personalplanung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 141, 156",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-002",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Wie grenzt Carl von Clausewitz Taktik und Strategie voneinander ab?",
+      "optionen": [
+        {
+          "text": "Taktik: Gebrauch der Streitkräfte im Gefecht; Strategie: Gebrauch der Gefechte zum Zweck des Krieges",
+          "korrekt": true,
+          "erklaerung": "So zitiert Folie 141 Clausewitz."
+        },
+        {
+          "text": "Taktik: Gebrauch der Gefechte zum Zweck des Krieges; Strategie: Gebrauch der Streitkräfte im Gefecht",
+          "korrekt": false,
+          "erklaerung": "Die beiden Definitionen sind vertauscht."
+        },
+        {
+          "text": "Taktik: Planung über mehrere Jahre; Strategie: Entscheidungen im laufenden Tagesgeschäft",
+          "korrekt": false,
+          "erklaerung": "Das ist keine Definition von Clausewitz und dreht die Begriffe zudem um."
+        },
+        {
+          "text": "Taktik: Ziele des Krieges festlegen; Strategie: Truppen im Gelände bewegen",
+          "korrekt": false,
+          "erklaerung": "Das gibt Clausewitz nicht wieder."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 141",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-003",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Worin besteht laut Boston Consulting Group das Ziel einer Unternehmensstrategie?",
+      "optionen": [
+        {
+          "text": "Verteidigungsfähige Vorteile gegenüber der Konkurrenz in den wichtigsten Geschäften erzielen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 141."
+        },
+        {
+          "text": "Den Umsatz in allen Geschäftsfeldern gleichmäßig und möglichst schnell steigern",
+          "korrekt": false,
+          "erklaerung": "Es geht um Vorteile gegenüber dem Wettbewerb, nicht um gleichmäßiges Umsatzwachstum."
+        },
+        {
+          "text": "Die Kosten in allen Bereichen kurzfristig unter den Branchendurchschnitt senken",
+          "korrekt": false,
+          "erklaerung": "Kostenvorteile können eine Quelle sein, sind aber nicht das genannte Ziel."
+        },
+        {
+          "text": "Jede Abteilung mit eigenen, unabhängigen Zielen und Budgets ausstatten",
+          "korrekt": false,
+          "erklaerung": "Strategieziele werden gerade durchgängig auf die Ebenen heruntergebrochen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 141",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-004",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Wie ordnet die Vorlesung Strategien und Maßnahmen den Begriffen Effektivität und Effizienz zu?",
+      "optionen": [
+        {
+          "text": "Strategien dienen der Effektivität, Maßnahmen der Effizienz",
+          "korrekt": true,
+          "erklaerung": "Strategien sind Maßnahmenbündel zur Zielerreichung (Effektivität), Maßnahmen setzen sie wirkungsvoll um (Effizienz)."
+        },
+        {
+          "text": "Strategien dienen der Effizienz, Maßnahmen der Effektivität",
+          "korrekt": false,
+          "erklaerung": "Die Zuordnung ist vertauscht."
+        },
+        {
+          "text": "Strategien und Maßnahmen dienen beide nur der Effizienz",
+          "korrekt": false,
+          "erklaerung": "Die Folie ordnet Strategien der Effektivität zu."
+        },
+        {
+          "text": "Strategien und Maßnahmen dienen beide nur der Effektivität",
+          "korrekt": false,
+          "erklaerung": "Die Folie ordnet Maßnahmen der Effizienz zu."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 144",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-005",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Worauf soll die einzigartige Wettbewerbsposition einer gut formulierten Strategie laut Vorlesung beruhen?",
+      "optionen": [
+        {
+          "text": "Auf internen Stärken und Schwächen sowie erwarteten Veränderungen im Umfeld",
+          "korrekt": true,
+          "erklaerung": "So steht es auf den Folien 145 und 156."
+        },
+        {
+          "text": "Auf den Zielen der Konkurrenz und den aktuellen Preisen im Markt",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt interne Stärken/Schwächen und das Geschäftsumfeld."
+        },
+        {
+          "text": "Auf der bisherigen Strategie und den Wünschen der Führungskräfte",
+          "korrekt": false,
+          "erklaerung": "Davon ist auf der Folie nicht die Rede."
+        },
+        {
+          "text": "Auf gesetzlichen Vorgaben und der aktuellen Bilanz des Unternehmens",
+          "korrekt": false,
+          "erklaerung": "Davon ist auf der Folie nicht die Rede."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 145, 156",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-006",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Ein Team fragt: „In welchem Umfeld operieren wir? Wie entwickelt sich der Wettbewerb? Wo sind wir stark?“ In welchem Schritt des strategischen Zielbildungsprozesses ist es?",
+      "optionen": [
+        {
+          "text": "Strategieanalyse",
+          "korrekt": true,
+          "erklaerung": "Sie klärt die Ausgangslage."
+        },
+        {
+          "text": "Strategieentwicklung",
+          "korrekt": false,
+          "erklaerung": "Hier wird entschieden, was erreicht werden soll und auf welche Optionen man sich festlegt."
+        },
+        {
+          "text": "Strategieumsetzung",
+          "korrekt": false,
+          "erklaerung": "Hier geht es um Verfahren, Aktionen und strukturelle Veränderungen."
+        },
+        {
+          "text": "Strategiekontrolle",
+          "korrekt": false,
+          "erklaerung": "Hier wird überprüft, ob Ziele erreicht und Aktionen ausgeführt wurden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 146",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-007",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "multi",
+      "frage": "Welche Arten strategischer Ziele nennt die Vorlesung bei der Überführung der Strategie in konkrete Aktionen?",
+      "optionen": [
+        {
+          "text": "Finanzziele",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 147."
+        },
+        {
+          "text": "Kundenziele",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 147."
+        },
+        {
+          "text": "Prozessziele",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 147."
+        },
+        {
+          "text": "Potenzialziele",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 147."
+        },
+        {
+          "text": "Imageziele",
+          "korrekt": false,
+          "erklaerung": "Diese Zielart nennt die Folie nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 147",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-008",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Das Unternehmensziel „Produktivität erhöhen“ wird auf nachgelagerte Ebenen heruntergebrochen. Welche Abfolge zeigt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Typenzahl reduzieren → Typ A und B zusammenlegen → Konstruktionszeichnungen vereinheitlichen",
+          "korrekt": true,
+          "erklaerung": "Bereichs-, Abteilungs- und Teamziel in dieser Reihenfolge."
+        },
+        {
+          "text": "Typ A und B zusammenlegen → Typenzahl reduzieren → Konstruktionszeichnungen vereinheitlichen",
+          "korrekt": false,
+          "erklaerung": "Bereichs- und Abteilungsziel sind vertauscht."
+        },
+        {
+          "text": "Konstruktionszeichnungen vereinheitlichen → Typ A und B zusammenlegen → Typenzahl reduzieren",
+          "korrekt": false,
+          "erklaerung": "Die Reihenfolge ist umgekehrt, sie beginnt beim Teamziel."
+        },
+        {
+          "text": "Typenzahl reduzieren → Konstruktionszeichnungen vereinheitlichen → Typ A und B zusammenlegen",
+          "korrekt": false,
+          "erklaerung": "Abteilungs- und Teamziel sind vertauscht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 148",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-009",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Wie definiert die Vorlesung einen Wettbewerbsvorteil?",
+      "optionen": [
+        {
+          "text": "Ein vom Kunden wahrgenommenes Merkmal, das die Konkurrenz nicht bietet und für das er zahlt",
+          "korrekt": true,
+          "erklaerung": "Alle drei Teile der Definition sind enthalten."
+        },
+        {
+          "text": "Ein vom Unternehmen gemessenes Merkmal, das intern Kosten senkt und den Gewinn erhöht",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Sicht des Kunden, nicht die interne Messung."
+        },
+        {
+          "text": "Ein Merkmal, das alle Anbieter einer Branche gleichermaßen bieten und bewerben",
+          "korrekt": false,
+          "erklaerung": "Ein Vorteil entsteht gerade dadurch, dass die Konkurrenz es nicht bietet."
+        },
+        {
+          "text": "Ein vom Kunden wahrgenommenes Merkmal, für das er aber nicht mehr zahlen möchte",
+          "korrekt": false,
+          "erklaerung": "Zur Definition gehört die Zahlungsbereitschaft des Kunden."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 150, 156",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-010",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Ein Hersteller von Küchengeräten ist dafür bekannt, dass seine Geräte nachweislich besonders lange halten. Welche Quelle eines Wettbewerbsvorteils nutzt er?",
+      "optionen": [
+        {
+          "text": "Objektiver Leistungsvorteil",
+          "korrekt": true,
+          "erklaerung": "Wie die besondere Produktqualität bei Miele."
+        },
+        {
+          "text": "Subjektiv wahrgenommener Vorteil",
+          "korrekt": false,
+          "erklaerung": "Das wäre ein Vorteil über das Image, wie bei Porsche."
+        },
+        {
+          "text": "Hohes Preis-Leistungs-Verhältnis",
+          "korrekt": false,
+          "erklaerung": "Das ist das Beispiel der Discounter Aldi und Lidl."
+        },
+        {
+          "text": "Globale Präsenz",
+          "korrekt": false,
+          "erklaerung": "Das ist das Beispiel General Electric."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 151",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-011",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Welche generische Strategie nach Porter verbindet einen Kostenvorsprung mit einem branchenweiten Zielobjekt?",
+      "optionen": [
+        {
+          "text": "Kostenführerschaft",
+          "korrekt": true,
+          "erklaerung": "Strategischer Vorteil Kostenvorsprung, Zielobjekt branchenweit."
+        },
+        {
+          "text": "Differenzierung",
+          "korrekt": false,
+          "erklaerung": "Sie verbindet Einzigartigkeit aus Sicht des Käufers mit einem branchenweiten Zielobjekt."
+        },
+        {
+          "text": "Konzentration auf Schwerpunkte (Nische)",
+          "korrekt": false,
+          "erklaerung": "Sie beschränkt sich auf ein Segment."
+        },
+        {
+          "text": "Funktionalstrategie",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Ebene der Strategie, keine der generischen Strategien Porters."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 155",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-012",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Eine Bäckerei stellt ausschließlich glutenfreie Backwaren für Menschen mit Zöliakie her. Welche generische Strategie nach Porter verfolgt sie?",
+      "optionen": [
+        {
+          "text": "Konzentration auf eine Nische",
+          "korrekt": true,
+          "erklaerung": "Sie beschränkt sich bewusst auf ein Segment."
+        },
+        {
+          "text": "Kostenführerschaft",
+          "korrekt": false,
+          "erklaerung": "Kostenführerschaft zielt branchenweit auf einen Kostenvorsprung."
+        },
+        {
+          "text": "Differenzierung",
+          "korrekt": false,
+          "erklaerung": "Differenzierung zielt branchenweit auf Einzigartigkeit, nicht auf ein einzelnes Segment."
+        },
+        {
+          "text": "Geschäftsbereichsstrategie",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Strategieebene, keine generische Strategie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 155",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-013",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "multi",
+      "frage": "In welche Ebenen lassen sich Strategien laut Zusammenfassung unterscheiden?",
+      "optionen": [
+        {
+          "text": "Unternehmensstrategie",
+          "korrekt": true,
+          "erklaerung": "Erste Ebene auf Folie 156."
+        },
+        {
+          "text": "Geschäftsbereichsstrategie",
+          "korrekt": true,
+          "erklaerung": "Zweite Ebene auf Folie 156."
+        },
+        {
+          "text": "Funktionalstrategie",
+          "korrekt": true,
+          "erklaerung": "Dritte Ebene auf Folie 156."
+        },
+        {
+          "text": "Teamstrategie",
+          "korrekt": false,
+          "erklaerung": "Teamziele gibt es (Folie 148), eine Teamstrategie nennt die Vorlesung nicht."
+        },
+        {
+          "text": "Normstrategie",
+          "korrekt": false,
+          "erklaerung": "Diesen Begriff nennt die Vorlesung nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 156",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v08-014",
+      "einheit": "V08 Unternehmensstrategie",
+      "typ": "single",
+      "frage": "Welche Sichtweise gehört laut Vorlesung zu welchen Maßnahmen der Strategieentwicklung?",
+      "optionen": [
+        {
+          "text": "Resource-based view: Ressourcengestaltung (intern); market-based view: Marktpositionierung (extern)",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Zusammenfassung."
+        },
+        {
+          "text": "Resource-based view: Marktpositionierung (extern); market-based view: Ressourcengestaltung (intern)",
+          "korrekt": false,
+          "erklaerung": "Die Zuordnung ist vertauscht."
+        },
+        {
+          "text": "Beide Sichtweisen beschreiben nur Maßnahmen zur Positionierung im Wettbewerb",
+          "korrekt": false,
+          "erklaerung": "Die Folie unterscheidet interne und externe Maßnahmen."
+        },
+        {
+          "text": "Beide Sichtweisen beschreiben nur Maßnahmen zur Gestaltung der Ressourcenbasis",
+          "korrekt": false,
+          "erklaerung": "Die Folie unterscheidet interne und externe Maßnahmen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 156",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

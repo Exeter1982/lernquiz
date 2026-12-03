@@ -1,0 +1,503 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v04-001",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "multi",
+      "frage": "Welche Aufgaben ordnet die Vorlesung der Materialverwaltung zu?",
+      "optionen": [
+        {
+          "text": "Wareneingang",
+          "korrekt": true,
+          "erklaerung": "Gehört laut Folie 69 zur Materialverwaltung."
+        },
+        {
+          "text": "Lagerung",
+          "korrekt": true,
+          "erklaerung": "Gehört laut Folie 69 zur Materialverwaltung."
+        },
+        {
+          "text": "Innerbetriebliche Logistik",
+          "korrekt": true,
+          "erklaerung": "Gehört laut Folie 69 zur Materialverwaltung."
+        },
+        {
+          "text": "Angebotsvergleich",
+          "korrekt": false,
+          "erklaerung": "Gehört zur Materialbeschaffung."
+        },
+        {
+          "text": "Bestellung",
+          "korrekt": false,
+          "erklaerung": "Gehört zur Materialbeschaffung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 69",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Zuordnung aus dem zweispaltigen Folienlayout abgeleitet, bitte mit Folie 69 abgleichen."
+    },
+    {
+      "id": "bwl-v04-002",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Was ist laut Vorlesung das Ziel der Materialwirtschaft?",
+      "optionen": [
+        {
+          "text": "Alle Kosten der Beschaffung und Bereitstellung von Material minimieren",
+          "korrekt": true,
+          "erklaerung": "So definiert Folie 70 das Ziel der Materialwirtschaft."
+        },
+        {
+          "text": "Lagerbestände maximieren, um jederzeit lieferbereit zu sein",
+          "korrekt": false,
+          "erklaerung": "Hohe Lieferbereitschaft ist nur eines von mehreren konkurrierenden Zielen."
+        },
+        {
+          "text": "Nur die Einstandspreise je Einheit so weit wie möglich senken",
+          "korrekt": false,
+          "erklaerung": "Der Preis ist nur ein Teil. Gemeint sind alle Kosten, auch mittelbare Kosten und Lagerkosten."
+        },
+        {
+          "text": "Den Umsatz durch ein möglichst breites Materialangebot steigern",
+          "korrekt": false,
+          "erklaerung": "Umsatz ist kein Ziel der Materialwirtschaft im Sinne der Folie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 70, 82",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-003",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "multi",
+      "frage": "Material soll auf Grundlage des Produktionsprogramms bereitgestellt werden. Welche Anforderungen nennt die Vorlesung dafür?",
+      "optionen": [
+        {
+          "text": "In den benötigten Materialarten und -qualitäten",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 69."
+        },
+        {
+          "text": "In den benötigten Mengen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 69."
+        },
+        {
+          "text": "Zur rechten Zeit",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 69."
+        },
+        {
+          "text": "Am rechten Ort",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 69."
+        },
+        {
+          "text": "Zum niedrigsten Marktpreis",
+          "korrekt": false,
+          "erklaerung": "Ein günstiger Preis ist wünschenswert, gehört aber nicht zu den genannten Anforderungen der Bereitstellung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 69",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-004",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Welche Kombination zeigt einen Zielkonflikt in der Materialwirtschaft?",
+      "optionen": [
+        {
+          "text": "Hohe Lieferbereitschaft gegenüber geringer Kapitalbindung",
+          "korrekt": true,
+          "erklaerung": "Hohe Lieferbereitschaft braucht Bestände, geringe Kapitalbindung verlangt wenig Bestand."
+        },
+        {
+          "text": "Geringe Lagerbestände gegenüber hoher Liquidität",
+          "korrekt": false,
+          "erklaerung": "Beides gehört zur selben Zielgruppe und unterstützt sich gegenseitig."
+        },
+        {
+          "text": "Niedrige Einstandspreise gegenüber geringen Materialkosten",
+          "korrekt": false,
+          "erklaerung": "Niedrige Einstandspreise senken die Materialkosten, das ist kein Konflikt."
+        },
+        {
+          "text": "Geringe Kapitalbindung gegenüber geringen Lagerbeständen",
+          "korrekt": false,
+          "erklaerung": "Weniger Bestand bindet weniger Kapital, beide Ziele passen zusammen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 71",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-005",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Wonach richtet sich die verbrauchsgebundene Materialbedarfsermittlung?",
+      "optionen": [
+        {
+          "text": "Nach dem Verbrauch der vergangenen Periode",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 72."
+        },
+        {
+          "text": "Nach dem geplanten Produktionsprogramm",
+          "korrekt": false,
+          "erklaerung": "Das ist die programmgebundene Bedarfsermittlung (Planbedarf)."
+        },
+        {
+          "text": "Nach groben Schätzungen des Einkaufs",
+          "korrekt": false,
+          "erklaerung": "Grobe Schätzungen empfiehlt die ABC-Analyse für C-Güter."
+        },
+        {
+          "text": "Nach dem Ergebnis eines Scoringmodells",
+          "korrekt": false,
+          "erklaerung": "Ein Scoringmodell dient der Lieferantenauswahl."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 72, 82",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-006",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Welche Empfehlungen leitet die Vorlesung aus der ABC-Analyse ab?",
+      "optionen": [
+        {
+          "text": "A: programmgesteuert, B: verbrauchsgesteuert, C: gröbere Schätzungen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 73."
+        },
+        {
+          "text": "A: verbrauchsgesteuert, B: programmgesteuert, C: gröbere Schätzungen",
+          "korrekt": false,
+          "erklaerung": "A und B sind vertauscht."
+        },
+        {
+          "text": "A: gröbere Schätzungen, B: verbrauchsgesteuert, C: programmgesteuert",
+          "korrekt": false,
+          "erklaerung": "A und C sind vertauscht."
+        },
+        {
+          "text": "A: programmgesteuert, B: gröbere Schätzungen, C: verbrauchsgesteuert",
+          "korrekt": false,
+          "erklaerung": "B und C sind vertauscht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 73, 82",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-007",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Ein Betrieb lagert statt günstiger Gewürze nun dieselbe Menge teuren Safran ein. Wie verändern sich die Zinskosten laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Sie steigen, weil sie proportional zum Wert des eingelagerten Materials sind",
+          "korrekt": true,
+          "erklaerung": "Zinskosten sind Teil der Lagerkosten und hängen vom Materialwert ab."
+        },
+        {
+          "text": "Sie bleiben gleich, weil sich die eingelagerte Menge nicht verändert",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist laut Folie der Wert, nicht die Menge."
+        },
+        {
+          "text": "Sie sinken, weil teures Material seltener bestellt werden muss",
+          "korrekt": false,
+          "erklaerung": "Die Bestellhäufigkeit betrifft die bestellfixen Kosten, nicht die Zinskosten."
+        },
+        {
+          "text": "Sie entfallen, weil sie zu den unmittelbaren Beschaffungskosten zählen",
+          "korrekt": false,
+          "erklaerung": "Zinskosten sind laut Folie Bestandteil der Lagerkosten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 73",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-008",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Was passiert laut Vorlesung, wenn die Bestellmenge m steigt?",
+      "optionen": [
+        {
+          "text": "Die bestellfixen Kosten sinken, die Lagerkosten steigen",
+          "korrekt": true,
+          "erklaerung": "Weniger Einzelbestellungen, aber ein höherer durchschnittlicher Lagerbestand."
+        },
+        {
+          "text": "Die bestellfixen Kosten steigen, die Lagerkosten sinken",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt: Größere Mengen bedeuten weniger Bestellungen und mehr Lagerbestand."
+        },
+        {
+          "text": "Die bestellfixen Kosten und die Lagerkosten sinken",
+          "korrekt": false,
+          "erklaerung": "Die Lagerkosten steigen mit dem durchschnittlichen Lagerbestand."
+        },
+        {
+          "text": "Die bestellfixen Kosten und die Lagerkosten steigen",
+          "korrekt": false,
+          "erklaerung": "Die bestellfixen Kosten sinken, weil seltener bestellt wird."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 76",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-009",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Eine Kantine braucht im Jahr 24.000 Portionen Reis und bestellt jeweils 3.000 Portionen. Wie oft muss sie im Jahr bestellen?",
+      "optionen": [
+        {
+          "text": "8-mal",
+          "korrekt": true,
+          "erklaerung": "B = h · m, also h = B / m = 24.000 / 3.000 = 8."
+        },
+        {
+          "text": "0,125-mal",
+          "korrekt": false,
+          "erklaerung": "Hier wurde m / B gerechnet, also der Kehrwert."
+        },
+        {
+          "text": "80-mal",
+          "korrekt": false,
+          "erklaerung": "Hier ist eine Null zu viel in die Rechnung geraten."
+        },
+        {
+          "text": "16-mal",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit der halben Bestellmenge gerechnet; die braucht man nur für den durchschnittlichen Lagerbestand."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 76",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-010",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Ein Café braucht jährlich 10.000 kg Kaffeebohnen zu 4 €/kg. Jede Bestellung kostet pauschal 80 €, der Zins- und Lagerkostensatz beträgt 10 %. Wie hoch ist die optimale Bestellmenge?",
+      "optionen": [
+        {
+          "text": "2.000 kg",
+          "korrekt": true,
+          "erklaerung": "m_opt = √(2 · B · K_f / (p · q)) = √(2 · 10.000 · 80 / (4 · 0,1)) = √4.000.000 = 2.000 kg."
+        },
+        {
+          "text": "1.414 kg",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt der Faktor 2 unter der Wurzel: √(10.000 · 80 / 0,4) ≈ 1.414 kg."
+        },
+        {
+          "text": "200 kg",
+          "korrekt": false,
+          "erklaerung": "Hier wurde q mit 10 statt 0,1 eingesetzt: √(1.600.000 / 40) = 200 kg."
+        },
+        {
+          "text": "800 kg",
+          "korrekt": false,
+          "erklaerung": "Hier steht p · q im Zähler statt im Nenner: √(1.600.000 · 0,4) = 800 kg."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 77, 80",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-011",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Ein Café bestellt Kaffeebohnen zu 4 €/kg in Mengen von 2.000 kg. Der Zins- und Lagerkostensatz beträgt 10 %. Wie hoch sind die Lagerkosten pro Jahr?",
+      "optionen": [
+        {
+          "text": "400 €",
+          "korrekt": true,
+          "erklaerung": "K_l = m / 2 · p · q = 2.000 / 2 · 4 · 0,1 = 400 €. Gerechnet wird mit dem durchschnittlichen Lagerbestand m/2."
+        },
+        {
+          "text": "800 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit m statt mit dem durchschnittlichen Bestand m/2 gerechnet."
+        },
+        {
+          "text": "4.000 €",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt der Zins- und Lagerkostensatz q."
+        },
+        {
+          "text": "40 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurde q mit 0,01 statt 0,1 eingesetzt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 70, 79",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-012",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Im Fallbeispiel CROP AG sind die Gesamtkosten bei 6.000 Flaschen je Bestellung am geringsten. Was fällt bei dieser Bestellmenge auf?",
+      "optionen": [
+        {
+          "text": "Mittelbare Beschaffungskosten und Lagerkosten sind gleich hoch (je 1.500 €)",
+          "korrekt": true,
+          "erklaerung": "Im Optimum gleichen sich sinkende Bestellkosten und steigende Lagerkosten aus."
+        },
+        {
+          "text": "Die unmittelbaren Beschaffungskosten sind dort am niedrigsten",
+          "korrekt": false,
+          "erklaerung": "Sie betragen bei jeder Bestellmenge 90.000 €."
+        },
+        {
+          "text": "Die Lagerkosten sind dort am niedrigsten",
+          "korrekt": false,
+          "erklaerung": "Am niedrigsten sind sie bei 1.000 Flaschen (250 €)."
+        },
+        {
+          "text": "Die mittelbaren Beschaffungskosten sind dort am niedrigsten",
+          "korrekt": false,
+          "erklaerung": "Am niedrigsten sind sie bei 18.000 Flaschen (500 €)."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 79",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-013",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "multi",
+      "frage": "Welche vereinfachenden Annahmen des Grundmodells der optimalen Bestellmenge kritisiert die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Kontinuierlicher Verbrauch",
+          "korrekt": true,
+          "erklaerung": "Steht als Annahme auf Folie 81."
+        },
+        {
+          "text": "Unendliche Beschaffungsgeschwindigkeit",
+          "korrekt": true,
+          "erklaerung": "Steht als Annahme auf Folie 81."
+        },
+        {
+          "text": "Keine Lagerkapazitätsengpässe",
+          "korrekt": true,
+          "erklaerung": "Steht als Annahme auf Folie 81."
+        },
+        {
+          "text": "Schwankender Verbrauch über das Jahr",
+          "korrekt": false,
+          "erklaerung": "Das Modell nimmt gerade einen kontinuierlichen Verbrauch an."
+        },
+        {
+          "text": "Hohe Mindestabnahmemengen beim Lieferanten",
+          "korrekt": false,
+          "erklaerung": "Das Modell nimmt an, dass es keine Mindestabnahmemengen gibt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 81",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v04-014",
+      "einheit": "V04 Beschaffung und Material",
+      "typ": "single",
+      "frage": "Welche Heuristiken nennt die Vorlesung als Ausweg aus den Schwächen des Grundmodells?",
+      "optionen": [
+        {
+          "text": "Bestellpunktsystem und Bestellrhythmussystem",
+          "korrekt": true,
+          "erklaerung": "Beide stehen auf Folie 81."
+        },
+        {
+          "text": "ABC-Analyse und Scoringmodell",
+          "korrekt": false,
+          "erklaerung": "Die ABC-Analyse klassifiziert Material, das Scoringmodell dient der Lieferantenauswahl."
+        },
+        {
+          "text": "Programm- und verbrauchsgebundene Bedarfsermittlung",
+          "korrekt": false,
+          "erklaerung": "Das sind Wege der Materialbedarfsermittlung."
+        },
+        {
+          "text": "Marktsondierung und Rangfolge der Lieferanten",
+          "korrekt": false,
+          "erklaerung": "Das sind Schritte der Lieferantenauswahl."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 81",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

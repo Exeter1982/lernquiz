@@ -20,7 +20,9 @@ import sys
 
 WURZEL = pathlib.Path(__file__).resolve().parent.parent
 SCHEMA = WURZEL / "format" / "fragenformat.schema.json"
-VERBOTEN = re.compile(r"\b(alle (oben )?genannten|keine der (oben )?genannten|keine davon|alle davon|[a-e] und [a-e])\b", re.I)
+VERBOTEN = re.compile(r"\b(alle (oben )?genannten|keine der (oben )?genannten|keine davon|alle davon)\b", re.I)
+# Optionen, die nur auf andere Optionen verweisen ("A und B", "Antworten 1 und 3")
+VERWEIS = re.compile(r"^\s*(antwort(en)?|option(en)?)?\s*([a-f]|[1-6])\s*(und|,|&)\s*([a-f]|[1-6])\s*\.?\s*$", re.I)
 LAENGE_FAKTOR = 1.35  # richtige Option mehr als 35 % länger als die längste falsche → Warnung
 
 
@@ -65,7 +67,7 @@ def pruefe(dateien):
             if q.get("typ") == "multi" and (not richtig or not falsch):
                 fehler.append(f"{wo}: \"multi\" braucht mindestens eine richtige und eine falsche Option")
             texte = [q.get("frage", "")] + [o.get("text", "") for o in opts]
-            if any(VERBOTEN.search(t or "") for t in texte):
+            if any(VERBOTEN.search(t or "") for t in texte) or any(VERWEIS.match(t or "") for t in texte[1:]):
                 fehler.append(f"{wo}: verbotene Formulierung (\"Alle/Keine der genannten\", \"A und B\" …)")
             if q.get("typ") == "single" and len(richtig) == 1 and falsch:
                 lr = len(richtig[0].get("text", ""))

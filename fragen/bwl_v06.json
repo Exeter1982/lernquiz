@@ -1,0 +1,502 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v06-001",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Was gibt laut Vorlesung die Aktivseite, was die Passivseite der Bilanz an?",
+      "optionen": [
+        {
+          "text": "Aktiva: Mittelverwendung; Passiva: Mittelherkunft",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 118."
+        },
+        {
+          "text": "Aktiva: Mittelherkunft; Passiva: Mittelverwendung",
+          "korrekt": false,
+          "erklaerung": "Die Seiten sind vertauscht."
+        },
+        {
+          "text": "Aktiva: Eigenkapital; Passiva: Fremdkapital",
+          "korrekt": false,
+          "erklaerung": "Eigen- und Fremdkapital stehen beide auf der Passivseite."
+        },
+        {
+          "text": "Aktiva: Erträge; Passiva: Aufwendungen",
+          "korrekt": false,
+          "erklaerung": "Erträge und Aufwendungen gehören in die Gewinn- und Verlustrechnung, nicht in die Bilanz."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 108, 118",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-002",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Eine Großküche kauft einen Kombidämpfer, der zehn Jahre genutzt werden soll. Wo steht er in der Bilanz?",
+      "optionen": [
+        {
+          "text": "Im Anlagevermögen",
+          "korrekt": true,
+          "erklaerung": "Er soll dem Betrieb auf Dauer dienen."
+        },
+        {
+          "text": "Im Umlaufvermögen",
+          "korrekt": false,
+          "erklaerung": "Dorthin gehören flüssige Mittel und Gegenstände, die möglichst bald verflüssigt werden sollen."
+        },
+        {
+          "text": "Im Eigenkapital",
+          "korrekt": false,
+          "erklaerung": "Eigenkapital steht auf der Passivseite und zeigt die Herkunft der Mittel."
+        },
+        {
+          "text": "Im Fremdkapital",
+          "korrekt": false,
+          "erklaerung": "Fremdkapital sind Schulden, also ebenfalls Mittelherkunft."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 109",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-003",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "multi",
+      "frage": "Welche Posten aus der Bilanz der Immo-Invest gehören nach der Definition der Vorlesung zum Umlaufvermögen?",
+      "optionen": [
+        {
+          "text": "Warenvorräte",
+          "korrekt": true,
+          "erklaerung": "Sie sollen durch den Umsatzprozess bald verflüssigt werden."
+        },
+        {
+          "text": "Forderungen aus Lieferungen und Leistungen",
+          "korrekt": true,
+          "erklaerung": "Sie werden bald zu Geld."
+        },
+        {
+          "text": "Zahlungsmittel",
+          "korrekt": true,
+          "erklaerung": "Flüssige Mittel gehören ausdrücklich zum Umlaufvermögen."
+        },
+        {
+          "text": "Grundstücke",
+          "korrekt": false,
+          "erklaerung": "Sie dienen dem Betrieb auf Dauer und gehören zum Anlagevermögen."
+        },
+        {
+          "text": "Geschäftsausstattung",
+          "korrekt": false,
+          "erklaerung": "Sie dient dem Betrieb auf Dauer und gehört zum Anlagevermögen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 109, 116",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-004",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Eine GmbH schüttet ihren Jahresgewinn nicht aus, sondern behält ihn im Unternehmen. Was verändert sich laut Definition der Vorlesung auf der Passivseite?",
+      "optionen": [
+        {
+          "text": "Das Eigenkapital steigt",
+          "korrekt": true,
+          "erklaerung": "Eigenkapital entsteht durch Einlagen oder einbehaltene (thesaurierte) Gewinne."
+        },
+        {
+          "text": "Das Fremdkapital steigt",
+          "korrekt": false,
+          "erklaerung": "Fremdkapital sind Schulden, ein einbehaltener Gewinn ist keine Schuld."
+        },
+        {
+          "text": "Die Rückstellungen steigen",
+          "korrekt": false,
+          "erklaerung": "Rückstellungen gehören zum Fremdkapital und entstehen aus Verpflichtungen."
+        },
+        {
+          "text": "Auf der Passivseite ändert sich nichts",
+          "korrekt": false,
+          "erklaerung": "Der einbehaltene Gewinn erhöht das Eigenkapital."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 109",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-005",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Was zählt laut Vorlesung zum Fremdkapital?",
+      "optionen": [
+        {
+          "text": "Verbindlichkeiten und Rückstellungen",
+          "korrekt": true,
+          "erklaerung": "Schulden, die rechtlich entstanden oder wirtschaftlich verursacht sind."
+        },
+        {
+          "text": "Einlagen der Gesellschafter und einbehaltene Gewinne",
+          "korrekt": false,
+          "erklaerung": "Daraus entsteht Eigenkapital."
+        },
+        {
+          "text": "Forderungen aus Lieferungen und Leistungen",
+          "korrekt": false,
+          "erklaerung": "Forderungen sind Vermögen auf der Aktivseite."
+        },
+        {
+          "text": "Zahlungsmittel und Warenvorräte",
+          "korrekt": false,
+          "erklaerung": "Das ist Umlaufvermögen auf der Aktivseite."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 109",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-006",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Nach welchen zwei Kriterien lassen sich laut Vorlesung alle Finanzierungsmöglichkeiten unterteilen?",
+      "optionen": [
+        {
+          "text": "Rechtsstellung der Kapitalgeber und Weg der Mittelbereitstellung",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 112."
+        },
+        {
+          "text": "Höhe des Kapitalbedarfs und Dauer der Investition",
+          "korrekt": false,
+          "erklaerung": "Das sind Ausgangsgrößen der Finanzplanung, nicht die beiden Kriterien."
+        },
+        {
+          "text": "Liquidität und Rentabilität des Unternehmens",
+          "korrekt": false,
+          "erklaerung": "Das sind Finanzierungsziele."
+        },
+        {
+          "text": "Anlagevermögen und Umlaufvermögen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Gliederung der Aktivseite."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 112",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-007",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "multi",
+      "frage": "Welche Finanzierungsziele nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Liquidität",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 113."
+        },
+        {
+          "text": "Rentabilität",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 113."
+        },
+        {
+          "text": "Sicherheit",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 113."
+        },
+        {
+          "text": "Unabhängigkeit",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 113."
+        },
+        {
+          "text": "Produktivität",
+          "korrekt": false,
+          "erklaerung": "Produktivität ist eine Kennzahl, aber kein Finanzierungsziel der Folie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 113",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-008",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Eine Gründerin lehnt das Geld eines Investors ab, weil er dafür Mitspracherechte in der Geschäftsführung verlangt. Welches Finanzierungsziel steht für sie im Vordergrund?",
+      "optionen": [
+        {
+          "text": "Unabhängigkeit",
+          "korrekt": true,
+          "erklaerung": "Jede Kapitalbereitstellung wirkt sich auf die Dispositionsfreiheit der Leitung aus."
+        },
+        {
+          "text": "Sicherheit",
+          "korrekt": false,
+          "erklaerung": "Sicherheit meint die Vermeidung von Insolvenzrisiken."
+        },
+        {
+          "text": "Rentabilität",
+          "korrekt": false,
+          "erklaerung": "Rentabilität ist das Verhältnis von Überschuss zu eingesetztem Kapital."
+        },
+        {
+          "text": "Liquidität",
+          "korrekt": false,
+          "erklaerung": "Liquidität meint die Zahlungsfähigkeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 113",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-009",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Welches Finanzierungsziel ist laut Zusammenfassung dominant, und welchem Ziel steht es in der Praxis gegenüber?",
+      "optionen": [
+        {
+          "text": "Liquidität; sie steht der Rentabilität gegenüber",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 118: Liquidität ist dominant und steht der Rentabilität gegenüber."
+        },
+        {
+          "text": "Rentabilität; sie steht der Sicherheit gegenüber",
+          "korrekt": false,
+          "erklaerung": "Rentabilität ist „gemeinhin das Hauptziel allen Wirtschaftens“, dominant für die Finanzierung ist laut Folie 118 aber die Liquidität."
+        },
+        {
+          "text": "Sicherheit; sie steht der Unabhängigkeit gegenüber",
+          "korrekt": false,
+          "erklaerung": "Diese Gegenüberstellung nennt die Zusammenfassung nicht."
+        },
+        {
+          "text": "Unabhängigkeit; sie steht der Liquidität gegenüber",
+          "korrekt": false,
+          "erklaerung": "Diese Gegenüberstellung nennt die Zusammenfassung nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 113, 118",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-010",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Welche Zeiträume nennt die Vorlesung für die Ebenen der Finanzplanung?",
+      "optionen": [
+        {
+          "text": "Strategisch über 5 Jahre; mittelfristig 1 bis 5 Jahre; Finanzplan 1 bis 12 Monate",
+          "korrekt": true,
+          "erklaerung": "So steht es auf den Folien 114 und 115."
+        },
+        {
+          "text": "Strategisch 1 bis 5 Jahre; mittelfristig über 5 Jahre; Finanzplan 1 bis 12 Monate",
+          "korrekt": false,
+          "erklaerung": "Strategisch und mittelfristig sind vertauscht."
+        },
+        {
+          "text": "Strategisch über 10 Jahre; mittelfristig 2 bis 10 Jahre; Finanzplan bis 24 Monate",
+          "korrekt": false,
+          "erklaerung": "Diese Zeiträume nennt die Vorlesung nicht."
+        },
+        {
+          "text": "Strategisch über 5 Jahre; mittelfristig 1 bis 12 Monate; Finanzplan 1 bis 5 Jahre",
+          "korrekt": false,
+          "erklaerung": "Mittelfristig und kurzfristig sind vertauscht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 114–115",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-011",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Welche Aufgabe hat die Finanzplanung laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Die kostengünstigsten Instrumente wählen und Zahlungsströme so kombinieren, dass weder Über- noch Unterliquidität entsteht",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 114."
+        },
+        {
+          "text": "Möglichst viel Liquidität aufbauen, damit Zahlungen jederzeit sicher geleistet werden können",
+          "korrekt": false,
+          "erklaerung": "Auch Überliquidität soll vermieden werden, denn sie kostet Rendite."
+        },
+        {
+          "text": "Die Bilanz nach § 266 HGB gliedern und den Bilanzadressaten zur Verfügung stellen",
+          "korrekt": false,
+          "erklaerung": "Das ist Aufgabe des externen Rechnungswesens."
+        },
+        {
+          "text": "Die Rentabilität maximieren und dafür vorübergehende Zahlungsengpässe in Kauf nehmen",
+          "korrekt": false,
+          "erklaerung": "Unterliquidität soll gerade vermieden werden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 114",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-012",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "multi",
+      "frage": "Welche Anforderungen an den Finanzplan nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Vollständigkeitsprinzip",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 115."
+        },
+        {
+          "text": "Bruttoprinzip",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 115."
+        },
+        {
+          "text": "Termingenauigkeit",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 115."
+        },
+        {
+          "text": "Betragsgenauigkeit",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 115."
+        },
+        {
+          "text": "Nettoprinzip",
+          "korrekt": false,
+          "erklaerung": "Gefordert ist das Bruttoprinzip, also keine Verrechnung von Ein- und Auszahlungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 115",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-013",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Ein Betrieb hat Zahlungsmittel von 20 TEUR, Forderungen aus Lieferungen und Leistungen von 30 TEUR, Vorräte von 40 TEUR und kurzfristige Verbindlichkeiten von 80 TEUR. Wie hoch ist die Liquidität 2. Grades?",
+      "optionen": [
+        {
+          "text": "62,5 %",
+          "korrekt": true,
+          "erklaerung": "(Zahlungsmittel + kurzfristige Forderungen) / kurzfristige Verbindlichkeiten = 50 / 80 = 62,5 %."
+        },
+        {
+          "text": "25 %",
+          "korrekt": false,
+          "erklaerung": "Das ist die Liquidität 1. Grades (20 / 80)."
+        },
+        {
+          "text": "112,5 %",
+          "korrekt": false,
+          "erklaerung": "Das ist die Liquidität 3. Grades (90 / 80), hier sind die Vorräte mitgezählt."
+        },
+        {
+          "text": "160 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Kehrwert gerechnet (80 / 50)."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 116–117",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v06-014",
+      "einheit": "V06 Rechnungswesen und Finanzierung",
+      "typ": "single",
+      "frage": "Die Immo-Invest hat eine Liquidität 3. Grades von 120 %. Was sagt das laut Vorlesung aus?",
+      "optionen": [
+        {
+          "text": "Kurzfristige Verbindlichkeiten sind durch Zahlungsmittel und bald liquidierbares Vermögen gedeckt",
+          "korrekt": true,
+          "erklaerung": "So deutet Folie 117 den Wert."
+        },
+        {
+          "text": "Das Unternehmen bleibt damit auch in der kommenden Periode sicher zahlungsfähig",
+          "korrekt": false,
+          "erklaerung": "Laut Folie lassen sich keine tragfähigen Rückschlüsse auf die nächste Periode ziehen."
+        },
+        {
+          "text": "Die Zahlungsmittel allein decken die kurzfristigen Verbindlichkeiten vollständig",
+          "korrekt": false,
+          "erklaerung": "Das würde eine Liquidität 1. Grades von mindestens 100 % bedeuten; sie liegt bei 30 %."
+        },
+        {
+          "text": "Das Eigenkapital übersteigt die gesamten Schulden des Unternehmens um 20 %",
+          "korrekt": false,
+          "erklaerung": "Liquiditätsgrade setzen Vermögen ins Verhältnis zu kurzfristigen Verbindlichkeiten, nicht zum Eigenkapital."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 117",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

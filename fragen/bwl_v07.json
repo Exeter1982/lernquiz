@@ -1,0 +1,474 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v07-001",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Was versteht die Vorlesung unter Koordination?",
+      "optionen": [
+        {
+          "text": "Die Abstimmung von Teilaktivitäten im Hinblick auf ein übergeordnetes Ziel",
+          "korrekt": true,
+          "erklaerung": "So definiert Folie 122 die Koordination."
+        },
+        {
+          "text": "Alle Anreize, die einen Menschen zum vollen Einsatz für ein Ziel bewegen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Definition von Motivation."
+        },
+        {
+          "text": "Die Übertragung von Einzelfallentscheidungen an nachgeordnete Stellen",
+          "korrekt": false,
+          "erklaerung": "Das ist Delegation."
+        },
+        {
+          "text": "Die Festlegung von Aufgaben, Kompetenzen und Verantwortung je Stelle",
+          "korrekt": false,
+          "erklaerung": "Das leistet die Stellenbeschreibung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 122",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-002",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "multi",
+      "frage": "Welche Schritte nennt die Vorlesung, um die Unternehmensleitung zu entlasten?",
+      "optionen": [
+        {
+          "text": "Einzelfall- und Routineentscheidungen voneinander abgrenzen",
+          "korrekt": true,
+          "erklaerung": "Erster Schritt auf Folie 123."
+        },
+        {
+          "text": "Generelle Regelungen zur Erledigung von Routinearbeiten erlassen",
+          "korrekt": true,
+          "erklaerung": "Zweiter Schritt auf Folie 123."
+        },
+        {
+          "text": "Taktische und operative Einzelfallentscheidungen nach unten delegieren",
+          "korrekt": true,
+          "erklaerung": "Dritter Schritt auf Folie 123."
+        },
+        {
+          "text": "Strategische Entscheidungen an die Ausführungsebene delegieren",
+          "korrekt": false,
+          "erklaerung": "Delegiert werden taktische und operative, nicht strategische Entscheidungen."
+        },
+        {
+          "text": "Generelle Regelungen durch Einzelfallentscheidungen ersetzen",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Routinearbeiten werden über generelle Regelungen erledigt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 123",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-003",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Was beschreibt die Aufbauorganisation?",
+      "optionen": [
+        {
+          "text": "Die hierarchische Strukturierung von Aufgaben, Kompetenzen und Verantwortlichkeiten",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 124 (Stellen- und Instanzenstruktur)."
+        },
+        {
+          "text": "Die raumzeitliche Strukturierung der Arbeitsvorgänge und Prozesse",
+          "korrekt": false,
+          "erklaerung": "Das ist die Ablauforganisation."
+        },
+        {
+          "text": "Die Abstimmung von Teilaktivitäten im Hinblick auf ein übergeordnetes Ziel",
+          "korrekt": false,
+          "erklaerung": "Das ist Koordination."
+        },
+        {
+          "text": "Die schaubildartige Darstellung einer bestehenden Organisationsstruktur",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Organigramm."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 124",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-004",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Eine Kantine legt fest, in welcher Reihenfolge und an welchem Ort Wareneingang, Lagerung, Zubereitung und Ausgabe stattfinden. Womit befasst sie sich?",
+      "optionen": [
+        {
+          "text": "Mit der Ablauforganisation",
+          "korrekt": true,
+          "erklaerung": "Raumzeitliche Strukturierung von Arbeitsvorgängen und Prozessen."
+        },
+        {
+          "text": "Mit der Aufbauorganisation",
+          "korrekt": false,
+          "erklaerung": "Sie regelt Hierarchie, Stellen und Instanzen, nicht die Reihenfolge der Arbeitsschritte."
+        },
+        {
+          "text": "Mit der Stellenbeschreibung",
+          "korrekt": false,
+          "erklaerung": "Sie beschreibt eine einzelne Stelle, nicht den Ablauf."
+        },
+        {
+          "text": "Mit der Personalbedarfsplanung",
+          "korrekt": false,
+          "erklaerung": "Sie ermittelt, wie viele Mitarbeiter gebraucht werden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 124",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-005",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Ein Lebensmittelhersteller bildet die Abteilungen „Molkereiprodukte“, „Backwaren“ und „Getränke“. Nach welchem Muster ist er gegliedert?",
+      "optionen": [
+        {
+          "text": "Nach Objekt (Produkten)",
+          "korrekt": true,
+          "erklaerung": "Bei der Objektgliederung bilden Produkte, Kundengruppen oder Regionen die Abteilungen."
+        },
+        {
+          "text": "Nach Verrichtung (Funktionen)",
+          "korrekt": false,
+          "erklaerung": "Dann gäbe es Abteilungen wie Einkauf, Produktion und Vertrieb."
+        },
+        {
+          "text": "Nach Leitungstiefe",
+          "korrekt": false,
+          "erklaerung": "Die Leitungstiefe beschreibt die Zahl der Hierarchieebenen, kein Gliederungsmuster."
+        },
+        {
+          "text": "Nach dem Mehrliniensystem",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Weisungsbeziehungen, nicht die Gliederung der Abteilungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 125",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Folie 125 zeigt die Muster Verrichtung/Objekt nur als Grafik; die Erklärung stammt aus Fachwissen."
+    },
+    {
+      "id": "bwl-v07-006",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Ein Betrieb hat eine feste Zahl von Ausführungsstellen. Was gilt laut Vorlesung für Leitungsspanne und Leitungstiefe?",
+      "optionen": [
+        {
+          "text": "Je größer die Leitungsspanne, desto geringer die Leitungstiefe",
+          "korrekt": true,
+          "erklaerung": "Beispiel: Spanne 4 ergibt bei 16 Stellen Tiefe 2, Spanne 2 ergibt Tiefe 4."
+        },
+        {
+          "text": "Je größer die Leitungsspanne, desto größer die Leitungstiefe",
+          "korrekt": false,
+          "erklaerung": "Mehr Mitarbeiter je Vorgesetztem brauchen weniger Ebenen, nicht mehr."
+        },
+        {
+          "text": "Leitungsspanne und Leitungstiefe hängen nicht voneinander ab",
+          "korrekt": false,
+          "erklaerung": "Die Folie betont gerade das Abhängigkeitsverhältnis."
+        },
+        {
+          "text": "Eine steile Konfiguration hat eine große Leitungsspanne",
+          "korrekt": false,
+          "erklaerung": "Die steile Konfiguration hat eine kleine Spanne (2) und eine große Tiefe (4)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 126",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-007",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Ein Unternehmen hat 64 Ausführungsstellen. Jede Leitungsstelle führt 4 Mitarbeiter. Welche Leitungstiefe ergibt sich nach dem Prinzip der Folie?",
+      "optionen": [
+        {
+          "text": "3",
+          "korrekt": true,
+          "erklaerung": "4 · 4 · 4 = 64. Wie auf der Folie (4 · 4 = 16 bei Tiefe 2) ergibt sich Tiefe 3."
+        },
+        {
+          "text": "16",
+          "korrekt": false,
+          "erklaerung": "64 / 4 = 16 ist die Zahl der Leitungsstellen auf der untersten Ebene, nicht die Tiefe."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "4 ist die Leitungsspanne, nicht die Leitungstiefe."
+        },
+        {
+          "text": "2",
+          "korrekt": false,
+          "erklaerung": "Tiefe 2 reicht bei Spanne 4 nur für 16 Ausführungsstellen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 126",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-008",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Wie beschreibt die Vorlesung Linienstellen?",
+      "optionen": [
+        {
+          "text": "Nach oben weisungsgebunden, gegenüber nachgeordneten Stellen weisungsberechtigt",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 127."
+        },
+        {
+          "text": "Nach oben weisungsberechtigt, gegenüber nachgeordneten Stellen weisungsgebunden",
+          "korrekt": false,
+          "erklaerung": "Die Richtungen sind vertauscht."
+        },
+        {
+          "text": "Ohne jede Weisungsbefugnis, sie beraten nur die vorgesetzte Stelle",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Stabstellen."
+        },
+        {
+          "text": "Mit eingeschränkter Weisungsbefugnis für bestimmte Fachfragen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Zentralstellen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 127",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-009",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Ein Referent der Geschäftsführung bereitet Entscheidungen vor, darf den Abteilungen aber nichts anweisen. Um welche Stelle handelt es sich?",
+      "optionen": [
+        {
+          "text": "Stabstelle",
+          "korrekt": true,
+          "erklaerung": "Stabstellen haben keine Weisungsbefugnis."
+        },
+        {
+          "text": "Zentralstelle",
+          "korrekt": false,
+          "erklaerung": "Zentralstellen haben eine eingeschränkte Weisungsbefugnis."
+        },
+        {
+          "text": "Linienstelle",
+          "korrekt": false,
+          "erklaerung": "Linienstellen sind gegenüber nachgeordneten Stellen weisungsberechtigt."
+        },
+        {
+          "text": "Ausführungsstelle",
+          "korrekt": false,
+          "erklaerung": "Ausführungsstellen erledigen Aufgaben und bereiten keine Entscheidungen der Leitung vor."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 127",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-010",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "multi",
+      "frage": "Was wird laut Vorlesung in einer Stellenbeschreibung für jede Stelle festgelegt?",
+      "optionen": [
+        {
+          "text": "Hierarchische Einordnung",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 130."
+        },
+        {
+          "text": "Aufgabenbeschreibung",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 130."
+        },
+        {
+          "text": "Kompetenz- und Verantwortungszuweisung",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 130."
+        },
+        {
+          "text": "Qualitatives Anforderungsprofil",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 130."
+        },
+        {
+          "text": "Höhe der Vergütung",
+          "korrekt": false,
+          "erklaerung": "Die Vergütung nennt die Folie nicht als Inhalt der Stellenbeschreibung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 130",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-011",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "multi",
+      "frage": "Welche Herausforderungen der Personalplanung nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Messbarkeit von Arbeitsleistung und Arbeitsumfang",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 132."
+        },
+        {
+          "text": "Sicherheit der Erbringung der Arbeitsleistung",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 132."
+        },
+        {
+          "text": "Gesetzliche Regulierungen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 132."
+        },
+        {
+          "text": "Bewertung des Personals in der Bilanz",
+          "korrekt": false,
+          "erklaerung": "Personal steht nicht in der Bilanz und wird auf der Folie nicht genannt."
+        },
+        {
+          "text": "Fehlende Stellenbeschreibungen",
+          "korrekt": false,
+          "erklaerung": "Stellenbeschreibungen sind ein Instrument der Organisation, keine genannte Herausforderung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 132",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-012",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "single",
+      "frage": "Eine Bäckerei plant 1,2 Mio. Brötchen pro Jahr, ein Mitarbeiter schafft 4.000. Heute arbeiten 280 Personen dort. Bis zum Planungszeitpunkt scheiden 15 aus, 5 Auszubildende kommen hinzu. Wie hoch ist der Personalbedarf?",
+      "optionen": [
+        {
+          "text": "30 zusätzliche Mitarbeiter",
+          "korrekt": true,
+          "erklaerung": "Soll 1.200.000 / 4.000 = 300; 300 − 280 + 15 − 5 = 30."
+        },
+        {
+          "text": "10 zusätzliche Mitarbeiter",
+          "korrekt": false,
+          "erklaerung": "Hier wurden Abgänge abgezogen und Zugänge addiert, also die Vorzeichen vertauscht."
+        },
+        {
+          "text": "20 zusätzliche Mitarbeiter",
+          "korrekt": false,
+          "erklaerung": "Hier fehlen Abgänge und Zugänge."
+        },
+        {
+          "text": "40 zusätzliche Mitarbeiter",
+          "korrekt": false,
+          "erklaerung": "Hier wurden auch die Zugänge addiert statt abgezogen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 133, 135",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v07-013",
+      "einheit": "V07 Organisation und Personalmanagement",
+      "typ": "multi",
+      "frage": "Ein Betrieb hat einen zusätzlichen Personalbedarf. Welche Möglichkeiten, die Lücke zu schließen, nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Innerbetriebliche Umsetzung aus anderen Bereichen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 135."
+        },
+        {
+          "text": "Überstunden im betroffenen Bereich",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 135."
+        },
+        {
+          "text": "Temporäre Einstellung von Leiharbeitskräften",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 135."
+        },
+        {
+          "text": "Neueinstellung von Mitarbeitern",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 135."
+        },
+        {
+          "text": "Einführung von Kurzarbeit im betroffenen Bereich",
+          "korrekt": false,
+          "erklaerung": "Kurzarbeit senkt die Kapazität. Sie passt zu einem Personalüberhang, nicht zu einem Bedarf."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 135",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

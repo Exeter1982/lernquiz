@@ -18,6 +18,54 @@
           "folien": "bis 47",
           "fragendatei": "fragen/bwl_v01-v02.json",
           "id_praefix": "bwl-v02"
+        },
+        {
+          "einheit": "V03 Forschung und Entwicklung",
+          "folien": "49–64",
+          "fragendatei": "fragen/bwl_v03.json",
+          "id_praefix": "bwl-v03"
+        },
+        {
+          "einheit": "V04 Beschaffung und Material",
+          "folien": "66–82",
+          "fragendatei": "fragen/bwl_v04.json",
+          "id_praefix": "bwl-v04"
+        },
+        {
+          "einheit": "V05 Produktion und Absatz",
+          "folien": "84–98",
+          "fragendatei": "fragen/bwl_v05.json",
+          "id_praefix": "bwl-v05"
+        },
+        {
+          "einheit": "V06 Rechnungswesen und Finanzierung",
+          "folien": "100–118",
+          "fragendatei": "fragen/bwl_v06.json",
+          "id_praefix": "bwl-v06"
+        },
+        {
+          "einheit": "V07 Organisation und Personalmanagement",
+          "folien": "120–136",
+          "fragendatei": "fragen/bwl_v07.json",
+          "id_praefix": "bwl-v07"
+        },
+        {
+          "einheit": "V08 Unternehmensstrategie",
+          "folien": "138–156",
+          "fragendatei": "fragen/bwl_v08.json",
+          "id_praefix": "bwl-v08"
+        },
+        {
+          "einheit": "V09 Projektmanagement",
+          "folien": "158–176",
+          "fragendatei": "fragen/bwl_v09.json",
+          "id_praefix": "bwl-v09"
+        },
+        {
+          "einheit": "V10 Führung und Unternehmensethik",
+          "folien": "178–189",
+          "fragendatei": "fragen/bwl_v10.json",
+          "id_praefix": "bwl-v10"
         }
       ],
       "verarbeitet_am": "2026-12-03"

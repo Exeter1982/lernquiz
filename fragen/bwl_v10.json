@@ -1,0 +1,405 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27 (ABWL_WS 26-27_Oec.pdf)",
+    "stand": "2026-11-05"
+  },
+  "fragen": [
+    {
+      "id": "bwl-v10-001",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "single",
+      "frage": "Wie definiert die Vorlesung (nach Haslam 2004) Führung?",
+      "optionen": [
+        {
+          "text": "Prozess, in dem ein Individuum Gruppenmitglieder beeinflusst, damit sie inspiriert ein ihm wichtiges Ziel verfolgen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 180."
+        },
+        {
+          "text": "Prozess, in dem eine Gruppe gemeinsam und gleichberechtigt über ihre Ziele und Aufgaben abstimmt",
+          "korrekt": false,
+          "erklaerung": "Führung geht laut Definition von einem Individuum aus."
+        },
+        {
+          "text": "Hierarchische Befugnis, Mitarbeitenden Anweisungen zu geben und deren Ausführung zu kontrollieren",
+          "korrekt": false,
+          "erklaerung": "Die Definition betont Beeinflussung und Inspiration, nicht Weisung und Kontrolle."
+        },
+        {
+          "text": "Gesamtheit von Aufgaben, Techniken und Mitteln, mit denen ein Projekt abgewickelt wird",
+          "korrekt": false,
+          "erklaerung": "Das ist die Definition von Projektmanagement."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 180, 189",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-002",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "single",
+      "frage": "Wofür stehen die „3 K“ in Freys Ansatz zur humanistischen Führung?",
+      "optionen": [
+        {
+          "text": "Kommunikation, Kooperation, Kompetenz",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 181."
+        },
+        {
+          "text": "Kontrolle, Konsequenz, Kompetenz",
+          "korrekt": false,
+          "erklaerung": "Kontrolle und Konsequenz gehören nicht zu Freys 3 K."
+        },
+        {
+          "text": "Kommunikation, Kontrolle, Kritikfähigkeit",
+          "korrekt": false,
+          "erklaerung": "Kontrolle und Kritikfähigkeit gehören nicht zu Freys 3 K."
+        },
+        {
+          "text": "Kooperation, Konsequenz, Kreativität",
+          "korrekt": false,
+          "erklaerung": "Konsequenz und Kreativität gehören nicht zu Freys 3 K."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 181",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-003",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "multi",
+      "frage": "Welche Aussagen passen zu Freys humanistischer Führung?",
+      "optionen": [
+        {
+          "text": "Die Führungskraft ist Kapitän und Coach zugleich",
+          "korrekt": true,
+          "erklaerung": "Sie gibt Ziele vor und begleitet auf dem Weg dorthin."
+        },
+        {
+          "text": "Führen durch Fragen, keine Frage ist tabu",
+          "korrekt": true,
+          "erklaerung": "Freys aktive Fragekultur."
+        },
+        {
+          "text": "Respekt vor Menschen statt Ehrfurcht vor Hierarchie",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 181."
+        },
+        {
+          "text": "Unterschiedliche Funktionen rechtfertigen ein Zweiklassendenken",
+          "korrekt": false,
+          "erklaerung": "Laut Frey gibt es unterschiedliche Funktionen, aber kein Zweiklassendenken."
+        },
+        {
+          "text": "Manche Fragen sind tabu, um die Autorität zu wahren",
+          "korrekt": false,
+          "erklaerung": "Bei Frey ist keine Frage tabu."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 181",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-004",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "single",
+      "frage": "Wodurch entsteht laut Herzberg Arbeitszufriedenheit?",
+      "optionen": [
+        {
+          "text": "Durch die Anwesenheit von Motivatoren",
+          "korrekt": true,
+          "erklaerung": "Zum Beispiel persönliche Befriedigung durch Arbeit, Kreativität, Sinn, Vision."
+        },
+        {
+          "text": "Durch die Anwesenheit von Hygienefaktoren",
+          "korrekt": false,
+          "erklaerung": "Sie verhindern Unzufriedenheit, erzeugen aber keine Zufriedenheit."
+        },
+        {
+          "text": "Durch die Abwesenheit von Motivatoren",
+          "korrekt": false,
+          "erklaerung": "Ohne Motivatoren entsteht gerade keine Zufriedenheit."
+        },
+        {
+          "text": "Durch die Abwesenheit von Hygienefaktoren",
+          "korrekt": false,
+          "erklaerung": "Daraus resultiert Arbeitsunzufriedenheit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 182",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-005",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "single",
+      "frage": "Ein Mitarbeiter ist unzufrieden: Die Bezahlung ist schlecht und das Verhältnis zur Führungskraft angespannt. Wie ist das nach Herzberg einzuordnen?",
+      "optionen": [
+        {
+          "text": "Es fehlen Hygienefaktoren, das erklärt die Unzufriedenheit",
+          "korrekt": true,
+          "erklaerung": "Unzufriedenheit resultiert aus der Abwesenheit von Hygienefaktoren wie Bezahlung und Beziehungen."
+        },
+        {
+          "text": "Es fehlen Motivatoren, das erklärt die Unzufriedenheit",
+          "korrekt": false,
+          "erklaerung": "Fehlende Motivatoren verhindern Zufriedenheit, die genannten Punkte sind aber Hygienefaktoren."
+        },
+        {
+          "text": "Mehr Verantwortung würde die Unzufriedenheit sicher beseitigen",
+          "korrekt": false,
+          "erklaerung": "Verantwortung ist ein Motivator und behebt fehlende Hygienefaktoren nicht."
+        },
+        {
+          "text": "Bezahlung und Beziehungen zählen bei Herzberg zu den Motivatoren",
+          "korrekt": false,
+          "erklaerung": "Bezahlung und soziale Beziehungen gehören zum Arbeitskontext, also zu den Hygienefaktoren."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 182",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-006",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "multi",
+      "frage": "Welche Faktoren zählt Herzberg zu den Motivatoren?",
+      "optionen": [
+        {
+          "text": "Verantwortung",
+          "korrekt": true,
+          "erklaerung": "Motivatoren entstehen bei der Arbeit selbst."
+        },
+        {
+          "text": "Anerkennung",
+          "korrekt": true,
+          "erklaerung": "Steht bei Herzberg unter den Motivatoren."
+        },
+        {
+          "text": "Persönliche Entwicklung",
+          "korrekt": true,
+          "erklaerung": "Steht bei Herzberg unter den Motivatoren."
+        },
+        {
+          "text": "Arbeitsbedingungen",
+          "korrekt": false,
+          "erklaerung": "Gehören zum Arbeitskontext, also zu den Hygienefaktoren."
+        },
+        {
+          "text": "Status und Sicherheit",
+          "korrekt": false,
+          "erklaerung": "Gehören zu den Grundbedürfnissen, also zu den Hygienefaktoren."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 182",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-007",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "multi",
+      "frage": "Welche Beispiele nennt die Vorlesung für „hard facts“?",
+      "optionen": [
+        {
+          "text": "Krankheitstage",
+          "korrekt": true,
+          "erklaerung": "Steht unter den Beispielen für hard facts."
+        },
+        {
+          "text": "Fluktuation",
+          "korrekt": true,
+          "erklaerung": "Steht unter den Beispielen für hard facts."
+        },
+        {
+          "text": "Anzahl der Beschwerden",
+          "korrekt": true,
+          "erklaerung": "Steht unter den Beispielen für hard facts."
+        },
+        {
+          "text": "Vertrauen",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Grund, warum soft facts auf hard facts wirken."
+        },
+        {
+          "text": "Organisationales Commitment",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Grund, warum soft facts auf hard facts wirken."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 184",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-008",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "single",
+      "frage": "Eine Küchenchefin kontrolliert jeden Arbeitsschritt, weil sie überzeugt ist, dass ihr Team Arbeit meidet und keine Verantwortung will. Welches Menschenbild hat sie?",
+      "optionen": [
+        {
+          "text": "Theorie X",
+          "korrekt": true,
+          "erklaerung": "Menschen mögen Arbeit nicht, müssen gezwungen werden und wollen keine Verantwortung."
+        },
+        {
+          "text": "Theorie Y",
+          "korrekt": false,
+          "erklaerung": "Nach Theorie Y suchen Menschen Verantwortung und regulieren sich selbst."
+        },
+        {
+          "text": "Humanistische Führung nach Frey",
+          "korrekt": false,
+          "erklaerung": "Frey betont Respekt vor Menschen und Coaching statt Kontrolle."
+        },
+        {
+          "text": "Motivatoren nach Herzberg",
+          "korrekt": false,
+          "erklaerung": "Herzberg beschreibt Ursachen von Zufriedenheit, kein Menschenbild der Führungskraft."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 185",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-009",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "single",
+      "frage": "Welche Aussage gehört zur Theorie Y?",
+      "optionen": [
+        {
+          "text": "Menschen suchen Verantwortung und lernen, sie zu tragen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 185 unter Theorie Y."
+        },
+        {
+          "text": "Menschen müssen gezwungen werden, hart zu arbeiten",
+          "korrekt": false,
+          "erklaerung": "Das gehört zu Theorie X."
+        },
+        {
+          "text": "Menschen wollen ein einfaches Leben ohne Verantwortung",
+          "korrekt": false,
+          "erklaerung": "Das gehört zu Theorie X."
+        },
+        {
+          "text": "Die durchschnittliche Person versucht, Arbeit zu vermeiden",
+          "korrekt": false,
+          "erklaerung": "Das gehört zu Theorie X."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 185",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-010",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "single",
+      "frage": "Was untersucht die Unternehmensethik laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Werturteile der Unternehmensmitglieder aus Wechselwirkungen von Unternehmen, Politik und Gesellschaft",
+          "korrekt": true,
+          "erklaerung": "Dazu deren Umsetzung in der Unternehmenspraxis."
+        },
+        {
+          "text": "Rechtliche Vorgaben für Unternehmen aus Wechselwirkungen von Gesetzgebung und Gerichten",
+          "korrekt": false,
+          "erklaerung": "Ethik geht über rechtliche Vorgaben hinaus."
+        },
+        {
+          "text": "Wirtschaftliche Kennzahlen aus Wechselwirkungen von Absatz-, Beschaffungs- und Kapitalmarkt",
+          "korrekt": false,
+          "erklaerung": "Kennzahlen sind keine Werturteile."
+        },
+        {
+          "text": "Persönliche Werte der Führungskräfte, unabhängig von Politik und Gesellschaft",
+          "korrekt": false,
+          "erklaerung": "Die Definition betont gerade die Wechselwirkungen mit Politik und Gesellschaft."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 186, 189",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v10-011",
+      "einheit": "V10 Führung und Unternehmensethik",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Unternehmensethik trifft die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Sie bietet keine einfache Lösungsformel",
+          "korrekt": true,
+          "erklaerung": "Steht auf den Folien 187 und 189."
+        },
+        {
+          "text": "Sie ist ein Querschnittsthema, das alle Unternehmensaktivitäten betrifft",
+          "korrekt": true,
+          "erklaerung": "Steht auf den Folien 187 und 189."
+        },
+        {
+          "text": "Über die Corporate Social Responsibility ist sie eng mit dem strategischen Management verbunden",
+          "korrekt": true,
+          "erklaerung": "Steht auf den Folien 187 und 189."
+        },
+        {
+          "text": "Sie betrifft vor allem die Rechts- und Compliance-Abteilung",
+          "korrekt": false,
+          "erklaerung": "Sie ist gerade ein Querschnittsthema."
+        },
+        {
+          "text": "Sie spielt in der öffentlichen Diskussion erst seit wenigen Jahren eine Rolle",
+          "korrekt": false,
+          "erklaerung": "Laut Folie 186 wird sie seit den 1980er-Jahren zunehmend diskutiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 187, 189",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}
