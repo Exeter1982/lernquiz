@@ -1,0 +1,677 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmitteltechnik",
+  "material": {
+    "titel": "Grundlagen der Lebensmitteltechnik (Modul G6) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-13"
+  },
+  "fragen": [
+    {
+      "id": "ltech-v01-001",
+      "einheit": "V01 Einführung",
+      "typ": "multi",
+      "frage": "Was gehört laut der Definition von Schätzke (1996) zur Haushaltstechnik?",
+      "optionen": [
+        {
+          "text": "Wäschepflege",
+          "korrekt": true,
+          "erklaerung": "Steht ausdrücklich in der Aufzählung der Definition."
+        },
+        {
+          "text": "Warmwasserbereitung",
+          "korrekt": true,
+          "erklaerung": "Gehört laut Definition dazu, ebenso Vorratshaltung und Nahrungszubereitung."
+        },
+        {
+          "text": "Geschirr- und Bodenreinigung",
+          "korrekt": true,
+          "erklaerung": "Wird in der Definition ausdrücklich genannt."
+        },
+        {
+          "text": "Industrielle Stoffwandlung",
+          "korrekt": false,
+          "erklaerung": "Das ist der Gegenstand der Verfahrenstechnik, nicht der Haushaltstechnik."
+        },
+        {
+          "text": "Landwirtschaftliche Erzeugung",
+          "korrekt": false,
+          "erklaerung": "Wird nicht genannt; Haushaltstechnik dient der Versorgung von Personen im Privathaushalt und in Dienstleistungsbetrieben personaler Versorgung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-002",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Was ist laut Definition das Ziel der Verfahrenstechnik?",
+      "optionen": [
+        {
+          "text": "Struktur oder Eigenschaften von Stoffen im industriellen Maßstab verändern",
+          "korrekt": true,
+          "erklaerung": "Definition: Verfahren im industriellen Maßstab, um die innere Struktur und/oder die physikalischen oder chemischen Eigenschaften von Stoffen zu verändern."
+        },
+        {
+          "text": "Energiebetriebene Geräte für den Privathaushalt entwickeln",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eher die Haushaltstechnik."
+        },
+        {
+          "text": "Naturgesetze durch Beobachtung und Messung erforschen",
+          "korrekt": false,
+          "erklaerung": "Das ist das Vorgehen der Physik als Naturwissenschaft."
+        },
+        {
+          "text": "Stoffe ohne jede Veränderung lagern und transportieren",
+          "korrekt": false,
+          "erklaerung": "Gerade die Veränderung (Stoffwandlung) ist der Kern der Verfahrenstechnik."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-003",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Nach welchem Gesichtspunkt ist die Verfahrenstechnik gegliedert, wenn man Hochdruck-, Tieftemperatur- und Vakuumtechnik unterscheidet?",
+      "optionen": [
+        {
+          "text": "apparatetechnisch",
+          "korrekt": true,
+          "erklaerung": "Hochdruck-, Hochtemperatur-, Tieftemperatur- und Vakuumtechnik sind die Beispiele der Folie für die apparatetechnische Gliederung."
+        },
+        {
+          "text": "technologisch",
+          "korrekt": false,
+          "erklaerung": "Technologisch gegliedert wird z. B. in chemische und landwirtschaftliche Verfahrenstechnik sowie Textiltechnik."
+        },
+        {
+          "text": "methodisch",
+          "korrekt": false,
+          "erklaerung": "Methodisch gegliedert wird in Prozessverfahrenstechnik, Systemverfahrenstechnik und Anlagentechnik."
+        },
+        {
+          "text": "wirtschaftlich",
+          "korrekt": false,
+          "erklaerung": "Diese Gliederung nennt die Folie nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-004",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Welche Abfolge von Entwicklungsstufen der Haushaltstechnik zeigt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Mechanisierung, Elektrifizierung, Elektronisierung, Digitalisierung",
+          "korrekt": true,
+          "erklaerung": "So ist die Reihenfolge; danach folgen Vernetzung und Robotik/KI."
+        },
+        {
+          "text": "Elektrifizierung, Mechanisierung, Digitalisierung, Elektronisierung",
+          "korrekt": false,
+          "erklaerung": "Die Mechanisierung (Messer, Beil, Reibe) steht am Anfang, vor der Elektrifizierung."
+        },
+        {
+          "text": "Mechanisierung, Elektronisierung, Elektrifizierung, Digitalisierung",
+          "korrekt": false,
+          "erklaerung": "Elektronisierung (Sensoren, Steuerung) setzt die Elektrifizierung voraus."
+        },
+        {
+          "text": "Mechanisierung, Elektrifizierung, Digitalisierung, Elektronisierung",
+          "korrekt": false,
+          "erklaerung": "Die Digitalisierung (komplexe Regelung und Steuerung) folgt erst auf die Elektronisierung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-005",
+      "einheit": "V01 Einführung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Elektrifizierung der Küche treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Kühlschränke verbreiteten sich ab den 1930er Jahren in den Haushalten",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie; hölzerne Eisschränke blieben aber bis in die 1950er Jahre im Einsatz."
+        },
+        {
+          "text": "Geschirrspüler verbreiteten sich ab 1960 in den Haushalten",
+          "korrekt": true,
+          "erklaerung": "Erstes Patent 1886, erster elektrischer Geschirrspüler Europas 1929, Verbreitung ab 1960."
+        },
+        {
+          "text": "Elektroherde verbreiteten sich schon vor 1900 in den Haushalten",
+          "korrekt": false,
+          "erklaerung": "Das erste Patent stammt von 1891, verbreitet haben sie sich erst ab den 1920er Jahren."
+        },
+        {
+          "text": "Hölzerne Eisschränke verschwanden schon in den 1930er Jahren",
+          "korrekt": false,
+          "erklaerung": "Sie wurden bis in die 1950er Jahre weiter verwendet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-006",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Was sagt die Vorlesung über Teflon (PTFE)?",
+      "optionen": [
+        {
+          "text": "Es wurde 1938 entdeckt und ist keine Weltraumtechnologie",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Es wurde für die Raumfahrt entwickelt und dann übernommen",
+          "korrekt": false,
+          "erklaerung": "Diesen verbreiteten Irrtum widerlegt die Folie ausdrücklich."
+        },
+        {
+          "text": "Es ist eine Glaskeramik für Kochfelder ab 1971",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Ceran (Serienproduktion ab 1973)."
+        },
+        {
+          "text": "Es ist eine Funktionskeramik aus dem Jahr 1989",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Silargan."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-007",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Worin unterscheidet sich eine Messung von einer Beobachtung?",
+      "optionen": [
+        {
+          "text": "Sie erfasst quantitativ durch Vergleich mit einer Einheit",
+          "korrekt": true,
+          "erklaerung": "Messung = quantitative (zählende) Erfassung durch Vergleich mit einer Einheit (DIN 1319-1)."
+        },
+        {
+          "text": "Sie erfasst qualitativ, indem sie Phänomene beschreibt",
+          "korrekt": false,
+          "erklaerung": "Das ist die Beobachtung."
+        },
+        {
+          "text": "Sie ist im Gegensatz zur Beobachtung fehlerfrei",
+          "korrekt": false,
+          "erklaerung": "Messungen sind immer mit Messfehlern verbunden („Wer misst, misst Mist!“)."
+        },
+        {
+          "text": "Sie kommt ohne Einheit aus, eine Zahl genügt",
+          "korrekt": false,
+          "erklaerung": "Eine physikalische Größe besteht immer aus Zahl und Einheit."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 38",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-008",
+      "einheit": "V01 Einführung",
+      "typ": "multi",
+      "frage": "Welche dieser physikalischen Größen sind Vektoren?",
+      "optionen": [
+        {
+          "text": "Geschwindigkeit",
+          "korrekt": true,
+          "erklaerung": "Die Folie nennt sie als Beispiel für einen Vektor (Betrag und Richtung)."
+        },
+        {
+          "text": "Kraft",
+          "korrekt": true,
+          "erklaerung": "Ebenfalls ein Beispiel der Folie für einen Vektor."
+        },
+        {
+          "text": "Druck",
+          "korrekt": false,
+          "erklaerung": "Druck ist laut Folie ein Skalar."
+        },
+        {
+          "text": "Temperatur",
+          "korrekt": false,
+          "erklaerung": "Temperatur ist laut Folie ein Skalar."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 39",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-009",
+      "einheit": "V01 Einführung",
+      "typ": "multi",
+      "frage": "Welche Schreibregeln für Größen und Einheiten nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Größen und Größengleichungen werden kursiv geschrieben",
+          "korrekt": true,
+          "erklaerung": "Regel von der Folie."
+        },
+        {
+          "text": "Zwischen Zahl und Einheit steht ein Leerzeichen",
+          "korrekt": true,
+          "erklaerung": "Gilt immer, außer bei Winkelangaben wie 45°."
+        },
+        {
+          "text": "Einheiten und Vorsätze werden kursiv geschrieben",
+          "korrekt": false,
+          "erklaerung": "Einheiten, Zahlen und Vorsätze werden immer gerade geschrieben."
+        },
+        {
+          "text": "Vor dem Gradzeichen eines Winkels steht ein Leerzeichen",
+          "korrekt": false,
+          "erklaerung": "Winkelangaben sind die einzige Ausnahme: dort kein Leerzeichen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 40",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-010",
+      "einheit": "V01 Einführung",
+      "typ": "multi",
+      "frage": "Welche dieser Einheiten sind SI-Basiseinheiten?",
+      "optionen": [
+        {
+          "text": "Kelvin",
+          "korrekt": true,
+          "erklaerung": "Basiseinheit der Temperatur."
+        },
+        {
+          "text": "Candela",
+          "korrekt": true,
+          "erklaerung": "Basiseinheit der Lichtstärke."
+        },
+        {
+          "text": "Mol",
+          "korrekt": true,
+          "erklaerung": "Basiseinheit der Stoffmenge."
+        },
+        {
+          "text": "Newton",
+          "korrekt": false,
+          "erklaerung": "Abgeleitete Einheit der Kraft (m · s⁻² · kg)."
+        },
+        {
+          "text": "Joule",
+          "korrekt": false,
+          "erklaerung": "Abgeleitete Einheit für Energie bzw. Arbeit (J = Nm = Ws)."
+        },
+        {
+          "text": "Pascal",
+          "korrekt": false,
+          "erklaerung": "Abgeleitete Einheit des Drucks (m⁻¹ · s⁻² · kg)."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 44",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-011",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Welche Aussage zum SI-System trifft laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Es wird seit 2019 vollständig über Naturkonstanten definiert",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie; seit 2019 z. B. über Planck-Konstante und Elementarladung."
+        },
+        {
+          "text": "Es beruht auf zehn Basiseinheiten zu den Basisgrößen",
+          "korrekt": false,
+          "erklaerung": "Es sind sieben Basiseinheiten."
+        },
+        {
+          "text": "Es ist metrisch, aber nicht dezimal aufgebaut",
+          "korrekt": false,
+          "erklaerung": "Das SI ist metrisch, dezimal und kohärent."
+        },
+        {
+          "text": "Es ist ein eher selten genutztes Einheitensystem",
+          "korrekt": false,
+          "erklaerung": "Es ist das am weitesten verbreitete Einheitensystem."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-012",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Was empfiehlt die Vorlesung für Rechnungen mit Vorsätzen und Exponentialschreibweise?",
+      "optionen": [
+        {
+          "text": "Nicht beide gemeinsam in einer Rechnung verwenden",
+          "korrekt": true,
+          "erklaerung": "Sonst droht die Gefahr von Rechenfehlern; für Rechnungen ist die Exponentialschreibweise meist besser."
+        },
+        {
+          "text": "In jeder Zeile beide möglichst kombinieren",
+          "korrekt": false,
+          "erklaerung": "Genau das soll man vermeiden."
+        },
+        {
+          "text": "Für Rechnungen immer Vorsätze statt Potenzen nehmen",
+          "korrekt": false,
+          "erklaerung": "Vorsätze machen Angaben im Alltag lesbarer; für Rechnungen empfiehlt die Folie die Exponentialschreibweise."
+        },
+        {
+          "text": "Lange Zahlenkolonnen statt Potenzen ausschreiben",
+          "korrekt": false,
+          "erklaerung": "Schwer entzifferbare lange Zahlenkolonnen führen in der Klausur zu Punktabzug."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 46",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-013",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Durch welche Art von Messabweichung wird ein Messergebnis laut Vorlesung immer unrichtig?",
+      "optionen": [
+        {
+          "text": "Durch systematische Messabweichungen",
+          "korrekt": true,
+          "erklaerung": "Systematische Abweichungen machen das Ergebnis unrichtig, zufällige machen es unsicher."
+        },
+        {
+          "text": "Durch zufällige Messabweichungen",
+          "korrekt": false,
+          "erklaerung": "Zufällige (statistische) Abweichungen machen das Ergebnis unsicher, nicht unrichtig."
+        },
+        {
+          "text": "Durch die Angabe des Messdatums",
+          "korrekt": false,
+          "erklaerung": "Das gehört zur Charakterisierung systematischer Abweichungen und verfälscht nichts."
+        },
+        {
+          "text": "Durch Rechnen mit signifikanten Stellen",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Umgang mit Messungenauigkeit, keine Fehlerursache."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 51",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-014",
+      "einheit": "V01 Einführung",
+      "typ": "multi",
+      "frage": "Welche Ursachen führen laut Vorlesung zu systematischen Messabweichungen?",
+      "optionen": [
+        {
+          "text": "Falsche Kalibrierung der Messgeräte",
+          "korrekt": true,
+          "erklaerung": "Typische systematische Ursache; Abhilfe z. B. durch Konsistenzmessungen."
+        },
+        {
+          "text": "Messwertdriften",
+          "korrekt": true,
+          "erklaerung": "Ebenfalls eine systematische Ursache."
+        },
+        {
+          "text": "Falsche Messjustierung",
+          "korrekt": true,
+          "erklaerung": "Ebenfalls eine systematische Ursache."
+        },
+        {
+          "text": "Schwankungen beim Anlegen von Maßstäben",
+          "korrekt": false,
+          "erklaerung": "Führt zu statistischen (zufälligen) Abweichungen."
+        },
+        {
+          "text": "Schätzen von Zwischenwerten auf Maßstäben",
+          "korrekt": false,
+          "erklaerung": "Ursache statistischer (zufälliger) Abweichungen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 51",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-015",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Wie lassen sich statistische (zufällige) Messabweichungen laut Vorlesung beheben?",
+      "optionen": [
+        {
+          "text": "Gar nicht, sie entsprechen der Messgenauigkeit des Verfahrens",
+          "korrekt": true,
+          "erklaerung": "Abhilfe laut Folie: keine; man gibt die Abweichung nach einer Fehlerrechnung an."
+        },
+        {
+          "text": "Durch Konsistenzmessungen und stabilisierende Maßnahmen",
+          "korrekt": false,
+          "erklaerung": "Das sind Abhilfen bei systematischen Abweichungen."
+        },
+        {
+          "text": "Durch eine neue Kalibrierung des Messgeräts",
+          "korrekt": false,
+          "erklaerung": "Falsche Kalibrierung verursacht systematische, nicht zufällige Abweichungen."
+        },
+        {
+          "text": "Durch den Wechsel auf ein anderes Messverfahren",
+          "korrekt": false,
+          "erklaerung": "Auch das hilft gegen systematische Abweichungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 51",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-016",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Wie viele Nachkommastellen und signifikante Stellen hat die Zahl 0,00352?",
+      "optionen": [
+        {
+          "text": "5 Nachkommastellen, 3 signifikante Stellen",
+          "korrekt": true,
+          "erklaerung": "Fünf Stellen rechts vom Komma; führende Nullen sind nicht aussagekräftig, signifikant sind 3, 5 und 2."
+        },
+        {
+          "text": "5 Nachkommastellen, 5 signifikante Stellen",
+          "korrekt": false,
+          "erklaerung": "Die führenden Nullen nach dem Komma zählen nicht als signifikante Stellen."
+        },
+        {
+          "text": "3 Nachkommastellen, 3 signifikante Stellen",
+          "korrekt": false,
+          "erklaerung": "Nachkommastellen sind alle Stellen rechts vom Komma, also fünf."
+        },
+        {
+          "text": "5 Nachkommastellen, 6 signifikante Stellen",
+          "korrekt": false,
+          "erklaerung": "Führende Nullen, auch die vor dem Komma, sind nicht aussagekräftig."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 54",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-017",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Welches Ergebnis ist bei 7,5 + 2,345 nach der Faustregel korrekt gerundet?",
+      "optionen": [
+        {
+          "text": "9,8",
+          "korrekt": true,
+          "erklaerung": "Bei der Addition gibt der Wert mit den wenigsten Nachkommastellen (7,5: eine) die Rundung vor: 9,845 → 9,8."
+        },
+        {
+          "text": "9,845",
+          "korrekt": false,
+          "erklaerung": "Ungerundet; das täuscht eine Genauigkeit vor, die 7,5 nicht hat."
+        },
+        {
+          "text": "9,85",
+          "korrekt": false,
+          "erklaerung": "Zwei Nachkommastellen sind zu viele, 7,5 hat nur eine."
+        },
+        {
+          "text": "10",
+          "korrekt": false,
+          "erklaerung": "Zu stark gerundet: Eine Nachkommastelle bleibt erhalten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 57",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-018",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Ein Spaghetto ist 0,25 m lang, hat einen Querschnitt von 0,785 mm² und eine Dichte von 1,5 g/cm³. Wie groß ist seine Masse?",
+      "optionen": [
+        {
+          "text": "0,29 g",
+          "korrekt": true,
+          "erklaerung": "m = ρ · l · A = 1,5 · 10³ kg/m³ · 0,25 m · 0,785 · 10⁻⁶ m² ≈ 2,9 · 10⁻⁴ kg = 0,29 g."
+        },
+        {
+          "text": "294 g",
+          "korrekt": false,
+          "erklaerung": "Fehler: mm² mit 10⁻³ statt 10⁻⁶ in m² umgerechnet."
+        },
+        {
+          "text": "2,9 g",
+          "korrekt": false,
+          "erklaerung": "Fehler: mm² mit Faktor 10 statt 100 in cm² umgerechnet."
+        },
+        {
+          "text": "0,29 mg",
+          "korrekt": false,
+          "erklaerung": "Fehler: 1,5 g/cm³ als 1,5 kg/m³ statt 1500 kg/m³ eingesetzt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 41",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v01-019",
+      "einheit": "V01 Einführung",
+      "typ": "single",
+      "frage": "Wie groß ist die Masse von 100 m Kupferdraht (ρ = 8,93 g/cm³) mit einem Querschnitt von 0,785 mm²?",
+      "optionen": [
+        {
+          "text": "0,701 kg",
+          "korrekt": true,
+          "erklaerung": "m = ρ · l · A = 8,93 g/cm³ · 10 000 cm · 0,00785 cm² ≈ 701 g = 0,701 kg."
+        },
+        {
+          "text": "7,01 kg",
+          "korrekt": false,
+          "erklaerung": "Fehler: mm² mit Faktor 10 statt 100 in cm² umgerechnet."
+        },
+        {
+          "text": "70,1 kg",
+          "korrekt": false,
+          "erklaerung": "Fehler: mm² gar nicht umgerechnet (0,785 statt 0,00785 cm²)."
+        },
+        {
+          "text": "70,1 g",
+          "korrekt": false,
+          "erklaerung": "Fehler: 100 m als 1 000 cm statt 10 000 cm eingesetzt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 66",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

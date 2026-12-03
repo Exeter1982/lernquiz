@@ -384,6 +384,96 @@
         }
       ],
       "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmitteltechnik/Vorlesungsfolien/1_Lebensmitteltechnik_G6_Einfuehrung_WS26_27.pdf",
+      "onedrive_id": "9F60B120118A338F!s0c085f0464d644808751b0c71203e1bf",
+      "geaendert": "2026-10-13T09:29:37Z",
+      "teilbereich": "Lebensmitteltechnik",
+      "einheiten": [
+        {
+          "einheit": "V01 Einführung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/ltech_v01.json",
+          "id_praefix": "ltech-v01"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmitteltechnik/Vorlesungsfolien/2. Lebensmitteltechnik_G6_Garen_WS26_27.pdf",
+      "onedrive_id": "9F60B120118A338F!sf4b8e0b83fe54e3ab87d6903a4a977e8",
+      "geaendert": "2026-10-13T11:43:35Z",
+      "teilbereich": "Lebensmitteltechnik",
+      "einheiten": [
+        {
+          "einheit": "V02 Biologie und Chemie des Garens",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/ltech_v02.json",
+          "id_praefix": "ltech-v02"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmitteltechnik/Vorlesungsfolien/3_Lebensmitteltechnik_G6_Temperatur Waerme_WS 26_27_Ilias.pdf",
+      "onedrive_id": "9F60B120118A338F!s34bc381d782a46d38a2359f7ab7c5f53",
+      "geaendert": "2026-10-19T23:57:48Z",
+      "teilbereich": "Lebensmitteltechnik",
+      "einheiten": [
+        {
+          "einheit": "V03 Temperatur und Wärme",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/ltech_v03.json",
+          "id_praefix": "ltech-v03"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmitteltechnik/Vorlesungsfolien/4_Lebensmitteltechnik_G6_Waermeuebertragung_WS26_27.pdf",
+      "onedrive_id": "9F60B120118A338F!sc0e1a3523b17402786abd17175292b4e",
+      "geaendert": "2026-11-03T12:38:59Z",
+      "teilbereich": "Lebensmitteltechnik",
+      "einheiten": [
+        {
+          "einheit": "V04 Wärmeübertragung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/ltech_v04.json",
+          "id_praefix": "ltech-v04"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmitteltechnik/Vorlesungsfolien/5_Lebensmitteltechnik_G6_Energie_WS26_27.pdf",
+      "onedrive_id": "9F60B120118A338F!s844b1e098fdd42ac9f7a79f13d39298a",
+      "geaendert": "2026-11-10T10:56:04Z",
+      "teilbereich": "Lebensmitteltechnik",
+      "einheiten": [
+        {
+          "einheit": "V05 Energie",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/ltech_v05.json",
+          "id_praefix": "ltech-v05"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmitteltechnik/Vorlesungsfolien/6_Lebensmitteltechnik_G6_Wasser und Dampf_WS26_27.pdf",
+      "onedrive_id": "9F60B120118A338F!s2037361f8b9340b6ab1b2f5f4c46bfde",
+      "geaendert": "2026-12-01T10:10:30Z",
+      "teilbereich": "Lebensmitteltechnik",
+      "einheiten": [
+        {
+          "einheit": "V06 Wasser und Dampf",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/ltech_v06.json",
+          "id_praefix": "ltech-v06"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
     }
   ]
 }

@@ -1,0 +1,677 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmitteltechnik",
+  "material": {
+    "titel": "Grundlagen der Lebensmitteltechnik (Modul G6) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-10"
+  },
+  "fragen": [
+    {
+      "id": "ltech-v05-001",
+      "einheit": "V05 Energie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Energie treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Energie kann nicht erzeugt oder vernichtet, nur umgewandelt werden",
+          "korrekt": true,
+          "erklaerung": "Energieerhaltungssatz; „Energieverbrauch“ ist nur Alltagssprache."
+        },
+        {
+          "text": "Energie überquert Systemgrenzen in Form von Wärme oder Arbeit",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Die innere Energie ist eine makroskopische Energieform",
+          "korrekt": false,
+          "erklaerung": "Die innere Energie ist mikroskopisch: thermische Bewegung und molekulare Bindungen."
+        },
+        {
+          "text": "Die Rotationsenergie von Rädern zählt zur inneren Energie",
+          "korrekt": false,
+          "erklaerung": "Sie ist eine makroskopische Energie, keine innere Energie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folien 6–8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-002",
+      "einheit": "V05 Energie",
+      "typ": "multi",
+      "frage": "Welche dieser Energieträger sind laut Vorlesung Sekundärenergieträger?",
+      "optionen": [
+        {
+          "text": "Elektrische Energie",
+          "korrekt": true,
+          "erklaerung": "Laut Folie ein Sekundärenergieträger."
+        },
+        {
+          "text": "Glucose aus dem Glykogenspeicher",
+          "korrekt": true,
+          "erklaerung": "Laut Folie ein Sekundärenergieträger, ebenso ATP aus Glucose."
+        },
+        {
+          "text": "Benzin aus der Erdölraffinerie",
+          "korrekt": true,
+          "erklaerung": "Treibstoffe aus der Raffinerie sind Sekundärenergieträger."
+        },
+        {
+          "text": "Erdgas",
+          "korrekt": false,
+          "erklaerung": "Fossiler Primärenergieträger."
+        },
+        {
+          "text": "Fett, Kohlenhydrate und Proteine der Nahrung",
+          "korrekt": false,
+          "erklaerung": "Laut Folie Primärenergieträger."
+        },
+        {
+          "text": "Uran",
+          "korrekt": false,
+          "erklaerung": "Kernbrennstoff, ein Primärenergieträger."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-003",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Wie viel Wärme wird bei der vollständigen Verbrennung von 0,5 kg trockenem Holz (H = 16 MJ/kg) frei?",
+      "optionen": [
+        {
+          "text": "8 MJ",
+          "korrekt": true,
+          "erklaerung": "Q = m · H = 0,5 kg · 16 MJ/kg = 8 MJ."
+        },
+        {
+          "text": "32 MJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: durch die Masse geteilt statt mit ihr multipliziert."
+        },
+        {
+          "text": "16 MJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: Masse nicht berücksichtigt."
+        },
+        {
+          "text": "8 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: MJ und kJ verwechselt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 10, 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-004",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Ein Flaschenzug mit 4 Rollen hebt eine Last von 200 N um 0,5 m. Welche Zugkraft ist nötig und wie lang ist der Zugweg?",
+      "optionen": [
+        {
+          "text": "50 N und 2 m",
+          "korrekt": true,
+          "erklaerung": "F_Z = F_L / n = 200 N / 4; s = n · h = 4 · 0,5 m. Was an Kraft gespart wird, kommt an Weg hinzu."
+        },
+        {
+          "text": "50 N und 0,5 m",
+          "korrekt": false,
+          "erklaerung": "Fehler: Die Kraft sinkt, aber der Weg muss entsprechend länger werden."
+        },
+        {
+          "text": "800 N und 0,125 m",
+          "korrekt": false,
+          "erklaerung": "Fehler: Kraft und Weg vertauscht umgerechnet."
+        },
+        {
+          "text": "200 N und 2 m",
+          "korrekt": false,
+          "erklaerung": "Fehler: Die Zugkraft sinkt beim Flaschenzug auf ein Viertel."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-005",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Ein Gas dehnt sich bei konstantem Druck von 100 000 Pa um 2 l aus. Wie groß ist die Volumenänderungsarbeit?",
+      "optionen": [
+        {
+          "text": "200 J",
+          "korrekt": true,
+          "erklaerung": "W_V = p · ΔV = 100 000 Pa · 0,002 m³ = 200 J."
+        },
+        {
+          "text": "200 000 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: 2 l nicht in m³ umgerechnet."
+        },
+        {
+          "text": "0,2 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: 2 l wie 2 cm³ (2 · 10⁻⁶ m³) umgerechnet."
+        },
+        {
+          "text": "50 000 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: Druck durch das Volumen geteilt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-006",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Ein Wasserkocher mit 2000 W läuft 3 Minuten. Welche elektrische Arbeit nimmt er auf?",
+      "optionen": [
+        {
+          "text": "360 kJ",
+          "korrekt": true,
+          "erklaerung": "W = P · t = 2000 W · 180 s = 360 000 Ws = 360 kJ (= 0,1 kWh)."
+        },
+        {
+          "text": "6 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: Minuten nicht in Sekunden umgerechnet."
+        },
+        {
+          "text": "11 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: Leistung durch die Zeit geteilt."
+        },
+        {
+          "text": "0,1 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: 0,1 kWh mit 0,1 kJ verwechselt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-007",
+      "einheit": "V05 Energie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu thermodynamischen Systemen treffen zu?",
+      "optionen": [
+        {
+          "text": "Geschlossen: Energie kann die Grenze überqueren, Materie nicht",
+          "korrekt": true,
+          "erklaerung": "Die Stoffmenge ist konstant, das Volumen kann sich ändern."
+        },
+        {
+          "text": "Isoliert: Weder Materie noch Energie überqueren die Grenze",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Offen: Nur Materie, aber keine Energie überquert die Grenze",
+          "korrekt": false,
+          "erklaerung": "Beim offenen System sind die Grenzen für Materie und Energie durchlässig."
+        },
+        {
+          "text": "Geschlossen: Das Volumen des Systems ist stets konstant",
+          "korrekt": false,
+          "erklaerung": "Konstant ist die Stoffmenge; das Volumen kann sich ändern."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-008",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Um welche Art von thermodynamischem System handelt es sich bei einem Durchlauferhitzer im Betrieb?",
+      "optionen": [
+        {
+          "text": "offenes System",
+          "korrekt": true,
+          "erklaerung": "Wasser und Energie überqueren die Grenzen; die Folie nennt ihn als stationären Fließprozess."
+        },
+        {
+          "text": "geschlossenes System",
+          "korrekt": false,
+          "erklaerung": "Beim Durchlauferhitzer strömt Wasser hindurch, also überquert auch Materie die Grenze."
+        },
+        {
+          "text": "isoliertes System",
+          "korrekt": false,
+          "erklaerung": "Strom und Wasser gelangen hinein, Energie und Materie überqueren die Grenze."
+        },
+        {
+          "text": "System mit konstanter Stoffmenge",
+          "korrekt": false,
+          "erklaerung": "Das wäre ein geschlossenes System; im Durchlauferhitzer strömt Wasser."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 38",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-009",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Einem geschlossenen System werden 500 J Wärme und 200 J Arbeit zugeführt. Wie ändert sich seine innere Energie?",
+      "optionen": [
+        {
+          "text": "Sie steigt um 700 J",
+          "korrekt": true,
+          "erklaerung": "ΔU = Q + W = 500 J + 200 J."
+        },
+        {
+          "text": "Sie steigt um 300 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: Arbeit abgezogen, obwohl sie zugeführt wird."
+        },
+        {
+          "text": "Sie steigt um 500 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: Die zugeführte Arbeit gehört auch zur Energiebilanz."
+        },
+        {
+          "text": "Sie bleibt gleich",
+          "korrekt": false,
+          "erklaerung": "Das gilt nur für isolierte Systeme ohne Energieaustausch."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 35",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-010",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Was ist die Enthalpie H?",
+      "optionen": [
+        {
+          "text": "Die Summe aus innerer Energie und Volumenänderungsarbeit",
+          "korrekt": true,
+          "erklaerung": "H = U + p · V; erleichtert die Behandlung isobarer Prozesse."
+        },
+        {
+          "text": "Die Differenz aus innerer Energie und zugeführter Wärme",
+          "korrekt": false,
+          "erklaerung": "Die Enthalpie ist eine Summe: U + p · V."
+        },
+        {
+          "text": "Die Energie, die ein System bei konstantem Volumen aufnimmt",
+          "korrekt": false,
+          "erklaerung": "Die Enthalpie erleichtert gerade Prozesse bei konstantem Druck."
+        },
+        {
+          "text": "Das Produkt aus Druck und Temperatur eines Systems",
+          "korrekt": false,
+          "erklaerung": "In H = U + p · V steht das Volumen, nicht die Temperatur."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-011",
+      "einheit": "V05 Energie",
+      "typ": "multi",
+      "frage": "Welche Formulierungen gehören zum zweiten Hauptsatz der Thermodynamik?",
+      "optionen": [
+        {
+          "text": "Wärme kann nicht vollständig in andere Energieformen umgewandelt werden",
+          "korrekt": true,
+          "erklaerung": "Eine der Formulierungen auf der Folie."
+        },
+        {
+          "text": "Alle spontan in eine Richtung ablaufenden Prozesse sind irreversibel",
+          "korrekt": true,
+          "erklaerung": "Eine der Formulierungen auf der Folie."
+        },
+        {
+          "text": "Der Wirkungsgrad des Carnot-Prozesses lässt sich übertreffen",
+          "korrekt": false,
+          "erklaerung": "Im Gegenteil: Er kann nicht übertroffen werden."
+        },
+        {
+          "text": "Die Energie eines abgeschlossenen Systems ist konstant",
+          "korrekt": false,
+          "erklaerung": "Das ist der erste Hauptsatz, nicht der zweite."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 42",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-012",
+      "einheit": "V05 Energie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu adiabatischen und isothermen Prozessen treffen zu?",
+      "optionen": [
+        {
+          "text": "Adiabatisch: kein Wärmeaustausch mit der Umgebung",
+          "korrekt": true,
+          "erklaerung": "Z. B. durch Isolierung oder weil der Prozess sehr schnell abläuft (Luftpumpe)."
+        },
+        {
+          "text": "Isotherm: Der Wärmeaustausch mit der Umgebung ist maximal",
+          "korrekt": true,
+          "erklaerung": "Das Gas wird so langsam verändert, dass Temperaturunterschiede sofort ausgeglichen werden."
+        },
+        {
+          "text": "Adiabatisch: Der Prozess läuft besonders langsam ab",
+          "korrekt": false,
+          "erklaerung": "Langsames Ablaufen kennzeichnet isotherme Prozesse; adiabatisch kann durch schnellen Ablauf entstehen."
+        },
+        {
+          "text": "Isotherm: Das Gas kühlt sich bei Ausdehnung stark ab",
+          "korrekt": false,
+          "erklaerung": "Bei isothermen Prozessen bleibt die Temperatur gleich."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 47, 50",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-013",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Eine Carnot-Wärme-Kraft-Maschine arbeitet zwischen 227 °C und 27 °C. Wie groß ist ihr Wirkungsgrad?",
+      "optionen": [
+        {
+          "text": "etwa 40 %",
+          "korrekt": true,
+          "erklaerung": "η = 1 − T_L / T_H = 1 − 300,15 K / 500,15 K ≈ 0,40."
+        },
+        {
+          "text": "etwa 60 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur T_L / T_H berechnet, ohne 1 − …"
+        },
+        {
+          "text": "etwa 88 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: Temperaturen in °C statt in Kelvin eingesetzt."
+        },
+        {
+          "text": "etwa 250 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: Kehrwert berechnet; das wäre die Leistungszahl."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 52",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-014",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Ein Kraftwerk (η = 0,4) liefert Strom über ein Netz (η = 0,9) an einen Wasserkocher (η = 0,9). Wie groß ist der Gesamtwirkungsgrad?",
+      "optionen": [
+        {
+          "text": "etwa 32 %",
+          "korrekt": true,
+          "erklaerung": "η_Ges = η₁ · η₂ · η₃ = 0,4 · 0,9 · 0,9 ≈ 0,32."
+        },
+        {
+          "text": "etwa 73 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: Mittelwert der Wirkungsgrade gebildet."
+        },
+        {
+          "text": "40 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur den schlechtesten Einzelwirkungsgrad genommen."
+        },
+        {
+          "text": "220 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: Wirkungsgrade addiert; es gilt stets η < 1."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 54",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-015",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Welcher Anwendungsbereich hatte 2023 den größten Anteil am Stromverbrauch privater Haushalte?",
+      "optionen": [
+        {
+          "text": "Sonstige Prozesswärme",
+          "korrekt": true,
+          "erklaerung": "30,6 % laut AG Energiebilanzen."
+        },
+        {
+          "text": "Sonstige Prozesskälte",
+          "korrekt": false,
+          "erklaerung": "22,7 %, an zweiter Stelle."
+        },
+        {
+          "text": "Informations- und Kommunikationstechnik",
+          "korrekt": false,
+          "erklaerung": "17,0 %."
+        },
+        {
+          "text": "Beleuchtung",
+          "korrekt": false,
+          "erklaerung": "7,9 %."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 70",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-016",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Wie groß ist die Leistungszahl einer Carnot-Wärmepumpe, die zwischen −5 °C außen und 20 °C innen arbeitet?",
+      "optionen": [
+        {
+          "text": "etwa 11,7",
+          "korrekt": true,
+          "erklaerung": "ε = 1 / (1 − T_L / T_H) = 1 / (1 − 268,15 K / 293,15 K) ≈ 11,7."
+        },
+        {
+          "text": "etwa 0,8",
+          "korrekt": false,
+          "erklaerung": "Fehler: Temperaturen in °C statt in Kelvin eingesetzt."
+        },
+        {
+          "text": "etwa 0,085",
+          "korrekt": false,
+          "erklaerung": "Fehler: Das ist der Wirkungsgrad η; die Leistungszahl ist sein Kehrwert."
+        },
+        {
+          "text": "etwa 1,09",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur T_H / T_L berechnet."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 76–77",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-017",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Wie verändert sich die Leistungszahl einer Wärmepumpe, wenn die Temperaturdifferenz zwischen kaltem und warmem Medium größer wird?",
+      "optionen": [
+        {
+          "text": "Sie wird kleiner",
+          "korrekt": true,
+          "erklaerung": "Je größer die Temperaturdifferenz, desto kleiner die Leistungszahl."
+        },
+        {
+          "text": "Sie wird größer",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Bei großer Differenz muss mehr Arbeit aufgewendet werden."
+        },
+        {
+          "text": "Sie bleibt gleich",
+          "korrekt": false,
+          "erklaerung": "Sie hängt nur vom Temperaturverhältnis ab und ändert sich daher."
+        },
+        {
+          "text": "Sie wird negativ",
+          "korrekt": false,
+          "erklaerung": "ε = 1 / (1 − T_L / T_H) bleibt positiv, solange T_H > T_L."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 87",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-018",
+      "einheit": "V05 Energie",
+      "typ": "single",
+      "frage": "Warum nutzt der technische Wärmepumpenprozess Phasenübergänge des Kältemittels?",
+      "optionen": [
+        {
+          "text": "So lassen sich große Energiemengen befördern",
+          "korrekt": true,
+          "erklaerung": "Über Verdampfungs- und Kondensationsenthalpie; eine Carnot-Wärmepumpe transportiert pro Zyklus nur wenig."
+        },
+        {
+          "text": "So bleibt das Kältemittel immer gasförmig",
+          "korrekt": false,
+          "erklaerung": "Das Kältemittel wechselt gerade zwischen flüssig und gasförmig."
+        },
+        {
+          "text": "So arbeitet die Pumpe ohne zugeführte Arbeit",
+          "korrekt": false,
+          "erklaerung": "Der Verdichter braucht Arbeit; ohne sie fließt Wärme nicht vom Kalten ins Warme."
+        },
+        {
+          "text": "So entsteht ein isoliertes System",
+          "korrekt": false,
+          "erklaerung": "Wärme wird mit der Umgebung ausgetauscht; das System ist nicht isoliert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 80",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v05-019",
+      "einheit": "V05 Energie",
+      "typ": "multi",
+      "frage": "Welche Eigenschaften sollte ein Kältemittel laut Vorlesung idealerweise haben?",
+      "optionen": [
+        {
+          "text": "Große spezifische Verdampfungsenthalpie",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Bei Austritt durch Geruch wahrnehmbar",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Kein Ozonabbaupotential",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie, ebenso kein Treibhauseffekt."
+        },
+        {
+          "text": "Hohe Viskosität",
+          "korrekt": false,
+          "erklaerung": "Gefordert ist eine niedrige Viskosität."
+        },
+        {
+          "text": "Niedrige kritische Temperatur",
+          "korrekt": false,
+          "erklaerung": "Gefordert ist eine hohe kritische Temperatur."
+        },
+        {
+          "text": "Niedrige Wärmeleitfähigkeit",
+          "korrekt": false,
+          "erklaerung": "Gefordert ist eine hohe Wärmeleitfähigkeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 82",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

@@ -49,8 +49,12 @@ python3 werkzeuge/baue_app.py        # prüfen, App bauen, Prompt-Vorlage erneue
 ## Ausbaustufe auf sr-gesundheit.de (geplant)
 
 - **Lerngruppe = Fach** (Teilbereich).
-- Ein Konto pro Person mit FH-Mailadresse, eine Anmeldung.
-- Du weist jedem Konto beliebig viele Fächer zu. Sichtbar sind nur die zugewiesenen Fächer.
+- Zugang nur auf Einladung: Du hinterlegst im Admin-Bereich die erlaubten Mailadressen (beliebige
+  Adressen, keine Bindung an die offizielle FH-Adresse). Andere Adressen können sich nicht anmelden.
+- Eingeladene bekommen einen Einladungslink und setzen damit ihr eigenes Passwort. Den Link kannst du
+  auch selbst kopieren und weitergeben.
+- Du weist jeder Adresse beliebig viele Fächer zu. Sichtbar sind nur die zugewiesenen Fächer.
+- Adresse entfernen oder sperren beendet den Zugang sofort.
 - Freigabe von Fragen nur durch dich (Admin).
 - Meldungen der Nutzer landen in einer Liste im Admin-Bereich.
 - Veröffentlichung später automatisch per GitHub Actions auf den Webspace.

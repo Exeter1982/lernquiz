@@ -1,0 +1,531 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmitteltechnik",
+  "material": {
+    "titel": "Grundlagen der Lebensmitteltechnik (Modul G6) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-13"
+  },
+  "fragen": [
+    {
+      "id": "ltech-v02-001",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Welche Mindesttemperatur gilt laut DIN 10508 für heiß zu haltende, verzehrfertige Lebensmittel?",
+      "optionen": [
+        {
+          "text": "65 °C",
+          "korrekt": true,
+          "erklaerung": "Laut Beispiel aus DIN 10508, für maximal 3 Stunden."
+        },
+        {
+          "text": "55 °C",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig; die Norm nennt 65 °C."
+        },
+        {
+          "text": "75 °C",
+          "korrekt": false,
+          "erklaerung": "Zu hoch; die Mindesttemperatur liegt bei 65 °C."
+        },
+        {
+          "text": "100 °C",
+          "korrekt": false,
+          "erklaerung": "Heißhalten heißt nicht Kochen; der Mindestwert ist 65 °C."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-002",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Wofür ist die Kerntemperatur eines Lebensmittels laut Vorlesung ein Maß?",
+      "optionen": [
+        {
+          "text": "Für die im Lebensmittel deponierte Energie",
+          "korrekt": true,
+          "erklaerung": "Sie gibt damit Auskunft über den Garzustand und die Sicherheit des Lebensmittels."
+        },
+        {
+          "text": "Für die Temperatur an der Oberfläche",
+          "korrekt": false,
+          "erklaerung": "Kerntemperatur meint das Innere, nicht die Oberfläche."
+        },
+        {
+          "text": "Für den Wassergehalt im Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Darüber sagt sie direkt nichts aus."
+        },
+        {
+          "text": "Für die Leistung des Gargeräts",
+          "korrekt": false,
+          "erklaerung": "Sie beschreibt das Lebensmittel, nicht das Gerät."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-003",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "multi",
+      "frage": "Welche gehören zu den vier wesentlichen Aspekten des Garens?",
+      "optionen": [
+        {
+          "text": "Steigerung der Bekömmlichkeit",
+          "korrekt": true,
+          "erklaerung": "Durch Lockerung, Denaturierung der Proteine, Zellaufschluss und Stärkeverkleisterung."
+        },
+        {
+          "text": "Reduktion pathogener Keime",
+          "korrekt": true,
+          "erklaerung": "Mikroorganismen werden abgetötet oder auf unbedenkliche Werte reduziert."
+        },
+        {
+          "text": "Freisetzung von Aromen",
+          "korrekt": true,
+          "erklaerung": "Durch den Zellaufschluss werden Aromen bzw. Aromavorstufen freigesetzt."
+        },
+        {
+          "text": "Erhöhung des Vitamingehalts",
+          "korrekt": false,
+          "erklaerung": "Nicht genannt; der vierte Aspekt ist die Reduktion giftiger Stoffe."
+        },
+        {
+          "text": "Senkung des Energiegehalts",
+          "korrekt": false,
+          "erklaerung": "Nicht genannt; Garen führt dem Lebensmittel Energie (Wärme) zu."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-004",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Welche Stoffe werden durch Garen laut Vorlesung zerstört?",
+      "optionen": [
+        {
+          "text": "Thermisch labile Toxine, z. B. in Pilzen",
+          "korrekt": true,
+          "erklaerung": "Das ist der Aspekt „Reduktion giftiger Stoffe“; genannt werden Pilze und Nachtschattengewächse."
+        },
+        {
+          "text": "Sämtliche Toxine, auch hitzestabile",
+          "korrekt": false,
+          "erklaerung": "Nur thermisch labile Toxine werden zerstört."
+        },
+        {
+          "text": "Ballaststoffe wie die Cellulose der Zellwände",
+          "korrekt": false,
+          "erklaerung": "Cellulose ist hart und unverdaulich, sie wird nicht zerstört."
+        },
+        {
+          "text": "Acrylamid, das bei hoher Hitze entsteht",
+          "korrekt": false,
+          "erklaerung": "Acrylamid wird ab ca. 200 °C gebildet, nicht zerstört."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-005",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Um welchen Faktor steigt die Reaktionsgeschwindigkeit nach der Faustregel ungefähr, wenn die Temperatur um 20 °C steigt?",
+      "optionen": [
+        {
+          "text": "Etwa um das Vierfache",
+          "korrekt": true,
+          "erklaerung": "Pro 10 °C verdoppelt sie sich ungefähr: 2 · 2 = 4."
+        },
+        {
+          "text": "Etwa um das Doppelte",
+          "korrekt": false,
+          "erklaerung": "Das gilt für 10 °C, nicht für 20 °C."
+        },
+        {
+          "text": "Etwa um das Zwanzigfache",
+          "korrekt": false,
+          "erklaerung": "Die Faustregel rechnet nicht pro Grad, sondern pro 10 °C."
+        },
+        {
+          "text": "Etwa um das Achtfache",
+          "korrekt": false,
+          "erklaerung": "Das wären 30 °C (2 · 2 · 2)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-006",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Was beschreibt die Aktivierungsenergie?",
+      "optionen": [
+        {
+          "text": "Die Energiedifferenz zwischen Anfangszustand und energiereichstem Zwischenzustand",
+          "korrekt": true,
+          "erklaerung": "Definition der Folie."
+        },
+        {
+          "text": "Die Energiedifferenz zwischen Anfangs- und Endzustand der Reaktion",
+          "korrekt": false,
+          "erklaerung": "Das ist die Reaktionsenergie, nicht die Aktivierungsenergie."
+        },
+        {
+          "text": "Die Energie, die bei der Reaktion insgesamt als Wärme frei wird",
+          "korrekt": false,
+          "erklaerung": "Auch das ist die Reaktionsenergie, nicht die Aktivierungsenergie."
+        },
+        {
+          "text": "Die Energie, die für jeweils 10 °C Temperaturerhöhung nötig ist",
+          "korrekt": false,
+          "erklaerung": "Vermischt die Faustregel mit der Aktivierungsenergie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-007",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Was folgt aus der Arrhenius-Gleichung v ∝ exp(−E_A / (R · T))?",
+      "optionen": [
+        {
+          "text": "Bei höherer Aktivierungsenergie läuft die Reaktion langsamer ab",
+          "korrekt": true,
+          "erklaerung": "Ein größeres E_A macht den Exponenten negativer, exp(…) und damit v werden kleiner."
+        },
+        {
+          "text": "Bei höherer Temperatur läuft die Reaktion langsamer ab",
+          "korrekt": false,
+          "erklaerung": "Steigt T, wird −E_A/(R · T) weniger negativ, die Geschwindigkeit steigt."
+        },
+        {
+          "text": "Die Geschwindigkeit hängt nicht von der Temperatur ab",
+          "korrekt": false,
+          "erklaerung": "T steht in der Gleichung; genau diese Abhängigkeit beschreibt sie."
+        },
+        {
+          "text": "Die Geschwindigkeit wächst linear mit der Temperatur",
+          "korrekt": false,
+          "erklaerung": "Die Abhängigkeit ist exponentiell, nicht linear."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-008",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Garen von Gemüse treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Ab etwa 40–45 °C wird die Zellmembran zerstört, Osmose findet nicht mehr statt",
+          "korrekt": true,
+          "erklaerung": "Dann können Nähr- und Geschmacksstoffe austreten und Verdauungsenzyme eindringen."
+        },
+        {
+          "text": "Zerkocht ist Gemüse, wenn Pektine ihre gelierende Wirkung verlieren",
+          "korrekt": true,
+          "erklaerung": "Die Pflanzenzellen lösen sich dann voneinander."
+        },
+        {
+          "text": "Die Cellulose der Zellwände wird beim Garen verdaulich",
+          "korrekt": false,
+          "erklaerung": "Cellulose ist hart und unverdaulich (Ballaststoff)."
+        },
+        {
+          "text": "Das Knackige an rohem Gemüse entsteht durch Unterdruck in den Zellen",
+          "korrekt": false,
+          "erklaerung": "Der osmotische Druck sorgt für Überdruck in der Zelle und damit für das Knackige."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-009",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Erhitzen von Fleisch treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Myosin beginnt bei etwa 40 °C zu denaturieren, ab 50 °C rasch",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Ab 70–75 °C ist Myoglobin vollständig denaturiert, das Fleisch wird grau",
+          "korrekt": true,
+          "erklaerung": "Myoglobin denaturiert ab 55–60 °C, ab 70–75 °C vollständig."
+        },
+        {
+          "text": "Aktin denaturiert bei niedrigeren Temperaturen als Myosin",
+          "korrekt": false,
+          "erklaerung": "Aktin denaturiert erst bei höheren Temperaturen."
+        },
+        {
+          "text": "Die Denaturierung der Muskelproteine ist eine chemische Reaktion",
+          "korrekt": false,
+          "erklaerung": "Laut Folie keine chemische Reaktion, sondern eine Formänderung."
+        },
+        {
+          "text": "Fleisch aus Muskelfasern wird beim Durchgaren immer zarter",
+          "korrekt": false,
+          "erklaerung": "Muskelproteine verfestigen sich beim Denaturieren, das Fleisch wird zäh."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-010",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Warum wird bindegewebsreiches Fleisch üblicherweise feucht gegart?",
+      "optionen": [
+        {
+          "text": "Kollagen schrumpft beim Erwärmen um fast ein Drittel",
+          "korrekt": true,
+          "erklaerung": "Deshalb das feuchte Garverfahren; bei längerem Erwärmen über 60–65 °C bildet sich Gelatine."
+        },
+        {
+          "text": "Kollagen bildet in trockener Hitze Acrylamid",
+          "korrekt": false,
+          "erklaerung": "Acrylamid entsteht bei Maillard-Reaktionen ab ca. 200 °C, nicht aus Kollagen."
+        },
+        {
+          "text": "Kollagen ist wasserlöslich und wird so ausgespült",
+          "korrekt": false,
+          "erklaerung": "Kollagen ist sehr fest und zäh, es wird nicht ausgespült."
+        },
+        {
+          "text": "Kollagen bricht erst bei etwa 140 °C auf",
+          "korrekt": false,
+          "erklaerung": "Kollagen wird schon durch längeres Erwärmen über 60–65 °C aufgebrochen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-011",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "multi",
+      "frage": "Wodurch lässt sich Kollagen laut Vorlesung aufbrechen und genießbar machen?",
+      "optionen": [
+        {
+          "text": "Durch Säure, z. B. in einer Marinade",
+          "korrekt": true,
+          "erklaerung": "Eine der beiden Möglichkeiten auf der Folie."
+        },
+        {
+          "text": "Durch längeres Erwärmen über 60–65 °C",
+          "korrekt": true,
+          "erklaerung": "Dabei bildet sich Gelatine."
+        },
+        {
+          "text": "Durch kurzes, starkes Anbraten bei 200 °C",
+          "korrekt": false,
+          "erklaerung": "Begünstigt Acrylamid; Kollagen braucht längeres Erwärmen."
+        },
+        {
+          "text": "Durch Einfrieren und anschließendes Auftauen",
+          "korrekt": false,
+          "erklaerung": "Nennt die Folie nicht als Möglichkeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-012",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Was geschieht mit Stärke beim Erwärmen auf etwa 70 °C?",
+      "optionen": [
+        {
+          "text": "Bindungen brechen auf, Wasser dringt ein, die Stärke quillt",
+          "korrekt": true,
+          "erklaerung": "Stärkeverkleisterung; der Vorgang ist teilweise reversibel."
+        },
+        {
+          "text": "Sie löst sich schon in kaltem Wasser vollständig",
+          "korrekt": false,
+          "erklaerung": "Stärke ist im kalten Zustand kaum wasserlöslich."
+        },
+        {
+          "text": "Amylose und Amylopektin zerfallen zu Glucose",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Folie nicht; die Moleküle quellen nur auf."
+        },
+        {
+          "text": "Sie bildet mit Aminosäuren neue Aromastoffe",
+          "korrekt": false,
+          "erklaerung": "Das ist die Maillard-Reaktion ab ca. 140 °C."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-013",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Warum verkleben gekochte Spaghetti ohne Soße beim Abkühlen?",
+      "optionen": [
+        {
+          "text": "Beim Abkühlen bilden sich wieder Bindungen zwischen Stärkemolekülen",
+          "korrekt": true,
+          "erklaerung": "Die Verkleisterung ist teilweise reversibel."
+        },
+        {
+          "text": "Beim Abkühlen setzt die Maillard-Reaktion zwischen den Nudeln ein",
+          "korrekt": false,
+          "erklaerung": "Maillard-Reaktionen laufen erst ab ca. 140 °C verstärkt ab."
+        },
+        {
+          "text": "Beim Abkühlen gelieren die Pektine an der Nudeloberfläche",
+          "korrekt": false,
+          "erklaerung": "Pektine spielen bei Gemüse eine Rolle; Nudeln enthalten v. a. Stärke."
+        },
+        {
+          "text": "Beim Abkühlen wird die Stärke vollständig wasserlöslich",
+          "korrekt": false,
+          "erklaerung": "Stärke ist im kalten Zustand kaum wasserlöslich."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-014",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Maillard-Reaktion treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Sie läuft ab ca. 140 °C verstärkt ab, wenn Aminosäuren und Zucker zusammenkommen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie; dabei entstehen viele neue Aromastoffe."
+        },
+        {
+          "text": "Ab ca. 200 °C entstehen vermehrt unerwünschte Produkte wie Acrylamid",
+          "korrekt": true,
+          "erklaerung": "Diese sind zum Teil karzinogen."
+        },
+        {
+          "text": "Ihr Aromaergebnis ist von äußeren Umständen weitgehend unabhängig",
+          "korrekt": false,
+          "erklaerung": "Es hängt sehr stark von den äußeren Umständen ab."
+        },
+        {
+          "text": "Sie findet beim Garen in feuchter Wärme bis 100 °C typischerweise statt",
+          "korrekt": false,
+          "erklaerung": "In feuchter Wärme gibt es keine Maillard-Reaktionen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v02-015",
+      "einheit": "V02 Biologie und Chemie des Garens",
+      "typ": "single",
+      "frage": "Welches Merkmal kennzeichnet das Garen in trockener Wärme im Unterschied zum Garen in feuchter Wärme?",
+      "optionen": [
+        {
+          "text": "Temperaturen über 120 °C mit Bräunung und Krustenbildung",
+          "korrekt": true,
+          "erklaerung": "In feuchter Wärme bis 100 °C (Druckgaren bis 120 °C), ohne Maillard-Reaktionen."
+        },
+        {
+          "text": "Wärmeübertragung durch Wasser oder Wasserdampf",
+          "korrekt": false,
+          "erklaerung": "Das kennzeichnet gerade das Garen in feuchter Wärme."
+        },
+        {
+          "text": "Temperaturen höchstens bis 100 °C ohne Bräunung",
+          "korrekt": false,
+          "erklaerung": "Typisch für das Garen in feuchter Wärme."
+        },
+        {
+          "text": "Garen unter Druck bei bis zu 120 °C im Dampf",
+          "korrekt": false,
+          "erklaerung": "Druckgaren gehört zum Garen in feuchter Wärme."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

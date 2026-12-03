@@ -1,0 +1,570 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmitteltechnik",
+  "material": {
+    "titel": "Grundlagen der Lebensmitteltechnik (Modul G6) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-03"
+  },
+  "fragen": [
+    {
+      "id": "ltech-v04-001",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Garsituation und Art der Wärmeübertragung sind richtig?",
+      "optionen": [
+        {
+          "text": "Kontakt mit der Heizwendel – Wärmeleitung",
+          "korrekt": true,
+          "erklaerung": "Wärme wird über den direkten Kontakt übertragen."
+        },
+        {
+          "text": "Warme Luft im Backofen – Wärmeströmung",
+          "korrekt": true,
+          "erklaerung": "Wärme wird durch strömende warme Luft übertragen (Konvektion)."
+        },
+        {
+          "text": "Infrarotstrahler im Grill – Wärmeleitung",
+          "korrekt": false,
+          "erklaerung": "Infrarotstrahlung ist Wärmestrahlung (elektromagnetische Wellen)."
+        },
+        {
+          "text": "Wasserdampf im Dampfgarer – Wärmestrahlung",
+          "korrekt": false,
+          "erklaerung": "Wasserdampf überträgt Wärme durch Strömung, wie warme Luft."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-002",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Welcher Mechanismus der Wärmeübertragung funktioniert auch im Vakuum?",
+      "optionen": [
+        {
+          "text": "Wärmestrahlung",
+          "korrekt": true,
+          "erklaerung": "Sie beruht auf elektromagnetischen Wellen und braucht keinen Stoff."
+        },
+        {
+          "text": "Wärmeleitung",
+          "korrekt": false,
+          "erklaerung": "Wärmeleitung ist stoffgebunden: Energieaustausch zwischen benachbarten Teilchen."
+        },
+        {
+          "text": "Natürliche Konvektion",
+          "korrekt": false,
+          "erklaerung": "Konvektion braucht ein strömendes Medium (Flüssigkeit oder Gas)."
+        },
+        {
+          "text": "Erzwungene Konvektion",
+          "korrekt": false,
+          "erklaerung": "Auch hier wird Wärme mit einem strömenden Medium transportiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-003",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Durch einen Topfboden aus V2A-Stahl (λ = 15 W/(m · K), A = 0,02 m², Dicke 5 mm) fließt Wärme bei einer Temperaturdifferenz von 10 K. Wie viel Wärme wird in 60 s übertragen?",
+      "optionen": [
+        {
+          "text": "36 kJ",
+          "korrekt": true,
+          "erklaerung": "Q = λ · A · t · ΔT / l = 15 · 0,02 · 60 · 10 / 0,005 J = 36 000 J."
+        },
+        {
+          "text": "36 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: Dicke in mm (5) statt in m (0,005) eingesetzt."
+        },
+        {
+          "text": "360 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: Dicke in cm (0,5) statt in m eingesetzt."
+        },
+        {
+          "text": "600 J",
+          "korrekt": false,
+          "erklaerung": "Fehler: Zeit vergessen; 600 W ist der Wärmestrom pro Sekunde."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-004",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Wie ändert sich der Wärmestrom durch eine Wand, wenn ihre Dicke verdoppelt wird und sonst alles gleich bleibt?",
+      "optionen": [
+        {
+          "text": "Er halbiert sich",
+          "korrekt": true,
+          "erklaerung": "Die Länge l steht in Q = λ · A · t · ΔT / l im Nenner."
+        },
+        {
+          "text": "Er verdoppelt sich",
+          "korrekt": false,
+          "erklaerung": "Die Dicke steht im Nenner, nicht im Zähler."
+        },
+        {
+          "text": "Er sinkt auf ein Viertel",
+          "korrekt": false,
+          "erklaerung": "Die Dicke geht nur einfach, nicht quadratisch ein."
+        },
+        {
+          "text": "Er bleibt unverändert",
+          "korrekt": false,
+          "erklaerung": "Die Dicke der Wand geht direkt in die Gleichung ein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-005",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "multi",
+      "frage": "Welche Stoffe sind laut Tabelle schlechte Wärmeleiter mit λ unter 1 W/(m · K)?",
+      "optionen": [
+        {
+          "text": "Luft",
+          "korrekt": true,
+          "erklaerung": "λ = 0,026 W/(m · K)."
+        },
+        {
+          "text": "Wasser",
+          "korrekt": true,
+          "erklaerung": "λ = 0,556 W/(m · K); Wasser und Luft gelten als schlechte Wärmeleiter."
+        },
+        {
+          "text": "Styropor",
+          "korrekt": true,
+          "erklaerung": "λ = 0,036 W/(m · K)."
+        },
+        {
+          "text": "Kupfer",
+          "korrekt": false,
+          "erklaerung": "λ = 384 W/(m · K), ein sehr guter Wärmeleiter."
+        },
+        {
+          "text": "V2A-Stahl",
+          "korrekt": false,
+          "erklaerung": "λ = 15 W/(m · K); für ein Metall niedrig, aber deutlich über 1."
+        },
+        {
+          "text": "Kesselstein",
+          "korrekt": false,
+          "erklaerung": "λ = 3 W/(m · K); steht bei den Isoliermaterialien, liegt aber über 1."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-006",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Warum ist der Wärmeübergangskoeffizient α keine Materialkonstante?",
+      "optionen": [
+        {
+          "text": "Er hängt vom Medium, dessen Bewegung und der Oberfläche ab",
+          "korrekt": true,
+          "erklaerung": "So begründet es die Folie."
+        },
+        {
+          "text": "Er hängt nur von der Wärmeleitfähigkeit der Wand ab",
+          "korrekt": false,
+          "erklaerung": "Auch Medium, Bewegung und Oberflächenbeschaffenheit spielen eine Rolle."
+        },
+        {
+          "text": "Er ändert sich nur mit der Dicke der festen Wand",
+          "korrekt": false,
+          "erklaerung": "Die Dicke steckt in der Wärmeleitung, nicht im Wärmeübergang."
+        },
+        {
+          "text": "Er gilt nur für Gase und nicht für Flüssigkeiten",
+          "korrekt": false,
+          "erklaerung": "Die Tabelle nennt Werte für Luft, Wasser und Wasserdampf."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-007",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Welcher Fall hat laut Tabelle den höchsten Wärmeübergangskoeffizienten?",
+      "optionen": [
+        {
+          "text": "Kondensierender Wasserdampf",
+          "korrekt": true,
+          "erklaerung": "11 600 W/(m² · K)."
+        },
+        {
+          "text": "Siedendes Wasser in Rohren",
+          "korrekt": false,
+          "erklaerung": "4700–7000 W/(m² · K), deutlich weniger als kondensierender Dampf."
+        },
+        {
+          "text": "Strömendes Wasser in Rohren",
+          "korrekt": false,
+          "erklaerung": "2300–4700 W/(m² · K)."
+        },
+        {
+          "text": "Kräftig bewegte Luft an einer Metallwand",
+          "korrekt": false,
+          "erklaerung": "58–290 W/(m² · K); Luft überträgt Wärme schlecht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-008",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "multi",
+      "frage": "Welche Beispiele gehören zur natürlichen Konvektion?",
+      "optionen": [
+        {
+          "text": "Eine Tasse heißer Kaffee kühlt ab",
+          "korrekt": true,
+          "erklaerung": "Die Strömung bildet sich durch Dichteunterschiede von selbst."
+        },
+        {
+          "text": "Garen in kochendem Wasser",
+          "korrekt": true,
+          "erklaerung": "Laut Folie ein Beispiel für natürliche Konvektion."
+        },
+        {
+          "text": "Ein Heizkörper erwärmt die Raumluft",
+          "korrekt": true,
+          "erklaerung": "Laut Folie ein Beispiel für natürliche Konvektion."
+        },
+        {
+          "text": "Pusten auf heißes Essen",
+          "korrekt": false,
+          "erklaerung": "Die Strömung wird von außen verursacht: erzwungene Konvektion."
+        },
+        {
+          "text": "Ein Ventilator kühlt den Raum",
+          "korrekt": false,
+          "erklaerung": "Ebenfalls erzwungene Konvektion."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 19–20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-009",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Ein Hähnchen (A = 0,1 m², 20 °C) kommt in einen Umluftofen mit 180 °C (h = 200 W/(m² · K)). Welche Wärmeleistung nimmt es anfangs auf?",
+      "optionen": [
+        {
+          "text": "3200 W",
+          "korrekt": true,
+          "erklaerung": "P = h · A · (T_Strömung − T_Körper) = 200 · 0,1 · 160 W = 3200 W."
+        },
+        {
+          "text": "3600 W",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur die Ofentemperatur statt der Differenz eingesetzt."
+        },
+        {
+          "text": "9063 W",
+          "korrekt": false,
+          "erklaerung": "Fehler: Ofentemperatur in Kelvin statt der Differenz eingesetzt."
+        },
+        {
+          "text": "32 000 W",
+          "korrekt": false,
+          "erklaerung": "Fehler: Fläche von 0,1 m² vergessen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-010",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Warum gart ein Lebensmittel bei Umluft schneller als in ruhender Luft gleicher Temperatur?",
+      "optionen": [
+        {
+          "text": "h ist bei Zwangskonvektion etwa zehnmal so hoch wie bei natürlicher",
+          "korrekt": true,
+          "erklaerung": "Laut Tabelle ca. 200 statt ca. 20 W/(m² · K)."
+        },
+        {
+          "text": "Umluft überträgt die Wärme vor allem durch Strahlung",
+          "korrekt": false,
+          "erklaerung": "Umluft ist erzwungene Konvektion, keine Strahlung."
+        },
+        {
+          "text": "Bei Umluft steigt die Wärmeleitfähigkeit des Lebensmittels",
+          "korrekt": false,
+          "erklaerung": "λ ist eine Stoffeigenschaft des Lebensmittels, die Luftbewegung ändert sie nicht."
+        },
+        {
+          "text": "Bei Umluft ist die Luft deutlich dichter als ohne Gebläse",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Strömung, nicht eine höhere Dichte."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-011",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Was unterscheidet ionisierende von nicht ionisierender Strahlung?",
+      "optionen": [
+        {
+          "text": "Ionisierende bricht Bindungen auf, unabhängig von der Intensität",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Nicht ionisierende bricht Bindungen bei jeder Intensität auf",
+          "korrekt": false,
+          "erklaerung": "Sie kann Moleküle nicht dauerhaft verändern; nur bei hoher Intensität entsteht Hitze."
+        },
+        {
+          "text": "Ionisierende wirkt erst ab einer hohen Intensität schädlich",
+          "korrekt": false,
+          "erklaerung": "Gerade ionisierende Strahlung wirkt unabhängig von der Intensität."
+        },
+        {
+          "text": "Nicht ionisierende Strahlung überträgt keinerlei Energie",
+          "korrekt": false,
+          "erklaerung": "Auch sie überträgt Energie, z. B. als Wärme."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-012",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Auf eine Fläche treffen 100 W Strahlung. 20 W werden reflektiert, 10 W transmittiert. Wie viel wird absorbiert?",
+      "optionen": [
+        {
+          "text": "70 W",
+          "korrekt": true,
+          "erklaerung": "Φr + Φa + Φt = Φ0, also Φa = 100 W − 20 W − 10 W = 70 W."
+        },
+        {
+          "text": "80 W",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur die reflektierte Leistung abgezogen."
+        },
+        {
+          "text": "90 W",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur die transmittierte Leistung abgezogen."
+        },
+        {
+          "text": "130 W",
+          "korrekt": false,
+          "erklaerung": "Fehler: Anteile addiert statt abgezogen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-013",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "multi",
+      "frage": "Welche Spezialfälle ergeben sich, wenn Transmission, Absorption oder Reflexion maximal wird?",
+      "optionen": [
+        {
+          "text": "Maximale Absorption ergibt einen schwarzen Körper",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Maximale Reflexion ergibt einen Spiegel bzw. weißen Körper",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Maximale Absorption ergibt einen transparenten Körper",
+          "korrekt": false,
+          "erklaerung": "Ein transparenter Körper hat maximale Transmission."
+        },
+        {
+          "text": "Maximale Transmission ergibt einen schwarzen Körper",
+          "korrekt": false,
+          "erklaerung": "Ein schwarzer Körper absorbiert maximal."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-014",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Um welchen Faktor steigt die abgestrahlte Leistung eines Körpers, wenn sich seine absolute Temperatur in Kelvin verdoppelt?",
+      "optionen": [
+        {
+          "text": "16-fach",
+          "korrekt": true,
+          "erklaerung": "P = σ · ε · A · T⁴; doppelte Temperatur ergibt 2⁴ = 16-fache Leistung."
+        },
+        {
+          "text": "2-fach",
+          "korrekt": false,
+          "erklaerung": "Die Temperatur geht nicht linear, sondern in der vierten Potenz ein."
+        },
+        {
+          "text": "4-fach",
+          "korrekt": false,
+          "erklaerung": "Das wäre eine quadratische Abhängigkeit, im Gesetz steht T⁴."
+        },
+        {
+          "text": "8-fach",
+          "korrekt": false,
+          "erklaerung": "Das wäre T³, im Gesetz steht T⁴."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 37",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-015",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Strahlungsgesetzen treffen zu?",
+      "optionen": [
+        {
+          "text": "Stefan-Boltzmann: Je heißer ein Körper, desto mehr Energie strahlt er ab",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Kirchhoff: Je stärker ein Körper reflektiert, desto weniger strahlt er aus",
+          "korrekt": true,
+          "erklaerung": "Gleichbedeutend: Wer gut absorbiert, strahlt auch gut."
+        },
+        {
+          "text": "Planck: Je heißer ein Körper, desto weniger strahlt er sichtbar ab",
+          "korrekt": false,
+          "erklaerung": "Je heißer, desto mehr Strahlung im sichtbaren Bereich."
+        },
+        {
+          "text": "Kirchhoff: Ein Körper, der gut absorbiert, strahlt nur schwach",
+          "korrekt": false,
+          "erklaerung": "Nach Kirchhoff strahlt ein guter Absorber auch gut."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 36, 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v04-016",
+      "einheit": "V04 Wärmeübertragung",
+      "typ": "single",
+      "frage": "Warum klebt man vor einer Infrarot-Temperaturmessung einen Klebestreifen auf eine blanke Metallfläche?",
+      "optionen": [
+        {
+          "text": "Blanke Flächen reflektieren stark und strahlen kaum selbst ab",
+          "korrekt": true,
+          "erklaerung": "Der Klebestreifen nimmt die Temperatur an und strahlt gut ab; so wird die Messung möglich."
+        },
+        {
+          "text": "Der Klebestreifen isoliert die Fläche vor der kalten Umgebung",
+          "korrekt": false,
+          "erklaerung": "Es geht nicht um Wärmedämmung, sondern um den Emissionsgrad."
+        },
+        {
+          "text": "Der Streifen schützt das Messgerät vor zu großer Hitze",
+          "korrekt": false,
+          "erklaerung": "Das Pyrometer misst berührungslos, es braucht keinen Schutz."
+        },
+        {
+          "text": "Der Streifen verstärkt die Wärmeleitung zum Messgerät",
+          "korrekt": false,
+          "erklaerung": "Die Messung läuft über Strahlung, nicht über Wärmeleitung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

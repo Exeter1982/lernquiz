@@ -1,0 +1,667 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmitteltechnik",
+  "material": {
+    "titel": "Grundlagen der Lebensmitteltechnik (Modul G6) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-12-01"
+  },
+  "fragen": [
+    {
+      "id": "ltech-v06-001",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "multi",
+      "frage": "Welche allgemeinen Eigenschaften von Flüssigkeiten nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Flüssigkeiten haben keine Gestalt",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Flüssigkeiten sind inkompressibel",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Ihre Oberfläche liegt stets horizontal",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Flüssigkeiten lassen sich stark verdichten",
+          "korrekt": false,
+          "erklaerung": "Flüssigkeiten sind inkompressibel."
+        },
+        {
+          "text": "In verbundenen Gefäßen stehen sie verschieden hoch",
+          "korrekt": false,
+          "erklaerung": "Sie steigen in verbundenen Gefäßen gleich hoch (hydrostatisches Paradoxon)."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-002",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Welcher hydrostatische Druck herrscht am Boden eines 2 m hohen Wasserbehälters (ρ = 1000 kg/m³, g = 9,81 m/s²)?",
+      "optionen": [
+        {
+          "text": "19 620 Pa",
+          "korrekt": true,
+          "erklaerung": "p = ρ · g · h = 1000 · 9,81 · 2 Pa ≈ 0,2 bar; passt zur Faustregel 10 m Wassersäule ≈ 1 bar."
+        },
+        {
+          "text": "19,6 Pa",
+          "korrekt": false,
+          "erklaerung": "Fehler: Dichte als 1 statt 1000 kg/m³ eingesetzt."
+        },
+        {
+          "text": "2000 Pa",
+          "korrekt": false,
+          "erklaerung": "Fehler: Erdbeschleunigung g vergessen."
+        },
+        {
+          "text": "200 000 Pa",
+          "korrekt": false,
+          "erklaerung": "Fehler: 1 bar pro Meter statt pro 10 m Wassersäule angenommen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-003",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Wovon hängt der hydrostatische Druck am Boden eines Gefäßes nicht ab?",
+      "optionen": [
+        {
+          "text": "Von der Form des Gefäßes und der Größe der Bodenfläche",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie: p = ρ · g · h."
+        },
+        {
+          "text": "Von der Höhe der Flüssigkeitssäule über dem Boden",
+          "korrekt": false,
+          "erklaerung": "Die Höhe h steht in p = ρ · g · h."
+        },
+        {
+          "text": "Von der Dichte der Flüssigkeit im Gefäß",
+          "korrekt": false,
+          "erklaerung": "Die Dichte ρ steht in p = ρ · g · h."
+        },
+        {
+          "text": "Von der Erdbeschleunigung am Ort des Gefäßes",
+          "korrekt": false,
+          "erklaerung": "Die Erdbeschleunigung g steht in p = ρ · g · h."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-004",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "An einer hydraulischen Presse wirkt auf den kleinen Kolben (5 cm²) eine Kraft von 100 N. Welche Kraft entsteht am großen Kolben (100 cm²)?",
+      "optionen": [
+        {
+          "text": "2000 N",
+          "korrekt": true,
+          "erklaerung": "F₂ = F₁ · A₂ / A₁ = 100 N · 100 cm² / 5 cm²; der Druck ist überall gleich."
+        },
+        {
+          "text": "5 N",
+          "korrekt": false,
+          "erklaerung": "Fehler: Flächenverhältnis umgedreht."
+        },
+        {
+          "text": "100 N",
+          "korrekt": false,
+          "erklaerung": "Fehler: Die Kraft ändert sich, weil sich der Druck auf eine größere Fläche verteilt."
+        },
+        {
+          "text": "500 N",
+          "korrekt": false,
+          "erklaerung": "Fehler: Kraft mit der kleinen Fläche multipliziert."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-005",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Benetzung treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Ist die Adhäsion größer als die Kohäsion, wird der Festkörper benetzt",
+          "korrekt": true,
+          "erklaerung": "Adhäsion = Kräfte zwischen ungleichen Teilchen."
+        },
+        {
+          "text": "Tenside setzen die Oberflächenspannung herab und fördern so die Benetzung",
+          "korrekt": true,
+          "erklaerung": "Eine wichtige Aufgabe von Reinigungsmitteln."
+        },
+        {
+          "text": "Ist die Kohäsion größer als die Adhäsion, wird der Festkörper benetzt",
+          "korrekt": false,
+          "erklaerung": "Dann findet gerade keine Benetzung statt."
+        },
+        {
+          "text": "Alkohol im Wasser erhöht die Oberflächenspannung des Wassers",
+          "korrekt": false,
+          "erklaerung": "Verunreinigungen wie Alkohol oder Tenside senken die Oberflächenspannung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 23–25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-006",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Wie ändert sich die Steighöhe einer benetzenden Flüssigkeit, wenn der Radius der Kapillare halbiert wird?",
+      "optionen": [
+        {
+          "text": "Sie verdoppelt sich",
+          "korrekt": true,
+          "erklaerung": "h = 2σ / (r · ρ · g): Die Steighöhe ist umgekehrt proportional zum Radius."
+        },
+        {
+          "text": "Sie halbiert sich",
+          "korrekt": false,
+          "erklaerung": "Der Radius steht im Nenner; ein kleinerer Radius erhöht die Steighöhe."
+        },
+        {
+          "text": "Sie vervierfacht sich",
+          "korrekt": false,
+          "erklaerung": "Der Radius geht nur einfach, nicht quadratisch ein."
+        },
+        {
+          "text": "Sie bleibt gleich",
+          "korrekt": false,
+          "erklaerung": "Die Steighöhe hängt vom Radius der Kapillare ab."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-007",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Wasser strömt mit 1 m/s durch ein Rohr mit 4 cm² Querschnitt. Wie schnell strömt es an einer Verengung auf 1 cm²?",
+      "optionen": [
+        {
+          "text": "4 m/s",
+          "korrekt": true,
+          "erklaerung": "Der Volumenstrom bleibt konstant: A₁ · v₁ = A₂ · v₂, also v₂ = 4 cm² · 1 m/s / 1 cm²."
+        },
+        {
+          "text": "0,25 m/s",
+          "korrekt": false,
+          "erklaerung": "Fehler: Flächenverhältnis umgedreht."
+        },
+        {
+          "text": "16 m/s",
+          "korrekt": false,
+          "erklaerung": "Fehler: Flächenverhältnis quadriert."
+        },
+        {
+          "text": "1 m/s",
+          "korrekt": false,
+          "erklaerung": "Fehler: Bei kleinerem Querschnitt muss das Wasser schneller fließen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 35",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-008",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Was geschieht mit dem statischen Druck an einer Verengung, an der die Strömung schneller wird (reibungsfreie Strömung)?",
+      "optionen": [
+        {
+          "text": "Er sinkt",
+          "korrekt": true,
+          "erklaerung": "Der Gesamtdruck bleibt konstant; steigt der dynamische Druck, sinkt der statische (Bernoulli-Effekt)."
+        },
+        {
+          "text": "Er steigt",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Mehr Geschwindigkeit heißt mehr dynamischer und weniger statischer Druck."
+        },
+        {
+          "text": "Er bleibt gleich",
+          "korrekt": false,
+          "erklaerung": "Konstant bleibt der Gesamtdruck, nicht der statische Druck."
+        },
+        {
+          "text": "Er wird negativ",
+          "korrekt": false,
+          "erklaerung": "Er sinkt, wird aber nicht automatisch negativ."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 38",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-009",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Um welchen Faktor steigt bei gleichem Volumenstrom der Druckabfall in einem Rohr, wenn sein Durchmesser halbiert wird?",
+      "optionen": [
+        {
+          "text": "16-fach",
+          "korrekt": true,
+          "erklaerung": "Δp = 8 · η · l / (π · r⁴) · ΔV/Δt; halber Radius ergibt 2⁴ = 16."
+        },
+        {
+          "text": "2-fach",
+          "korrekt": false,
+          "erklaerung": "Der Radius geht in der vierten Potenz ein, nicht linear."
+        },
+        {
+          "text": "4-fach",
+          "korrekt": false,
+          "erklaerung": "Das wäre eine quadratische Abhängigkeit, im Gesetz steht r⁴."
+        },
+        {
+          "text": "8-fach",
+          "korrekt": false,
+          "erklaerung": "Das wäre r³, im Gesetz steht r⁴."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 44",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-010",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Welcher Prozessführung entspricht das Garen in einem normalen Kochtopf laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Erwärmen bei konstantem Druck",
+          "korrekt": true,
+          "erklaerung": "Der Deckel ist beweglich, das Volumen kann sich ändern."
+        },
+        {
+          "text": "Erwärmen bei konstantem Volumen",
+          "korrekt": false,
+          "erklaerung": "Das entspricht einem Schnellkochtopf ohne Sicherheitsventil."
+        },
+        {
+          "text": "Erwärmen ohne jeden Wärmeaustausch",
+          "korrekt": false,
+          "erklaerung": "Das wäre ein adiabatischer Prozess; beim Garen wird Wärme zugeführt."
+        },
+        {
+          "text": "Erwärmen bei konstanter Temperatur",
+          "korrekt": false,
+          "erklaerung": "Beim Erwärmen steigt die Temperatur gerade an."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 48–49",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-011",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Verdampfen von Wasser bei 1 bar treffen zu?",
+      "optionen": [
+        {
+          "text": "Beim Verdampfen bleibt die Temperatur trotz Wärmezufuhr konstant",
+          "korrekt": true,
+          "erklaerung": "Diese Wärme heißt latente Wärme."
+        },
+        {
+          "text": "Aus 1 l Wasser entstehen rund 1672 l gesättigter Dampf",
+          "korrekt": true,
+          "erklaerung": "Spezifisches Volumen des Dampfes bei 100 °C: 1,672 m³/kg."
+        },
+        {
+          "text": "Überhitzter Dampf entsteht, solange noch Wasser vorhanden ist",
+          "korrekt": false,
+          "erklaerung": "Dampf kann erst weiter erwärmt werden, wenn keine Flüssigkeit mehr da ist."
+        },
+        {
+          "text": "Verdampfen braucht etwa so viel Energie wie 1 °C Erwärmung",
+          "korrekt": false,
+          "erklaerung": "Es braucht knapp 540-mal so viel Energie (2256 kJ/kg)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 53–56",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-012",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Wie viel Energie braucht man, um 0,5 kg siedendes Wasser bei 100 °C und 1 bar vollständig zu verdampfen (Δh_fg = 2256 kJ/kg)?",
+      "optionen": [
+        {
+          "text": "1128 kJ",
+          "korrekt": true,
+          "erklaerung": "Q = m · Δh_fg = 0,5 kg · 2256 kJ/kg."
+        },
+        {
+          "text": "4512 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: durch die Masse geteilt statt mit ihr multipliziert."
+        },
+        {
+          "text": "2256 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: Masse nicht berücksichtigt."
+        },
+        {
+          "text": "209 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur die Erwärmung von 0 °C auf 100 °C gerechnet (c · m · ΔT)."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 55, 58",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-013",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Warum bleibt ein mit Wasser gefüllter Luftballon auf einem heißen Grill unbeschädigt?",
+      "optionen": [
+        {
+          "text": "Solange Wasser da ist, steigt die Temperatur nicht über 100 °C",
+          "korrekt": true,
+          "erklaerung": "Bei Standardluftdruck nimmt das Wasser die Wärme auf, ohne heißer als 100 °C zu werden."
+        },
+        {
+          "text": "Wasser leitet Wärme so schlecht, dass keine Wärme ankommt",
+          "korrekt": false,
+          "erklaerung": "Wärme kommt an; das Wasser verhindert aber, dass die Hülle über 100 °C kommt."
+        },
+        {
+          "text": "Die Hülle reflektiert die Wärmestrahlung des Grills vollständig",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Folie nicht als Grund."
+        },
+        {
+          "text": "Der Luftdruck im Ballon verhindert jede Erwärmung des Wassers",
+          "korrekt": false,
+          "erklaerung": "Das Wasser erwärmt sich durchaus, aber nur bis zur Siedetemperatur."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 54",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-014",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Tripelpunkt und kritischem Punkt von Wasser treffen zu?",
+      "optionen": [
+        {
+          "text": "Am Tripelpunkt koexistieren Eis, Wasser und Dampf",
+          "korrekt": true,
+          "erklaerung": "Für Wasser bei 0,01 °C und 6,12 mbar."
+        },
+        {
+          "text": "Am kritischen Punkt sind Flüssigkeit und Dampf nicht unterscheidbar",
+          "korrekt": true,
+          "erklaerung": "Für Wasser bei rund 374 °C und 22,064 MPa."
+        },
+        {
+          "text": "Der Tripelpunkt von Wasser liegt bei 100 °C und 1 bar",
+          "korrekt": false,
+          "erklaerung": "Bei 100 °C und 1 bar siedet Wasser; der Tripelpunkt liegt bei 0,01 °C und 6,12 mbar."
+        },
+        {
+          "text": "Der kritische Punkt von Wasser liegt bei etwa 100 °C",
+          "korrekt": false,
+          "erklaerung": "Er liegt bei rund 374 °C."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 61–62",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-015",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Was unterscheidet Verdunsten von Verdampfen?",
+      "optionen": [
+        {
+          "text": "Verdunsten läuft langsam und nur an der Oberfläche ab",
+          "korrekt": true,
+          "erklaerung": "Beim Verdampfen bilden sich schnell überall im Volumen Dampfblasen."
+        },
+        {
+          "text": "Verdunsten läuft schnell und in der ganzen Flüssigkeit ab",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt das Verdampfen."
+        },
+        {
+          "text": "Verdunsten findet nur oberhalb von 100 °C statt",
+          "korrekt": false,
+          "erklaerung": "Wasser verdunstet auch bei 20 °C."
+        },
+        {
+          "text": "Verdunsten ist der Übergang von Dampf zu Flüssigkeit",
+          "korrekt": false,
+          "erklaerung": "Das wäre Kondensation; Verdunsten führt von flüssig zu gasförmig."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 64",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-016",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Warum dauert das Garen in kochendem Wasser im Hochgebirge länger?",
+      "optionen": [
+        {
+          "text": "Wasser siedet dort schon bei niedrigerer Temperatur",
+          "korrekt": true,
+          "erklaerung": "Wegen des geringeren Luftdrucks; Wärmefluss und Garreaktionen sind bei niedrigerer Temperatur langsamer."
+        },
+        {
+          "text": "Wasser siedet dort erst bei höherer Temperatur",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Bei geringerem Umgebungsdruck siedet Wasser früher."
+        },
+        {
+          "text": "Die dünne Luft leitet die Wärme der Herdplatte schlecht",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die niedrigere Siedetemperatur des Wassers."
+        },
+        {
+          "text": "Der Dampfdruck des Wassers ist dort deutlich höher",
+          "korrekt": false,
+          "erklaerung": "Der Dampfdruck hängt von der Temperatur ab; niedriger ist der Umgebungsdruck."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 71–72",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-017",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Bei 20 °C beträgt der Sättigungsdampfdruck von Wasser 2300 Pa, der aktuelle Dampfdruck der Luft 1150 Pa. Wie hoch ist die relative Luftfeuchtigkeit?",
+      "optionen": [
+        {
+          "text": "50 %",
+          "korrekt": true,
+          "erklaerung": "φ = p_Dampf / p_Sättigung = 1150 Pa / 2300 Pa; liegt in der Behaglichkeitszone von 40–60 %."
+        },
+        {
+          "text": "200 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: Verhältnis umgedreht; φ kann nicht über 100 % liegen."
+        },
+        {
+          "text": "5 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: Kommastelle beim Umrechnen in Prozent verschoben."
+        },
+        {
+          "text": "0,5 %",
+          "korrekt": false,
+          "erklaerung": "Fehler: 0,5 direkt als Prozentwert gelesen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 73",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-018",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "multi",
+      "frage": "Wann kommt es laut Vorlesung zu Taubildung?",
+      "optionen": [
+        {
+          "text": "Auf kalten Oberflächen von Objekten aus dem Kühlschrank",
+          "korrekt": true,
+          "erklaerung": "Die Luft an der Oberfläche kühlt unter den Taupunkt."
+        },
+        {
+          "text": "Durch feuchtwarme Luft beim Duschen",
+          "korrekt": true,
+          "erklaerung": "Beispiel von der Folie."
+        },
+        {
+          "text": "Auf der Haut in der Sauna",
+          "korrekt": true,
+          "erklaerung": "Wird oft als verstärktes Schwitzen missverstanden."
+        },
+        {
+          "text": "Bevorzugt in bewölkten, warmen Nächten",
+          "korrekt": false,
+          "erklaerung": "Wahrscheinlicher sind sternklare Nächte, weil dann niedrigere Temperaturen erreicht werden."
+        },
+        {
+          "text": "Bevorzugt bei niedriger Luftfeuchtigkeit",
+          "korrekt": false,
+          "erklaerung": "Hohe Luftfeuchtigkeit begünstigt die Taubildung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 76",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v06-019",
+      "einheit": "V06 Wasser und Dampf",
+      "typ": "single",
+      "frage": "Am Boden hat die Luft 20 °C, der Taupunkt liegt bei 12 °C. Wo liegt nach der Faustregel die Wolkenuntergrenze?",
+      "optionen": [
+        {
+          "text": "bei 1000 m",
+          "korrekt": true,
+          "erklaerung": "h = (20 °C − 12 °C) · 100 m / 0,8 °C; die Differenz schrumpft um 1 − 0,2 = 0,8 °C je 100 m."
+        },
+        {
+          "text": "bei 800 m",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur die Abkühlung der Luft (1 °C je 100 m) berücksichtigt."
+        },
+        {
+          "text": "bei 4000 m",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur die Abnahme des Taupunkts (0,2 °C je 100 m) berücksichtigt."
+        },
+        {
+          "text": "bei 640 m",
+          "korrekt": false,
+          "erklaerung": "Fehler: mit 0,8 multipliziert statt durch 0,8 geteilt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 79",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

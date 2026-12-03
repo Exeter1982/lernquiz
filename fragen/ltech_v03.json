@@ -1,0 +1,604 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmitteltechnik",
+  "material": {
+    "titel": "Grundlagen der Lebensmitteltechnik (Modul G6) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-19"
+  },
+  "fragen": [
+    {
+      "id": "ltech-v03-001",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Ein Lebensmittel wird von 20 °C auf 75 °C erwärmt. Wie groß ist die Temperaturdifferenz in Kelvin?",
+      "optionen": [
+        {
+          "text": "55 K",
+          "korrekt": true,
+          "erklaerung": "Eine Differenz von 55 °C entspricht 55 K; Temperaturdifferenzen gibt man üblicherweise in Kelvin an."
+        },
+        {
+          "text": "328,15 K",
+          "korrekt": false,
+          "erklaerung": "Fehler: 273,15 zur Differenz addiert; das gilt nur für absolute Temperaturen."
+        },
+        {
+          "text": "348,15 K",
+          "korrekt": false,
+          "erklaerung": "Das ist die Endtemperatur 75 °C in Kelvin, nicht die Differenz."
+        },
+        {
+          "text": "293,15 K",
+          "korrekt": false,
+          "erklaerung": "Das ist die Anfangstemperatur 20 °C in Kelvin, nicht die Differenz."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-002",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Wie viel Grad Fahrenheit entsprechen 40 °C?",
+      "optionen": [
+        {
+          "text": "104 °F",
+          "korrekt": true,
+          "erklaerung": "T[°F] = 1,8 · T[°C] + 32 = 72 + 32 = 104 °F."
+        },
+        {
+          "text": "72 °F",
+          "korrekt": false,
+          "erklaerung": "Fehler: + 32 vergessen."
+        },
+        {
+          "text": "129,6 °F",
+          "korrekt": false,
+          "erklaerung": "Fehler: erst 32 addiert, dann mit 1,8 multipliziert."
+        },
+        {
+          "text": "313,15 °F",
+          "korrekt": false,
+          "erklaerung": "Fehler: mit der Umrechnung in Kelvin verwechselt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-003",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Welche Zustandsgröße stimmt nach dem nullten Hauptsatz bei Systemen im thermodynamischen Gleichgewicht überein?",
+      "optionen": [
+        {
+          "text": "Temperatur",
+          "korrekt": true,
+          "erklaerung": "Stehen zwei Systeme jeweils mit einem dritten im Gleichgewicht, stimmen sie in der Temperatur überein; darauf beruht die Temperaturmessung."
+        },
+        {
+          "text": "Wärmemenge",
+          "korrekt": false,
+          "erklaerung": "Wärme ist eine Prozessgröße, keine Zustandsgröße."
+        },
+        {
+          "text": "Masse",
+          "korrekt": false,
+          "erklaerung": "Systeme im Gleichgewicht können unterschiedliche Massen haben."
+        },
+        {
+          "text": "Volumen",
+          "korrekt": false,
+          "erklaerung": "Systeme im Gleichgewicht können unterschiedliche Volumina haben."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-004",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Thermometer und Messprinzip sind richtig?",
+      "optionen": [
+        {
+          "text": "Pyrometer – Schwarzkörperstrahlung, berührungslos",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Bimetallthermometer – thermische Expansion",
+          "korrekt": true,
+          "erklaerung": "Metallthermometer nutzen die thermische Expansion, z. B. Bimetall."
+        },
+        {
+          "text": "Thermoelement – temperaturabhängiger Widerstand",
+          "korrekt": false,
+          "erklaerung": "Thermoelemente nutzen Thermoelektrizität (z. B. NiCr-Ni-Drähte)."
+        },
+        {
+          "text": "Widerstandsthermometer – Thermoelektrizität",
+          "korrekt": false,
+          "erklaerung": "Widerstandsthermometer nutzen die temperaturabhängige Leitfähigkeit, z. B. von Platin."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-005",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Ein Aluminiumrohr (α = 23,1 · 10⁻⁶ K⁻¹) ist bei 20 °C 2,0 m lang. Um wie viel verlängert es sich bei Erwärmung auf 70 °C?",
+      "optionen": [
+        {
+          "text": "2,31 mm",
+          "korrekt": true,
+          "erklaerung": "Δs = s · α · ΔT = 2,0 m · 23,1 · 10⁻⁶ K⁻¹ · 50 K = 2,31 · 10⁻³ m."
+        },
+        {
+          "text": "3,23 mm",
+          "korrekt": false,
+          "erklaerung": "Fehler: 70 K statt der Differenz 50 K eingesetzt."
+        },
+        {
+          "text": "15,9 mm",
+          "korrekt": false,
+          "erklaerung": "Fehler: 70 °C in Kelvin (343,15 K) statt der Differenz eingesetzt."
+        },
+        {
+          "text": "2,31 m",
+          "korrekt": false,
+          "erklaerung": "Fehler: 10⁻³ statt 10⁻⁶ für den Koeffizienten verwendet."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-006",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Dichteanomalie des Wassers treffen zu?",
+      "optionen": [
+        {
+          "text": "Wasser hat bei 4 °C seine größte Dichte",
+          "korrekt": true,
+          "erklaerung": "Rund 999,975 kg/m³, also etwa 1 g/cm³."
+        },
+        {
+          "text": "Eis hat eine geringere Dichte als Wasser und schwimmt oben",
+          "korrekt": true,
+          "erklaerung": "Daher überleben Fische den Winter."
+        },
+        {
+          "text": "Gefrierendes Wasser nimmt bei gleicher Masse weniger Raum ein",
+          "korrekt": false,
+          "erklaerung": "Geringere Dichte heißt bei gleicher Masse größeres Volumen; deshalb platzen Rohre und Flaschen."
+        },
+        {
+          "text": "Wasser dehnt sich bei jeder Erwärmung aus, auch knapp über 0 °C",
+          "korrekt": false,
+          "erklaerung": "Bei 0 °C ist der Ausdehnungskoeffizient negativ (−0,068 · 10⁻³ K⁻¹): Bis 4 °C zieht sich Wasser beim Erwärmen zusammen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 12, 15–16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-007",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Eine Kraft von 50 N wirkt senkrecht auf eine Fläche von 25 cm². Wie groß ist der Druck?",
+      "optionen": [
+        {
+          "text": "20 000 Pa",
+          "korrekt": true,
+          "erklaerung": "p = F / A = 50 N / 0,0025 m² = 20 000 Pa (= 200 hPa)."
+        },
+        {
+          "text": "2 Pa",
+          "korrekt": false,
+          "erklaerung": "Fehler: cm² nicht in m² umgerechnet (50 / 25)."
+        },
+        {
+          "text": "200 Pa",
+          "korrekt": false,
+          "erklaerung": "Fehler: 25 cm² als 0,25 m² eingesetzt."
+        },
+        {
+          "text": "2 000 000 Pa",
+          "korrekt": false,
+          "erklaerung": "Fehler: 25 cm² wie 25 mm² (0,000025 m²) behandelt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-008",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "multi",
+      "frage": "Welche Annahmen gelten für das Modell des idealen Gases?",
+      "optionen": [
+        {
+          "text": "Das Eigenvolumen der Gasteilchen ist vernachlässigbar",
+          "korrekt": true,
+          "erklaerung": "Ihr Abstand zueinander ist viel größer als ihr Durchmesser."
+        },
+        {
+          "text": "Die Teilchen stoßen elastisch aufeinander und auf die Wände",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Der Druck entsteht durch Stöße der Teilchen an die Wände",
+          "korrekt": true,
+          "erklaerung": "Durch den damit verbundenen Impulsübertrag."
+        },
+        {
+          "text": "Zwischen den Teilchen wirken schwache Anziehungskräfte",
+          "korrekt": false,
+          "erklaerung": "Die Teilchen üben außer beim Stoß keinerlei Kräfte aufeinander aus."
+        },
+        {
+          "text": "Die Teilchen haben eine bevorzugte Bewegungsrichtung",
+          "korrekt": false,
+          "erklaerung": "Ohne äußere Kräfte gibt es weder eine bevorzugte Position noch eine bevorzugte Richtung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-009",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Welches Volumen nimmt 1 mol eines idealen Gases bei 20 °C und 1013 hPa ein? (R = 8,314 J/(mol · K))",
+      "optionen": [
+        {
+          "text": "24,1 l",
+          "korrekt": true,
+          "erklaerung": "V = n · R · T / p = 1 mol · 8,314 J/(mol · K) · 293,15 K / 101 300 Pa ≈ 0,0241 m³ = 24,1 l."
+        },
+        {
+          "text": "1,64 l",
+          "korrekt": false,
+          "erklaerung": "Fehler: Temperatur in °C (20) statt in Kelvin eingesetzt."
+        },
+        {
+          "text": "2406 l",
+          "korrekt": false,
+          "erklaerung": "Fehler: Druck in hPa (1013) statt in Pa eingesetzt."
+        },
+        {
+          "text": "24,1 m³",
+          "korrekt": false,
+          "erklaerung": "Fehler: Liter und m³ verwechselt; das Ergebnis ist 0,0241 m³."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-010",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Gasgesetzen treffen zu?",
+      "optionen": [
+        {
+          "text": "Gay-Lussac: Bei konstantem Druck ist V proportional zu T",
+          "korrekt": true,
+          "erklaerung": "V ∝ T bei konstantem p, mit T als absoluter Temperatur."
+        },
+        {
+          "text": "Boyle-Mariotte: Bei konstanter Temperatur ist V proportional zu 1/p",
+          "korrekt": true,
+          "erklaerung": "Das Gasvolumen ist umgekehrt proportional zum Druck."
+        },
+        {
+          "text": "Amontons: Bei konstantem Volumen ist p proportional zu 1/T",
+          "korrekt": false,
+          "erklaerung": "Bei konstantem Volumen ist p proportional zu T, nicht zu 1/T."
+        },
+        {
+          "text": "Boyle-Mariotte: Bei konstantem Druck ist V proportional zu T",
+          "korrekt": false,
+          "erklaerung": "Das ist das Gesetz von Gay-Lussac."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-011",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Ein Gas hat bei 27 °C ein Volumen von 3,0 l. Welches Volumen hat es bei gleichem Druck und 127 °C?",
+      "optionen": [
+        {
+          "text": "4,0 l",
+          "korrekt": true,
+          "erklaerung": "V₂ = V₁ · T₂ / T₁ = 3,0 l · 400,15 K / 300,15 K ≈ 4,0 l."
+        },
+        {
+          "text": "14,1 l",
+          "korrekt": false,
+          "erklaerung": "Fehler: mit °C statt Kelvin gerechnet (3,0 · 127 / 27)."
+        },
+        {
+          "text": "2,25 l",
+          "korrekt": false,
+          "erklaerung": "Fehler: Temperaturverhältnis umgedreht (3,0 · 300 / 400)."
+        },
+        {
+          "text": "3,0 l",
+          "korrekt": false,
+          "erklaerung": "Fehler: Bei konstantem Druck ändert sich das Volumen mit der Temperatur."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-012",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Wie viel Wärme braucht man, um 2 kg Wasser (c = 4182 J/(kg · K)) von 20 °C auf 80 °C zu erwärmen?",
+      "optionen": [
+        {
+          "text": "rund 502 kJ",
+          "korrekt": true,
+          "erklaerung": "ΔQ = c · m · ΔT = 4182 J/(kg · K) · 2 kg · 60 K = 501 840 J."
+        },
+        {
+          "text": "rund 251 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: Masse von 2 kg nicht berücksichtigt."
+        },
+        {
+          "text": "rund 669 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: 80 K statt ΔT = 60 K eingesetzt."
+        },
+        {
+          "text": "rund 8,4 kJ",
+          "korrekt": false,
+          "erklaerung": "Fehler: Temperaturdifferenz vergessen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-013",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Wie ist eine Kalorie definiert?",
+      "optionen": [
+        {
+          "text": "Energie, um 1 g Wasser um 1 °C zu erwärmen",
+          "korrekt": true,
+          "erklaerung": "Definition der Folie; heute ist das Joule üblich, die Kalorie darf zusätzlich genannt werden."
+        },
+        {
+          "text": "Energie, um 1 kg Wasser um 1 °C zu erwärmen",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Kilokalorie (≈ 4182 J)."
+        },
+        {
+          "text": "Energie, um 1 g Wasser zum Sieden zu bringen",
+          "korrekt": false,
+          "erklaerung": "Die Definition bezieht sich auf 1 °C Erwärmung."
+        },
+        {
+          "text": "Energie, um 1 g Eis vollständig zu schmelzen",
+          "korrekt": false,
+          "erklaerung": "Das wäre eine Schmelzwärme, nicht die Kalorie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 34",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-014",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Warum ist bei Gasen die spezifische Wärmekapazität c_p immer größer als c_v?",
+      "optionen": [
+        {
+          "text": "Bei konstantem Druck wird Volumenänderungsarbeit verrichtet",
+          "korrekt": true,
+          "erklaerung": "Diese Energie steht nicht zur Erwärmung zur Verfügung, daher braucht man mehr Wärme."
+        },
+        {
+          "text": "Bei konstantem Volumen steigt der Druck nicht an",
+          "korrekt": false,
+          "erklaerung": "Bei konstantem Volumen steigt der Druck beim Erwärmen sehr wohl (Amontons)."
+        },
+        {
+          "text": "Bei konstantem Druck entweichen Gasteilchen",
+          "korrekt": false,
+          "erklaerung": "Die Teilchenzahl bleibt gleich; entscheidend ist die Volumenänderungsarbeit."
+        },
+        {
+          "text": "Bei konstantem Volumen wird Wärme in Arbeit umgewandelt",
+          "korrekt": false,
+          "erklaerung": "Ohne Volumenänderung wird keine Volumenänderungsarbeit verrichtet."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-015",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "3 kg Wasser von 80 °C werden mit 1 kg Wasser von 20 °C gemischt. Welche Mischungstemperatur stellt sich ohne Wärmeverluste ein?",
+      "optionen": [
+        {
+          "text": "65 °C",
+          "korrekt": true,
+          "erklaerung": "T_m = (3 kg · 80 °C + 1 kg · 20 °C) / 4 kg = 65 °C; c kürzt sich bei gleichem Stoff heraus."
+        },
+        {
+          "text": "50 °C",
+          "korrekt": false,
+          "erklaerung": "Fehler: einfacher Mittelwert ohne Berücksichtigung der Massen."
+        },
+        {
+          "text": "35 °C",
+          "korrekt": false,
+          "erklaerung": "Fehler: Massen vertauscht."
+        },
+        {
+          "text": "60 °C",
+          "korrekt": false,
+          "erklaerung": "Fehler: nur die Differenz 80 °C − 20 °C berechnet."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 37",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-016",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "multi",
+      "frage": "Welche dieser Zustandsgrößen sind intensiv, also unabhängig von der Stoffmenge?",
+      "optionen": [
+        {
+          "text": "Temperatur",
+          "korrekt": true,
+          "erklaerung": "Intensiv laut Folie."
+        },
+        {
+          "text": "Dichte",
+          "korrekt": true,
+          "erklaerung": "Intensiv laut Folie."
+        },
+        {
+          "text": "Druck",
+          "korrekt": true,
+          "erklaerung": "Intensiv laut Folie."
+        },
+        {
+          "text": "Volumen",
+          "korrekt": false,
+          "erklaerung": "Extensiv: hängt von der Stoffmenge ab."
+        },
+        {
+          "text": "Masse",
+          "korrekt": false,
+          "erklaerung": "Extensiv: hängt von der Stoffmenge ab."
+        },
+        {
+          "text": "innere Energie",
+          "korrekt": false,
+          "erklaerung": "Extensiv: hängt von der Stoffmenge ab."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 40",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "ltech-v03-017",
+      "einheit": "V03 Temperatur und Wärme",
+      "typ": "single",
+      "frage": "Was ist Wärme Q im physikalischen Sinne?",
+      "optionen": [
+        {
+          "text": "Energie, die allein wegen eines Temperaturunterschieds übertragen wird",
+          "korrekt": true,
+          "erklaerung": "Definition der Folie; beide Systeme ändern dabei ihren Zustand."
+        },
+        {
+          "text": "Ein Maß dafür, wie warm oder kalt ein Objekt gerade ist",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Temperatur."
+        },
+        {
+          "text": "Energie, die ein System bei konstanter Temperatur gespeichert hat",
+          "korrekt": false,
+          "erklaerung": "Wärme ist eine Prozessgröße: Sie beschreibt Energieübertragung, keinen Zustand."
+        },
+        {
+          "text": "Das Produkt aus Temperatur und Masse eines Systems",
+          "korrekt": false,
+          "erklaerung": "Keine Definition von Wärme; ΔQ = c · m · ΔT braucht c und eine Temperaturänderung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 42",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}
