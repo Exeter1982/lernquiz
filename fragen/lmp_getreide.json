@@ -1,0 +1,745 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Pflanzliche Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-15"
+  },
+  "fragen": [
+    {
+      "id": "lmp-getreide-005",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Getreideart und Gattung sind richtig?",
+      "optionen": [
+        {
+          "text": "Roggen – Secale",
+          "korrekt": true,
+          "erklaerung": "Secale cereale."
+        },
+        {
+          "text": "Gerste – Hordeum",
+          "korrekt": true,
+          "erklaerung": "Hordeum vulgare."
+        },
+        {
+          "text": "Dinkel – Triticum",
+          "korrekt": true,
+          "erklaerung": "Triticum spelta, also eine Weizenart."
+        },
+        {
+          "text": "Hafer – Oryza",
+          "korrekt": false,
+          "erklaerung": "Hafer heißt Avena sativa; Oryza ist der Reis."
+        },
+        {
+          "text": "Mais – Hordeum",
+          "korrekt": false,
+          "erklaerung": "Mais heißt Zea mays; Hordeum ist die Gerste."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-006",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welche dieser Getreidearten ist ein Fremdbefruchter?",
+      "optionen": [
+        {
+          "text": "Roggen",
+          "korrekt": true,
+          "erklaerung": "Laut Folie Fremdbefruchter, ebenso Mais."
+        },
+        {
+          "text": "Weizen",
+          "korrekt": false,
+          "erklaerung": "Weizen ist ein Selbstbefruchter."
+        },
+        {
+          "text": "Reis",
+          "korrekt": false,
+          "erklaerung": "Reis ist ein Selbstbefruchter."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 8, 10, 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-007",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Was ist Triticale?",
+      "optionen": [
+        {
+          "text": "Eine Kreuzung aus Weizen und Roggen",
+          "korrekt": true,
+          "erklaerung": "Hybridform aus Triticum und Secale; vor allem als Futtermittel genutzt."
+        },
+        {
+          "text": "Eine Kreuzung aus Weizen und Gerste",
+          "korrekt": false,
+          "erklaerung": "Triticale stammt von Weizen (Triti-) und Roggen (-cale)."
+        },
+        {
+          "text": "Eine Urform des Weizens wie Einkorn",
+          "korrekt": false,
+          "erklaerung": "Einkorn ist Triticum monococcum, keine Kreuzung."
+        },
+        {
+          "text": "Ein Pseudogetreide aus Südamerika",
+          "korrekt": false,
+          "erklaerung": "Triticale ist ein echtes Getreide aus der Familie der Süßgräser."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-008",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Was geschieht beim Parboiling-Verfahren?",
+      "optionen": [
+        {
+          "text": "Dampf und Druck pressen Vitamine und Mineralstoffe ins Korninnere",
+          "korrekt": true,
+          "erklaerung": "Behandlung des entspelzten, unpolierten Reises vor dem Polieren; so bleiben wasserlösliche Vitamine erhalten."
+        },
+        {
+          "text": "Der Reis wird mit Talkum oder Glukosesirup poliert",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Schritt der Schälmüllerei, nicht das Parboiling."
+        },
+        {
+          "text": "Der Reis wird mit Hefe zu Reiswein vergoren",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Herstellung von Sake, nicht das Parboiling."
+        },
+        {
+          "text": "Die Spelzen werden durch Quetschen und Reiben entfernt",
+          "korrekt": false,
+          "erklaerung": "Das ist die Entspelzung in der Schälmüllerei."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-009",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Mais treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Mais ist eine C₄-Pflanze",
+          "korrekt": true,
+          "erklaerung": "C₄-Photosynthese."
+        },
+        {
+          "text": "Mais ist glutenfrei, aber nicht backfähig",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Mais stellt geringe Ansprüche an Boden und Wasser",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Mais wird im Herbst ausgesät",
+          "korrekt": false,
+          "erklaerung": "Aussaat ist im Frühling."
+        },
+        {
+          "text": "Hauptanbauland von Mais ist Deutschland",
+          "korrekt": false,
+          "erklaerung": "Hauptanbauländer sind USA, China und Brasilien."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-010",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wie definiert die Vorlesung „Pseudogetreide“?",
+      "optionen": [
+        {
+          "text": "Körnerfrüchte von Nicht-Süßgräsern, die wie Getreide genutzt werden",
+          "korrekt": true,
+          "erklaerung": "Sie sind meist reich an Protein, Mineralstoffen und Fett und haben keine Eigenbackfähigkeit."
+        },
+        {
+          "text": "Getreidearten aus der Familie der Süßgräser ohne Gluten",
+          "korrekt": false,
+          "erklaerung": "Reis und Mais sind glutenfreie Süßgräser, aber echtes Getreide."
+        },
+        {
+          "text": "Urformen des Weizens wie Einkorn und Emmer",
+          "korrekt": false,
+          "erklaerung": "Das sind Weizenarten, also echtes Getreide."
+        },
+        {
+          "text": "Getreidearten mit besonders hohem Glutengehalt",
+          "korrekt": false,
+          "erklaerung": "Pseudogetreide sind glutenfrei."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-011",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Zu welcher Pflanzenfamilie gehört der Buchweizen?",
+      "optionen": [
+        {
+          "text": "Knöterichgewächse",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Fuchsschwanzgewächse",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Amaranth und Quinoa."
+        },
+        {
+          "text": "Lippenblütler",
+          "korrekt": false,
+          "erklaerung": "Dazu gehört Chia."
+        },
+        {
+          "text": "Süßgräser",
+          "korrekt": false,
+          "erklaerung": "Buchweizen ist ein Pseudogetreide und gehört nicht zu den Süßgräsern."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-012",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welchen Anteil am Weizenkorn hat der Mehlkörper einschließlich Aleuronschicht?",
+      "optionen": [
+        {
+          "text": "etwa 90 %",
+          "korrekt": true,
+          "erklaerung": "82 % Endosperm plus 8 % Aleuronschicht."
+        },
+        {
+          "text": "etwa 82 %",
+          "korrekt": false,
+          "erklaerung": "Das ist nur das Endosperm ohne die Aleuronschicht (8 %)."
+        },
+        {
+          "text": "etwa 55 %",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig; der Mehlkörper macht den Großteil des Korns aus."
+        },
+        {
+          "text": "etwa 5,5 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Anteil der Fruchtschale."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-013",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Was geschieht bei der Schwarzreinigung von Getreide?",
+      "optionen": [
+        {
+          "text": "Grober Besatz wie Steine, Stroh und Unkrautsamen wird entfernt",
+          "korrekt": true,
+          "erklaerung": "Erster Abschnitt der Reinigung, z. B. mit Magneten, Sieben und Trieuren."
+        },
+        {
+          "text": "Schmutz und Schimmelpilze werden von der Kornoberfläche entfernt",
+          "korrekt": false,
+          "erklaerung": "Das ist die Weißreinigung."
+        },
+        {
+          "text": "Die Körner werden von 14 % auf 18 % Wassergehalt angefeuchtet",
+          "korrekt": false,
+          "erklaerung": "Das ist die Vorbereitung, damit sich die Schale besser löst."
+        },
+        {
+          "text": "Die Spelzen werden durch Quetschen und Abreiben entfernt",
+          "korrekt": false,
+          "erklaerung": "Das geschieht in der Schälmüllerei."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-014",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Vergiftungserscheinungen kann Mutterkorn laut Vorlesung auslösen?",
+      "optionen": [
+        {
+          "text": "Durchblutungsstörungen mit Kribbeln in Händen und Füßen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Krämpfe und Lähmungen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie; chronisch als „Krampfsucht“ bzw. „St. Antoniusfeuer“."
+        },
+        {
+          "text": "Halluzinationen und Nervenstörungen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Leberschäden durch Aflatoxine",
+          "korrekt": false,
+          "erklaerung": "Aflatoxine stammen von Schimmelpilzen, nicht vom Mutterkorn."
+        },
+        {
+          "text": "Eine Glutenunverträglichkeit (Zöliakie)",
+          "korrekt": false,
+          "erklaerung": "Zöliakie wird durch Gliadine ausgelöst, nicht durch Mutterkorn."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-015",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welches Mahlprodukt hat eine Partikelgröße von 200–500 µm?",
+      "optionen": [
+        {
+          "text": "Grieß",
+          "korrekt": true,
+          "erklaerung": "Mehl 14–120 µm, Dunst 120–200 µm, Grieß 200–500 µm, Schrot > 500 µm."
+        },
+        {
+          "text": "Dunst",
+          "korrekt": false,
+          "erklaerung": "Dunst liegt bei 120–200 µm."
+        },
+        {
+          "text": "Mehl",
+          "korrekt": false,
+          "erklaerung": "Mehl liegt bei 14–120 µm."
+        },
+        {
+          "text": "Schrot",
+          "korrekt": false,
+          "erklaerung": "Schrot ist gröber als 500 µm."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-016",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wie wird die Mehltype in Deutschland bestimmt?",
+      "optionen": [
+        {
+          "text": "Über die Asche in mg nach Verbrennen von 100 g wasserfreiem Mehl",
+          "korrekt": true,
+          "erklaerung": "Bei 900 °C verbrennen; der Rest sind die Mineralstoffe."
+        },
+        {
+          "text": "Über die prozentuale Ausbeute bei der Mehlgewinnung",
+          "korrekt": false,
+          "erklaerung": "Das ist der Ausmahlungsgrad."
+        },
+        {
+          "text": "Über die mittlere Partikelgröße des Mehls in µm",
+          "korrekt": false,
+          "erklaerung": "Die Partikelgröße unterscheidet Mehl, Dunst, Grieß und Schrot."
+        },
+        {
+          "text": "Über den Proteingehalt in mg pro 100 g Mehl",
+          "korrekt": false,
+          "erklaerung": "Die Type beruht auf dem Mineralstoffgehalt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-017",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Ein Weizenmehl hat einen Mineralstoffgehalt von 0,55 % in der Trockenmasse. Welche Type ist es?",
+      "optionen": [
+        {
+          "text": "Type 550",
+          "korrekt": true,
+          "erklaerung": "Type 550 umfasst 0,51–0,63 % Mineralstoffe."
+        },
+        {
+          "text": "Type 405",
+          "korrekt": false,
+          "erklaerung": "Type 405 hat unter 0,51 % Mineralstoffe."
+        },
+        {
+          "text": "Type 812",
+          "korrekt": false,
+          "erklaerung": "Type 812 umfasst 0,64–0,90 % Mineralstoffe."
+        },
+        {
+          "text": "Type 1050",
+          "korrekt": false,
+          "erklaerung": "Type 1050 umfasst 0,91–1,20 % Mineralstoffe."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-018",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welchen Anteil eines Brotgetreides muss ein Brot laut Leitsätzen enthalten, um danach benannt zu werden (z. B. Roggenbrot)?",
+      "optionen": [
+        {
+          "text": "mindestens 90 % des Getreides",
+          "korrekt": true,
+          "erklaerung": "So gilt es für Brote aus einem Brotgetreide."
+        },
+        {
+          "text": "mindestens 50 % des Getreides",
+          "korrekt": false,
+          "erklaerung": "Das gilt für das namensgebende Getreide bei Mischbroten."
+        },
+        {
+          "text": "mindestens 20 % des Getreides",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Pseudogetreide bzw. sonstiges Getreide."
+        },
+        {
+          "text": "mindestens 10 % des Getreides",
+          "korrekt": false,
+          "erklaerung": "Das gilt für jede weitere Getreideart, z. B. beim Mehrkornbrot."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-019",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Backtriebmittel und Art sind laut Vorlesung richtig?",
+      "optionen": [
+        {
+          "text": "Natron – chemisches Backtriebmittel",
+          "korrekt": true,
+          "erklaerung": "NaHCO₃."
+        },
+        {
+          "text": "Sauerteig – natürliches Backtriebmittel",
+          "korrekt": true,
+          "erklaerung": "Mit Milchsäurebakterien wie Lactobacillus brevis."
+        },
+        {
+          "text": "Hirschhornsalz – chemisches Backtriebmittel",
+          "korrekt": true,
+          "erklaerung": "Z. B. NH₄HCO₃."
+        },
+        {
+          "text": "Backferment – chemisches Backtriebmittel",
+          "korrekt": false,
+          "erklaerung": "Backferment (Honig, Getreide, Hülsenfrüchte) zählt zu den natürlichen."
+        },
+        {
+          "text": "Weinstein-Backpulver – chemisches Backtriebmittel",
+          "korrekt": false,
+          "erklaerung": "Die Folie führt es bei den natürlichen Backtriebmitteln auf."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-020",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Teigen und Massen treffen zu?",
+      "optionen": [
+        {
+          "text": "Massen sind schaumig bis weich und werden sofort gebacken",
+          "korrekt": true,
+          "erklaerung": "Sie sind nur gering standfähig und werden in Formen gefüllt."
+        },
+        {
+          "text": "Geformte Teige behalten auch beim Backen ihre Form",
+          "korrekt": true,
+          "erklaerung": "Teige sind elastisch bis plastisch."
+        },
+        {
+          "text": "Massen werden vor allem durch Kneten hergestellt",
+          "korrekt": false,
+          "erklaerung": "Massen werden geschlagen, gerührt und gemischt; geknetet werden Teige."
+        },
+        {
+          "text": "Hauptrohstoffe von Teigen sind vor allem Eier und Stärke",
+          "korrekt": false,
+          "erklaerung": "Eier sind typisch für Massen; Teige bestehen v. a. aus Mehl, Zucker und Fett."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 38",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-021",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Aminosäure ist bei Mais neben Lysin zusätzlich limitierend?",
+      "optionen": [
+        {
+          "text": "Tryptophan",
+          "korrekt": true,
+          "erklaerung": "Lysin limitiert in allen Getreidearten, Tryptophan zusätzlich bei Mais."
+        },
+        {
+          "text": "Threonin",
+          "korrekt": false,
+          "erklaerung": "Threonin ist bei Weizen, Roggen und Gerste zusätzlich limitierend."
+        },
+        {
+          "text": "Methionin",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt Methionin nicht als limitierend für Getreide."
+        },
+        {
+          "text": "Leucin",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt Leucin nicht als limitierend für Getreide."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 47",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-022",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Eigenschaft verleiht Glutenin dem Weizenteig?",
+      "optionen": [
+        {
+          "text": "Dehnwiderstand und Elastizität durch ein quellbares Gerüst",
+          "korrekt": true,
+          "erklaerung": "Die Zahl der Disulfidbrücken bestimmt die Festigkeit."
+        },
+        {
+          "text": "Viskosität und Dehnbarkeit durch Einlagerung ins Gerüst",
+          "korrekt": false,
+          "erklaerung": "Das bewirkt Gliadin."
+        },
+        {
+          "text": "Lockerung durch die Bildung von Kohlendioxid",
+          "korrekt": false,
+          "erklaerung": "Das leisten Hefe oder Backtriebmittel."
+        },
+        {
+          "text": "Süße durch den Abbau von Stärke zu Maltose",
+          "korrekt": false,
+          "erklaerung": "Das leisten die Amylasen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 51",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-023",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Warum enthält Weizenmehl Type 1050 mehr Vitamin B₁ als Type 405?",
+      "optionen": [
+        {
+          "text": "Es hat einen höheren Ausmahlungsgrad mit mehr Randschichten",
+          "korrekt": true,
+          "erklaerung": "Die Aleuronschicht enthält die meisten Vitamine; laut Tabelle 0,43 statt 0,06 mg/100 g."
+        },
+        {
+          "text": "Es stammt aus einer vitaminreicheren Weizensorte",
+          "korrekt": false,
+          "erklaerung": "Die Type sagt nichts über die Sorte, sondern über den Ausmahlungsgrad."
+        },
+        {
+          "text": "Es wird nach dem Mahlen mit Vitaminen angereichert",
+          "korrekt": false,
+          "erklaerung": "Der Unterschied kommt aus dem Korn selbst."
+        },
+        {
+          "text": "Es enthält mehr Mehlkörper als Type 405",
+          "korrekt": false,
+          "erklaerung": "Der Mehlkörper ist am vitaminärmsten; mehr Randschichten bringen die Vitamine."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 55–56",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-024",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Phytinsäure treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Sie ist in Samen eine Speicherform für Phosphor und Mineralstoffe",
+          "korrekt": true,
+          "erklaerung": "Z. B. für Eisen, Calcium, Kalium, Magnesium und Zink."
+        },
+        {
+          "text": "Sie bindet Eisen und Zink und vermindert deren Absorption",
+          "korrekt": true,
+          "erklaerung": "Durch Bildung unlöslicher Komplexe, dosisabhängig."
+        },
+        {
+          "text": "In gemischter Kost beeinflusst sie den Eisen- und Zinkstatus kaum",
+          "korrekt": true,
+          "erklaerung": "Relevant nur bei einseitiger Ernährung mit Getreide und Leguminosen."
+        },
+        {
+          "text": "Sie fördert die Aufnahme von Eisen aus Getreide",
+          "korrekt": false,
+          "erklaerung": "Sie vermindert die Eisenaufnahme."
+        },
+        {
+          "text": "Weißbrot enthält mehr Phytinsäure als Vollkornbrot",
+          "korrekt": false,
+          "erklaerung": "Weizenweißbrot ca. 20 mg, Weizenvollkornbrot ca. 400 mg pro 100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 57–58",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-getreide-025",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wie viel Getreide pro Tag empfiehlt die DGE (2024)?",
+      "optionen": [
+        {
+          "text": "280–320 g",
+          "korrekt": true,
+          "erklaerung": "Vollkorn ist dabei die beste Wahl."
+        },
+        {
+          "text": "150–200 g",
+          "korrekt": false,
+          "erklaerung": "Zu wenig; die DGE nennt 280–320 g."
+        },
+        {
+          "text": "400–450 g",
+          "korrekt": false,
+          "erklaerung": "Zu viel; die DGE nennt 280–320 g."
+        },
+        {
+          "text": "250 g",
+          "korrekt": false,
+          "erklaerung": "250 g ist die DGE-Empfehlung für Kartoffeln pro Woche."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 61",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

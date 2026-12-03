@@ -1,0 +1,580 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Pflanzliche Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-30"
+  },
+  "fragen": [
+    {
+      "id": "lmp-pilze-001",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Wie definieren die Leitsätze „Speisepilze“?",
+      "optionen": [
+        {
+          "text": "Alle essbaren Fruchtkörper von Wild- oder Kulturpilzen",
+          "korrekt": true,
+          "erklaerung": "Frisch oder zu Pilzerzeugnissen verarbeitet."
+        },
+        {
+          "text": "Essbare Teile krautiger, überwiegend einjähriger Pflanzen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Definition von Gemüse."
+        },
+        {
+          "text": "Nur die in Kultur gezogenen essbaren Pilzarten",
+          "korrekt": false,
+          "erklaerung": "Auch Wildpilze zählen dazu."
+        },
+        {
+          "text": "Das essbare Pilzmycel ohne Fruchtkörper",
+          "korrekt": false,
+          "erklaerung": "Speisepilze sind die Fruchtkörper."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-002",
+      "einheit": "Kulturspeisepilze",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Pilz und Gruppe laut Leitsätzen sind richtig?",
+      "optionen": [
+        {
+          "text": "Steinpilz – Röhrenpilz",
+          "korrekt": true,
+          "erklaerung": "Boletus edulis."
+        },
+        {
+          "text": "Shiitake – Blätterpilz",
+          "korrekt": true,
+          "erklaerung": "Lentinus edodes."
+        },
+        {
+          "text": "Pfifferling – Sonstige Pilze",
+          "korrekt": true,
+          "erklaerung": "Cantharellus cibarius."
+        },
+        {
+          "text": "Austernseitling – Röhrenpilz",
+          "korrekt": false,
+          "erklaerung": "Der Austernseitling (Pleurotus ostreatus) ist ein Blätterpilz."
+        },
+        {
+          "text": "Butterpilz – Blätterpilz",
+          "korrekt": false,
+          "erklaerung": "Der Butterpilz (Suillus luteus) ist ein Röhrenpilz."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-003",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Wie lautet der wissenschaftliche Name des Kulturchampignons?",
+      "optionen": [
+        {
+          "text": "Agaricus bisporus",
+          "korrekt": true,
+          "erklaerung": "Zuchtpilz aus der Gruppe der Blätterpilze."
+        },
+        {
+          "text": "Agaricus campestris",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wiesenchampignon."
+        },
+        {
+          "text": "Pleurotus ostreatus",
+          "korrekt": false,
+          "erklaerung": "Das ist der Austernseitling."
+        },
+        {
+          "text": "Lentinus edodes",
+          "korrekt": false,
+          "erklaerung": "Das ist der Shiitake."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-004",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Welcher Speisepilz wird in Deutschland mit Abstand am meisten erzeugt?",
+      "optionen": [
+        {
+          "text": "Champignon",
+          "korrekt": true,
+          "erklaerung": "2025 rund 76.800 t."
+        },
+        {
+          "text": "Kräuterseitling",
+          "korrekt": false,
+          "erklaerung": "2025 rund 1.200 t."
+        },
+        {
+          "text": "Austernseitling",
+          "korrekt": false,
+          "erklaerung": "2025 rund 280 t."
+        },
+        {
+          "text": "Shiitake",
+          "korrekt": false,
+          "erklaerung": "2024 rund 250 t."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-005",
+      "einheit": "Kulturspeisepilze",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Anbau des Kulturchampignons treffen zu?",
+      "optionen": [
+        {
+          "text": "Das Substrat aus Pflanzenresten und Dung wird pasteurisiert",
+          "korrekt": true,
+          "erklaerung": "So werden alle Fremderreger abgetötet."
+        },
+        {
+          "text": "Die Champignonbrut besteht aus Weizenkörnern mit Champignonmycel",
+          "korrekt": true,
+          "erklaerung": "Sie wird unter sterilen Bedingungen zugegeben."
+        },
+        {
+          "text": "Eine Deckerde aus Torfgemisch dient der Wasserspeicherung",
+          "korrekt": true,
+          "erklaerung": "Sie deckt das durchwachsene Substrat ab."
+        },
+        {
+          "text": "Die Pilze wachsen in hellen Gewächshäusern mit viel Licht",
+          "korrekt": false,
+          "erklaerung": "Gezüchtet wird in dunklen Räumen mit geregelter Luftfeuchte, Temperatur und CO₂."
+        },
+        {
+          "text": "Die erste Ernte erfolgt bereits 2–3 Tage nach dem Abdecken",
+          "korrekt": false,
+          "erklaerung": "Die erste Erntewelle folgt nach etwa 2–3 Wochen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-006",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Was ist ein „gevliester“ Champignon?",
+      "optionen": [
+        {
+          "text": "Ein Champignon, dessen Hut über die Lamellenhaut mit dem Stiel verbunden ist",
+          "korrekt": true,
+          "erklaerung": "Mittleres Entwicklungsstadium zwischen geschlossen und offen."
+        },
+        {
+          "text": "Ein Champignon mit völlig geschlossenem Hut",
+          "korrekt": false,
+          "erklaerung": "Das ist der geschlossene Champignon."
+        },
+        {
+          "text": "Ein Champignon mit geöffnetem, leicht nach unten gewölbtem Hut",
+          "korrekt": false,
+          "erklaerung": "Das ist der offene Champignon."
+        },
+        {
+          "text": "Ein Champignon mit glatt abgeschnittenem Stiel",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Handelstyp (abgeschnitten), kein Entwicklungsstadium."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-007",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Ein Kulturchampignon hat dunkle Lamellen, ist aber sonst einwandfrei. Was gilt laut Vermarktungsnorm?",
+      "optionen": [
+        {
+          "text": "Dunkle Lamellen zeigen nicht immer mangelnde Frische an",
+          "korrekt": true,
+          "erklaerung": "Die Norm weist ausdrücklich darauf hin."
+        },
+        {
+          "text": "Er darf wegen fehlender Frische nicht verkauft werden",
+          "korrekt": false,
+          "erklaerung": "Dunkle Lamellen allein sind kein Ausschlussgrund."
+        },
+        {
+          "text": "Die dunklen Lamellen zeigen Schädlingsbefall an",
+          "korrekt": false,
+          "erklaerung": "Schäden durch Schädlinge zeigen sich z. B. als Fraß- oder Einstichstellen."
+        },
+        {
+          "text": "Er gehört automatisch in die Klasse II",
+          "korrekt": false,
+          "erklaerung": "Die Klasse richtet sich nach Form, Farbe, Schnitt und Fehlern."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-008",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Welche Champignons dürfen in Konserven als „erste Wahl“ bezeichnet werden?",
+      "optionen": [
+        {
+          "text": "Geschlossene, unbeschädigte Champignons mit Kopf bis 35 mm",
+          "korrekt": true,
+          "erklaerung": "Stiele bis 10 mm, praktisch frei von Flecken und Beetmaterial."
+        },
+        {
+          "text": "Leicht geöffnete, unbeschädigte Champignons mit Stielen",
+          "korrekt": false,
+          "erklaerung": "Das ist „zweite Wahl“."
+        },
+        {
+          "text": "Auch offene Champignons, Stücke und Stiele",
+          "korrekt": false,
+          "erklaerung": "Das ist „dritte Wahl“."
+        },
+        {
+          "text": "Champignons mit Kopfdurchmesser bis 80 mm",
+          "korrekt": false,
+          "erklaerung": "80 mm gilt für mittelgroße Steinpilze; erste Wahl: bis 35 mm."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-009",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Welchen Wassergehalt dürfen getrocknete Pilze laut Leitsätzen höchstens haben?",
+      "optionen": [
+        {
+          "text": "12 Gewichtsprozent",
+          "korrekt": true,
+          "erklaerung": "Säureunlösliche Asche höchstens 2 %."
+        },
+        {
+          "text": "9 Gewichtsprozent",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Pilzpulver."
+        },
+        {
+          "text": "2 Gewichtsprozent",
+          "korrekt": false,
+          "erklaerung": "Das ist der Höchstgehalt an säureunlöslicher Asche bei getrockneten Pilzen."
+        },
+        {
+          "text": "20 Gewichtsprozent",
+          "korrekt": false,
+          "erklaerung": "Zu hoch; erlaubt sind bis 12 %."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-010",
+      "einheit": "Kulturspeisepilze",
+      "typ": "multi",
+      "frage": "Was lässt sich aus der Nährstofftabelle für frische Speisepilze ablesen?",
+      "optionen": [
+        {
+          "text": "Sie bestehen zu etwa 83–94 % aus Wasser",
+          "korrekt": true,
+          "erklaerung": "Shiitake 83,0 %, Champignon 93,5 %."
+        },
+        {
+          "text": "Sie enthalten höchstens 0,5 g Fett pro 100 g",
+          "korrekt": true,
+          "erklaerung": "Der Pfifferling hat mit 0,5 g den höchsten Wert."
+        },
+        {
+          "text": "Ihr Energiegehalt liegt bei 11–42 kcal/100 g",
+          "korrekt": true,
+          "erklaerung": "Austernpilz und Pfifferling 11, Shiitake 42 kcal."
+        },
+        {
+          "text": "Champignons enthalten über 10 g Protein pro 100 g",
+          "korrekt": false,
+          "erklaerung": "Sie enthalten 4,0 g/100 g."
+        },
+        {
+          "text": "Champignons haben mehr Ballaststoffe als Steinpilze",
+          "korrekt": false,
+          "erklaerung": "Champignon 1,8 g, Steinpilz 6,6 g/100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-011",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Welcher Speisepilz enthält laut Tabelle besonders viel Selen?",
+      "optionen": [
+        {
+          "text": "Steinpilz",
+          "korrekt": true,
+          "erklaerung": "150 µg/100 g."
+        },
+        {
+          "text": "Champignon",
+          "korrekt": false,
+          "erklaerung": "29,7 µg/100 g."
+        },
+        {
+          "text": "Austernpilz",
+          "korrekt": false,
+          "erklaerung": "16,0 µg/100 g."
+        },
+        {
+          "text": "Pfifferling",
+          "korrekt": false,
+          "erklaerung": "0,6 µg/100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-012",
+      "einheit": "Kulturspeisepilze",
+      "typ": "multi",
+      "frage": "Welche Wirkungen werden β-Glucanen aus Speisepilzen zugeschrieben?",
+      "optionen": [
+        {
+          "text": "Stärkung des Immunsystems über Rezeptoren an Immunzellen",
+          "korrekt": true,
+          "erklaerung": "Z. B. an Makrophagen; „host defense potentiator“."
+        },
+        {
+          "text": "Senkung des Cholesterinspiegels",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Senkung des Blutglukosespiegels",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Irreversible Bindung von Mineralstoffen",
+          "korrekt": false,
+          "erklaerung": "So wirkt die Phytinsäure."
+        },
+        {
+          "text": "Bindung an Östrogenrezeptoren",
+          "korrekt": false,
+          "erklaerung": "So wirken Isoflavone."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-013",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Was ist Ergothionein?",
+      "optionen": [
+        {
+          "text": "Eine nicht-essentielle, schwefelhaltige Aminosäure",
+          "korrekt": true,
+          "erklaerung": "Teil der antioxidativen Abwehr in den Zellen."
+        },
+        {
+          "text": "Ein Triterpen aus dem Glänzenden Lackporling",
+          "korrekt": false,
+          "erklaerung": "Der Lackporling enthält rund 150 Triterpene; Ergothionein gehört nicht dazu."
+        },
+        {
+          "text": "Ein Polysaccharid mit Wirkung auf das Immunsystem",
+          "korrekt": false,
+          "erklaerung": "Das sind die β-Glucane."
+        },
+        {
+          "text": "Ein Flavonoid mit Bindungsstellen für Kationen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Polyphenole wie Quercetin."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-014",
+      "einheit": "Kulturspeisepilze",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Schwermetallen in Speisepilzen treffen zu?",
+      "optionen": [
+        {
+          "text": "Pilze reichern Schwermetalle aus dem Boden 4–5-fach an",
+          "korrekt": true,
+          "erklaerung": "Daher Vorsicht bei Wildpilzen."
+        },
+        {
+          "text": "Die Grenzwerte für Cadmium und Blei gelten nur für Kulturpilze",
+          "korrekt": true,
+          "erklaerung": "Für Waldpilze gelten sie nicht."
+        },
+        {
+          "text": "Für Wildpilze wird ein Verzehr unter 250 g pro Woche empfohlen",
+          "korrekt": true,
+          "erklaerung": "WHO/DGE-Empfehlung."
+        },
+        {
+          "text": "Für Quecksilber gilt ein Grenzwert von 0,2 mg/kg",
+          "korrekt": false,
+          "erklaerung": "Für Quecksilber ist kein Wert festgelegt; 0,2 mg/kg gilt für Cadmium."
+        },
+        {
+          "text": "Kulturpilze dürfen höchstens 0,3 mg Cadmium/kg enthalten",
+          "korrekt": false,
+          "erklaerung": "0,3 mg/kg gilt für Blei, für Cadmium 0,2 mg/kg."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-015",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Welche Aussage zu Cäsium-137 in Wildpilzen trifft zu?",
+      "optionen": [
+        {
+          "text": "Es stammt aus Tschernobyl, Süddeutschland ist stärker belastet",
+          "korrekt": true,
+          "erklaerung": "Die Belastung nimmt nur langsam ab."
+        },
+        {
+          "text": "Die Belastung ist inzwischen vollständig abgeklungen",
+          "korrekt": false,
+          "erklaerung": "Sie nimmt nur langsam ab; der EU-Grenzwert liegt bei 600 Bq/kg."
+        },
+        {
+          "text": "Alle Pilzarten reichern Cäsium gleich stark an",
+          "korrekt": false,
+          "erklaerung": "Die Akkumulationsfähigkeit ist je nach Art genetisch festgelegt."
+        },
+        {
+          "text": "Am stärksten belastet sind Zuchtpilze aus Substrat",
+          "korrekt": false,
+          "erklaerung": "Die Messwerte betreffen wildwachsende Pilze."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-pilze-016",
+      "einheit": "Kulturspeisepilze",
+      "typ": "single",
+      "frage": "Was empfiehlt die DGE (2024) zum Verzehr von Pilzen?",
+      "optionen": [
+        {
+          "text": "Keine eigene Menge; Pilze zählen zur Gruppe Obst und Gemüse",
+          "korrekt": true,
+          "erklaerung": "Dafür gelten ca. 550 g/Tag."
+        },
+        {
+          "text": "Höchstens 250 g pro Woche, auch für Zuchtpilze",
+          "korrekt": false,
+          "erklaerung": "Die 250 g/Woche gelten nur für Wildpilze (WHO/DGE)."
+        },
+        {
+          "text": "Mindestens 100 g Pilze pro Tag als Vitamin-D-Quelle",
+          "korrekt": false,
+          "erklaerung": "Die DGE nennt keine konkrete Menge für Pilze."
+        },
+        {
+          "text": "Pilze ganz meiden wegen der Schwermetalle",
+          "korrekt": false,
+          "erklaerung": "Die DGE rät nicht davon ab; Vorsicht gilt bei Wildpilzen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 23, 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

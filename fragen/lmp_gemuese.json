@@ -1,0 +1,844 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Pflanzliche Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-16"
+  },
+  "fragen": [
+    {
+      "id": "lmp-gemuese-001",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Wie definiert die Vorlesung „Gemüse“?",
+      "optionen": [
+        {
+          "text": "Essbare Teile krautiger, überwiegend einjähriger Pflanzen",
+          "korrekt": true,
+          "erklaerung": "Wild wachsend oder kultiviert, roh oder konserviert."
+        },
+        {
+          "text": "Essbare Fruchtkörper von Wild- oder Kulturpilzen",
+          "korrekt": false,
+          "erklaerung": "Das sind Speisepilze; Pilze sind kein Gemüse."
+        },
+        {
+          "text": "Reife, getrocknete Samen von Schmetterlingsblütlern",
+          "korrekt": false,
+          "erklaerung": "Das sind Leguminosen."
+        },
+        {
+          "text": "Körnerfrüchte von Süßgräsern",
+          "korrekt": false,
+          "erklaerung": "Das ist Getreide."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-002",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Wie werden Kartoffeln und Pilze laut Vorlesung eingeordnet?",
+      "optionen": [
+        {
+          "text": "Kartoffeln gelten als Gemüse, Pilze nicht",
+          "korrekt": true,
+          "erklaerung": "Kartoffeln sind laut Definition Gemüse, aber ein eigenständiges Handelsgut; Pilze sind „Fungi“."
+        },
+        {
+          "text": "Pilze gelten als Gemüse, Kartoffeln nicht",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt."
+        },
+        {
+          "text": "Beide gelten als Gemüse",
+          "korrekt": false,
+          "erklaerung": "Pilze sind kein Gemüse."
+        },
+        {
+          "text": "Beide gelten als eigenständiges Handelsgut, nicht als Gemüse",
+          "korrekt": false,
+          "erklaerung": "Kartoffeln sind laut Definition Gemüse; Pilze sind Fungi."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-003",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Gemüseart und Pflanzenfamilie sind richtig?",
+      "optionen": [
+        {
+          "text": "Tomate – Solanaceae (Nachtschattengewächse)",
+          "korrekt": true,
+          "erklaerung": "Ebenso Aubergine und Paprika."
+        },
+        {
+          "text": "Möhre – Apiaceae (Doldengewächse)",
+          "korrekt": true,
+          "erklaerung": "Ebenso Pastinake, Knollensellerie und Gemüsefenchel."
+        },
+        {
+          "text": "Gurke – Cucurbitaceae (Kürbisgewächse)",
+          "korrekt": true,
+          "erklaerung": "Ebenso Kürbis und Melone."
+        },
+        {
+          "text": "Radieschen – Brassicaceae (Kohlgewächse)",
+          "korrekt": true,
+          "erklaerung": "Ebenso Rettich, Kohlrabi und Blumenkohl."
+        },
+        {
+          "text": "Spinat – Brassicaceae (Kohlgewächse)",
+          "korrekt": false,
+          "erklaerung": "Spinat gehört wie Mangold und Rote Bete zu den Amaranthaceae."
+        },
+        {
+          "text": "Paprika – Cucurbitaceae (Kürbisgewächse)",
+          "korrekt": false,
+          "erklaerung": "Paprika ist ein Nachtschattengewächs (Solanaceae)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 4–5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-004",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Was kennzeichnet klimakterische Gemüsesorten wie Tomaten?",
+      "optionen": [
+        {
+          "text": "Sie werden zur Pflückreife geerntet und reifen im Lager nach",
+          "korrekt": true,
+          "erklaerung": "Die Voll- bzw. Genussreife entwickelt sich während der Lagerung."
+        },
+        {
+          "text": "Sie werden erst zur Genussreife geerntet, da sie nicht nachreifen",
+          "korrekt": false,
+          "erklaerung": "Das gilt für nicht-klimakterische Sorten wie Paprika, Gurken und Auberginen."
+        },
+        {
+          "text": "Sie dürfen nur im geschützten Anbau gezogen werden",
+          "korrekt": false,
+          "erklaerung": "Der Begriff betrifft das Reifeverhalten, nicht den Anbau."
+        },
+        {
+          "text": "Sie verlieren im Lager kaum Gewicht, weil sie nicht atmen",
+          "korrekt": false,
+          "erklaerung": "Gemüse verliert durch Atmung und Transpiration 2–10 % Gewicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-005",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Wie sollte Gemüse laut Vorlesung in der Regel gelagert werden?",
+      "optionen": [
+        {
+          "text": "Dunkel und kühl, etwa zwischen −1 und +4 °C",
+          "korrekt": true,
+          "erklaerung": "Optimale Lagertemperatur."
+        },
+        {
+          "text": "Bei einer relativen Luftfeuchtigkeit von 80–95 %",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Getrennt von reifen Tomaten",
+          "korrekt": true,
+          "erklaerung": "Sie bilden Ethylen, das die Reifung anderer Gemüse beschleunigt."
+        },
+        {
+          "text": "Bei einer relativen Luftfeuchtigkeit von 40–60 %",
+          "korrekt": false,
+          "erklaerung": "Zu trocken; empfohlen sind 80–95 %."
+        },
+        {
+          "text": "Hell und bei Zimmertemperatur, damit es nachreift",
+          "korrekt": false,
+          "erklaerung": "Empfohlen ist dunkel und kühl."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-006",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Punkte gehören zu den Mindestanforderungen der allgemeinen EU-Vermarktungsnorm für Gemüse?",
+      "optionen": [
+        {
+          "text": "Ganz, gesund und sauber",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Frei von fremdem Geruch und Geschmack",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Frei von anormaler äußerer Feuchtigkeit",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Angabe einer Handelsklasse",
+          "korrekt": false,
+          "erklaerung": "Eine Klassenangabe ist nicht vorgesehen, aber zulässig, wenn eine UNECE-Norm existiert und erfüllt ist."
+        },
+        {
+          "text": "Sortentypisch in Form, Entwicklung und Farbe",
+          "korrekt": false,
+          "erklaerung": "Das wird erst für die Klassen „Extra“ und „I“ verlangt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-007",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Unter welchen Bedingungen wird Gemüse vor dem Schockfrosten blanchiert?",
+      "optionen": [
+        {
+          "text": "1–8 min bei 80–100 °C",
+          "korrekt": true,
+          "erklaerung": "Danach Schockfrosten bei −30 bis −60 °C."
+        },
+        {
+          "text": "Sekunden bei 110–180 °C",
+          "korrekt": false,
+          "erklaerung": "Das ist die Sterilisation von Gemüsekonserven."
+        },
+        {
+          "text": "4 Wochen bei 18–20 °C",
+          "korrekt": false,
+          "erklaerung": "Das ist die Fermentation von Salzgemüse."
+        },
+        {
+          "text": "30 min bei 60–70 °C",
+          "korrekt": false,
+          "erklaerung": "Laut Schema 1–8 min bei 80–100 °C."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-008",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche positiven Effekte hat das Blanchieren von Gemüse?",
+      "optionen": [
+        {
+          "text": "Es inaktiviert Enzyme, die Farbe, Aroma und Vitamine abbauen",
+          "korrekt": true,
+          "erklaerung": "Z. B. Peroxidasen und Polyphenoloxidasen; so bleibt die Qualität beim Tiefkühlen erhalten."
+        },
+        {
+          "text": "Es verringert die Zahl der Mikroorganismen",
+          "korrekt": true,
+          "erklaerung": "Die Oberfläche wird teilweise entkeimt."
+        },
+        {
+          "text": "Es entfernt Luft aus dem Gewebe",
+          "korrekt": true,
+          "erklaerung": "Das verringert Oxidation und erleichtert das Abfüllen."
+        },
+        {
+          "text": "Es macht Gemüse ohne Kühlung lange haltbar",
+          "korrekt": false,
+          "erklaerung": "Blanchieren ersetzt weder Tiefkühlen noch Sterilisieren."
+        },
+        {
+          "text": "Es erhöht den Vitamin-C-Gehalt",
+          "korrekt": false,
+          "erklaerung": "Beim Blanchieren gehen eher wasserlösliche Vitamine verloren."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Im Fragenkatalog (Nr. 68) gefragt. Die Folie nennt nur Dauer und Temperatur; die Effekte sind allgemeines Fachwissen, bitte prüfen."
+    },
+    {
+      "id": "lmp-gemuese-009",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Wie werden Sauerkonserven laut Herstellungsschema haltbar gemacht?",
+      "optionen": [
+        {
+          "text": "Durch organische Säuren oder Milchsäuregärung mit Salz",
+          "korrekt": true,
+          "erklaerung": "Danach Würzen, Verschließen und Pasteurisieren."
+        },
+        {
+          "text": "Durch Sterilisation bei 110–180 °C für Sekunden",
+          "korrekt": false,
+          "erklaerung": "So entstehen Gemüsekonserven."
+        },
+        {
+          "text": "Durch Zugabe von etwa 20 % Salz",
+          "korrekt": false,
+          "erklaerung": "So entsteht Salzgemüse."
+        },
+        {
+          "text": "Durch Trocknung auf ein Zehntel des Wassergehalts",
+          "korrekt": false,
+          "erklaerung": "So entsteht Trockengemüse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-010",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Wie hoch muss der Anteil an Gemüsesaft und/oder Gemüsemark in Gemüsenektar mindestens sein?",
+      "optionen": [
+        {
+          "text": "40 %",
+          "korrekt": true,
+          "erklaerung": "Ausnahme Rhabarber: 25 %."
+        },
+        {
+          "text": "25 %",
+          "korrekt": false,
+          "erklaerung": "Das gilt nur für Rhabarber."
+        },
+        {
+          "text": "50 %",
+          "korrekt": false,
+          "erklaerung": "Laut Leitsätzen mindestens 40 %."
+        },
+        {
+          "text": "100 %",
+          "korrekt": false,
+          "erklaerung": "Das wäre unverdünnter Gemüsesaft."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-011",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Was ist Gemüsemark?",
+      "optionen": [
+        {
+          "text": "Das passierte, essbare Gemüse, ohne den Saft abzutrennen",
+          "korrekt": true,
+          "erklaerung": "Gärfähig, unvergoren oder milchsauer vergoren."
+        },
+        {
+          "text": "Gemüsesaft, dessen Volumen durch Wasserentzug halbiert ist",
+          "korrekt": false,
+          "erklaerung": "Das ist konzentrierter Gemüsesaft."
+        },
+        {
+          "text": "Eine verdünnte Zubereitung mit mind. 40 % Gemüsesaft",
+          "korrekt": false,
+          "erklaerung": "Das ist Gemüsenektar."
+        },
+        {
+          "text": "Durch Milchsäuregärung haltbar gemachtes Gemüse",
+          "korrekt": false,
+          "erklaerung": "Das ist Sauergemüse, z. B. Sauerkraut."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-012",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Angaben zur durchschnittlichen Zusammensetzung von Gemüse treffen zu?",
+      "optionen": [
+        {
+          "text": "Wasser: 80–95 %",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Verdauliche Kohlenhydrate: 2–7 %",
+          "korrekt": true,
+          "erklaerung": "Glucose, Fructose, Saccharose, Stärke bzw. Inulin."
+        },
+        {
+          "text": "Ballaststoffe: 0,3–3 %",
+          "korrekt": true,
+          "erklaerung": "Pektin, Cellulose, Hemicellulose."
+        },
+        {
+          "text": "Verdauliche Kohlenhydrate: 15–20 %",
+          "korrekt": false,
+          "erklaerung": "Zu hoch; laut Folie 2–7 %."
+        },
+        {
+          "text": "Wasser: 50–60 %",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig; laut Folie 80–95 %."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-013",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Gemüsearten haben laut Tabelle einen relativ hohen Energiegehalt (über 75 kcal/100 g)?",
+      "optionen": [
+        {
+          "text": "Zuckermais und Sojabohne",
+          "korrekt": true,
+          "erklaerung": "Über 75 kcal/100 g."
+        },
+        {
+          "text": "Gurke und Tomate",
+          "korrekt": false,
+          "erklaerung": "12–19 kcal/100 g."
+        },
+        {
+          "text": "Blumenkohl und Spinat",
+          "korrekt": false,
+          "erklaerung": "20–24 kcal/100 g."
+        },
+        {
+          "text": "Möhre und Kürbis",
+          "korrekt": false,
+          "erklaerung": "25–39 kcal/100 g."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-014",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von sekundärem Pflanzenstoff und typischem Vorkommen sind richtig?",
+      "optionen": [
+        {
+          "text": "Glucosinolate – Kohlgemüse und Rettich",
+          "korrekt": true,
+          "erklaerung": "Ebenso Sauerkraut, Radieschen und Kresse."
+        },
+        {
+          "text": "Sulfide – Zwiebel und Knoblauch",
+          "korrekt": true,
+          "erklaerung": "Z. B. Allicin; ebenso Porree und Schnittlauch."
+        },
+        {
+          "text": "Carotinoide – Möhren und Tomaten",
+          "korrekt": true,
+          "erklaerung": "Ebenso Paprika und dunkelgrünes Gemüse."
+        },
+        {
+          "text": "Phytosterine – Rotkohl und Aubergine",
+          "korrekt": false,
+          "erklaerung": "Dort stecken Flavonoide wie Anthocyane; Phytosterine finden sich in Avocado, Nüssen und kaltgepressten Ölen."
+        },
+        {
+          "text": "Anthocyane – Avocado und Nüsse",
+          "korrekt": false,
+          "erklaerung": "Anthocyane stecken z. B. in Rotkohl und roter Zwiebel."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-015",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Welches Carotinoid gehört zu den sauerstoffhaltigen Xanthophyllen?",
+      "optionen": [
+        {
+          "text": "Lutein",
+          "korrekt": true,
+          "erklaerung": "Ebenso Zeaxanthin und Cryptoxanthin."
+        },
+        {
+          "text": "β-Carotin",
+          "korrekt": false,
+          "erklaerung": "Sauerstofffreies Carotinoid."
+        },
+        {
+          "text": "Lycopin",
+          "korrekt": false,
+          "erklaerung": "Sauerstofffreies Carotinoid."
+        },
+        {
+          "text": "α-Carotin",
+          "korrekt": false,
+          "erklaerung": "Sauerstofffreies Carotinoid."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-016",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Warum werden grüne Erbsen beim Erhitzen in schwach saurer Lösung olivbraun?",
+      "optionen": [
+        {
+          "text": "Das Chlorophyll verliert Magnesium, es entsteht Phäophytin",
+          "korrekt": true,
+          "erklaerung": "Phäophytin ist olivbraun."
+        },
+        {
+          "text": "Chlorophyllasen spalten Phytol ab, es entstehen Chlorophylline",
+          "korrekt": false,
+          "erklaerung": "Das geschieht enzymatisch, v. a. beim Altern; olivbraun macht der Magnesiumverlust."
+        },
+        {
+          "text": "Das Chlorophyll wird zu β-Carotin umgebaut",
+          "korrekt": false,
+          "erklaerung": "Carotinoide sind eigene Farbstoffe und entstehen nicht aus Chlorophyll."
+        },
+        {
+          "text": "Die Säure löst das Chlorophyll aus dem Gemüse heraus",
+          "korrekt": false,
+          "erklaerung": "Der Farbstoff wird umgewandelt, nicht herausgelöst."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folien 27–28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-017",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Aussage zu Betalainen trifft zu?",
+      "optionen": [
+        {
+          "text": "Sie sind wasserlösliche, hitzeunbeständige Farbstoffe",
+          "korrekt": true,
+          "erklaerung": "Z. B. das rotviolette Betanin der Roten Bete."
+        },
+        {
+          "text": "Sie sind fettlösliche Polyenfarbstoffe",
+          "korrekt": false,
+          "erklaerung": "Das sind die Carotinoide."
+        },
+        {
+          "text": "Sie sind grüne Farbstoffe aus der Gruppe der Porphyrine",
+          "korrekt": false,
+          "erklaerung": "Das sind die Chlorophylle."
+        },
+        {
+          "text": "Sie sind hitzestabil und färben gegarte Möhren orange",
+          "korrekt": false,
+          "erklaerung": "Betalaine sind hitzeunbeständig; Möhren färben Carotinoide."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-018",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu goitrogenen Verbindungen in Kohlgemüse treffen zu?",
+      "optionen": [
+        {
+          "text": "Glucosinolate werden zu Thiocyanat abgebaut, das die Jodaufnahme der Schilddrüse hemmt",
+          "korrekt": true,
+          "erklaerung": "Gefahr der Kropfbildung (Struma)."
+        },
+        {
+          "text": "Thiooxazolidone wie Goitrin hemmen die Jodierung von Tyrosin",
+          "korrekt": true,
+          "erklaerung": "Dadurch wird weniger Schilddrüsenhormon gebildet."
+        },
+        {
+          "text": "Kochen hemmt das Enzym Myrosinase",
+          "korrekt": true,
+          "erklaerung": "Deshalb und bei abwechslungsreicher Kost sind sie für Gesunde unbedenklich."
+        },
+        {
+          "text": "Sie kommen vor allem in Kürbisgewächsen vor",
+          "korrekt": false,
+          "erklaerung": "Sie stecken in Kohlgewächsen (Brassicaceae), z. B. Wirsing und Blumenkohl."
+        },
+        {
+          "text": "Sie sind auch für Gesunde mit abwechslungsreicher Kost bedenklich",
+          "korrekt": false,
+          "erklaerung": "Laut Folie bei Gesunden unbedenklich."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-019",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Warum kann eine dauerhaft hohe Oxalsäureaufnahme problematisch sein?",
+      "optionen": [
+        {
+          "text": "Unlösliches Calciumoxalat senkt die Calciumverfügbarkeit",
+          "korrekt": true,
+          "erklaerung": "Zudem steigt bei Nierenvorschädigung das Risiko für Nierensteine."
+        },
+        {
+          "text": "Oxalsäure hemmt die Jodaufnahme in die Schilddrüse",
+          "korrekt": false,
+          "erklaerung": "Das tun goitrogene Verbindungen wie Thiocyanat."
+        },
+        {
+          "text": "Oxalsäure bildet im Blut Methämoglobin",
+          "korrekt": false,
+          "erklaerung": "Methämoglobin entsteht durch Nitrit."
+        },
+        {
+          "text": "Oxalsäure wird im Darm zu Nitrosaminen umgewandelt",
+          "korrekt": false,
+          "erklaerung": "Nitrosamine entstehen aus Nitrit und Aminen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-020",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Eine selbst gezogene Zucchini schmeckt ungewöhnlich bitter. Was empfiehlt das BfR?",
+      "optionen": [
+        {
+          "text": "Nicht essen: Bitterkeit weist auf giftige Cucurbitacine hin",
+          "korrekt": true,
+          "erklaerung": "Sie reizen die Schleimhaut und können Erbrechen und Durchfall auslösen; es gab sogar einen Todesfall."
+        },
+        {
+          "text": "Lange kochen, weil Hitze die Bitterstoffe sicher zerstört",
+          "korrekt": false,
+          "erklaerung": "Das BfR rät, bittere Zucchini nicht zu verwenden."
+        },
+        {
+          "text": "Schälen, weil die Bitterstoffe nur in der Schale stecken",
+          "korrekt": false,
+          "erklaerung": "Das BfR rät, bittere Zucchini nicht zu verwenden."
+        },
+        {
+          "text": "Mit Zucker abschmecken, die Bitterkeit ist harmlos",
+          "korrekt": false,
+          "erklaerung": "Bitterkeit ist ein Warnzeichen für Cucurbitacine."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 32–33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-021",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Nitrat und Nitrit treffen zu?",
+      "optionen": [
+        {
+          "text": "Nitrat selbst ist primär nicht toxisch",
+          "korrekt": true,
+          "erklaerung": "Es wird über Niere und Kot ausgeschieden."
+        },
+        {
+          "text": "Bakterien in Mundhöhle und Darm wandeln Nitrat zu Nitrit um",
+          "korrekt": true,
+          "erklaerung": "Durch das Enzym Nitratreduktase."
+        },
+        {
+          "text": "Nitrit bildet Methämoglobin, Säuglinge sind besonders gefährdet",
+          "korrekt": true,
+          "erklaerung": "Methämoglobin transportiert keinen Sauerstoff (Blausucht); Risikogruppe 0–3 Monate."
+        },
+        {
+          "text": "Aus Nitrit und Aminen können krebserzeugende Nitrosamine entstehen",
+          "korrekt": true,
+          "erklaerung": "Tertiärwirkung."
+        },
+        {
+          "text": "Nitrit verbessert die Sauerstoffbindung des Hämoglobins",
+          "korrekt": false,
+          "erklaerung": "Im Gegenteil: Methämoglobin kann keinen Sauerstoff binden."
+        },
+        {
+          "text": "Hauptrisikogruppe für die Blausucht sind ältere Menschen",
+          "korrekt": false,
+          "erklaerung": "Risikogruppe sind Säuglinge (0–3 Monate)."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folien 34–35",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-022",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Welches Gemüse hat laut Vorlesung einen hohen Nitratgehalt (über 1.000 mg/kg)?",
+      "optionen": [
+        {
+          "text": "Rucola",
+          "korrekt": true,
+          "erklaerung": "Ebenso Spinat, Feldsalat, Kopfsalat, Mangold und Rote Rübe."
+        },
+        {
+          "text": "Tomate",
+          "korrekt": false,
+          "erklaerung": "Niedriger Nitratgehalt (unter 500 mg/kg)."
+        },
+        {
+          "text": "Brokkoli",
+          "korrekt": false,
+          "erklaerung": "Niedriger Nitratgehalt (unter 500 mg/kg)."
+        },
+        {
+          "text": "Zwiebel",
+          "korrekt": false,
+          "erklaerung": "Niedriger Nitratgehalt (unter 500 mg/kg)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 38",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-gemuese-023",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Wie viel Obst und Gemüse empfiehlt die DGE (2024) pro Tag?",
+      "optionen": [
+        {
+          "text": "ca. 550 g, mindestens 5 Portionen",
+          "korrekt": true,
+          "erklaerung": "Am besten saisonal."
+        },
+        {
+          "text": "ca. 250 g, mindestens 2 Portionen",
+          "korrekt": false,
+          "erklaerung": "Zu wenig."
+        },
+        {
+          "text": "ca. 1.000 g, mindestens 10 Portionen",
+          "korrekt": false,
+          "erklaerung": "Zu viel."
+        },
+        {
+          "text": "ca. 400 g, mindestens 3 Portionen",
+          "korrekt": false,
+          "erklaerung": "Die DGE nennt ca. 550 g bzw. 5 Portionen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 39",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

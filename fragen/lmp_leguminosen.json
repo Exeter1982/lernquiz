@@ -1,0 +1,862 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Pflanzliche Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-08"
+  },
+  "fragen": [
+    {
+      "id": "lmp-leguminosen-001",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Was versteht man unter Leguminosen (Hülsenfrüchten)?",
+      "optionen": [
+        {
+          "text": "Reife, getrocknete Samen von Schmetterlingsblütlern",
+          "korrekt": true,
+          "erklaerung": "Familie Fabaceae bzw. Leguminosae; geerntet wird im Zustand der „Totreife“."
+        },
+        {
+          "text": "Unreife Hülsen samt Samen, z. B. grüne Bohnen",
+          "korrekt": false,
+          "erklaerung": "Unreife Hülsen werden als Gemüse vermarktet (Folie 8)."
+        },
+        {
+          "text": "Körnerfrüchte von Süßgräsern wie Weizen und Roggen",
+          "korrekt": false,
+          "erklaerung": "Das ist Getreide."
+        },
+        {
+          "text": "Körnerfrüchte von Nicht-Süßgräsern wie Quinoa",
+          "korrekt": false,
+          "erklaerung": "Das ist Pseudogetreide."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-002",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Nutzen von Leguminosen als Zwischenfrucht treffen zu?",
+      "optionen": [
+        {
+          "text": "Ihre tiefen Wurzeln lockern den Boden",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Knöllchenbakterien binden elementaren Luftstickstoff (N₂)",
+          "korrekt": true,
+          "erklaerung": "Symbiose mit Wurzelknöllchenbakterien, die in den Rindenzellen Knöllchen bilden."
+        },
+        {
+          "text": "Die Pflanze erhält den Stickstoff als Ammonium (NH₄⁺)",
+          "korrekt": true,
+          "erklaerung": "Sie baut daraus Aminosäuren und Proteine auf; das erklärt den hohen Proteingehalt."
+        },
+        {
+          "text": "Die Bakterien geben den Stickstoff als Nitrat an die Pflanze ab",
+          "korrekt": false,
+          "erklaerung": "Laut Folie in reduzierter Form als NH₄⁺."
+        },
+        {
+          "text": "Die Knöllchenbakterien leben auf den Blättern der Pflanze",
+          "korrekt": false,
+          "erklaerung": "Sie bilden Knöllchen an den Wurzeln."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-003",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Linsensorte wird meist bereits geschält und zum Teil halbiert angeboten?",
+      "optionen": [
+        {
+          "text": "Rote Linsen",
+          "korrekt": true,
+          "erklaerung": "Kleiner, geschält und z. T. halbiert."
+        },
+        {
+          "text": "Tellerlinsen",
+          "korrekt": false,
+          "erklaerung": "Meist ungeschält und braun."
+        },
+        {
+          "text": "Beluga-Linsen",
+          "korrekt": false,
+          "erklaerung": "Schwarze Linsen."
+        },
+        {
+          "text": "Puy-Linsen",
+          "korrekt": false,
+          "erklaerung": "Grüne Linsen, auch französische Linsen genannt."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-004",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Warum zählen frische grüne Erbsen nicht zu den Leguminosen, sondern zum Gemüse?",
+      "optionen": [
+        {
+          "text": "Leguminosen sind reife, getrocknete Samen, frische Erbsen sind unreif",
+          "korrekt": true,
+          "erklaerung": "Frisch, tiefgekühlt oder als Konserve sind sie Schotengemüse mit nur 6–8 % Protein."
+        },
+        {
+          "text": "Frische Erbsen gehören botanisch zu einer anderen Pflanzenfamilie",
+          "korrekt": false,
+          "erklaerung": "Es ist dieselbe Pflanze (Pisum sativum); entscheidend ist der Reifegrad."
+        },
+        {
+          "text": "Frische Erbsen enthalten mehr Protein als getrocknete Erbsen",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: frisch 6–8 %, getrocknet 20–25 %."
+        },
+        {
+          "text": "Frische Erbsen wachsen nicht in Hülsen, sondern frei",
+          "korrekt": false,
+          "erklaerung": "Auch frische Erbsen wachsen in Hülsen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 3, 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-005",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Warum müssen grüne Bohnen vor dem Verzehr ausreichend erhitzt werden?",
+      "optionen": [
+        {
+          "text": "Sie enthalten das giftige Lectin Phasin, das Hitze zerstört",
+          "korrekt": true,
+          "erklaerung": "Schon kleine Mengen können Bauchschmerzen, Übelkeit und blutige Durchfälle auslösen."
+        },
+        {
+          "text": "Sie enthalten Isoflavone, die roh hormonell wirken",
+          "korrekt": false,
+          "erklaerung": "Isoflavone kommen vor allem in der Sojabohne vor; sie sind kein Grund zum Erhitzen."
+        },
+        {
+          "text": "Roh setzen sie große Mengen Blausäure frei",
+          "korrekt": false,
+          "erklaerung": "Erbse und Bohne enthalten nur 2,0–2,3 mg HCN/100 g; viel enthält die Limabohne."
+        },
+        {
+          "text": "Sie enthalten Solanin wie grüne Kartoffeln",
+          "korrekt": false,
+          "erklaerung": "Solanin ist ein Glykoalkaloid der Kartoffel, nicht der Bohne."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 8–9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-006",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Jemand möchte grüne Bohnen möglichst schonend dämpfen, um Vitamine zu erhalten. Was ist laut BfR richtig?",
+      "optionen": [
+        {
+          "text": "Besser etwa 10 Minuten kochen, da Dämpfen Phasin nicht sicher zerstört",
+          "korrekt": true,
+          "erklaerung": "Schonende Garmethoden wie Dünsten oder Dämpfen eignen sich laut BfR nicht für Bohnen."
+        },
+        {
+          "text": "Dämpfen reicht, weil Phasin schon bei kurzer Erwärmung zerfällt",
+          "korrekt": false,
+          "erklaerung": "Phasin wird erst durch hohe Temperaturen zerstört."
+        },
+        {
+          "text": "Roh als Salat essen, weil so alle Vitamine erhalten bleiben",
+          "korrekt": false,
+          "erklaerung": "Roh sind Bohnen wegen des Phasins gesundheitsschädlich."
+        },
+        {
+          "text": "Kurz blanchieren und danach einfrieren genügt",
+          "korrekt": false,
+          "erklaerung": "Das zerstört das Phasin nicht sicher; empfohlen sind 10 Minuten Kochzeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-007",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Was ist eine Besonderheit der Erdnuss (Arachis hypogaea)?",
+      "optionen": [
+        {
+          "text": "Ihre Hülsen wachsen unter der Erde und bleiben geschlossen",
+          "korrekt": true,
+          "erklaerung": "Jede Hülse enthält 2 Samen mit dünner, rötlicher Schale."
+        },
+        {
+          "text": "Sie ist keine Leguminose, sondern eine echte Nuss",
+          "korrekt": false,
+          "erklaerung": "Die Erdnuss gehört zu den Leguminosen (Folie 3)."
+        },
+        {
+          "text": "Sie ist eine mehrjährige, bis 3 m hohe Rankpflanze",
+          "korrekt": false,
+          "erklaerung": "Sie ist einjährig und 30–80 cm hoch."
+        },
+        {
+          "text": "Ihre Hülsen enthalten jeweils 4–10 Samen",
+          "korrekt": false,
+          "erklaerung": "Das gilt für die Erbse; die Erdnuss hat 2 Samen pro Hülse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-008",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Leguminose hat den höchsten Proteingehalt?",
+      "optionen": [
+        {
+          "text": "Sojabohne",
+          "korrekt": true,
+          "erklaerung": "35–50 % Protein (Tabelle: 37,0 g/100 g)."
+        },
+        {
+          "text": "Erdnuss",
+          "korrekt": false,
+          "erklaerung": "24–27 % Protein."
+        },
+        {
+          "text": "Linse",
+          "korrekt": false,
+          "erklaerung": "20–30 % Protein."
+        },
+        {
+          "text": "Kichererbse",
+          "korrekt": false,
+          "erklaerung": "Etwa 20 % Protein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 11, 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-009",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Leguminosen sind Ausnahmen vom meist geringen Fettgehalt (1–3 %)?",
+      "optionen": [
+        {
+          "text": "Erdnuss",
+          "korrekt": true,
+          "erklaerung": "48,1 g Fett/100 g."
+        },
+        {
+          "text": "Sojabohne",
+          "korrekt": true,
+          "erklaerung": "23,3 g Fett/100 g."
+        },
+        {
+          "text": "Linse",
+          "korrekt": false,
+          "erklaerung": "1,4 g Fett/100 g."
+        },
+        {
+          "text": "Erbse",
+          "korrekt": false,
+          "erklaerung": "1,4 g Fett/100 g."
+        },
+        {
+          "text": "Weiße Bohne",
+          "korrekt": false,
+          "erklaerung": "1,6 g Fett/100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-010",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Sojaprodukt und Herstellung sind richtig?",
+      "optionen": [
+        {
+          "text": "Tofu – Fällen von Sojamilch, z. B. mit Calciumsulfat",
+          "korrekt": true,
+          "erklaerung": "Das Gel wird abgepresst und gewaschen."
+        },
+        {
+          "text": "Sojasauce – Fermentation mit Aspergillus oryzae",
+          "korrekt": true,
+          "erklaerung": "Traditionell bis zu 3 Jahre, dann Abpressen und Pasteurisieren."
+        },
+        {
+          "text": "Protein-Konzentrat – Extraktion mit Wasser-Alkohol-Mischung",
+          "korrekt": true,
+          "erklaerung": "Aus flockiertem, entfettetem Sojamehl; ca. 60 % Protein."
+        },
+        {
+          "text": "Sojaöl – Fermentation mit Actinomucor elegans",
+          "korrekt": false,
+          "erklaerung": "Sojaöl wird mit Lösungsmitteln wie Hexan extrahiert; Actinomucor elegans dient zur SuFu-Herstellung."
+        },
+        {
+          "text": "Sojadrink – Fällen mit Magnesiumchlorid",
+          "korrekt": false,
+          "erklaerung": "Für Sojadrink werden gemahlene Sojabohnen mit Wasser vermischt und pasteurisiert; gefällt wird beim Tofu."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 13–15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-011",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welchen Proteingehalt hat Sojaprotein-Isolat?",
+      "optionen": [
+        {
+          "text": "über 90 %",
+          "korrekt": true,
+          "erklaerung": "Es wird aus dem Proteinkonzentrat mit verdünnter Salzsäure ausgefällt."
+        },
+        {
+          "text": "etwa 60 %",
+          "korrekt": false,
+          "erklaerung": "Das ist das Sojaprotein-Konzentrat."
+        },
+        {
+          "text": "35–50 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Proteingehalt der Sojabohne."
+        },
+        {
+          "text": "etwa 20 %",
+          "korrekt": false,
+          "erklaerung": "So viel enthält etwa die Kichererbse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-012",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Aminosäure begrenzt die biologische Wertigkeit der meisten Leguminosen?",
+      "optionen": [
+        {
+          "text": "Methionin",
+          "korrekt": true,
+          "erklaerung": "Ausnahme Soja: keine limitierende Aminosäure."
+        },
+        {
+          "text": "Lysin",
+          "korrekt": false,
+          "erklaerung": "Lysin ist die limitierende Aminosäure im Getreide."
+        },
+        {
+          "text": "Tryptophan",
+          "korrekt": false,
+          "erklaerung": "Tryptophan ist beim Mais zusätzlich limitierend."
+        },
+        {
+          "text": "Threonin",
+          "korrekt": false,
+          "erklaerung": "Threonin ist bei Weizen, Roggen und Gerste zusätzlich limitierend."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-013",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Warum ist die Kombination von Hülsenfrüchten mit Getreide günstig für die Proteinqualität?",
+      "optionen": [
+        {
+          "text": "Ihre limitierenden Aminosäuren sind verschieden und gleichen sich aus",
+          "korrekt": true,
+          "erklaerung": "Leguminosen: Methionin, Getreide: Lysin (Getreide-Vorlesung). Kombinationen werten die biologische Wertigkeit auf."
+        },
+        {
+          "text": "Beide haben dieselbe limitierende Aminosäure, deren Menge sich addiert",
+          "korrekt": false,
+          "erklaerung": "Die limitierenden Aminosäuren sind verschieden; genau das macht die Kombination wertvoll."
+        },
+        {
+          "text": "Getreide liefert das Gluten, das den Leguminosen fehlt",
+          "korrekt": false,
+          "erklaerung": "Gluten bestimmt die Backfähigkeit, nicht die biologische Wertigkeit."
+        },
+        {
+          "text": "Getreide hemmt die Proteinase-Inhibitoren der Leguminosen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts auf der Folie; Inhibitoren werden durch Hitze inaktiviert."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-014",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Proteinfraktionen der Leguminosen treffen zu?",
+      "optionen": [
+        {
+          "text": "Die Globuline Vicilin und Legumin machen etwa 70 % aus",
+          "korrekt": true,
+          "erklaerung": "Sie sind die Hauptfraktion."
+        },
+        {
+          "text": "Zu den Albuminen zählen Lectine und Enzyminhibitoren",
+          "korrekt": true,
+          "erklaerung": "Ebenso die Lipoxygenasen; Anteil 10–20 %."
+        },
+        {
+          "text": "Die Gluteline bilden mit etwa 70 % die Hauptfraktion",
+          "korrekt": false,
+          "erklaerung": "Gluteline machen nur 10–20 % aus."
+        },
+        {
+          "text": "Gliadine und Glutenine sind die wichtigsten Fraktionen",
+          "korrekt": false,
+          "erklaerung": "Das sind die Klebereiweiße des Weizens."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-015",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Leguminosen haben laut Tabelle wenig Stärke und vergleichsweise viel Saccharose?",
+      "optionen": [
+        {
+          "text": "Sojabohne",
+          "korrekt": true,
+          "erklaerung": "Stärke unsicher (k. A.), 4,5 g Saccharose/100 g."
+        },
+        {
+          "text": "Erdnuss",
+          "korrekt": true,
+          "erklaerung": "5,2 g Stärke und 3,8 g Saccharose/100 g."
+        },
+        {
+          "text": "Linse",
+          "korrekt": false,
+          "erklaerung": "41,9 g Stärke, 2,5 g Saccharose/100 g."
+        },
+        {
+          "text": "Erbse",
+          "korrekt": false,
+          "erklaerung": "38,1 g Stärke, 1,6 g Saccharose/100 g."
+        },
+        {
+          "text": "Weiße Bohne",
+          "korrekt": false,
+          "erklaerung": "36,0 g Stärke, 1,2 g Saccharose/100 g."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-016",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Oligosaccharide sind in Leguminosen besonders enthalten?",
+      "optionen": [
+        {
+          "text": "Raffinose und Stachyose",
+          "korrekt": true,
+          "erklaerung": "Raffinose (Gal-Glu-Fru) und Stachyose (Gal-Gal-Glu-Fru)."
+        },
+        {
+          "text": "Maltose und Isomaltose",
+          "korrekt": false,
+          "erklaerung": "Das sind Bausteine bzw. Abbauprodukte der Stärke."
+        },
+        {
+          "text": "Amylose und Amylopektin",
+          "korrekt": false,
+          "erklaerung": "Das sind die Stärkefraktionen, also Polysaccharide."
+        },
+        {
+          "text": "Lactose und Galactose",
+          "korrekt": false,
+          "erklaerung": "Lactose ist der Milchzucker, Galactose ein Einfachzucker."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-017",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Isoflavonen treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie kommen vor allem in der Sojabohne vor",
+          "korrekt": true,
+          "erklaerung": "Die Folie hebt die Sojabohne hervor."
+        },
+        {
+          "text": "Wichtige Wirkformen sind Genistein und Daidzein",
+          "korrekt": true,
+          "erklaerung": "Dazu Glycitein, im Verhältnis 10 : 8 : 1."
+        },
+        {
+          "text": "Sie können an Östrogenrezeptoren binden",
+          "korrekt": true,
+          "erklaerung": "Daher „Phytoöstrogene“; v. a. am β-Östrogen-Rezeptor."
+        },
+        {
+          "text": "Sie gehören zu den Carotinoiden",
+          "korrekt": false,
+          "erklaerung": "Sie sind eine Unterklasse der Flavonoide."
+        },
+        {
+          "text": "Sie hemmen als Antinutritiva das Enzym Trypsin",
+          "korrekt": false,
+          "erklaerung": "Das tun die Proteinase-Inhibitoren."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-018",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Wie wirken Proteinase-Inhibitoren?",
+      "optionen": [
+        {
+          "text": "Sie bilden mit Verdauungsenzymen wie Trypsin inaktive Komplexe",
+          "korrekt": true,
+          "erklaerung": "Diese stöchiometrischen Komplexe setzen die Enzymaktivität herab."
+        },
+        {
+          "text": "Sie binden reversibel an Zucker auf roten Blutkörperchen",
+          "korrekt": false,
+          "erklaerung": "So wirken die Lectine."
+        },
+        {
+          "text": "Sie binden Mineralstoffe wie Eisen und Zink irreversibel",
+          "korrekt": false,
+          "erklaerung": "So wirkt die Phytinsäure."
+        },
+        {
+          "text": "Sie setzen beim Zerkleinern Blausäure frei",
+          "korrekt": false,
+          "erklaerung": "Das tun cyanogene Glykoside."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-019",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Aussage zum Bowman-Birk-Inhibitor trifft zu?",
+      "optionen": [
+        {
+          "text": "Er hat zwei inhibitorische Zentren und ist relativ hitzestabil",
+          "korrekt": true,
+          "erklaerung": "„Doppelköpfig“: hemmt Trypsin und Chymotrypsin; auch relativ säurestabil."
+        },
+        {
+          "text": "Er hat ein inhibitorisches Zentrum und ist hitzeempfindlich",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt den Kunitz-Inhibitor."
+        },
+        {
+          "text": "Er ist ein Lectin, das rote Blutkörperchen verklumpt",
+          "korrekt": false,
+          "erklaerung": "Er ist ein Proteinase-Inhibitor, kein Lectin."
+        },
+        {
+          "text": "Er ist ein Isoflavon mit östrogenartiger Wirkung",
+          "korrekt": false,
+          "erklaerung": "Isoflavone sind Polyphenole, keine Proteine."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "wissen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-020",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Lectinen treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie sind Glykoproteine",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie binden reversibel an Zucker, z. B. auf roten Blutkörperchen",
+          "korrekt": true,
+          "erklaerung": "Das führt zur Präzipitation; am Dünndarmepithel stören sie die Nährstoffaufnahme."
+        },
+        {
+          "text": "Gartenbohne und Sojabohne sind giftiger als Erbse und Linse",
+          "korrekt": true,
+          "erklaerung": "Laut Folie: Sojabohne/Gartenbohne >>> Erbse/Linse."
+        },
+        {
+          "text": "Sie kommen ausschließlich in der Sojabohne vor",
+          "korrekt": false,
+          "erklaerung": "Auch in Gartenbohne, Linse, Kartoffel und Weizen."
+        },
+        {
+          "text": "Sie sind hitzestabil und überstehen auch langes Kochen",
+          "korrekt": false,
+          "erklaerung": "Erhitzen (10 min bei 70–100 °C) inaktiviert sie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-021",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Maßnahmen verringern laut Vorlesung Antinutritiva in Leguminosen?",
+      "optionen": [
+        {
+          "text": "Erhitzen inaktiviert die Lectine",
+          "korrekt": true,
+          "erklaerung": "10 min bei 70–100 °C."
+        },
+        {
+          "text": "Einweichen und Verwerfen des Kochwassers bei cyanogenen Glykosiden",
+          "korrekt": true,
+          "erklaerung": "So wird freigesetzte Blausäure entfernt."
+        },
+        {
+          "text": "Erhitzen inaktiviert den Kunitz-Inhibitor",
+          "korrekt": true,
+          "erklaerung": "Er ist hitze- und säureempfindlich."
+        },
+        {
+          "text": "Schonendes Dämpfen zerstört das Phasin sicher",
+          "korrekt": false,
+          "erklaerung": "Laut BfR eignen sich schonende Garmethoden nicht; nötig sind 10 Minuten Kochen."
+        },
+        {
+          "text": "Kurzes Ansäuern inaktiviert den Bowman-Birk-Inhibitor",
+          "korrekt": false,
+          "erklaerung": "Er ist relativ hitze- und säurestabil."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 30–33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-022",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Folge kann eine chronische Blausäurevergiftung haben?",
+      "optionen": [
+        {
+          "text": "Einen Kropf (Struma), weil Thiocyanat die Jodaufnahme stört",
+          "korrekt": true,
+          "erklaerung": "HCN wird durch Rhodanase zu Thiocyanat (SCN) entgiftet; SCN konkurriert mit Jod."
+        },
+        {
+          "text": "Durchblutungsstörungen mit Kribbeln in Händen und Füßen",
+          "korrekt": false,
+          "erklaerung": "Das sind Folgen von Mutterkorn."
+        },
+        {
+          "text": "Eine Methämoglobinämie (Blausucht) durch Nitrit",
+          "korrekt": false,
+          "erklaerung": "Diese entsteht durch Nitrit, z. B. aus Nitrat."
+        },
+        {
+          "text": "Blutige Durchfälle durch Schäden am Dünndarmepithel",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Folge von Lectinen wie Phasin."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 34",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-023",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Zu welcher Hülsenfrucht gehören die Allergene Ara h1 und Ara h2?",
+      "optionen": [
+        {
+          "text": "Erdnuss",
+          "korrekt": true,
+          "erklaerung": "Arachis hypogaea; Erdnüsse sind in der EU seit 2005 kennzeichnungspflichtig."
+        },
+        {
+          "text": "Sojabohne",
+          "korrekt": false,
+          "erklaerung": "Soja-Allergene sind z. B. Glycinin und β-Conglycinin."
+        },
+        {
+          "text": "Linse",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt bei Linsen keine Allergene."
+        },
+        {
+          "text": "Kichererbse",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt bei Kichererbsen keine Allergene."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 35",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-leguminosen-024",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Wie oft sollten laut DGE (2024) Hülsenfrüchte gegessen werden?",
+      "optionen": [
+        {
+          "text": "Mindestens einmal pro Woche",
+          "korrekt": true,
+          "erklaerung": "„Hülsenfrüchte regelmäßig essen.“"
+        },
+        {
+          "text": "Höchstens einmal im Monat",
+          "korrekt": false,
+          "erklaerung": "Die DGE empfiehlt mindestens einmal pro Woche."
+        },
+        {
+          "text": "Täglich als Ersatz für alle Getreideprodukte",
+          "korrekt": false,
+          "erklaerung": "Getreide hat eine eigene Empfehlung (280–320 g/Tag)."
+        },
+        {
+          "text": "Nur bei vegetarischer Ernährung",
+          "korrekt": false,
+          "erklaerung": "Die Empfehlung gilt für alle."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

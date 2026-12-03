@@ -1,0 +1,604 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Pflanzliche Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-08"
+  },
+  "fragen": [
+    {
+      "id": "lmp-kartoffel-003",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Zu welcher Pflanzenfamilie gehört die Kartoffel (Solanum tuberosum)?",
+      "optionen": [
+        {
+          "text": "Solanaceae (Nachtschattengewächse)",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Poaceae (Süßgräser)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehört das Getreide."
+        },
+        {
+          "text": "Leguminoseae (Hülsenfrüchte)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Erbsen und Bohnen."
+        },
+        {
+          "text": "Crucifereae (Kreuzblütler)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Kohl und Raps."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-004",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Was unterscheidet Speisefrühkartoffeln von normalen Speisekartoffeln?",
+      "optionen": [
+        {
+          "text": "Sie werden vor dem 10. August des Erntejahres geerntet",
+          "korrekt": true,
+          "erklaerung": "Speisekartoffeln werden nach dem 10. August geerntet."
+        },
+        {
+          "text": "Sie werden nach dem 10. August des Erntejahres geerntet",
+          "korrekt": false,
+          "erklaerung": "Das gilt für normale Speisekartoffeln."
+        },
+        {
+          "text": "Sie werden bereits im April und Mai geerntet",
+          "korrekt": false,
+          "erklaerung": "April bis Mai ist die Zeit der Aussaat."
+        },
+        {
+          "text": "Sie stammen aus Gewächshäusern statt vom Feld",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist laut Folie der Erntetermin."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-005",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Kartoffelpflanze treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Sie ist eine einjährige, krautige Pflanze von 40–60 cm Höhe",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Sie bildet 10–25 unterirdische Sprossknollen pro Pflanze",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Sie ist frostempfindlich",
+          "korrekt": true,
+          "erklaerung": "Klimatische Ansprüche: kühl-gemäßigt, anspruchslos, frostempfindlich."
+        },
+        {
+          "text": "Die Knollen sind verdickte Wurzeln (Wurzelknollen)",
+          "korrekt": false,
+          "erklaerung": "Es sind Sprossknollen."
+        },
+        {
+          "text": "Sie wird etwa zwei Monate nach der Aussaat geerntet",
+          "korrekt": false,
+          "erklaerung": "Geerntet wird im Herbst, nach ca. fünf Monaten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-006",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Vorteile bietet der Kartoffelanbau in Dammkulturen?",
+      "optionen": [
+        {
+          "text": "Schnellere Erwärmung der Dämme im Frühjahr",
+          "korrekt": true,
+          "erklaerung": "Dadurch kann die Kultur früher starten."
+        },
+        {
+          "text": "Weniger „grüne Kartoffeln“",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Besserer Wasserhaushalt ohne Staunässe",
+          "korrekt": true,
+          "erklaerung": "Der Boden trocknet schneller ab."
+        },
+        {
+          "text": "Langsamere Erwärmung des Bodens im Frühjahr",
+          "korrekt": false,
+          "erklaerung": "Die Dämme erwärmen sich gerade schneller."
+        },
+        {
+          "text": "Schwierigere Ernte mit Maschinen",
+          "korrekt": false,
+          "erklaerung": "Dammkulturen erleichtern die Ernte mit modernen Erntemaschinen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-007",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Mindesteigenschaft müssen Speisekartoffeln laut Vermarktungsverordnung erfüllen?",
+      "optionen": [
+        {
+          "text": "Sie müssen fest sein, also nicht welk oder runzelig",
+          "korrekt": true,
+          "erklaerung": "Eine der Mindesteigenschaften (§ 3)."
+        },
+        {
+          "text": "Sie dürfen Keime bis zu 10 mm Länge haben",
+          "korrekt": false,
+          "erklaerung": "Selbst Klasse II erlaubt nur Keime bis 5 mm."
+        },
+        {
+          "text": "Sie müssen gewaschen und poliert sein",
+          "korrekt": false,
+          "erklaerung": "Gefordert ist „sauber“, also nahezu frei von Erde oder Sand."
+        },
+        {
+          "text": "Sie dürfen deutlich ergrünt sein, wenn sie fest sind",
+          "korrekt": false,
+          "erklaerung": "Sie müssen frei von deutlich ergrünten Knollen sein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-008",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Speisekartoffeln haben Keime von 4 mm Länge. Welcher Klasse können sie nach der Vermarktungsverordnung höchstens angehören?",
+      "optionen": [
+        {
+          "text": "Klasse II",
+          "korrekt": true,
+          "erklaerung": "Klasse II erlaubt Keime bis höchstens 5 mm."
+        },
+        {
+          "text": "Klasse I",
+          "korrekt": false,
+          "erklaerung": "Klasse I erlaubt Keime nur bis höchstens 3 mm."
+        },
+        {
+          "text": "Keiner Klasse, sie sind nicht vermarktbar",
+          "korrekt": false,
+          "erklaerung": "Keime bis 5 mm sind in Klasse II zulässig."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-009",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Zu welcher Produktgruppe zählen Kroketten laut den Leitsätzen für Kartoffelerzeugnisse?",
+      "optionen": [
+        {
+          "text": "Erzeugnisse aus vorgeformten Teigen",
+          "korrekt": true,
+          "erklaerung": "Ebenso Herzoginkartoffeln, Kartoffelwaffeln, Schupfnudeln und Gnocchi."
+        },
+        {
+          "text": "Kartoffelpüree-Erzeugnisse",
+          "korrekt": false,
+          "erklaerung": "Dazu zählen Püree, Stampfkartoffeln und Kartoffelschnee."
+        },
+        {
+          "text": "Gebratene Kartoffelerzeugnisse",
+          "korrekt": false,
+          "erklaerung": "Dazu zählen Kartoffelpuffer, Reibekuchen, Bratkartoffeln und Rösti."
+        },
+        {
+          "text": "Kartoffelknödel-Erzeugnisse",
+          "korrekt": false,
+          "erklaerung": "Dazu zählen Klöße und Knödel."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-010",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Wie setzt sich die Stärke der Kartoffel zusammen?",
+      "optionen": [
+        {
+          "text": "Etwa 80 % Amylopektin und 20 % Amylose",
+          "korrekt": true,
+          "erklaerung": "Amylopektin ist besser verdaulich als Amylose; Kochen verbessert die Verdaulichkeit auf ca. 90 %."
+        },
+        {
+          "text": "Etwa 20 % Amylopektin und 80 % Amylose",
+          "korrekt": false,
+          "erklaerung": "Die Anteile sind vertauscht."
+        },
+        {
+          "text": "Etwa 50 % Amylopektin und 50 % Amylose",
+          "korrekt": false,
+          "erklaerung": "Amylopektin überwiegt deutlich."
+        },
+        {
+          "text": "Fast nur Amylose, kaum Amylopektin",
+          "korrekt": false,
+          "erklaerung": "Amylopektin macht den Hauptanteil aus."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-011",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Welcher Mineralstoff ist laut Tabelle in roher Kartoffel am reichlichsten enthalten?",
+      "optionen": [
+        {
+          "text": "Kalium",
+          "korrekt": true,
+          "erklaerung": "411 mg/100 g."
+        },
+        {
+          "text": "Magnesium",
+          "korrekt": false,
+          "erklaerung": "21 mg/100 g."
+        },
+        {
+          "text": "Natrium",
+          "korrekt": false,
+          "erklaerung": "3 mg/100 g."
+        },
+        {
+          "text": "Eisen",
+          "korrekt": false,
+          "erklaerung": "0,3 mg/100 g."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-012",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Was ist die limitierende Aminosäure eines Nahrungsproteins?",
+      "optionen": [
+        {
+          "text": "Die unentbehrliche Aminosäure, deren Mangel die Proteinsynthese begrenzt",
+          "korrekt": true,
+          "erklaerung": "Selbst wenn alle anderen Aminosäuren ausreichend vorhanden sind."
+        },
+        {
+          "text": "Die Aminosäure, die im Protein in der größten Menge vorkommt",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist ein zu geringer Gehalt, nicht der höchste."
+        },
+        {
+          "text": "Eine entbehrliche Aminosäure, die der Körper selbst herstellt",
+          "korrekt": false,
+          "erklaerung": "Limitierend kann nur eine unentbehrliche Aminosäure sein."
+        },
+        {
+          "text": "Die Aminosäure, die den Abbau von Protein im Darm hemmt",
+          "korrekt": false,
+          "erklaerung": "Es geht um die Proteinsynthese, nicht um eine Hemmung der Verdauung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-013",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Indizes der Proteinqualität treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "PDCAAS = Aminosäuren-Score × wahre Verdaulichkeit des Gesamtproteins",
+          "korrekt": true,
+          "erklaerung": "PDCAAS ist heute weltweit das gängige Verfahren."
+        },
+        {
+          "text": "Die Biologische Wertigkeit nimmt Volleiprotein als Referenz",
+          "korrekt": true,
+          "erklaerung": "Bezug ist das N-Bilanzminimum des Volleiproteins."
+        },
+        {
+          "text": "DIAAS korrigiert mit der wahren Verdaulichkeit des Gesamtproteins",
+          "korrekt": false,
+          "erklaerung": "DIAAS korrigiert mit der ilealen Verdaulichkeit der einzelnen unentbehrlichen Aminosäuren."
+        },
+        {
+          "text": "Der Aminosäuren-Score bezieht sich auf das N-Bilanzminimum",
+          "korrekt": false,
+          "erklaerung": "Der AAS vergleicht mit dem Aminosäuremuster eines Referenzproteins (WHO)."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folien 14–15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-014",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Glykoalkaloiden der Kartoffel treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie kommen vermehrt in unreifen, belichteten (grünen) Kartoffeln vor",
+          "korrekt": true,
+          "erklaerung": "Ebenso in verletzten Kartoffeln und bei Schädlingsbefall."
+        },
+        {
+          "text": "Sie schützen die Kartoffel natürlich gegen Fraßfeinde",
+          "korrekt": true,
+          "erklaerung": "Sie wirken antimykotisch und antiinsektizid."
+        },
+        {
+          "text": "Ihr bekanntester Vertreter ist Solanin",
+          "korrekt": true,
+          "erklaerung": "Solanin macht ca. 95 % aus."
+        },
+        {
+          "text": "Die erlaubte Höchstmenge liegt bei 2000 mg/kg Frischware",
+          "korrekt": false,
+          "erklaerung": "Sie liegt bei 200 mg/kg Frischware."
+        },
+        {
+          "text": "Akut toxisch sind erst rund 200 mg/kg Körpergewicht",
+          "korrekt": false,
+          "erklaerung": "Akut toxisch sind bereits 2–5 mg/kg Körpergewicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 16–17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-015",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Aus welchen Ausgangsstoffen entsteht Acrylamid in Kartoffeln?",
+      "optionen": [
+        {
+          "text": "Aus Glucose und Asparagin",
+          "korrekt": true,
+          "erklaerung": "In einer Maillard-Reaktion; Kartoffeln und Getreide enthalten viel Asparagin."
+        },
+        {
+          "text": "Aus Chlorogensäure und Eisen",
+          "korrekt": false,
+          "erklaerung": "Diese Reaktion verursacht die Kochdunkelung."
+        },
+        {
+          "text": "Aus Tyrosin und Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Das ist der Weg der enzymatischen Bräunung zum Melanin."
+        },
+        {
+          "text": "Aus Solanin und Glucose",
+          "korrekt": false,
+          "erklaerung": "Solanin ist ein Glykoalkaloid und kein Ausgangsstoff für Acrylamid."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-016",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Unter welchen Bedingungen entsteht Acrylamid vor allem?",
+      "optionen": [
+        {
+          "text": "Bei starker Erhitzung über 120 °C mit wenig Feuchtigkeit",
+          "korrekt": true,
+          "erklaerung": "Also beim Backen, Braten, Frittieren und Rösten."
+        },
+        {
+          "text": "Beim Kochen in Wasser bei 100 °C",
+          "korrekt": false,
+          "erklaerung": "Dabei ist viel Feuchtigkeit da und die Temperatur liegt unter 120 °C."
+        },
+        {
+          "text": "Bei Lagerung der Kartoffeln unter Lichteinfluss",
+          "korrekt": false,
+          "erklaerung": "Licht fördert die Bildung von Glykoalkaloiden, nicht von Acrylamid."
+        },
+        {
+          "text": "Beim Blanchieren bei etwa 85 °C",
+          "korrekt": false,
+          "erklaerung": "Blanchieren dient z. B. gegen enzymatische Bräunung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-017",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Maßnahmen verhindern laut Vorlesung die enzymatische Bräunung?",
+      "optionen": [
+        {
+          "text": "Blanchieren bei 85 °C",
+          "korrekt": true,
+          "erklaerung": "Inaktiviert die Enzyme."
+        },
+        {
+          "text": "Komplexierung des Kupfers, z. B. mit Zitronensäure",
+          "korrekt": true,
+          "erklaerung": "Die Phenoloxidasen sind Kupfer-Proteine."
+        },
+        {
+          "text": "Sauerstoffausschluss",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Anheben des pH-Werts in den basischen Bereich",
+          "korrekt": false,
+          "erklaerung": "Wirksam ist eine pH-Absenkung auf 3–4."
+        },
+        {
+          "text": "Zugabe von Kupfer",
+          "korrekt": false,
+          "erklaerung": "Kupfer ist Teil des Enzyms; es wird gerade komplexiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-018",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Wie entsteht die Kochdunkelung der Kartoffel?",
+      "optionen": [
+        {
+          "text": "Nicht-enzymatisch: Chlorogensäure reagiert mit freigesetztem Eisen",
+          "korrekt": true,
+          "erklaerung": "Viel Ascorbinsäure, Zitronensäure und Kalium mindern die Verfärbung."
+        },
+        {
+          "text": "Enzymatisch durch Polyphenoloxidasen mit Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Das ist die enzymatische Bräunung roher Kartoffeln."
+        },
+        {
+          "text": "Durch Maillard-Reaktion von Glucose und Asparagin",
+          "korrekt": false,
+          "erklaerung": "Das führt zu Bräunung und Acrylamid bei starker Erhitzung."
+        },
+        {
+          "text": "Durch den Abbau von Solanin beim Kochen",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt Phenole und Metalle als Ursache."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-kartoffel-019",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Welcher Lebensmittelgruppe ordnet die DGE die Kartoffel zu?",
+      "optionen": [
+        {
+          "text": "Getreide und Getreideprodukte",
+          "korrekt": true,
+          "erklaerung": "„Vielfalt aus Korn und Knolle“; die DGE empfiehlt 250 g Kartoffeln pro Woche, fettarm zubereitet."
+        },
+        {
+          "text": "Gemüse",
+          "korrekt": false,
+          "erklaerung": "Die DGE ordnet Kartoffeln nicht dem Gemüse zu."
+        },
+        {
+          "text": "Hülsenfrüchte",
+          "korrekt": false,
+          "erklaerung": "Kartoffeln sind Nachtschattengewächse, keine Hülsenfrüchte."
+        },
+        {
+          "text": "Obst und Gemüse gemeinsam",
+          "korrekt": false,
+          "erklaerung": "Die DGE ordnet sie der Gruppe Getreide/Getreideprodukte zu."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

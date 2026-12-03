@@ -474,6 +474,102 @@
         }
       ],
       "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/pflanzlich/Folien/G01_LB01_Pflanzliche Lebensmittel-Einfuehrung.pdf",
+      "onedrive_id": "9F60B120118A338F!sfb4accfbc39a402192502934b252b2ca",
+      "geaendert": "2026-10-05T17:32:06Z",
+      "teilbereich": "Lebensmittellehre (pflanzlich)",
+      "einheiten": [
+        {
+          "einheit": "Allgemeine Einführung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmp_einfuehrung.json",
+          "id_praefix": "lmp-einf"
+        }
+      ],
+      "ergaenzend": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/pflanzlich/Folien/G01_LB01_Kartoffel und Kartoffelerzeugnisse.pdf",
+      "onedrive_id": "9F60B120118A338F!s04aa335c605542909fc028371edbd858",
+      "geaendert": "2026-10-08T10:25:55Z",
+      "teilbereich": "Lebensmittellehre (pflanzlich)",
+      "einheiten": [
+        {
+          "einheit": "Kartoffel und Kartoffelerzeugnisse",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmp_kartoffel.json",
+          "id_praefix": "lmp-kartoffel"
+        }
+      ],
+      "ergaenzend": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/pflanzlich/Folien/G01_LB01_Getreide und Getreideerzeugnisse.pdf",
+      "onedrive_id": "9F60B120118A338F!s8b895e4f2a7f43eca3de56533a8ab38c",
+      "geaendert": "2026-10-15T14:53:56Z",
+      "teilbereich": "Lebensmittellehre (pflanzlich)",
+      "einheiten": [
+        {
+          "einheit": "Getreide und Getreideerzeugnisse",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmp_getreide.json",
+          "id_praefix": "lmp-getreide"
+        }
+      ],
+      "ergaenzend": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/pflanzlich/Folien/G01_LB01_Leguminosen.pdf",
+      "onedrive_id": "9F60B120118A338F!s1d3bf6627a3348a4b3afef057d8735bc",
+      "geaendert": "2026-11-08T18:53:48Z",
+      "teilbereich": "Lebensmittellehre (pflanzlich)",
+      "einheiten": [
+        {
+          "einheit": "Leguminosen",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmp_leguminosen.json",
+          "id_praefix": "lmp-leguminosen"
+        }
+      ],
+      "ergaenzend": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/pflanzlich/Folien/G01_LB01_Gemuese und Gemueseerzeugnisse.pdf",
+      "onedrive_id": "9F60B120118A338F!s34401ce2079249998053a613c2bc6cf6",
+      "geaendert": "2026-11-16T11:43:58Z",
+      "teilbereich": "Lebensmittellehre (pflanzlich)",
+      "einheiten": [
+        {
+          "einheit": "Gemüse und Gemüseerzeugnisse",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmp_gemuese.json",
+          "id_praefix": "lmp-gemuese"
+        }
+      ],
+      "ergaenzend": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Lebensmittellehre/pflanzlich/Folien/G01_LB01_Kulturspeisepilze.pdf",
+      "onedrive_id": "9F60B120118A338F!sfb5cdd6ca28744059140b48fac9c5356",
+      "geaendert": "2026-11-30T17:23:01Z",
+      "teilbereich": "Lebensmittellehre (pflanzlich)",
+      "einheiten": [
+        {
+          "einheit": "Kulturspeisepilze",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/lmp_pilze.json",
+          "id_praefix": "lmp-pilze"
+        }
+      ],
+      "ergaenzend": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+      "verarbeitet_am": "2026-12-03"
     }
   ]
 }

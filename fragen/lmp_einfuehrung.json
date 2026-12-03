@@ -1,0 +1,434 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Pflanzliche Lebensmittel (Modul G01/LB01) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-05"
+  },
+  "fragen": [
+    {
+      "id": "lmp-einf-001",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Wie definiert die Vorlesung den Begriff „Nutzpflanzen“?",
+      "optionen": [
+        {
+          "text": "Pflanzen, die der Mensch gezielt für seine Ziele einsetzt und weiterentwickelt",
+          "korrekt": true,
+          "erklaerung": "Definition der Folie (nach Lieberei et al.)."
+        },
+        {
+          "text": "Pflanzen, die ohne züchterische Veränderung wild wachsen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Wildpflanzen."
+        },
+        {
+          "text": "Nur Pflanzen, die Grundnahrungsmittel für den Energiebedarf liefern",
+          "korrekt": false,
+          "erklaerung": "Zu eng: Auch sekundärstoffhaltige und Nicht-Nahrungspflanzen sind Nutzpflanzen."
+        },
+        {
+          "text": "Nur Pflanzen, die im großen Maßstab auf Feldern wachsen",
+          "korrekt": false,
+          "erklaerung": "Zu eng: Feldmäßig angebaut werden nur ca. 660 der rund 20 000 genutzten Arten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-002",
+      "einheit": "Allgemeine Einführung",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Pflanzengruppe und Nutzungsform sind richtig?",
+      "optionen": [
+        {
+          "text": "Gewürzpflanzen – sekundärstoffhaltige Nutzpflanzen",
+          "korrekt": true,
+          "erklaerung": "Ebenso Arznei-, Genussmittel- und psychoaktive Pflanzen sowie Süßstofflieferanten."
+        },
+        {
+          "text": "Futterpflanzen – Nicht-Nahrungspflanzen",
+          "korrekt": true,
+          "erklaerung": "Ebenso technisch genutzte Pflanzen und Bodendecker."
+        },
+        {
+          "text": "Arzneipflanzen – Nahrungspflanzen",
+          "korrekt": false,
+          "erklaerung": "Arzneipflanzen zählen zu den sekundärstoffhaltigen Nutzpflanzen."
+        },
+        {
+          "text": "Gemüse und Obst – Nicht-Nahrungspflanzen",
+          "korrekt": false,
+          "erklaerung": "Gemüse, Salat und Obst zählen zu den Nahrungspflanzen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-003",
+      "einheit": "Allgemeine Einführung",
+      "typ": "multi",
+      "frage": "Welche Merkmale kennzeichnen Kulturpflanzen im Unterschied zu Wildpflanzen?",
+      "optionen": [
+        {
+          "text": "Gleichmäßige Keimung und Abreife",
+          "korrekt": true,
+          "erklaerung": "Ergebnis der Züchtung; Wildpflanzen keimen und reifen ungleich."
+        },
+        {
+          "text": "Gute Erntbarkeit und technische Bearbeitung",
+          "korrekt": true,
+          "erklaerung": "Ein Ziel der gezielten Züchtung."
+        },
+        {
+          "text": "Gezielte Kultivierung und Züchtung auf Ertragssicherung",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Spontanes Auftreten ohne züchterische Veränderung",
+          "korrekt": false,
+          "erklaerung": "Das kennzeichnet Wildpflanzen wie Holunder oder Sanddorn."
+        },
+        {
+          "text": "Geringe Erträge bei minderer Qualität",
+          "korrekt": false,
+          "erklaerung": "Das kennzeichnet Wildpflanzen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-004",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Welche dieser Pflanzen gehört zu den sechs Arten, die über 60 % der globalen Kalorienversorgung liefern?",
+      "optionen": [
+        {
+          "text": "Maniok",
+          "korrekt": true,
+          "erklaerung": "Die sechs Arten sind Weizen, Reis, Mais, Kartoffel, Süßkartoffel und Maniok."
+        },
+        {
+          "text": "Gerste",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den sechs genannten Arten."
+        },
+        {
+          "text": "Sojabohne",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den sechs genannten Arten."
+        },
+        {
+          "text": "Hafer",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den sechs genannten Arten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-005",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Zu welcher Familie gehört die Gerste (Hordeum vulgare)?",
+      "optionen": [
+        {
+          "text": "Poaceae (Süßgräser)",
+          "korrekt": true,
+          "erklaerung": "Ordnung Poales, Familie Poaceae, Gattung Hordeum."
+        },
+        {
+          "text": "Leguminoseae (Hülsenfrüchte)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Erbsen und Bohnen, nicht Getreide."
+        },
+        {
+          "text": "Crucifereae (Kreuzblütler)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Kohl und Raps, nicht Getreide."
+        },
+        {
+          "text": "Monokotyledonae (Einkeimblättrige)",
+          "korrekt": false,
+          "erklaerung": "Das ist die Klasse der Gerste, nicht ihre Familie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-006",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Welche Voraussetzung muss eine Sorte für die Zulassung beim Bundessortenamt erfüllen?",
+      "optionen": [
+        {
+          "text": "Homogenität",
+          "korrekt": true,
+          "erklaerung": "Weitere Voraussetzungen: Unterscheidbarkeit, Beständigkeit, landeskultureller Wert, eingetragene Sortenbezeichnung."
+        },
+        {
+          "text": "Anbau im Genzentrum der Art",
+          "korrekt": false,
+          "erklaerung": "Das Genzentrum ist das Herkunftsgebiet, keine Zulassungsvoraussetzung."
+        },
+        {
+          "text": "Ein Mindestertrag pro Hektar",
+          "korrekt": false,
+          "erklaerung": "Nicht unter den Voraussetzungen auf der Folie."
+        },
+        {
+          "text": "Herkunft aus ökologischem Anbau",
+          "korrekt": false,
+          "erklaerung": "Nicht unter den Voraussetzungen auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-007",
+      "einheit": "Allgemeine Einführung",
+      "typ": "multi",
+      "frage": "Welche Ziele der Pflanzenzüchtung nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Verminderung qualitätsbeeinträchtigender Stoffe wie Glucosinolate",
+          "korrekt": true,
+          "erklaerung": "Ebenso blausäurehaltige Substanzen und Bitterstoffe."
+        },
+        {
+          "text": "Verkürzung der Vegetationszeit",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Ertragssicherung durch Widerstandsfähigkeit gegen Schädlinge",
+          "korrekt": true,
+          "erklaerung": "Ebenso Unempfindlichkeit gegen Witterung."
+        },
+        {
+          "text": "Erhöhung des Gehalts an Bitterstoffen",
+          "korrekt": false,
+          "erklaerung": "Bitterstoffe sollen gerade vermindert werden."
+        },
+        {
+          "text": "Verlängerung der Vegetationszeit",
+          "korrekt": false,
+          "erklaerung": "Ziel ist eine Verkürzung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-008",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Welches Zuchtziel nennt die Vorlesung für Raps als Lebensmittel?",
+      "optionen": [
+        {
+          "text": "Reduktion der Erucasäure-Konzentration",
+          "korrekt": true,
+          "erklaerung": "Ebenso weniger Glucosinolate und Phenole, mehr Tocopherol und Resveratrol."
+        },
+        {
+          "text": "Erhöhung der Glucosinolat-Konzentration",
+          "korrekt": false,
+          "erklaerung": "Unerwünschte Glucosinolate sollen reduziert werden."
+        },
+        {
+          "text": "Senkung des Tocopherol-Gehalts",
+          "korrekt": false,
+          "erklaerung": "Höhere Tocopherol-Gehalte (Vitamin E) sind erwünscht."
+        },
+        {
+          "text": "Erhöhung des Sinapin-Gehalts",
+          "korrekt": false,
+          "erklaerung": "Sinapin zählt zu den unerwünschten Phenolen, die reduziert werden sollen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-009",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Was kennzeichnet die Hybridzüchtung?",
+      "optionen": [
+        {
+          "text": "Kreuzung reinerbiger Linien, deren Nachkommen den Heterosiseffekt zeigen",
+          "korrekt": true,
+          "erklaerung": "Die Nachkommen sind ertragsreicher und widerstandsfähiger."
+        },
+        {
+          "text": "Gezielte Kreuzung von bereits vorhandenen Sorten",
+          "korrekt": false,
+          "erklaerung": "Das ist die Kreuzungszüchtung."
+        },
+        {
+          "text": "Auslösen von Mutationen durch Strahlung oder Chemikalien",
+          "korrekt": false,
+          "erklaerung": "Das ist die Mutationszüchtung (Mutagenese)."
+        },
+        {
+          "text": "Gezielte Mutation an einer definierten Stelle im Genom",
+          "korrekt": false,
+          "erklaerung": "Das ist Genome Editing."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-010",
+      "einheit": "Allgemeine Einführung",
+      "typ": "multi",
+      "frage": "Welche Beschreibungen von Züchtungsmethoden sind richtig?",
+      "optionen": [
+        {
+          "text": "Mutationszüchtung: Mutationen werden durch Strahlung oder Chemikalien ausgelöst",
+          "korrekt": true,
+          "erklaerung": "Z. B. Röntgen- oder Gammastrahlen bzw. Ethylmethansulfat."
+        },
+        {
+          "text": "Cis-Gentechnologie: Es werden nur Gene der jeweils eigenen Art eingeführt",
+          "korrekt": true,
+          "erklaerung": "Keine artfremden Gene oder Genkonstrukte."
+        },
+        {
+          "text": "Genome Editing: gezielte Mutation an einer definierten Stelle im Genom",
+          "korrekt": true,
+          "erklaerung": "Mit Werkzeugen wie Sonde und Schneideprotein."
+        },
+        {
+          "text": "Kreuzungszüchtung: Kreuzung reinerbiger Linien mit Heterosiseffekt",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Hybridzüchtung."
+        },
+        {
+          "text": "Gewebekultur: Einführung artfremder Gene in das Genom der Pflanze",
+          "korrekt": false,
+          "erklaerung": "Gewebekultur ist die In-vitro-Vermehrung; artfremde Gene bringt die Gentechnologie ein."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-011",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Wie hat sich die weltweite Ackerfläche pro Einwohner laut FAO entwickelt?",
+      "optionen": [
+        {
+          "text": "Sie sank von 0,42 ha (1961) auf 0,19 ha (2014)",
+          "korrekt": true,
+          "erklaerung": "Für 2050 werden nur noch 0,16 ha geschätzt."
+        },
+        {
+          "text": "Sie stieg von 0,19 ha (1961) auf 0,42 ha (2014)",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Die Fläche pro Kopf nimmt ab."
+        },
+        {
+          "text": "Sie blieb seit 1961 bei etwa 0,4 ha konstant",
+          "korrekt": false,
+          "erklaerung": "Die Weltbevölkerung wuchs viel stärker als die Ackerfläche."
+        },
+        {
+          "text": "Sie sank, weil die gesamte Ackerfläche schrumpfte",
+          "korrekt": false,
+          "erklaerung": "Die Ackerfläche wuchs leicht (1,29 auf 1,42 Mrd. ha); die Bevölkerung wuchs stärker."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 29",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "lmp-einf-012",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Was beschreibt das Schlagwort „Teller – Trog – Tank“?",
+      "optionen": [
+        {
+          "text": "Die Konkurrenz um Anbauflächen für Nahrung, Futter und Bioenergie",
+          "korrekt": true,
+          "erklaerung": "Verdrängungswettbewerb: weniger Fläche für Nahrungsmittel, steigende Preise für Mais, Weizen und Reis."
+        },
+        {
+          "text": "Die drei Verarbeitungsstufen eines Getreides bis zum Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Es geht um konkurrierende Nutzungen, nicht um Verarbeitungsstufen."
+        },
+        {
+          "text": "Die Einteilung der Nutzpflanzen nach ihrem Ernteorgan",
+          "korrekt": false,
+          "erklaerung": "Die Einteilung nach Ernteorgan ist ein anderes Klassifizierungssystem."
+        },
+        {
+          "text": "Die drei Hauptanbaugebiete für Getreide weltweit",
+          "korrekt": false,
+          "erklaerung": "Es geht um Verwendungen, nicht um Regionen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 34",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}
