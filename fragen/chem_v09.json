@@ -1,0 +1,468 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v09-001",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Kraft, Arbeit und Energie treffen zu?",
+      "optionen": [
+        {
+          "text": "Kraft ist F = m · a, ihre Einheit ist Newton",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Arbeit ist W = F · s",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Energie wird nur umgewandelt, nicht erzeugt oder vernichtet",
+          "korrekt": true,
+          "erklaerung": "Erster Hauptsatz der Thermodynamik."
+        },
+        {
+          "text": "Arbeit wird in Newton gemessen",
+          "korrekt": false,
+          "erklaerung": "Arbeit hat die Einheit N · m."
+        },
+        {
+          "text": "Energie kann bei einer Reaktion aus dem Nichts entstehen",
+          "korrekt": false,
+          "erklaerung": "Das widerspricht der Energieerhaltung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 4–5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-002",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Ein Körper mit 2 kg bewegt sich mit 3 m/s. Wie groß ist seine kinetische Energie?",
+      "optionen": [
+        {
+          "text": "9 J",
+          "korrekt": true,
+          "erklaerung": "E = ½ · 2 kg · (3 m/s)² = 9 J."
+        },
+        {
+          "text": "18 J",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt der Faktor ½."
+        },
+        {
+          "text": "3 J",
+          "korrekt": false,
+          "erklaerung": "Hier wurde v nicht quadriert."
+        },
+        {
+          "text": "6 J",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur m · v gerechnet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-003",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Wie viel Kelvin entsprechen 25 °C?",
+      "optionen": [
+        {
+          "text": "298,15 K",
+          "korrekt": true,
+          "erklaerung": "T = 25 + 273,15."
+        },
+        {
+          "text": "248,15 K",
+          "korrekt": false,
+          "erklaerung": "Hier wurde 25 von 273,15 abgezogen."
+        },
+        {
+          "text": "25 K",
+          "korrekt": false,
+          "erklaerung": "Celsius und Kelvin haben verschiedene Nullpunkte."
+        },
+        {
+          "text": "−248,15 K",
+          "korrekt": false,
+          "erklaerung": "Kelvin-Werte sind nie negativ; 0 K ist der absolute Nullpunkt."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-004",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Wie viel Joule sind 2 kcal?",
+      "optionen": [
+        {
+          "text": "8373,6 J",
+          "korrekt": true,
+          "erklaerung": "2000 cal · 4,1868 J/cal."
+        },
+        {
+          "text": "477,7 J",
+          "korrekt": false,
+          "erklaerung": "Hier wurde durch 4,1868 geteilt statt multipliziert."
+        },
+        {
+          "text": "8,37 J",
+          "korrekt": false,
+          "erklaerung": "Hier wurden kcal nicht in cal umgerechnet."
+        },
+        {
+          "text": "2000 J",
+          "korrekt": false,
+          "erklaerung": "Hier wurden Kalorien mit Joule gleichgesetzt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-005",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Im Kalorimeter ist C_gesamt = 10 kJ/K. Die Temperatur steigt von 20 °C auf 23 °C. Wie viel Wärme wurde frei?",
+      "optionen": [
+        {
+          "text": "30 kJ",
+          "korrekt": true,
+          "erklaerung": "Q = C · (T₂ − T₁) = 10 kJ/K · 3 K."
+        },
+        {
+          "text": "230 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur mit T₂ statt mit der Differenz gerechnet."
+        },
+        {
+          "text": "200 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur mit T₁ gerechnet."
+        },
+        {
+          "text": "0,3 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde ΔT durch C geteilt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-006",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Wie viel Energie liefern 10 g Fett und 20 g Zucker? (Fett 9 kcal/g, Zucker 4 kcal/g)",
+      "optionen": [
+        {
+          "text": "170 kcal",
+          "korrekt": true,
+          "erklaerung": "10 · 9 + 20 · 4 = 90 + 80."
+        },
+        {
+          "text": "220 kcal",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Brennwerte vertauscht: 10 · 4 + 20 · 9."
+        },
+        {
+          "text": "130 kcal",
+          "korrekt": false,
+          "erklaerung": "Hier wurden beide Brennwerte nur mit 10 g gerechnet."
+        },
+        {
+          "text": "390 kcal",
+          "korrekt": false,
+          "erklaerung": "Hier wurden 30 g mit 13 kcal/g gerechnet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-007",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Wie hängen Reaktionsenergie ΔU und Reaktionsenthalpie ΔH zusammen?",
+      "optionen": [
+        {
+          "text": "ΔH = ΔU + p · ΔV",
+          "korrekt": true,
+          "erklaerung": "Die Reaktionsenthalpie ist die Reaktionswärme."
+        },
+        {
+          "text": "ΔH = ΔU − U₁",
+          "korrekt": false,
+          "erklaerung": "ΔU ist bereits die Differenz U₂ − U₁."
+        },
+        {
+          "text": "ΔH = p · ΔV − ΔU",
+          "korrekt": false,
+          "erklaerung": "Die Volumenarbeit wird zu ΔU addiert."
+        },
+        {
+          "text": "ΔH = ΔU / ΔV",
+          "korrekt": false,
+          "erklaerung": "ΔH und ΔU sind Energien, kein Quotient."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 11–12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-008",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Für C + O₂ → CO₂ gilt ΔH = −393,5 kJ/mol. Was trifft zu?",
+      "optionen": [
+        {
+          "text": "Die Reaktion ist exotherm, das System gibt Wärme ab",
+          "korrekt": true,
+          "erklaerung": "ΔH < 0 bedeutet Energieabgabe."
+        },
+        {
+          "text": "Die Reaktion ist endotherm, das System nimmt Wärme auf",
+          "korrekt": false,
+          "erklaerung": "Endotherm hieße ΔH > 0."
+        },
+        {
+          "text": "Die Reaktion ist exotherm, das System nimmt Wärme auf",
+          "korrekt": false,
+          "erklaerung": "Exotherm heißt, Wärme wird abgegeben."
+        },
+        {
+          "text": "Die Reaktion ist endotherm, das System gibt Wärme ab",
+          "korrekt": false,
+          "erklaerung": "Bei negativem ΔH ist sie exotherm."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-009",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Reaktionsenthalpien treffen zu?",
+      "optionen": [
+        {
+          "text": "Vergleichbare Werte werden bei 25 °C und 101,3 kPa gemessen",
+          "korrekt": true,
+          "erklaerung": "Das sind die Standardbedingungen."
+        },
+        {
+          "text": "Sie beziehen sich auf die Stoffmenge n = 1 mol",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 13."
+        },
+        {
+          "text": "Sie hängen von ihrer Umgebung ab",
+          "korrekt": true,
+          "erklaerung": "Deshalb braucht man Standardbedingungen."
+        },
+        {
+          "text": "Standardbedingungen sind 0 °C und 101,3 kPa",
+          "korrekt": false,
+          "erklaerung": "In der Vorlesung: 25 °C."
+        },
+        {
+          "text": "Sie werden pro Gramm Edukt angegeben",
+          "korrekt": false,
+          "erklaerung": "Sie werden pro mol angegeben (kJ/mol)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 13, 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-010",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "C + ½ O₂ → CO hat ΔH = −110,5 kJ/mol, CO + ½ O₂ → CO₂ hat ΔH = −283,0 kJ/mol. Wie groß ist ΔH für C + O₂ → CO₂?",
+      "optionen": [
+        {
+          "text": "−393,5 kJ/mol",
+          "korrekt": true,
+          "erklaerung": "Satz von Hess: Die Enthalpien der Teilreaktionen werden addiert."
+        },
+        {
+          "text": "−172,5 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde subtrahiert statt addiert."
+        },
+        {
+          "text": "+393,5 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Das Vorzeichen stimmt nicht; beide Teilreaktionen sind exotherm."
+        },
+        {
+          "text": "−283,0 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt die erste Teilreaktion."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-011",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Berechne ΔH⁰ für 2 CO + O₂ → 2 CO₂. ΔH_f⁰(CO) = −110,5 kJ/mol, ΔH_f⁰(CO₂) = −393,5 kJ/mol.",
+      "optionen": [
+        {
+          "text": "−566 kJ",
+          "korrekt": true,
+          "erklaerung": "2 · (−393,5) − 2 · (−110,5) − 0 = −787 + 221. Elemente wie O₂ zählen 0."
+        },
+        {
+          "text": "−283 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Koeffizienten 2 vergessen."
+        },
+        {
+          "text": "−1008 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Werte der Edukte addiert statt abgezogen."
+        },
+        {
+          "text": "+566 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Edukte minus Produkte gerechnet."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 15–17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-012",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "single",
+      "frage": "Die vollständige Spaltung von H₂O in 2 H und O benötigt 926 kJ/mol. Wie groß ist die mittlere Bindungsenergie einer O–H-Bindung?",
+      "optionen": [
+        {
+          "text": "463 kJ/mol",
+          "korrekt": true,
+          "erklaerung": "Wasser hat zwei O–H-Bindungen: 926 / 2."
+        },
+        {
+          "text": "926 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Das gilt für beide Bindungen zusammen."
+        },
+        {
+          "text": "309 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde durch die drei Atome geteilt statt durch die zwei Bindungen."
+        },
+        {
+          "text": "1852 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde verdoppelt statt halbiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v09-013",
+      "einheit": "V09 Energieumsatz chemischer Reaktionen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Bindungsenergien treffen zu?",
+      "optionen": [
+        {
+          "text": "Zum Aufbrechen einer Bindung muss Energie aufgewendet werden (ΔH > 0)",
+          "korrekt": true,
+          "erklaerung": "Das ist die Dissoziationsenergie."
+        },
+        {
+          "text": "Die Bindungsenergie nimmt von der Einfach- zur Dreifachbindung zu",
+          "korrekt": true,
+          "erklaerung": "Einfach < Doppel < Dreifach."
+        },
+        {
+          "text": "Die Stärke einer Bindung hängt von der Molekülstruktur ab",
+          "korrekt": true,
+          "erklaerung": "Eine C–C-Bindung kann je nach Molekül stärker oder schwächer sein."
+        },
+        {
+          "text": "Beim Aufbrechen einer Bindung wird Energie frei",
+          "korrekt": false,
+          "erklaerung": "Dafür muss Energie aufgewendet werden."
+        },
+        {
+          "text": "Eine Doppelbindung ist schwächer als eine Einfachbindung",
+          "korrekt": false,
+          "erklaerung": "Die Bindungsenergie steigt mit der Zahl der Bindungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 18–20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v14-001",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "multi",
+      "frage": "Welche Eigenschaften von Säuren nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Sie haben einen pH-Wert unter 7",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Sie sind ätzend und können Metall oder organisches Material zerstören",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Saure Lösungen leiten den elektrischen Strom",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Sie haben einen pH-Wert über 7",
+          "korrekt": false,
+          "erklaerung": "Das gilt für basische Lösungen."
+        },
+        {
+          "text": "Die Reaktion einer Säure mit einer Base heißt Hydratisierung",
+          "korrekt": false,
+          "erklaerung": "Sie heißt Neutralisation."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-002",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Was ist eine Base nach Arrhenius?",
+      "optionen": [
+        {
+          "text": "Ein Stoff, der in wässriger Lösung OH⁻-Ionen abgibt",
+          "korrekt": true,
+          "erklaerung": "Arrhenius-Konzept, beschränkt auf wässrige Lösungen."
+        },
+        {
+          "text": "Ein Stoff, der Protonen (H⁺) aufnimmt",
+          "korrekt": false,
+          "erklaerung": "Das ist die Definition nach Brønsted."
+        },
+        {
+          "text": "Ein Teilchen mit einem freien Elektronenpaar",
+          "korrekt": false,
+          "erklaerung": "Das ist die Definition nach Lewis."
+        },
+        {
+          "text": "Ein Teilchen mit einer Elektronenpaarlücke",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Lewis-Säure."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 5, 6, 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-003",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Welche Rolle spielt Wasser in HCl + H₂O ⇌ H₃O⁺ + Cl⁻ nach Brønsted?",
+      "optionen": [
+        {
+          "text": "Base, denn es nimmt ein Proton auf",
+          "korrekt": true,
+          "erklaerung": "Wasser ist hier Protonenakzeptor."
+        },
+        {
+          "text": "Säure, denn es gibt ein Proton ab",
+          "korrekt": false,
+          "erklaerung": "Das Proton gibt HCl ab."
+        },
+        {
+          "text": "Säure, denn es nimmt ein Proton auf",
+          "korrekt": false,
+          "erklaerung": "Wer ein Proton aufnimmt, ist eine Base."
+        },
+        {
+          "text": "Keine, Wasser ist nur Lösungsmittel",
+          "korrekt": false,
+          "erklaerung": "Wasser reagiert hier zu H₃O⁺."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-004",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Welche konjugierte Base gehört zur Säure HCl?",
+      "optionen": [
+        {
+          "text": "Cl⁻",
+          "korrekt": true,
+          "erklaerung": "HCl gibt ein Proton ab und wird zu Cl⁻."
+        },
+        {
+          "text": "H₃O⁺",
+          "korrekt": false,
+          "erklaerung": "H₃O⁺ ist die konjugierte Säure zur Base H₂O."
+        },
+        {
+          "text": "H₂O",
+          "korrekt": false,
+          "erklaerung": "H₂O bildet mit H₃O⁺ ein Säure-Base-Paar."
+        },
+        {
+          "text": "OH⁻",
+          "korrekt": false,
+          "erklaerung": "OH⁻ entsteht hier nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-005",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Eine wässrige Lösung hat einen pOH-Wert von 3. Welchen pH-Wert hat sie?",
+      "optionen": [
+        {
+          "text": "11",
+          "korrekt": true,
+          "erklaerung": "pH + pOH = 14, also pH = 14 − 3."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "pH und pOH wurden gleichgesetzt."
+        },
+        {
+          "text": "17",
+          "korrekt": false,
+          "erklaerung": "Hier wurde addiert statt subtrahiert."
+        },
+        {
+          "text": "7",
+          "korrekt": false,
+          "erklaerung": "7 gilt nur für neutrale Lösungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-006",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Eine starke Säure liegt vollständig dissoziiert vor, c(H₃O⁺) = 0,001 mol/L. Welchen pH-Wert hat die Lösung?",
+      "optionen": [
+        {
+          "text": "3",
+          "korrekt": true,
+          "erklaerung": "pH = −lg c(H₃O⁺) = −lg 10⁻³."
+        },
+        {
+          "text": "−3",
+          "korrekt": false,
+          "erklaerung": "Das Minuszeichen in der Definition wurde vergessen."
+        },
+        {
+          "text": "11",
+          "korrekt": false,
+          "erklaerung": "Das ist der pOH-Wert, nicht der pH-Wert."
+        },
+        {
+          "text": "0,001",
+          "korrekt": false,
+          "erklaerung": "Das ist die Konzentration, nicht der pH-Wert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 9–10",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Die Formel pH = −lg c(H₃O⁺) steht in V14 nur in der Grafik; ausdrücklich erst in V15 (Säuren & Basen II), Folie 6."
+    },
+    {
+      "id": "chem-v14-007",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Was gilt nach Brønsted für eine sehr starke Säure?",
+      "optionen": [
+        {
+          "text": "Ihre konjugierte Base ist sehr schwach",
+          "korrekt": true,
+          "erklaerung": "Je stärker die Säure, desto schwächer ihre konjugierte Base."
+        },
+        {
+          "text": "Ihre konjugierte Base ist ebenfalls sehr stark",
+          "korrekt": false,
+          "erklaerung": "Säure- und Basenstärke im Paar verhalten sich umgekehrt."
+        },
+        {
+          "text": "Sie hat eine geringe Tendenz, Protonen abzugeben",
+          "korrekt": false,
+          "erklaerung": "Starke Säuren geben Protonen leicht ab."
+        },
+        {
+          "text": "Sie bildet ein sehr instabiles Anion",
+          "korrekt": false,
+          "erklaerung": "Starke Säure bedeutet stabiles Anion."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-008",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "multi",
+      "frage": "Welche Säuren sind Sauerstoffsäuren?",
+      "optionen": [
+        {
+          "text": "H₂SO₄",
+          "korrekt": true,
+          "erklaerung": "Schwefelsäure enthält Sauerstoff."
+        },
+        {
+          "text": "H₃PO₄",
+          "korrekt": true,
+          "erklaerung": "Phosphorsäure enthält Sauerstoff."
+        },
+        {
+          "text": "HNO₃",
+          "korrekt": true,
+          "erklaerung": "Salpetersäure enthält Sauerstoff."
+        },
+        {
+          "text": "HCl",
+          "korrekt": false,
+          "erklaerung": "Salzsäure ist eine Wasserstoffsäure."
+        },
+        {
+          "text": "HBr",
+          "korrekt": false,
+          "erklaerung": "Bromwasserstoffsäure ist eine Wasserstoffsäure."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-009",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Was sind Säure-Base-Indikatoren?",
+      "optionen": [
+        {
+          "text": "Organische Farbstoffe, die als schwache Säuren ihre Farbe mit dem pH-Wert ändern",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 14."
+        },
+        {
+          "text": "Starke Säuren, die den pH-Wert einer Lösung konstant halten",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eher Säureregulatoren bzw. Puffer."
+        },
+        {
+          "text": "Elektroden, mit denen der pH-Wert elektrochemisch gemessen wird",
+          "korrekt": false,
+          "erklaerung": "Das ist ein pH-Meter."
+        },
+        {
+          "text": "Anorganische Salze, die bei jedem pH-Wert farblos bleiben",
+          "korrekt": false,
+          "erklaerung": "Indikatoren ändern ihre Farbe."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-010",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "multi",
+      "frage": "Welche Teilchen sind Lewis-Säuren?",
+      "optionen": [
+        {
+          "text": "H⁺",
+          "korrekt": true,
+          "erklaerung": "Protonen haben eine Elektronenpaarlücke."
+        },
+        {
+          "text": "Cu²⁺",
+          "korrekt": true,
+          "erklaerung": "Kationen wie Cu²⁺ sind Lewis-Säuren."
+        },
+        {
+          "text": "Fe³⁺",
+          "korrekt": true,
+          "erklaerung": "Kationen wie Fe³⁺ sind Lewis-Säuren."
+        },
+        {
+          "text": "Cl⁻",
+          "korrekt": false,
+          "erklaerung": "Cl⁻ hat freie Elektronenpaare und ist eine Lewis-Base."
+        },
+        {
+          "text": "H₂O",
+          "korrekt": false,
+          "erklaerung": "Wasser hat freie Elektronenpaare und wirkt als Lewis-Base."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 16–17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-011",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Wie werden harte Lewis-Säuren und -Basen beschrieben?",
+      "optionen": [
+        {
+          "text": "Klein und wenig polarisierbar",
+          "korrekt": true,
+          "erklaerung": "Weiche sind groß und leicht polarisierbar."
+        },
+        {
+          "text": "Groß und leicht polarisierbar",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt weiche Lewis-Säuren und -Basen."
+        },
+        {
+          "text": "Klein und leicht polarisierbar",
+          "korrekt": false,
+          "erklaerung": "Kleine Teilchen sind wenig polarisierbar."
+        },
+        {
+          "text": "Groß und wenig polarisierbar",
+          "korrekt": false,
+          "erklaerung": "Große Teilchen sind leicht polarisierbar."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-012",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Wie unterscheiden sich Säureregulatoren von Säuerungsmitteln?",
+      "optionen": [
+        {
+          "text": "Säureregulatoren halten den pH-Wert konstant, Säuerungsmittel geben sauren Geschmack",
+          "korrekt": true,
+          "erklaerung": "Säureregulatoren dienen nicht der Geschmacksveränderung."
+        },
+        {
+          "text": "Säureregulatoren geben sauren Geschmack, Säuerungsmittel halten den pH-Wert konstant",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Säureregulatoren sind starke Säuren, Säuerungsmittel schwache",
+          "korrekt": false,
+          "erklaerung": "Säureregulatoren sind mittelstarke bis schwache Säuren."
+        },
+        {
+          "text": "Säureregulatoren kommen nur in Softdrinks vor, Säuerungsmittel nur in Backwaren",
+          "korrekt": false,
+          "erklaerung": "Beide sind in vielen Lebensmitteln enthalten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 18–20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v14-013",
+      "einheit": "V14 Säuren und Basen I",
+      "typ": "single",
+      "frage": "Unterhalb welchen pH-Werts wächst Clostridium botulinum laut Vorlesung nicht mehr?",
+      "optionen": [
+        {
+          "text": "4,5",
+          "korrekt": true,
+          "erklaerung": "Wichtig für Konservengemüse."
+        },
+        {
+          "text": "7,0",
+          "korrekt": false,
+          "erklaerung": "pH 7 ist neutral; das reicht nicht zur Hemmung."
+        },
+        {
+          "text": "2,0",
+          "korrekt": false,
+          "erklaerung": "Die Grenze liegt höher."
+        },
+        {
+          "text": "6,5",
+          "korrekt": false,
+          "erklaerung": "Die Grenze liegt niedriger."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

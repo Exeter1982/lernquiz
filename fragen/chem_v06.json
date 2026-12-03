@@ -1,0 +1,541 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v06-001",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "multi",
+      "frage": "Welche Grundregeln gelten im Elektronenpaar-Abstoßungs-Modell (VSEPR)?",
+      "optionen": [
+        {
+          "text": "Man geht von einem Zentralatom aus",
+          "korrekt": true,
+          "erklaerung": "Regel 1 auf Folie 4."
+        },
+        {
+          "text": "Die Elektronenpaare stoßen sich ab und suchen maximalen Abstand",
+          "korrekt": true,
+          "erklaerung": "Regel 2 auf Folie 4."
+        },
+        {
+          "text": "Bindende und nicht-bindende Elektronenpaare des Zentralatoms zählen mit",
+          "korrekt": true,
+          "erklaerung": "Regel 3 auf Folie 4."
+        },
+        {
+          "text": "Nur die bindenden Elektronenpaare beeinflussen die Geometrie",
+          "korrekt": false,
+          "erklaerung": "Auch freie Elektronenpaare werden berücksichtigt."
+        },
+        {
+          "text": "Für die Benennung zählen auch die freien Elektronenpaare",
+          "korrekt": false,
+          "erklaerung": "Benannt wird nur nach den Bindungen zu Nachbaratomen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-002",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Welche Anordnung hat ein Molekül mit zwei bindenden und keinem freien Elektronenpaar am Zentralatom, z. B. BeI₂?",
+      "optionen": [
+        {
+          "text": "Linear mit 180°",
+          "korrekt": true,
+          "erklaerung": "Die Nachbaratome liegen sich gegenüber."
+        },
+        {
+          "text": "Gewinkelt mit 104,5°",
+          "korrekt": false,
+          "erklaerung": "Das gilt für H₂O mit zwei freien Elektronenpaaren."
+        },
+        {
+          "text": "Trigonal planar mit 120°",
+          "korrekt": false,
+          "erklaerung": "Das gilt für drei bindende Elektronenpaare."
+        },
+        {
+          "text": "Tetraedrisch mit 109,5°",
+          "korrekt": false,
+          "erklaerung": "Das gilt für vier bindende Elektronenpaare."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-003",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "BF₃ hat drei bindende Elektronenpaare und kein freies. Wie groß ist der Bindungswinkel?",
+      "optionen": [
+        {
+          "text": "120°",
+          "korrekt": true,
+          "erklaerung": "Trigonal planar: 360° / 3 = 120°."
+        },
+        {
+          "text": "109,5°",
+          "korrekt": false,
+          "erklaerung": "Das ist der Tetraederwinkel bei vier Elektronenpaaren."
+        },
+        {
+          "text": "90°",
+          "korrekt": false,
+          "erklaerung": "Das ist der Winkel im Oktaeder."
+        },
+        {
+          "text": "180°",
+          "korrekt": false,
+          "erklaerung": "Das ist der Winkel bei linearer Anordnung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-004",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Warum ist der Bindungswinkel in SnCl₂ kleiner als 120°?",
+      "optionen": [
+        {
+          "text": "Das freie Elektronenpaar braucht mehr Platz und drückt die Nachbaratome zusammen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 7."
+        },
+        {
+          "text": "Die Chloratome ziehen sich gegenseitig an und rücken zusammen",
+          "korrekt": false,
+          "erklaerung": "Die Nachbaratome werden vom freien Elektronenpaar zusammengedrückt."
+        },
+        {
+          "text": "Zinn hat keine freien Elektronenpaare, nur zwei Bindungen",
+          "korrekt": false,
+          "erklaerung": "SnCl₂ hat 2 bindende und 1 freies Elektronenpaar."
+        },
+        {
+          "text": "Die Bindungen zum Zinn sind Doppelbindungen und daher kürzer",
+          "korrekt": false,
+          "erklaerung": "Mit Doppelbindungen hat der kleinere Winkel nichts zu tun."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 7, 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-005",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Molekül, Anordnung und Bindungswinkel stimmen?",
+      "optionen": [
+        {
+          "text": "CH₄: tetraedrisch, 109,5°",
+          "korrekt": true,
+          "erklaerung": "Vier bindende Elektronenpaare."
+        },
+        {
+          "text": "NH₃: trigonal-pyramidal, 107°",
+          "korrekt": true,
+          "erklaerung": "Drei bindende und ein freies Elektronenpaar."
+        },
+        {
+          "text": "H₂O: gewinkelt, 104,5°",
+          "korrekt": true,
+          "erklaerung": "Zwei bindende und zwei freie Elektronenpaare."
+        },
+        {
+          "text": "H₂O: linear, 180°",
+          "korrekt": false,
+          "erklaerung": "Die zwei freien Elektronenpaare am Sauerstoff führen zur gewinkelten Form."
+        },
+        {
+          "text": "NH₃: trigonal planar, 120°",
+          "korrekt": false,
+          "erklaerung": "Das freie Elektronenpaar am Stickstoff führt zur Pyramide."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 8–9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-006",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Welche Anordnung hat SF₆ mit sechs bindenden Elektronenpaaren?",
+      "optionen": [
+        {
+          "text": "Oktaedrisch mit 90°",
+          "korrekt": true,
+          "erklaerung": "Alle Bindungen sind gleich lang."
+        },
+        {
+          "text": "Trigonal bipyramidal mit 120° und 90°",
+          "korrekt": false,
+          "erklaerung": "Das gilt für fünf Elektronenpaare, z. B. PF₅."
+        },
+        {
+          "text": "Tetraedrisch mit 109,5°",
+          "korrekt": false,
+          "erklaerung": "Das gilt für vier Elektronenpaare."
+        },
+        {
+          "text": "Quadratisch planar mit 90°",
+          "korrekt": false,
+          "erklaerung": "Das gilt für 4 bindende und 2 freie Elektronenpaare."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-007",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Welche Positionen besetzen freie Elektronenpaare bei einer trigonal bipyramidalen Grundform?",
+      "optionen": [
+        {
+          "text": "Die äquatorialen Positionen",
+          "korrekt": true,
+          "erklaerung": "Dort ist die Abstoßung geringer, das ist energetisch günstiger."
+        },
+        {
+          "text": "Die axialen Positionen",
+          "korrekt": false,
+          "erklaerung": "Dort wäre die Abstoßung größer."
+        },
+        {
+          "text": "Abwechselnd axial und äquatorial",
+          "korrekt": false,
+          "erklaerung": "Freie Elektronenpaare besetzen die äquatorialen Positionen."
+        },
+        {
+          "text": "Die Position des Zentralatoms",
+          "korrekt": false,
+          "erklaerung": "Das Zentralatom bleibt in der Mitte."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-008",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "multi",
+      "frage": "Welche Moleküle sind laut Vorlesung Ausnahmen von der Oktettregel?",
+      "optionen": [
+        {
+          "text": "NO, weil der Stickstoff nur 7 Elektronen hat",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 14."
+        },
+        {
+          "text": "BF₃, weil das Bor nur 6 Elektronen hat",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 14."
+        },
+        {
+          "text": "SF₆, weil der Schwefel 12 Elektronen hat",
+          "korrekt": true,
+          "erklaerung": "Oktett-Aufweitung (Hypervalenz)."
+        },
+        {
+          "text": "CH₄, weil der Kohlenstoff 10 Elektronen hat",
+          "korrekt": false,
+          "erklaerung": "Im CH₄ hat C genau 8 Elektronen."
+        },
+        {
+          "text": "H₂O, weil der Sauerstoff nur 4 Elektronen hat",
+          "korrekt": false,
+          "erklaerung": "Im H₂O hat O mit zwei freien Elektronenpaaren 8 Elektronen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-009",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Was entsteht, wenn sich zwei 1s-Orbitale mit umgekehrter Phase überlagern?",
+      "optionen": [
+        {
+          "text": "Ein anti-bindendes σ*-Orbital mit verringerter Ladungsdichte zwischen den Atomen",
+          "korrekt": true,
+          "erklaerung": "Die Wellen löschen sich aus."
+        },
+        {
+          "text": "Ein bindendes σ-Orbital mit erhöhter Ladungsdichte zwischen den Atomen",
+          "korrekt": false,
+          "erklaerung": "Das entsteht bei gleicher Phase."
+        },
+        {
+          "text": "Ein π-Orbital senkrecht zur Bindungsachse",
+          "korrekt": false,
+          "erklaerung": "π-Orbitale entstehen aus p-Orbitalen senkrecht zur Bindungsachse."
+        },
+        {
+          "text": "Ein Elektronengas, in dem sich die Elektronen frei bewegen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Metallbindung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 16–17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-010",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Wie viele Molekülorbitale entstehen aus zwei Atomorbitalen?",
+      "optionen": [
+        {
+          "text": "2",
+          "korrekt": true,
+          "erklaerung": "Anzahl der Atomorbitale = Anzahl der Molekülorbitale."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "Neben dem bindenden entsteht auch ein anti-bindendes Molekülorbital."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "Die Zahl der Orbitale verdoppelt sich nicht."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "Es entstehen ein bindendes und ein anti-bindendes MO."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-011",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "O₂ hat 6 bindende und 2 anti-bindende Elektronen. Wie groß ist die Bindungsordnung?",
+      "optionen": [
+        {
+          "text": "2",
+          "korrekt": true,
+          "erklaerung": "BO = ½ · (6 − 2) = 2, also eine Doppelbindung."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt der Faktor ½."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die anti-bindenden Elektronen nicht abgezogen."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "Hier wurde ½ · (6 − 4) wie bei F₂ gerechnet."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-012",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Was hält ein Metall nach dem Elektronengas-Modell zusammen?",
+      "optionen": [
+        {
+          "text": "Frei bewegliche Elektronen zwischen dicht gepackten Metall-Kationen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 21."
+        },
+        {
+          "text": "Gemeinsame Elektronenpaare zwischen je zwei Metallatomen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die kovalente Bindung."
+        },
+        {
+          "text": "Elektrostatische Anziehung zwischen Kationen und Anionen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Ionenbindung."
+        },
+        {
+          "text": "Freie Elektronenpaare der Metallatome, die sich abstoßen",
+          "korrekt": false,
+          "erklaerung": "Abstoßung hält nichts zusammen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-013",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Warum leitet Lithium elektrischen Strom?",
+      "optionen": [
+        {
+          "text": "Sein Valenzband ist nur halb besetzt, die Elektronen können leere Orbitale nutzen",
+          "korrekt": true,
+          "erklaerung": "Die anti-bindenden Orbitale und das 2p-Band stehen für bewegliche Elektronen bereit."
+        },
+        {
+          "text": "Sein Valenzband ist voll besetzt und vom Leitungsband stark getrennt",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt einen Isolator."
+        },
+        {
+          "text": "Seine 1s-Elektronen sind frei beweglich",
+          "korrekt": false,
+          "erklaerung": "Die 1s-Elektronen sind fest im Atom verankert."
+        },
+        {
+          "text": "Es nimmt Elektronen auf und bildet Anionen",
+          "korrekt": false,
+          "erklaerung": "Metalle geben Valenzelektronen eher ab."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-014",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Leitern, Halbleitern und Isolatoren treffen zu?",
+      "optionen": [
+        {
+          "text": "Im Leiter ist das Valenzband nur teilbesetzt oder überschneidet sich mit einem Leitungsband",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 25."
+        },
+        {
+          "text": "Isolatoren haben ein voll besetztes Valenzband, das stark vom Leitungsband getrennt ist",
+          "korrekt": true,
+          "erklaerung": "Daher findet kein Elektronentransfer statt."
+        },
+        {
+          "text": "Bei Halbleitern steigt die Leitfähigkeit mit der Temperatur",
+          "korrekt": true,
+          "erklaerung": "Die verbotene Zone ist kleiner."
+        },
+        {
+          "text": "Halbleiter haben eine größere verbotene Zone als Isolatoren",
+          "korrekt": false,
+          "erklaerung": "Die verbotene Zone ist bei Halbleitern kleiner."
+        },
+        {
+          "text": "Bei Isolatoren steigt die Leitfähigkeit mit der Temperatur stark an",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Halbleiter."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v06-015",
+      "einheit": "V06 Molekülorbitale und Metallbindung",
+      "typ": "single",
+      "frage": "Wodurch entsteht der metallische Glanz?",
+      "optionen": [
+        {
+          "text": "Angeregte Elektronen fallen in den Grundzustand zurück und strahlen Licht ab",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 24."
+        },
+        {
+          "text": "Die Metall-Kationen reflektieren das Licht an ihrem Atomkern",
+          "korrekt": false,
+          "erklaerung": "Der Glanz kommt von den Elektronen."
+        },
+        {
+          "text": "Die 1s-Elektronen wandern in das Leitungsband",
+          "korrekt": false,
+          "erklaerung": "Die 1s-Elektronen sind fest verankert."
+        },
+        {
+          "text": "Die Metallatome nehmen Elektronen auf und werden zu Anionen",
+          "korrekt": false,
+          "erklaerung": "Metalle geben Elektronen eher ab."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

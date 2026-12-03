@@ -1,0 +1,366 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v20-001",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "single",
+      "frage": "Woraus besteht eine Komplexverbindung?",
+      "optionen": [
+        {
+          "text": "Aus einem Zentralatom mit Elektronenlücke und Liganden mit freiem Elektronenpaar",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 6."
+        },
+        {
+          "text": "Aus einem Zentralatom mit freiem Elektronenpaar und Liganden mit Elektronenlücke",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Aus mehreren Metallatomen, die ein Elektronengas teilen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Metallbindung."
+        },
+        {
+          "text": "Aus Kationen und Anionen, die nur elektrostatisch angezogen werden",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Ionenbindung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-002",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "single",
+      "frage": "Welche Geometrie hat ein Komplex mit der Koordinationszahl 6?",
+      "optionen": [
+        {
+          "text": "Oktaeder",
+          "korrekt": true,
+          "erklaerung": "Koordinationszahl 2: linear, 4: Tetraeder, 6: Oktaeder."
+        },
+        {
+          "text": "Tetraeder",
+          "korrekt": false,
+          "erklaerung": "Das gilt für die Koordinationszahl 4."
+        },
+        {
+          "text": "Linear",
+          "korrekt": false,
+          "erklaerung": "Das gilt für die Koordinationszahl 2."
+        },
+        {
+          "text": "Trigonal planar",
+          "korrekt": false,
+          "erklaerung": "Diese Form nennt die Folie für Komplexe nicht."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-003",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "multi",
+      "frage": "Welche Teilchen können als Liganden wirken?",
+      "optionen": [
+        {
+          "text": "Cl⁻",
+          "korrekt": true,
+          "erklaerung": "Chlorid hat freie Elektronenpaare."
+        },
+        {
+          "text": "H₂O",
+          "korrekt": true,
+          "erklaerung": "Wasser hat freie Elektronenpaare."
+        },
+        {
+          "text": "NH₃",
+          "korrekt": true,
+          "erklaerung": "Ammoniak hat ein freies Elektronenpaar."
+        },
+        {
+          "text": "Ag⁺",
+          "korrekt": false,
+          "erklaerung": "Ag⁺ ist ein typisches Zentralatom (Elektronenlücke)."
+        },
+        {
+          "text": "Cu²⁺",
+          "korrekt": false,
+          "erklaerung": "Cu²⁺ ist ein typisches Zentralatom (Elektronenlücke)."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-004",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "single",
+      "frage": "Wie lassen sich Zentralatom und Liganden im Säure-Base-Konzept einordnen?",
+      "optionen": [
+        {
+          "text": "Das Zentralatom ist eine Lewis-Säure, die Liganden sind Lewis-Basen",
+          "korrekt": true,
+          "erklaerung": "Die Liganden geben ein Elektronenpaar."
+        },
+        {
+          "text": "Das Zentralatom ist eine Lewis-Base, die Liganden sind Lewis-Säuren",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Das Zentralatom ist eine Brønsted-Säure, die Liganden sind Brønsted-Basen",
+          "korrekt": false,
+          "erklaerung": "Es werden keine Protonen übertragen."
+        },
+        {
+          "text": "Beide sind Lewis-Basen",
+          "korrekt": false,
+          "erklaerung": "Das Zentralatom nimmt ein Elektronenpaar auf."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-005",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "single",
+      "frage": "Welche Ladung hat ein Komplex aus einem Fe³⁺-Ion und sechs CN⁻-Liganden?",
+      "optionen": [
+        {
+          "text": "−3",
+          "korrekt": true,
+          "erklaerung": "+3 + 6 · (−1) = −3, daher K₃[Fe(CN)₆]."
+        },
+        {
+          "text": "+3",
+          "korrekt": false,
+          "erklaerung": "Die Ladungen der Liganden wurden nicht berücksichtigt."
+        },
+        {
+          "text": "−6",
+          "korrekt": false,
+          "erklaerung": "Die Ladung des Zentralions wurde vergessen."
+        },
+        {
+          "text": "−9",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Beträge addiert statt die Ladungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-006",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Chelatkomplexen treffen zu?",
+      "optionen": [
+        {
+          "text": "Mehrzähnige Liganden binden mit mehreren Stellen an ein Zentralatom",
+          "korrekt": true,
+          "erklaerung": "Griechisch chele = Krebsschere."
+        },
+        {
+          "text": "Chelatkomplexe sind stabiler als vergleichbare Komplexe mit einzähnigen Liganden",
+          "korrekt": true,
+          "erklaerung": "Das ist der Chelateffekt."
+        },
+        {
+          "text": "EDTA ist ein sechszähniger Ligand",
+          "korrekt": true,
+          "erklaerung": "Es bildet sehr stabile Komplexe mit Metall-Ionen."
+        },
+        {
+          "text": "Carbonat und Oxalat sind einzähnige Liganden",
+          "korrekt": false,
+          "erklaerung": "Sie haben zwei Koordinationsstellen."
+        },
+        {
+          "text": "Chelatkomplexe zerfallen leichter als Komplexe mit einzähnigen Liganden",
+          "korrekt": false,
+          "erklaerung": "Chelatkomplexe sind besonders stabil."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 9–10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-007",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "multi",
+      "frage": "Welche Nomenklaturregeln für Komplexe treffen zu?",
+      "optionen": [
+        {
+          "text": "Im Komplex werden zuerst die Liganden, dann das Zentralatom genannt",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 11."
+        },
+        {
+          "text": "Der neutrale Ligand H₂O heißt „Aqua“",
+          "korrekt": true,
+          "erklaerung": "NH₃ heißt „Ammin“, CO „Carbonyl“."
+        },
+        {
+          "text": "Sechs gleiche Liganden werden mit „hexa“ angegeben",
+          "korrekt": true,
+          "erklaerung": "Griechische Zahlwörter: di, tri, tetra, penta, hexa."
+        },
+        {
+          "text": "Der neutrale Ligand NH₃ heißt „Ammonium“",
+          "korrekt": false,
+          "erklaerung": "Er heißt „Ammin“; Ammonium ist NH₄⁺."
+        },
+        {
+          "text": "Bei salzartigen Komplexen wird das Anion zuerst genannt",
+          "korrekt": false,
+          "erklaerung": "Das Kation wird zuerst genannt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-008",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "single",
+      "frage": "Wann kann im Komplex [Co(NH₃)₆]³⁺ Ammoniak gegen Wasser ausgetauscht werden?",
+      "optionen": [
+        {
+          "text": "In saurer Lösung, weil Ammoniak protoniert wird",
+          "korrekt": true,
+          "erklaerung": "In reinem Wasser ist der Komplex thermodynamisch stabil."
+        },
+        {
+          "text": "In reinem Wasser, weil der Komplex dort sofort zerfällt",
+          "korrekt": false,
+          "erklaerung": "In Wasser ist er stabil, es findet kein Austausch statt."
+        },
+        {
+          "text": "Nur bei sehr tiefen Temperaturen",
+          "korrekt": false,
+          "erklaerung": "Laut Vorlesung entscheidet der pH-Wert (saure Lösung)."
+        },
+        {
+          "text": "Nie, Liganden lassen sich grundsätzlich nicht austauschen",
+          "korrekt": false,
+          "erklaerung": "Ligandenaustausch heißt Substitutionsreaktion."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-009",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "single",
+      "frage": "Was sind Bindungsisomere?",
+      "optionen": [
+        {
+          "text": "Komplexe, in denen ein Ligand über unterschiedliche Atome gebunden ist",
+          "korrekt": true,
+          "erklaerung": "Beispiel: NO₂⁻ bindet über N oder über O."
+        },
+        {
+          "text": "Komplexe, in denen Wassermoleküle als Liganden ausgetauscht sind",
+          "korrekt": false,
+          "erklaerung": "Das sind Hydratisomere."
+        },
+        {
+          "text": "Komplexe mit verschiedener Summenformel und gleichem Aufbau",
+          "korrekt": false,
+          "erklaerung": "Isomere haben die gleiche Summenformel."
+        },
+        {
+          "text": "Komplexe, in denen das Zentralatom ausgetauscht ist",
+          "korrekt": false,
+          "erklaerung": "Das ergibt eine andere Verbindung, kein Isomer."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v20-010",
+      "einheit": "V20 Komplexverbindungen",
+      "typ": "single",
+      "frage": "Welches Zentralion enthält das Chlorophyll?",
+      "optionen": [
+        {
+          "text": "Mg²⁺",
+          "korrekt": true,
+          "erklaerung": "Gebunden im Porphyrin-Ring."
+        },
+        {
+          "text": "Fe²⁺",
+          "korrekt": false,
+          "erklaerung": "Fe²⁺ ist das Zentralion im Häm (Hämoglobin)."
+        },
+        {
+          "text": "Cu²⁺",
+          "korrekt": false,
+          "erklaerung": "Kupfer ist in Hämocyanin enthalten."
+        },
+        {
+          "text": "Zn²⁺",
+          "korrekt": false,
+          "erklaerung": "Zink ist nicht das Zentralion im Chlorophyll."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

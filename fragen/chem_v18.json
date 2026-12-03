@@ -1,0 +1,473 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v18-001",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Welche Ionen bilden Stickstoff und Phosphor bevorzugt?",
+      "optionen": [
+        {
+          "text": "Dreifach negative Ionen",
+          "korrekt": true,
+          "erklaerung": "Ihnen fehlen drei Elektronen zur Edelgaskonfiguration."
+        },
+        {
+          "text": "Dreifach positive Ionen",
+          "korrekt": false,
+          "erklaerung": "Das ist typisch für die 3. Hauptgruppe."
+        },
+        {
+          "text": "Einfach positive Ionen",
+          "korrekt": false,
+          "erklaerung": "M⁺ bilden in der 5. Gruppe erst As, Sb und Bi."
+        },
+        {
+          "text": "Zweifach negative Ionen",
+          "korrekt": false,
+          "erklaerung": "Das ist typisch für die 6. Hauptgruppe."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-002",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Stickstoff treffen zu?",
+      "optionen": [
+        {
+          "text": "N₂ ist wegen seiner Dreifachbindung reaktionsträge",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Er dient als inertes Schutzgas in Lebensmittelverpackungen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Aus ihm wird im Haber-Bosch-Verfahren Ammoniak hergestellt",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Die Luft besteht zu etwa 21 % aus Stickstoff",
+          "korrekt": false,
+          "erklaerung": "Etwa 78 % sind Stickstoff, 21 % Sauerstoff."
+        },
+        {
+          "text": "N₂ ist sehr reaktiv und wirkt als starkes Oxidationsmittel",
+          "korrekt": false,
+          "erklaerung": "N₂ ist reaktionsträge."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-003",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Welche Oxidationszahl hat Stickstoff in Salpetersäure (HNO₃)?",
+      "optionen": [
+        {
+          "text": "+V",
+          "korrekt": true,
+          "erklaerung": "+I + N + 3 · (−II) = 0, also N = +V."
+        },
+        {
+          "text": "+III",
+          "korrekt": false,
+          "erklaerung": "Das ist die Oxidationszahl in salpetriger Säure (HNO₂)."
+        },
+        {
+          "text": "−III",
+          "korrekt": false,
+          "erklaerung": "Das ist die Oxidationszahl in Ammoniak (NH₃)."
+        },
+        {
+          "text": "+VI",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Wasserstoff vergessen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-004",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "multi",
+      "frage": "Wo werden Phosphate laut Vorlesung eingesetzt bzw. wo kommen sie vor?",
+      "optionen": [
+        {
+          "text": "In Düngemitteln",
+          "korrekt": true,
+          "erklaerung": "Phosphor ist ein wichtiger Nährstoff."
+        },
+        {
+          "text": "Im Puffersystem des Blutes",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 7."
+        },
+        {
+          "text": "Als Baustein von DNA und RNA",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 7."
+        },
+        {
+          "text": "Als Schutzgas in Verpackungen",
+          "korrekt": false,
+          "erklaerung": "Dafür werden Stickstoff oder Edelgase verwendet."
+        },
+        {
+          "text": "Als Narkosemittel",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Anwendung von Xenon."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-005",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Was kennzeichnet die Chalkogene (6. Hauptgruppe)?",
+      "optionen": [
+        {
+          "text": "Ihnen fehlen zwei Elektronen; sie bilden zweifach negative Ionen",
+          "korrekt": true,
+          "erklaerung": "Alternativ bilden sie zwei kovalente Bindungen (z. B. H₂Se)."
+        },
+        {
+          "text": "Ihnen fehlt ein Elektron; sie bilden einfach negative Ionen",
+          "korrekt": false,
+          "erklaerung": "Das gilt für die Halogene."
+        },
+        {
+          "text": "Sie sind elektronegativer als die Halogene",
+          "korrekt": false,
+          "erklaerung": "Sie sind weniger elektronegativ als die 7. Gruppe."
+        },
+        {
+          "text": "Ihr metallischer Charakter nimmt nach unten ab",
+          "korrekt": false,
+          "erklaerung": "Er nimmt mit der Ordnungszahl zu."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-006",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Warum reagiert O₂ trotz seiner oxidierenden Wirkung oft nur langsam?",
+      "optionen": [
+        {
+          "text": "Die O=O-Bindung hat eine hohe Bindungsenergie (494 kJ/mol)",
+          "korrekt": true,
+          "erklaerung": "Das verlangsamt die Reaktion."
+        },
+        {
+          "text": "Sauerstoff ist nur wenig elektronegativ",
+          "korrekt": false,
+          "erklaerung": "Er ist nach Fluor das elektronegativste Element."
+        },
+        {
+          "text": "Sauerstoff kommt in der Luft nur in Spuren vor",
+          "korrekt": false,
+          "erklaerung": "Die Luft enthält etwa 21 % Sauerstoff."
+        },
+        {
+          "text": "O₂ hat eine Dreifachbindung wie N₂",
+          "korrekt": false,
+          "erklaerung": "O₂ hat eine Doppelbindung (Bindungsordnung 2)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-007",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "multi",
+      "frage": "Welche Wirkungen von Sauerstoff nutzt oder vermeidet die Lebensmittelindustrie?",
+      "optionen": [
+        {
+          "text": "Verpacktes Fleisch bleibt mit Sauerstoff länger rot",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 11."
+        },
+        {
+          "text": "Sauerstoff hemmt das Wachstum anaerober Bakterien",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 11."
+        },
+        {
+          "text": "Durch seine oxidierende Wirkung verderben Lebensmittel schneller",
+          "korrekt": true,
+          "erklaerung": "Deshalb wird er oft gegen N₂ ausgetauscht."
+        },
+        {
+          "text": "Sauerstoff verlangsamt Reifungsprozesse",
+          "korrekt": false,
+          "erklaerung": "Er startet oder beschleunigt sie."
+        },
+        {
+          "text": "Sauerstoff wird gegen Wasserstoff ausgetauscht, um Verderb zu verhindern",
+          "korrekt": false,
+          "erklaerung": "Ausgetauscht wird gegen Stickstoff."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-008",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Welche Aminosäuren enthalten Schwefel?",
+      "optionen": [
+        {
+          "text": "Cystein und Methionin",
+          "korrekt": true,
+          "erklaerung": "Schwefel wird u. a. über eiweißreiche Nahrung aufgenommen."
+        },
+        {
+          "text": "Glycin und Alanin",
+          "korrekt": false,
+          "erklaerung": "Sie enthalten keinen Schwefel."
+        },
+        {
+          "text": "Cystein und Glycin",
+          "korrekt": false,
+          "erklaerung": "Glycin enthält keinen Schwefel."
+        },
+        {
+          "text": "Methionin und Lysin",
+          "korrekt": false,
+          "erklaerung": "Lysin enthält keinen Schwefel."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-009",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "In welchem Zustand liegen die Halogene bei Raumtemperatur vor?",
+      "optionen": [
+        {
+          "text": "F₂ und Cl₂ gasförmig, Br₂ flüssig, I₂ fest",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 13."
+        },
+        {
+          "text": "F₂ gasförmig, Cl₂ und Br₂ flüssig, I₂ fest",
+          "korrekt": false,
+          "erklaerung": "Chlor ist gasförmig."
+        },
+        {
+          "text": "Alle Halogene sind gasförmig",
+          "korrekt": false,
+          "erklaerung": "Brom ist flüssig, Iod fest."
+        },
+        {
+          "text": "F₂ und Cl₂ flüssig, Br₂ und I₂ fest",
+          "korrekt": false,
+          "erklaerung": "F₂ und Cl₂ sind Gase, Br₂ ist flüssig."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-010",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Wie verändern sich Oxidationswirkung und Elektronegativität der Halogene von Fluor zu Iod?",
+      "optionen": [
+        {
+          "text": "Beide nehmen ab",
+          "korrekt": true,
+          "erklaerung": "Fluor ist das stärkste Oxidationsmittel der Gruppe."
+        },
+        {
+          "text": "Beide nehmen zu",
+          "korrekt": false,
+          "erklaerung": "Iod ist schwächer oxidierend und weniger elektronegativ."
+        },
+        {
+          "text": "Die Oxidationswirkung nimmt zu, die Elektronegativität ab",
+          "korrekt": false,
+          "erklaerung": "Beide nehmen ab."
+        },
+        {
+          "text": "Beide bleiben gleich, weil allen ein Elektron fehlt",
+          "korrekt": false,
+          "erklaerung": "Mit größerem Atom nehmen beide ab."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 13–14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-011",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Zahnpasta darf höchstens 1500 ppm Fluorid enthalten. Welchem Massenanteil entspricht das?",
+      "optionen": [
+        {
+          "text": "0,15 %",
+          "korrekt": true,
+          "erklaerung": "1500 / 1 000 000 = 0,0015 = 0,15 %."
+        },
+        {
+          "text": "1,5 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde ppm wie Promille behandelt."
+        },
+        {
+          "text": "15 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde durch 10 000 statt 1 000 000 geteilt und in % zu groß angegeben."
+        },
+        {
+          "text": "0,015 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde eine Zehnerpotenz zu viel geteilt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-012",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "single",
+      "frage": "Wofür ist Iod im Körper wichtig?",
+      "optionen": [
+        {
+          "text": "Als Bestandteil der Schilddrüsenhormone (L-Thyroxin)",
+          "korrekt": true,
+          "erklaerung": "Wichtig für Wachstum und Energiestoffwechsel."
+        },
+        {
+          "text": "Als Bestandteil der Aminosäuren Cystein und Methionin",
+          "korrekt": false,
+          "erklaerung": "Das ist Schwefel."
+        },
+        {
+          "text": "Für die Bildung von hartem Zahnschmelz",
+          "korrekt": false,
+          "erklaerung": "Das ist Fluorid (CaF₂)."
+        },
+        {
+          "text": "Als Baustein von DNA und RNA",
+          "korrekt": false,
+          "erklaerung": "Das ist Phosphor (Phosphat)."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v18-013",
+      "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Edelgasen treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie liegen atomar und gasförmig vor",
+          "korrekt": true,
+          "erklaerung": "Volle Außenschale, kaum Reaktionsbereitschaft."
+        },
+        {
+          "text": "Von Helium und Neon sind keine Verbindungen bekannt",
+          "korrekt": true,
+          "erklaerung": "Von Xenon dagegen einige."
+        },
+        {
+          "text": "Argon ist das meistverwendete Schutzgas",
+          "korrekt": true,
+          "erklaerung": "Z. B. für Glühbirnen und zum Schweißen."
+        },
+        {
+          "text": "Sie haben sehr hohe Schmelz- und Siedepunkte",
+          "korrekt": false,
+          "erklaerung": "Sie sind sehr niedrig, es wirken nur van-der-Waals-Kräfte."
+        },
+        {
+          "text": "Helium wird wegen seiner hohen Dichte als Schutzgas genutzt",
+          "korrekt": false,
+          "erklaerung": "Helium hat eine geringe Dichte und dient als Ballongas."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 18–21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

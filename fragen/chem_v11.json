@@ -1,0 +1,541 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v11-001",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Was beschreibt die Löslichkeit eines Stoffs?",
+      "optionen": [
+        {
+          "text": "Die maximale Menge des Stoffs, die sich noch löst",
+          "korrekt": true,
+          "erklaerung": "Bei Salz oder Zucker ist sie begrenzt, Alkohol ist beliebig mischbar."
+        },
+        {
+          "text": "Die Menge des gelösten Stoffs in einem festgelegten Volumen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Konzentration."
+        },
+        {
+          "text": "Die Geschwindigkeit, mit der sich ein Stoff löst",
+          "korrekt": false,
+          "erklaerung": "Die Löslichkeit ist eine Menge, keine Geschwindigkeit."
+        },
+        {
+          "text": "Die Fähigkeit einer Flüssigkeit, andere Stoffe zu lösen",
+          "korrekt": false,
+          "erklaerung": "Eine solche Flüssigkeit heißt Lösungsmittel."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-002",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Was ist eine übersättigte Lösung?",
+      "optionen": [
+        {
+          "text": "Eine Lösung mit mehr gelöstem Stoff als maximal möglich; sie ist metastabil",
+          "korrekt": true,
+          "erklaerung": "Ein Impfkristall kann das Auskristallisieren auslösen."
+        },
+        {
+          "text": "Eine Lösung mit genau der maximal möglichen Konzentration",
+          "korrekt": false,
+          "erklaerung": "Das ist eine gesättigte Lösung."
+        },
+        {
+          "text": "Eine Lösung mit weniger gelöstem Stoff als maximal möglich",
+          "korrekt": false,
+          "erklaerung": "Das ist eine ungesättigte Lösung."
+        },
+        {
+          "text": "Eine Lösung, in der sich polare und unpolare Stoffe mischen",
+          "korrekt": false,
+          "erklaerung": "Polare und unpolare Stoffe bilden keine Lösung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-003",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Warum bilden Wasser und Öl keine Lösung?",
+      "optionen": [
+        {
+          "text": "Wasser ist polar, Öl unpolar; die Wechselwirkungen sind zu verschieden",
+          "korrekt": true,
+          "erklaerung": "Gleiches löst Gleiches."
+        },
+        {
+          "text": "Öl ist dichter als Wasser und sinkt deshalb nach unten",
+          "korrekt": false,
+          "erklaerung": "Öl schwimmt oben; entscheidend ist die Polarität."
+        },
+        {
+          "text": "Wasser ist unpolar, Öl polar; die Wechselwirkungen sind zu verschieden",
+          "korrekt": false,
+          "erklaerung": "Es ist umgekehrt: Wasser ist polar."
+        },
+        {
+          "text": "Beide sind polar und stoßen sich deshalb gegenseitig ab",
+          "korrekt": false,
+          "erklaerung": "Polare Stoffe lösen sich gerade ineinander."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-004",
+      "einheit": "V11 Lösungen",
+      "typ": "multi",
+      "frage": "Was passiert, wenn sich Natriumchlorid in Wasser löst?",
+      "optionen": [
+        {
+          "text": "Na⁺-Ionen werden von den partiell negativen Sauerstoffatomen umlagert",
+          "korrekt": true,
+          "erklaerung": "Ion-Dipol-Wechselwirkung."
+        },
+        {
+          "text": "Cl⁻-Ionen werden von den partiell positiven Wasserstoffatomen umlagert",
+          "korrekt": true,
+          "erklaerung": "Ion-Dipol-Wechselwirkung."
+        },
+        {
+          "text": "Die gelösten Ionen sind von einer Hülle aus Wassermolekülen umgeben",
+          "korrekt": true,
+          "erklaerung": "Sie sind hydratisiert (aq)."
+        },
+        {
+          "text": "Na⁺-Ionen werden von den Wasserstoffatomen des Wassers umlagert",
+          "korrekt": false,
+          "erklaerung": "Kationen ziehen die partiell negativen O-Atome an."
+        },
+        {
+          "text": "Die Ionen bilden mit Wasser kovalente Bindungen",
+          "korrekt": false,
+          "erklaerung": "Es handelt sich um Ion-Dipol-Wechselwirkungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-005",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Welches Ion wird stärker hydratisiert, wenn die Ionen sonst ähnlich sind?",
+      "optionen": [
+        {
+          "text": "Das Ion mit der höheren Ladung",
+          "korrekt": true,
+          "erklaerung": "Je höher die Ladung, desto stärker die Wechselwirkung mit Wasser."
+        },
+        {
+          "text": "Das Ion mit der niedrigeren Ladung",
+          "korrekt": false,
+          "erklaerung": "Die Wechselwirkung steigt mit der Ladung."
+        },
+        {
+          "text": "Immer das Anion",
+          "korrekt": false,
+          "erklaerung": "Entscheidend sind Ladung und Größe, nicht das Vorzeichen."
+        },
+        {
+          "text": "Beide gleich, die Ladung spielt keine Rolle",
+          "korrekt": false,
+          "erklaerung": "Die Ladung bestimmt die Stärke der Hydratisierung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-006",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Wann ist das Lösen eines Salzes insgesamt endotherm?",
+      "optionen": [
+        {
+          "text": "Wenn das Aufbrechen des Kristalls mehr Energie kostet, als die Hydratation freisetzt",
+          "korrekt": true,
+          "erklaerung": "Dann ist die Summe ΔH > 0."
+        },
+        {
+          "text": "Wenn die Hydratation mehr Energie freisetzt, als das Aufbrechen kostet",
+          "korrekt": false,
+          "erklaerung": "Dann ist der Vorgang exotherm."
+        },
+        {
+          "text": "Wenn beim Aufbrechen des Kristalls Energie frei wird",
+          "korrekt": false,
+          "erklaerung": "Das Aufbrechen des Kristalls kostet immer Energie."
+        },
+        {
+          "text": "Wenn die Ionen beim Lösen nicht hydratisiert werden",
+          "korrekt": false,
+          "erklaerung": "Gelöste Ionen sind immer hydratisiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-007",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Was passiert nach dem Prinzip des kleinsten Zwanges, wenn eine gesättigte Salzlösung abgekühlt wird?",
+      "optionen": [
+        {
+          "text": "Feststoff fällt aus der Lösung aus",
+          "korrekt": true,
+          "erklaerung": "Die Löslichkeit nimmt ab."
+        },
+        {
+          "text": "Die Löslichkeit steigt, es löst sich mehr Salz",
+          "korrekt": false,
+          "erklaerung": "Das passiert bei Temperaturerhöhung."
+        },
+        {
+          "text": "Die Lösung wird ungesättigt",
+          "korrekt": false,
+          "erklaerung": "Bei geringerer Löslichkeit ist sie eher übersättigt."
+        },
+        {
+          "text": "Das Wasser verdampft schneller",
+          "korrekt": false,
+          "erklaerung": "Beim Abkühlen verdampft weniger."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-008",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Wie viel Kochsalz braucht man für 200 g einer 5%igen Kochsalzlösung (Massenanteil)?",
+      "optionen": [
+        {
+          "text": "10 g",
+          "korrekt": true,
+          "erklaerung": "5 % von 200 g Lösung = 10 g NaCl und 190 g Wasser."
+        },
+        {
+          "text": "10,5 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde auf 200 g Wasser statt auf 200 g Lösung bezogen."
+        },
+        {
+          "text": "5 g",
+          "korrekt": false,
+          "erklaerung": "Das gilt für 100 g Lösung."
+        },
+        {
+          "text": "40 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde 200 / 5 gerechnet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-009",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Welcher Stoff ist laut Vorlesung ein Nichtelektrolyt?",
+      "optionen": [
+        {
+          "text": "Zucker",
+          "korrekt": true,
+          "erklaerung": "Er dissoziiert in Wasser nicht in Ionen."
+        },
+        {
+          "text": "Kochsalz",
+          "korrekt": false,
+          "erklaerung": "Salze liegen in Wasser als Ionen vor und sind Elektrolyte."
+        },
+        {
+          "text": "Kaliumchlorid",
+          "korrekt": false,
+          "erklaerung": "Auch KCl ist ein Salz und damit ein Elektrolyt."
+        },
+        {
+          "text": "Natriumhydroxid",
+          "korrekt": false,
+          "erklaerung": "NaOH liegt in Wasser als Na⁺ und OH⁻ vor."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-010",
+      "einheit": "V11 Lösungen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Gefrier- und Siedepunkten von Lösungen treffen zu?",
+      "optionen": [
+        {
+          "text": "Streusalz senkt den Gefrierpunkt von Wasser",
+          "korrekt": true,
+          "erklaerung": "Die gelösten Ionen verhindern die Kristallisation."
+        },
+        {
+          "text": "Gut gesalzenes Nudelwasser siedet bei etwa 101 °C",
+          "korrekt": true,
+          "erklaerung": "Siedepunktserhöhung durch gelöstes Salz."
+        },
+        {
+          "text": "Ethanol senkt den Siedepunkt einer wässrigen Lösung",
+          "korrekt": true,
+          "erklaerung": "Ethanol siedet bei 78 °C."
+        },
+        {
+          "text": "Kochsalz senkt den Siedepunkt von Wasser",
+          "korrekt": false,
+          "erklaerung": "Salz erhöht den Siedepunkt."
+        },
+        {
+          "text": "Ethanol erhöht den Gefrierpunkt von Wasser",
+          "korrekt": false,
+          "erklaerung": "Ethanol senkt den Gefrierpunkt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 15–16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-011",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Was ist ein Azeotrop?",
+      "optionen": [
+        {
+          "text": "Ein Flüssigkeitsgemisch mit gemeinsamem Siedepunkt, das sich nicht destillativ trennen lässt",
+          "korrekt": true,
+          "erklaerung": "Beispiel: 96 % Ethanol und 4 % Wasser sieden bei 78,17 °C."
+        },
+        {
+          "text": "Ein Gemisch, das sich durch einfache Destillation vollständig trennen lässt",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Stoffe mit unterschiedlicher Flüchtigkeit."
+        },
+        {
+          "text": "Eine Lösung, deren Konzentration über der maximal möglichen liegt",
+          "korrekt": false,
+          "erklaerung": "Das ist eine übersättigte Lösung."
+        },
+        {
+          "text": "Ein Kristall, in den Restwasser fest eingebaut ist",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Kristallhydrat."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-012",
+      "einheit": "V11 Lösungen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Osmose treffen zu?",
+      "optionen": [
+        {
+          "text": "Semipermeable Membranen lassen kleine Moleküle passieren, größere nicht",
+          "korrekt": true,
+          "erklaerung": "Sie wirken wie ein Netz."
+        },
+        {
+          "text": "Wasser wandert in die Zuckerlösung und verdünnt sie",
+          "korrekt": true,
+          "erklaerung": "Bis sich ein Gleichgewicht einstellt."
+        },
+        {
+          "text": "Mit erhöhtem Druck auf der Lösungsseite lässt sich die Osmose umkehren",
+          "korrekt": true,
+          "erklaerung": "Umkehrosmose, z. B. zur Entsalzung."
+        },
+        {
+          "text": "Die Zuckermoleküle wandern durch die Membran ins reine Wasser",
+          "korrekt": false,
+          "erklaerung": "Die großen Zuckermoleküle passieren die Membran nicht."
+        },
+        {
+          "text": "Umkehrosmose dient dazu, Säfte zu verdünnen",
+          "korrekt": false,
+          "erklaerung": "Sie dient zum Konzentrieren von Säften."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 18–19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-013",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Was passiert mit Körperzellen in einer hypertonischen Lösung?",
+      "optionen": [
+        {
+          "text": "Sie schrumpfen, weil sie Wasser abgeben",
+          "korrekt": true,
+          "erklaerung": "Die Lösung hat einen größeren osmotischen Druck als die Zelle."
+        },
+        {
+          "text": "Sie platzen, weil sie Wasser aufnehmen",
+          "korrekt": false,
+          "erklaerung": "Das passiert in reinem Wasser bzw. hypotonischer Lösung."
+        },
+        {
+          "text": "Nichts, weil der osmotische Druck gleich ist",
+          "korrekt": false,
+          "erklaerung": "Das gilt für eine isotonische Lösung."
+        },
+        {
+          "text": "Sie nehmen Salz auf, bis sie platzen",
+          "korrekt": false,
+          "erklaerung": "Die Zellwand ist semipermeabel; Wasser wird abgegeben."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-014",
+      "einheit": "V11 Lösungen",
+      "typ": "single",
+      "frage": "Warum konservieren hohe Salz- oder Zuckerkonzentrationen Lebensmittel?",
+      "optionen": [
+        {
+          "text": "Sie binden Wasser, das Mikroorganismen zum Wachsen brauchen",
+          "korrekt": true,
+          "erklaerung": "Das Lebensmittel „trocknet“."
+        },
+        {
+          "text": "Sie senken den Siedepunkt des Wassers im Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Gelöstes Salz erhöht den Siedepunkt eher."
+        },
+        {
+          "text": "Sie schließen die Mikroorganismen in Mizellen ein",
+          "korrekt": false,
+          "erklaerung": "Mizellen entstehen aus Tensiden."
+        },
+        {
+          "text": "Sie geben zusätzliches Wasser an das Lebensmittel ab",
+          "korrekt": false,
+          "erklaerung": "Sie entziehen dem Lebensmittel Wasser."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v11-015",
+      "einheit": "V11 Lösungen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Tensiden und Mizellen treffen zu?",
+      "optionen": [
+        {
+          "text": "Tenside haben einen langen unpolaren Teil und einen kurzen polaren Kopf",
+          "korrekt": true,
+          "erklaerung": "Beispiel: Seifen."
+        },
+        {
+          "text": "In einer Mizelle zeigen die hydrophoben Reste nach innen",
+          "korrekt": true,
+          "erklaerung": "So werden unpolare Stoffe in Lösung gebracht."
+        },
+        {
+          "text": "Lecithine aus Soja, Eiern oder Senf sind natürliche Emulgatoren",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 24."
+        },
+        {
+          "text": "Tenside erhöhen die Oberflächenspannung von Wasser",
+          "korrekt": false,
+          "erklaerung": "Sie verringern sie."
+        },
+        {
+          "text": "In einer Mizelle zeigen die polaren Gruppen nach innen",
+          "korrekt": false,
+          "erklaerung": "Die polaren Gruppen zeigen nach außen ins Wasser."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 23–24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

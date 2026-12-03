@@ -1,0 +1,580 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v10-001",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum gasförmigen Zustand treffen zu?",
+      "optionen": [
+        {
+          "text": "Die Teilchen sind weit voneinander entfernt und bewegen sich schnell",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Verschiedene Gase lassen sich beliebig mischen",
+          "korrekt": true,
+          "erklaerung": "Anders als z. B. Öl und Wasser."
+        },
+        {
+          "text": "Gase lassen sich leicht komprimieren",
+          "korrekt": true,
+          "erklaerung": "Wegen des großen Abstands zwischen den Teilchen."
+        },
+        {
+          "text": "Gase füllen nur einen Teil des verfügbaren Raums aus",
+          "korrekt": false,
+          "erklaerung": "Gase füllen den Raum immer vollständig aus."
+        },
+        {
+          "text": "Luft besteht zu etwa 78 % aus Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Etwa 78 % sind Stickstoff, etwa 21 % Sauerstoff."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-002",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Welches Volumen nehmen 2 mol eines idealen Gases unter Normbedingungen ein? (Molvolumen 22,414 L/mol)",
+      "optionen": [
+        {
+          "text": "44,8 L",
+          "korrekt": true,
+          "erklaerung": "V = n · V_m = 2 mol · 22,414 L/mol."
+        },
+        {
+          "text": "22,4 L",
+          "korrekt": false,
+          "erklaerung": "Das ist das Volumen von 1 mol."
+        },
+        {
+          "text": "11,2 L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde durch 2 geteilt statt mit 2 multipliziert."
+        },
+        {
+          "text": "0,09 L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde n / V_m gerechnet."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-003",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Nach H₂ + Cl₂ → 2 HCl reagieren 3 L Wasserstoff vollständig mit Chlor. Wie viel Chlorwasserstoff entsteht (gleiche Temperatur und gleicher Druck)?",
+      "optionen": [
+        {
+          "text": "6 L",
+          "korrekt": true,
+          "erklaerung": "Nach Avogadro verhalten sich die Gasvolumina wie die Koeffizienten: 1 : 1 : 2."
+        },
+        {
+          "text": "3 L",
+          "korrekt": false,
+          "erklaerung": "Aus 1 Volumen H₂ entstehen 2 Volumen HCl."
+        },
+        {
+          "text": "1,5 L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde das Verhältnis umgedreht."
+        },
+        {
+          "text": "9 L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde 3 L · 3 gerechnet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-004",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Wie lautet das ideale Gasgesetz?",
+      "optionen": [
+        {
+          "text": "p · V = n · R · T",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 7."
+        },
+        {
+          "text": "p · T = n · R · V",
+          "korrekt": false,
+          "erklaerung": "Volumen und Temperatur sind vertauscht."
+        },
+        {
+          "text": "p / V = n · R · T",
+          "korrekt": false,
+          "erklaerung": "Druck und Volumen werden multipliziert."
+        },
+        {
+          "text": "p · V = n / (R · T)",
+          "korrekt": false,
+          "erklaerung": "n, R und T stehen als Produkt auf der rechten Seite."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-005",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Ein Gas hat bei 100 kPa ein Volumen von 6 L. Es wird bei gleicher Temperatur auf 300 kPa verdichtet. Wie groß ist das neue Volumen?",
+      "optionen": [
+        {
+          "text": "2 L",
+          "korrekt": true,
+          "erklaerung": "p₁ · V₁ = p₂ · V₂: 100 · 6 / 300 = 2."
+        },
+        {
+          "text": "18 L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde angenommen, dass das Volumen mit dem Druck steigt."
+        },
+        {
+          "text": "0,5 L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde p₂ / (p₁ · V₁) gerechnet."
+        },
+        {
+          "text": "6 L",
+          "korrekt": false,
+          "erklaerung": "Bei höherem Druck wird das Volumen kleiner."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-006",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "multi",
+      "frage": "Welche Aussagen gehören zur kinetischen Gastheorie?",
+      "optionen": [
+        {
+          "text": "Gasdruck entsteht durch Stöße der Teilchen mit der Gefäßwand",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 9."
+        },
+        {
+          "text": "Das Eigenvolumen der Teilchen muss nicht berücksichtigt werden",
+          "korrekt": true,
+          "erklaerung": "Postulat 1."
+        },
+        {
+          "text": "Die Temperatur bestimmt die kinetische Energie der Teilchen",
+          "korrekt": true,
+          "erklaerung": "Postulat 3."
+        },
+        {
+          "text": "Anziehungskräfte zwischen den Teilchen sind entscheidend",
+          "korrekt": false,
+          "erklaerung": "Sie werden vernachlässigt (Postulat 4)."
+        },
+        {
+          "text": "Bei den Stößen geht Energie verloren",
+          "korrekt": false,
+          "erklaerung": "Die Energie bleibt erhalten (Postulat 2)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-007",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Unter welchen Bedingungen weicht ein Gas am stärksten vom idealen Verhalten ab?",
+      "optionen": [
+        {
+          "text": "Bei hohem Druck und niedriger Temperatur",
+          "korrekt": true,
+          "erklaerung": "Dann wirken Anziehungskräfte und das Eigenvolumen der Teilchen."
+        },
+        {
+          "text": "Bei niedrigem Druck und hoher Temperatur",
+          "korrekt": false,
+          "erklaerung": "Dann verhalten sich Gase nahezu ideal."
+        },
+        {
+          "text": "Bei niedrigem Druck und niedriger Temperatur",
+          "korrekt": false,
+          "erklaerung": "Bei niedrigem Druck rücken die Teilchen nicht eng zusammen."
+        },
+        {
+          "text": "Bei Normdruck und Raumtemperatur",
+          "korrekt": false,
+          "erklaerung": "Unter normalen Bedingungen gilt das Gasgesetz sehr gut."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-008",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den zwischenmolekularen Kräften treffen zu?",
+      "optionen": [
+        {
+          "text": "Dipol-Dipol-Kräfte wirken zwischen polaren Molekülen",
+          "korrekt": true,
+          "erklaerung": "Ein Dipolmoment ist vorhanden."
+        },
+        {
+          "text": "Van-der-Waals-Kräfte beruhen auf kurzzeitig induzierten Dipolen",
+          "korrekt": true,
+          "erklaerung": "Die Elektronenwolke verformt sich."
+        },
+        {
+          "text": "Van-der-Waals-Kräfte sind bei großen Molekülen stärker",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 14."
+        },
+        {
+          "text": "Van-der-Waals-Kräfte gibt es nur bei polaren Molekülen",
+          "korrekt": false,
+          "erklaerung": "Sie sind bei allen Molekülen vorhanden."
+        },
+        {
+          "text": "Dipol-Dipol-Kräfte sind schwächer als van-der-Waals-Kräfte",
+          "korrekt": false,
+          "erklaerung": "Dipol-Dipol-Kräfte sind die starke Kraft."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 13–14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-009",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Wie entsteht eine Wasserstoffbrücke?",
+      "optionen": [
+        {
+          "text": "Ein an ein elektronegatives Atom gebundenes H lagert sich an ein freies Elektronenpaar an",
+          "korrekt": true,
+          "erklaerung": "Die Bindung ist stark polarisiert, am H liegt fast ein Proton vor (Folie 15)."
+        },
+        {
+          "text": "Zwei Wasserstoffatome teilen sich ein gemeinsames bindendes Elektronenpaar",
+          "korrekt": false,
+          "erklaerung": "Das ist eine kovalente Bindung (H₂)."
+        },
+        {
+          "text": "Ein Wasserstoff-Kation wird vollständig auf ein benachbartes Metallatom übertragen",
+          "korrekt": false,
+          "erklaerung": "Das ist keine Wasserstoffbrücke."
+        },
+        {
+          "text": "Zwei unpolare Moleküle bilden kurzzeitig induzierte Dipole und ziehen sich an",
+          "korrekt": false,
+          "erklaerung": "Das sind van-der-Waals-Kräfte."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-010",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Warum siedet Wasser auf dem Mount Everest schon bei etwa 71 °C?",
+      "optionen": [
+        {
+          "text": "Der Umgebungsdruck ist geringer, der Dampfdruck erreicht ihn früher",
+          "korrekt": true,
+          "erklaerung": "Siedepunkt: Dampfdruck = Atmosphärendruck."
+        },
+        {
+          "text": "Die Luft enthält dort weniger Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Der Sauerstoffgehalt bestimmt den Siedepunkt nicht."
+        },
+        {
+          "text": "Der Umgebungsdruck ist höher, das Wasser verdampft leichter",
+          "korrekt": false,
+          "erklaerung": "Der Druck ist dort niedriger."
+        },
+        {
+          "text": "Wasser hat dort eine andere Verdampfungsenthalpie",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist der Umgebungsdruck."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-011",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Wie heißt der direkte Übergang vom festen in den gasförmigen Zustand?",
+      "optionen": [
+        {
+          "text": "Sublimation",
+          "korrekt": true,
+          "erklaerung": "Beispiel: Trockeneis."
+        },
+        {
+          "text": "Resublimation",
+          "korrekt": false,
+          "erklaerung": "Das ist die Umkehrung, von gasförmig zu fest."
+        },
+        {
+          "text": "Verdampfung",
+          "korrekt": false,
+          "erklaerung": "Das ist der Übergang von flüssig zu gasförmig."
+        },
+        {
+          "text": "Kondensation",
+          "korrekt": false,
+          "erklaerung": "Das ist der Übergang von gasförmig zu flüssig."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-012",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Was beschreibt der Tripelpunkt im Phasendiagramm?",
+      "optionen": [
+        {
+          "text": "Alle drei Phasen liegen im Gleichgewicht vor",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 23."
+        },
+        {
+          "text": "Flüssigkeit und Dampf sind nicht mehr unterscheidbar",
+          "korrekt": false,
+          "erklaerung": "Das ist der kritische Punkt."
+        },
+        {
+          "text": "Der Dampfdruck entspricht dem Atmosphärendruck",
+          "korrekt": false,
+          "erklaerung": "Das ist der Siedepunkt."
+        },
+        {
+          "text": "Der Feststoff geht direkt in die Gasphase über",
+          "korrekt": false,
+          "erklaerung": "Das ist die Sublimation."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-013",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu amorphen Feststoffen treffen zu?",
+      "optionen": [
+        {
+          "text": "Ihnen fehlt ein regelmäßiges, sich wiederholendes Muster",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 25."
+        },
+        {
+          "text": "Beispiele sind Glas, Teer und Plastik",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 25."
+        },
+        {
+          "text": "Sie haben keinen definierten Schmelzpunkt",
+          "korrekt": true,
+          "erklaerung": "Stattdessen einen Glaspunkt."
+        },
+        {
+          "text": "Zucker und Salz sind typische amorphe Feststoffe",
+          "korrekt": false,
+          "erklaerung": "Zucker und Salz sind kristallin."
+        },
+        {
+          "text": "Ihre Atome sitzen in einem symmetrischen Kristallgitter",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt kristalline Feststoffe."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-014",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Ionenkristallen und Molekülkristallen treffen zu?",
+      "optionen": [
+        {
+          "text": "Ionenkristalle haben hohe Schmelzpunkte",
+          "korrekt": true,
+          "erklaerung": "Wegen der hohen elektrostatischen Anziehung."
+        },
+        {
+          "text": "Ionenkristalle leiten in Lösung oder geschmolzen den Strom gut",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 26."
+        },
+        {
+          "text": "Molekülkristalle sind weicher als Ionenkristalle",
+          "korrekt": true,
+          "erklaerung": "Der Zusammenhalt ist schwächer."
+        },
+        {
+          "text": "Ionenkristalle sind weich und verformbar",
+          "korrekt": false,
+          "erklaerung": "Sie sind spröde."
+        },
+        {
+          "text": "Unpolare Molekülkristalle haben höhere Schmelzpunkte als polare",
+          "korrekt": false,
+          "erklaerung": "Polare Moleküle haben den höheren Schmelzpunkt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 26–27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-015",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Welche Kristallstruktur hat Graphit?",
+      "optionen": [
+        {
+          "text": "Schichtstruktur",
+          "korrekt": true,
+          "erklaerung": "Ebenen als Riesenmoleküle, hohe Schmelzpunkte und geringe Härte."
+        },
+        {
+          "text": "Gerüststruktur",
+          "korrekt": false,
+          "erklaerung": "Das ist Diamant."
+        },
+        {
+          "text": "Kettenstruktur",
+          "korrekt": false,
+          "erklaerung": "Das ist z. B. BeCl₂."
+        },
+        {
+          "text": "Ionenkristall",
+          "korrekt": false,
+          "erklaerung": "Graphit besteht aus kovalent gebundenen Kohlenstoffatomen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v10-016",
+      "einheit": "V10 Aggregatzustände",
+      "typ": "single",
+      "frage": "Welche Koordinationszahl hat der Cäsiumchlorid-Typ (CsCl)?",
+      "optionen": [
+        {
+          "text": "8",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 30."
+        },
+        {
+          "text": "6",
+          "korrekt": false,
+          "erklaerung": "Das ist der Natriumchlorid-Typ."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "Das ist der Zinkblende-Typ (ZnS)."
+        },
+        {
+          "text": "12",
+          "korrekt": false,
+          "erklaerung": "Diese Koordinationszahl kommt in der Vorlesung nicht vor."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

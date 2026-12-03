@@ -1,0 +1,502 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v12-001",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "multi",
+      "frage": "Welche Aussagen geben die Hauptsätze der Thermodynamik richtig wieder?",
+      "optionen": [
+        {
+          "text": "Energie kann umgewandelt, aber weder erzeugt noch vernichtet werden",
+          "korrekt": true,
+          "erklaerung": "1. Hauptsatz."
+        },
+        {
+          "text": "Bei einer spontanen Zustandsänderung steigt die Entropie",
+          "korrekt": true,
+          "erklaerung": "2. Hauptsatz."
+        },
+        {
+          "text": "Beim absoluten Nullpunkt ist die Entropie eines perfekten Kristalls null",
+          "korrekt": true,
+          "erklaerung": "3. Hauptsatz."
+        },
+        {
+          "text": "Die Hauptsätze sagen voraus, wie schnell eine Reaktion abläuft",
+          "korrekt": false,
+          "erklaerung": "Sie geben keine Auskunft über die Geschwindigkeit."
+        },
+        {
+          "text": "Bei einer spontanen Zustandsänderung sinkt die Entropie",
+          "korrekt": false,
+          "erklaerung": "Spontane Prozesse erhöhen die Entropie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 3–7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-002",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "In welcher Reihenfolge nimmt die Entropie der Aggregatzustände zu?",
+      "optionen": [
+        {
+          "text": "Feststoff < Flüssigkeit < Gas",
+          "korrekt": true,
+          "erklaerung": "Die Unordnung nimmt vom Feststoff zum Gas zu."
+        },
+        {
+          "text": "Gas < Flüssigkeit < Feststoff",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt: Gase haben die höchste Entropie."
+        },
+        {
+          "text": "Flüssigkeit < Feststoff < Gas",
+          "korrekt": false,
+          "erklaerung": "Feststoffe haben die geringste Entropie."
+        },
+        {
+          "text": "Feststoff < Gas < Flüssigkeit",
+          "korrekt": false,
+          "erklaerung": "Gase haben die höchste Entropie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-003",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Für eine Reaktion gilt ΔG < 0. Was bedeutet das?",
+      "optionen": [
+        {
+          "text": "Die Reaktion läuft freiwillig ab",
+          "korrekt": true,
+          "erklaerung": "ΔG = ΔH − T · ΔS."
+        },
+        {
+          "text": "Die Reaktion läuft nicht freiwillig ab",
+          "korrekt": false,
+          "erklaerung": "Das gilt für ΔG > 0."
+        },
+        {
+          "text": "Die Reaktion ist im Gleichgewicht",
+          "korrekt": false,
+          "erklaerung": "Das gilt für ΔG = 0."
+        },
+        {
+          "text": "Die Reaktion ist auf jeden Fall endotherm",
+          "korrekt": false,
+          "erklaerung": "ΔG sagt nichts direkt über ΔH aus."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-004",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Eine Reaktion hat ΔH = −50 kJ/mol und ΔS = −0,1 kJ/(mol·K). Wie groß ist ΔG bei 300 K?",
+      "optionen": [
+        {
+          "text": "−20 kJ/mol",
+          "korrekt": true,
+          "erklaerung": "ΔG = −50 − 300 · (−0,1) = −50 + 30."
+        },
+        {
+          "text": "−80 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde T · ΔS addiert statt abgezogen."
+        },
+        {
+          "text": "−49,7 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Temperatur nicht mit ΔS multipliziert."
+        },
+        {
+          "text": "+20 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Das Vorzeichen stimmt nicht."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-005",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Was beschreibt die Reaktionsgeschwindigkeit?",
+      "optionen": [
+        {
+          "text": "Die Konzentrationsänderung eines Edukts oder Produkts pro Zeiteinheit",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 9."
+        },
+        {
+          "text": "Die Energiemenge, die bei der Reaktion pro Zeiteinheit frei wird",
+          "korrekt": false,
+          "erklaerung": "Das ist keine Reaktionsgeschwindigkeit."
+        },
+        {
+          "text": "Die Abfolge der einzelnen Reaktionsschritte vom Edukt zum Produkt",
+          "korrekt": false,
+          "erklaerung": "Das ist der Reaktionsmechanismus."
+        },
+        {
+          "text": "Die Zeit, bis die Hälfte der eingesetzten Edukte umgesetzt ist",
+          "korrekt": false,
+          "erklaerung": "Das ist die Halbwertszeit."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-006",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Reaktionsgeschwindigkeit treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie ändert sich im Lauf der Reaktion",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 10."
+        },
+        {
+          "text": "Hohe Konzentrationen ergeben meist schnelle Reaktionen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 10."
+        },
+        {
+          "text": "Die Geschwindigkeitskonstante k hängt von Reaktand und Temperatur ab",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 11."
+        },
+        {
+          "text": "Das Geschwindigkeitsgesetz lässt sich aus der Reaktionsgleichung ablesen",
+          "korrekt": false,
+          "erklaerung": "Es muss experimentell bestimmt werden."
+        },
+        {
+          "text": "Reaktionsordnungen sind immer ganzzahlig",
+          "korrekt": false,
+          "erklaerung": "Sie müssen nicht ganzzahlig sein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 10–12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-007",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Wie ergibt sich die Reaktionsordnung?",
+      "optionen": [
+        {
+          "text": "Als Summe der Konzentrations-Exponenten im Geschwindigkeitsgesetz",
+          "korrekt": true,
+          "erklaerung": "Sie wird experimentell bestimmt."
+        },
+        {
+          "text": "Aus den stöchiometrischen Koeffizienten der Reaktionsgleichung",
+          "korrekt": false,
+          "erklaerung": "Das Geschwindigkeitsgesetz lässt sich nicht aus der Gleichung ablesen."
+        },
+        {
+          "text": "Aus der Zahl der verschiedenen Produkte einer Reaktion",
+          "korrekt": false,
+          "erklaerung": "Die Produkte bestimmen die Ordnung nicht."
+        },
+        {
+          "text": "Aus dem Zahlenwert der Geschwindigkeitskonstante k",
+          "korrekt": false,
+          "erklaerung": "k ist eine Konstante, die Ordnung folgt aus den Exponenten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-008",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Was gilt für die Halbwertszeit einer Reaktion erster Ordnung?",
+      "optionen": [
+        {
+          "text": "Sie ist unabhängig von der Anfangskonzentration",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 14."
+        },
+        {
+          "text": "Sie wird mit steigender Anfangskonzentration länger",
+          "korrekt": false,
+          "erklaerung": "Bei erster Ordnung hängt sie nicht von der Konzentration ab."
+        },
+        {
+          "text": "Sie wird mit steigender Anfangskonzentration kürzer",
+          "korrekt": false,
+          "erklaerung": "Bei erster Ordnung hängt sie nicht von der Konzentration ab."
+        },
+        {
+          "text": "Sie ist die Zeit bis zum vollständigen Umsatz",
+          "korrekt": false,
+          "erklaerung": "Sie ist die Zeit bis zum halben Umsatz."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-009",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Eine Reaktion erster Ordnung hat eine Halbwertszeit von 10 min. Wie viel vom Edukt ist nach 30 min noch übrig?",
+      "optionen": [
+        {
+          "text": "12,5 %",
+          "korrekt": true,
+          "erklaerung": "Nach 3 Halbwertszeiten: ½ · ½ · ½ = ⅛."
+        },
+        {
+          "text": "25,0 %",
+          "korrekt": false,
+          "erklaerung": "Das wäre nach 2 Halbwertszeiten (20 min)."
+        },
+        {
+          "text": "6,25 %",
+          "korrekt": false,
+          "erklaerung": "Das wäre nach 4 Halbwertszeiten (40 min)."
+        },
+        {
+          "text": "33,3 %",
+          "korrekt": false,
+          "erklaerung": "Die Menge halbiert sich je Halbwertszeit; sie sinkt nicht um ein Drittel."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-010",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Was kennzeichnet eine Reaktion nullter Ordnung?",
+      "optionen": [
+        {
+          "text": "Die Konzentration der Reaktanden beeinflusst die Geschwindigkeit nicht",
+          "korrekt": true,
+          "erklaerung": "v = k."
+        },
+        {
+          "text": "Die Geschwindigkeit ist proportional zur Konzentration",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Reaktion erster Ordnung."
+        },
+        {
+          "text": "Der Kehrwert der Konzentration ist proportional zur Zeit",
+          "korrekt": false,
+          "erklaerung": "Das gilt für die zweite Ordnung."
+        },
+        {
+          "text": "Die Reaktion läuft überhaupt nicht ab",
+          "korrekt": false,
+          "erklaerung": "Sie läuft mit konstanter Geschwindigkeit ab."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-011",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Was ist ein aktivierter Komplex (Übergangszustand)?",
+      "optionen": [
+        {
+          "text": "Ein instabiler Zustand mit der höchsten Energie im Reaktionsverlauf",
+          "korrekt": true,
+          "erklaerung": "Er kann zerfallen oder zum Produkt reagieren."
+        },
+        {
+          "text": "Das stabile Endprodukt mit der niedrigsten Energie im Reaktionsverlauf",
+          "korrekt": false,
+          "erklaerung": "Der Übergangszustand ist instabil und energiereich."
+        },
+        {
+          "text": "Ein zugesetzter Stoff, der die Aktivierungsenergie der Reaktion herabsetzt",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Katalysator."
+        },
+        {
+          "text": "Eine stabile Zwischenstufe in einem lokalen Minimum des Energiediagramms",
+          "korrekt": false,
+          "erklaerung": "Er liegt auf dem „Berg“, nicht im Tal."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-012",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Welcher Schritt bestimmt bei einer mehrstufigen Reaktion die Geschwindigkeit?",
+      "optionen": [
+        {
+          "text": "Der Schritt mit der höchsten Aktivierungsenergie",
+          "korrekt": true,
+          "erklaerung": "Er ist der geschwindigkeitsbestimmende Schritt."
+        },
+        {
+          "text": "Der Schritt mit der niedrigsten Aktivierungsenergie",
+          "korrekt": false,
+          "erklaerung": "Der langsamste Schritt hat den höchsten „Berg“."
+        },
+        {
+          "text": "Immer der erste Reaktionsschritt",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Höhe der Aktivierungsenergie."
+        },
+        {
+          "text": "Immer der letzte Reaktionsschritt",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Höhe der Aktivierungsenergie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-013",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "single",
+      "frage": "Die Temperatur einer Reaktion steigt um 20 °C. Um welchen Faktor nimmt die Geschwindigkeit nach der RGT-Regel etwa zu?",
+      "optionen": [
+        {
+          "text": "Um das 4- bis 9-Fache",
+          "korrekt": true,
+          "erklaerung": "Je 10 °C Faktor 2 bis 3: 2 · 2 = 4 bis 3 · 3 = 9."
+        },
+        {
+          "text": "Um das 2- bis 3-Fache",
+          "korrekt": false,
+          "erklaerung": "Das gilt für 10 °C."
+        },
+        {
+          "text": "Um das 4- bis 6-Fache",
+          "korrekt": false,
+          "erklaerung": "Hier wurde addiert (2 + 2 bzw. 3 + 3) statt multipliziert."
+        },
+        {
+          "text": "Um das 20- bis 30-Fache",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Temperaturdifferenz mit dem Faktor multipliziert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v12-014",
+      "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Katalysatoren treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie setzen die Aktivierungsenergie herab",
+          "korrekt": true,
+          "erklaerung": "Dadurch läuft die Reaktion schneller."
+        },
+        {
+          "text": "Sie gehen unverändert aus der Reaktion hervor",
+          "korrekt": true,
+          "erklaerung": "Sie werden nicht verbraucht."
+        },
+        {
+          "text": "Enzyme sind natürliche Katalysatoren",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 24."
+        },
+        {
+          "text": "Sie verändern die Reaktionsenergie ΔU",
+          "korrekt": false,
+          "erklaerung": "ΔU bleibt gleich."
+        },
+        {
+          "text": "Sie werden bei der Reaktion verbraucht",
+          "korrekt": false,
+          "erklaerung": "Sie gehen unverändert aus der Reaktion hervor."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

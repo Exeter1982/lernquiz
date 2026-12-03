@@ -1,0 +1,502 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v17-001",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Warum hat Wasserstoff eine Sonderstellung im Periodensystem?",
+      "optionen": [
+        {
+          "text": "Er hat 1 Valenzelektron wie die 1. Gruppe, ihm fehlt 1 Elektron wie der 7. Gruppe",
+          "korrekt": true,
+          "erklaerung": "Er ähnelt aber keiner der beiden Gruppen; seine EN liegt dazwischen."
+        },
+        {
+          "text": "Er ist das einzige Element ohne Valenzelektronen",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff hat ein Valenzelektron."
+        },
+        {
+          "text": "Er hat bereits eine voll besetzte Außenschale wie die Edelgase",
+          "korrekt": false,
+          "erklaerung": "Ihm fehlt ein Elektron zur Edelgaskonfiguration."
+        },
+        {
+          "text": "Er verhält sich chemisch genau wie die Alkalimetalle",
+          "korrekt": false,
+          "erklaerung": "Er weist keine Ähnlichkeiten zu diesen Gruppen auf."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-002",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Was bildet Wasserstoff mit Elementen der 1. und 2. Hauptgruppe?",
+      "optionen": [
+        {
+          "text": "Salzartige Hydride",
+          "korrekt": true,
+          "erklaerung": "Mit Nichtmetallen (3.–7. Gruppe) bildet er dagegen kovalente Bindungen."
+        },
+        {
+          "text": "Kovalente Moleküle",
+          "korrekt": false,
+          "erklaerung": "Die bildet er mit Nichtmetallen der 3.–7. Gruppe."
+        },
+        {
+          "text": "Metallische Legierungen",
+          "korrekt": false,
+          "erklaerung": "Laut Vorlesung entstehen salzartige Hydride."
+        },
+        {
+          "text": "Edelgasähnliche, nicht reaktive Verbindungen",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff ist reaktiv und bildet Hydride."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-003",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "multi",
+      "frage": "Welche Eigenschaften haben die Alkalimetalle?",
+      "optionen": [
+        {
+          "text": "Sie sind die reaktionsfähigsten Metalle des Periodensystems",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Sie sind weich und lassen sich mit einem Messer schneiden",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Sie leiten Strom und Wärme gut",
+          "korrekt": true,
+          "erklaerung": "Wegen des Leitungsbandes."
+        },
+        {
+          "text": "Sie haben sehr hohe Schmelzpunkte",
+          "korrekt": false,
+          "erklaerung": "Ihre Schmelzpunkte sind niedrig."
+        },
+        {
+          "text": "Sie werden meist durch Reduktion mit Wasserstoff gewonnen",
+          "korrekt": false,
+          "erklaerung": "Meist durch Schmelzflusselektrolyse von Salzen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-004",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Wie ändert sich die Reaktivität der Alkalimetalle mit steigender Ordnungszahl?",
+      "optionen": [
+        {
+          "text": "Sie nimmt zu, weil die Valenzelektronen schwächer angezogen werden",
+          "korrekt": true,
+          "erklaerung": "Die Ionisierungsenergie nimmt ab."
+        },
+        {
+          "text": "Sie nimmt ab, weil die Ionisierungsenergie zunimmt",
+          "korrekt": false,
+          "erklaerung": "Die Ionisierungsenergie nimmt in der Gruppe ab."
+        },
+        {
+          "text": "Sie nimmt zu, weil die Ionisierungsenergie zunimmt",
+          "korrekt": false,
+          "erklaerung": "Die Ionisierungsenergie nimmt ab, nicht zu."
+        },
+        {
+          "text": "Sie bleibt gleich, weil alle ein Valenzelektron haben",
+          "korrekt": false,
+          "erklaerung": "Die Anziehung des Valenzelektrons ändert sich."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-005",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "2 Li + 2 H₂O → 2 Li⁺ + 2 OH⁻ + H₂. Welche Rolle spielt Lithium?",
+      "optionen": [
+        {
+          "text": "Reduktionsmittel, es wird selbst oxidiert",
+          "korrekt": true,
+          "erklaerung": "Lithium gibt sein Valenzelektron ab."
+        },
+        {
+          "text": "Oxidationsmittel, es wird selbst reduziert",
+          "korrekt": false,
+          "erklaerung": "Lithium gibt Elektronen ab, nimmt keine auf."
+        },
+        {
+          "text": "Säure, es gibt ein Proton ab",
+          "korrekt": false,
+          "erklaerung": "Lithium gibt ein Elektron ab, kein Proton."
+        },
+        {
+          "text": "Katalysator, es geht unverändert aus der Reaktion hervor",
+          "korrekt": false,
+          "erklaerung": "Lithium wird zu Li⁺ umgesetzt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-006",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Wie entsteht die Flammenfärbung von Alkalimetallsalzen?",
+      "optionen": [
+        {
+          "text": "Angeregte Valenzelektronen fallen zurück und geben eine definierte Energie als Licht ab",
+          "korrekt": true,
+          "erklaerung": "Grundgedanke des Bohr’schen Modells."
+        },
+        {
+          "text": "Die Salze verbrennen mit Sauerstoff zu farbigen Oxiden",
+          "korrekt": false,
+          "erklaerung": "Die Farbe entsteht durch Elektronenübergänge."
+        },
+        {
+          "text": "Die Atomkerne werden durch die Hitze angeregt und leuchten",
+          "korrekt": false,
+          "erklaerung": "Angeregt werden die Valenzelektronen."
+        },
+        {
+          "text": "Die Chlorid-Ionen färben die Flamme je nach Menge unterschiedlich",
+          "korrekt": false,
+          "erklaerung": "Die Farbe ist für das Metall charakteristisch."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-007",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Erdalkalimetallen treffen zu?",
+      "optionen": [
+        {
+          "text": "Mit Wasser reagiert Beryllium nicht, Magnesium wenig, Calcium stark",
+          "korrekt": true,
+          "erklaerung": "Be < Mg < Ca, Sr, Ba."
+        },
+        {
+          "text": "Viele ihrer Salze sind schlecht wasserlöslich, z. B. Kalk und Gips",
+          "korrekt": true,
+          "erklaerung": "Sie verursachen die Wasserhärte."
+        },
+        {
+          "text": "Beryllium hat einen erhöhten kovalenten Bindungsanteil",
+          "korrekt": true,
+          "erklaerung": "Beryllium ist ein Sonderfall."
+        },
+        {
+          "text": "Sie sind weicher als die Alkalimetalle",
+          "korrekt": false,
+          "erklaerung": "Sie sind härter: zwei Valenzelektronen, höhere Kernladung."
+        },
+        {
+          "text": "Mit Wasser reagiert Beryllium am stärksten",
+          "korrekt": false,
+          "erklaerung": "Beryllium reagiert nicht mit Wasser."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-008",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Welche Ionen bilden Elemente der 3. Hauptgruppe in der Regel?",
+      "optionen": [
+        {
+          "text": "Dreifach positive Ionen (M³⁺)",
+          "korrekt": true,
+          "erklaerung": "Bor bildet als Ausnahme keine, es ist zu klein."
+        },
+        {
+          "text": "Dreifach negative Ionen (M³⁻)",
+          "korrekt": false,
+          "erklaerung": "Kein Element der 3. Hauptgruppe bildet einfache Anionen."
+        },
+        {
+          "text": "Einfach positive Ionen (M⁺)",
+          "korrekt": false,
+          "erklaerung": "+I nehmen nur Ga, In und Tl zusätzlich ein."
+        },
+        {
+          "text": "Zweifach positive Ionen (M²⁺)",
+          "korrekt": false,
+          "erklaerung": "Das ist typisch für die 2. Hauptgruppe."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-009",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Was ist typisch für die Bindungsverhältnisse von Bor?",
+      "optionen": [
+        {
+          "text": "3-Zentren-2-Elektronen-Bindungen, z. B. im B₁₂-Ikosaeder",
+          "korrekt": true,
+          "erklaerung": "Drei Bor-Atome werden von einem Elektronenpaar zusammengehalten."
+        },
+        {
+          "text": "Ionenbindungen mit B³⁺-Ionen im Kristallgitter",
+          "korrekt": false,
+          "erklaerung": "Die Ionisierungsenergie ist zu hoch, Bor bildet kovalente Bindungen."
+        },
+        {
+          "text": "Metallische Bindung mit frei beweglichem Elektronengas",
+          "korrekt": false,
+          "erklaerung": "Bor ist ein Nichtmetall."
+        },
+        {
+          "text": "Vorkommen in der Natur als einzelne, ungebundene Atome",
+          "korrekt": false,
+          "erklaerung": "Bor kommt in der Natur nur in Verbindungen vor."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-010",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Wofür darf Borsäure laut Vorlesung als Konservierungsmittel eingesetzt werden?",
+      "optionen": [
+        {
+          "text": "Nur für Störrogen (Kaviar)",
+          "korrekt": true,
+          "erklaerung": "Borsäure ist eine schwache, desinfizierende Säure."
+        },
+        {
+          "text": "Für alle Fleischerzeugnisse",
+          "korrekt": false,
+          "erklaerung": "Die Zulassung ist auf Störrogen beschränkt."
+        },
+        {
+          "text": "Für Obst- und Gemüsekonserven",
+          "korrekt": false,
+          "erklaerung": "Die Zulassung ist auf Störrogen beschränkt."
+        },
+        {
+          "text": "Für Getränke und Säfte",
+          "korrekt": false,
+          "erklaerung": "Die Zulassung ist auf Störrogen beschränkt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-011",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Wie verläuft der Übergang vom Nichtmetall zum Metall in der 4. Hauptgruppe?",
+      "optionen": [
+        {
+          "text": "C und Si sind Nichtmetalle, Ge ist Halbmetall, Sn und Pb sind Metalle",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 17."
+        },
+        {
+          "text": "C ist Nichtmetall, Si und Ge sind Halbmetalle, Sn und Pb Metalle",
+          "korrekt": false,
+          "erklaerung": "Laut Folie ist Si ein Nichtmetall."
+        },
+        {
+          "text": "C, Si und Ge sind Nichtmetalle, nur Pb ist Metall",
+          "korrekt": false,
+          "erklaerung": "Ge ist Halbmetall, Sn ist Metall."
+        },
+        {
+          "text": "Alle Elemente der 4. Hauptgruppe sind Metalle",
+          "korrekt": false,
+          "erklaerung": "C und Si sind Nichtmetalle."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-012",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Diamant und Graphit treffen zu?",
+      "optionen": [
+        {
+          "text": "Im Diamant ist jedes C-Atom mit vier anderen kovalent verknüpft",
+          "korrekt": true,
+          "erklaerung": "Dreidimensionales Raumnetzwerk."
+        },
+        {
+          "text": "Die Schichten im Graphit halten nur über van-der-Waals-Kräfte zusammen",
+          "korrekt": true,
+          "erklaerung": "Deshalb sind sie leicht verschiebbar."
+        },
+        {
+          "text": "Diamant leitet keinen elektrischen Strom",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 19."
+        },
+        {
+          "text": "Graphit ist härter als Diamant",
+          "korrekt": false,
+          "erklaerung": "Graphit ist weich und dient als Schmiermittel."
+        },
+        {
+          "text": "Diamant ist schwarz und leicht glänzend",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Graphit; Diamant ist farblos."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 19–20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-013",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Welche Aussage zu Silicium trifft zu?",
+      "optionen": [
+        {
+          "text": "Es ist nach Sauerstoff das zweithäufigste Element der Erdkruste",
+          "korrekt": true,
+          "erklaerung": "Mit etwa 26 %."
+        },
+        {
+          "text": "Es ist das häufigste Metall der Erdkruste",
+          "korrekt": false,
+          "erklaerung": "Laut Vorlesung ist das Aluminium."
+        },
+        {
+          "text": "Reines kristallines Silicium ist ein guter metallischer Leiter",
+          "korrekt": false,
+          "erklaerung": "Es ist ein Halbleiter."
+        },
+        {
+          "text": "Es ist für den Menschen ohne Bedeutung",
+          "korrekt": false,
+          "erklaerung": "Es ist wichtig für Knochenbildung und -reifung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v17-014",
+      "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+      "typ": "single",
+      "frage": "Wofür werden Zeolithe eingesetzt?",
+      "optionen": [
+        {
+          "text": "Zum Ionenaustausch, z. B. zur Entionisierung von Wasser",
+          "korrekt": true,
+          "erklaerung": "Sie sind Alumosilikate mit Hohlräumen für Ionen."
+        },
+        {
+          "text": "Als Halbleiter für Computerchips in der Mikroelektronik",
+          "korrekt": false,
+          "erklaerung": "Dafür wird reines Silicium verwendet."
+        },
+        {
+          "text": "Als Hauptbestandteil von Glas, Sand und Quarz",
+          "korrekt": false,
+          "erklaerung": "Glas besteht hauptsächlich aus SiO₂."
+        },
+        {
+          "text": "Als Schmiermittel in Maschinen und als Bleistiftmine",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Anwendung von Graphit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

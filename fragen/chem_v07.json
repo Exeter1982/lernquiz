@@ -1,0 +1,434 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v07-001",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Welche Information enthält eine Summenformel wie H₂O nicht?",
+      "optionen": [
+        {
+          "text": "Die räumliche Anordnung der Atome",
+          "korrekt": true,
+          "erklaerung": "Die zeigt erst die Strukturformel (Lewis-Formel)."
+        },
+        {
+          "text": "Welche Elemente im Molekül enthalten sind",
+          "korrekt": false,
+          "erklaerung": "Die Elementsymbole stehen in der Formel."
+        },
+        {
+          "text": "Wie viele Atome jedes Elements enthalten sind",
+          "korrekt": false,
+          "erklaerung": "Die Indizes geben die Anzahl an."
+        },
+        {
+          "text": "Das Mol-Verhältnis der Elemente",
+          "korrekt": false,
+          "erklaerung": "Die Indizes geben auch das Mol-Verhältnis an."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-002",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Welche empirische Formel hat Wasserstoffperoxid (H₂O₂)?",
+      "optionen": [
+        {
+          "text": "HO",
+          "korrekt": true,
+          "erklaerung": "Das einfachste Zahlenverhältnis von 2 : 2 ist 1 : 1."
+        },
+        {
+          "text": "H₂O₂",
+          "korrekt": false,
+          "erklaerung": "Das ist die Molekularformel, nicht das einfachste Verhältnis."
+        },
+        {
+          "text": "H₂O",
+          "korrekt": false,
+          "erklaerung": "Das ist Wasser, ein anderes Verhältnis."
+        },
+        {
+          "text": "H₄O₄",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Vielfaches, nicht das einfachste Verhältnis."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-003",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "multi",
+      "frage": "Bei welchen Verbindungen sind empirische Formel und Molekularformel identisch?",
+      "optionen": [
+        {
+          "text": "H₂O",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "NH₃",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "CO₂",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "H₂O₂",
+          "korrekt": false,
+          "erklaerung": "Die empirische Formel ist HO."
+        },
+        {
+          "text": "H₄O₂",
+          "korrekt": false,
+          "erklaerung": "Das ist keine gültige Molekularformel; vereinfacht wäre es H₂O."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-004",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Wohin wandern Kationen und Anionen?",
+      "optionen": [
+        {
+          "text": "Kationen zur Kathode, Anionen zur Anode",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 5."
+        },
+        {
+          "text": "Kationen zur Anode, Anionen zur Kathode",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Beide zur Kathode",
+          "korrekt": false,
+          "erklaerung": "Anionen wandern zur Anode."
+        },
+        {
+          "text": "Beide zur Anode",
+          "korrekt": false,
+          "erklaerung": "Kationen wandern zur Kathode."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-005",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Mol, molarer Masse und Stoffmenge treffen zu?",
+      "optionen": [
+        {
+          "text": "1 mol Wasser enthält 6,022 · 10²³ Moleküle",
+          "korrekt": true,
+          "erklaerung": "1 mol enthält immer 6,022 · 10²³ Teilchen."
+        },
+        {
+          "text": "Die molare Masse ist für jedes Teilchen spezifisch",
+          "korrekt": true,
+          "erklaerung": "Sie ist die Summe der atomaren Massen."
+        },
+        {
+          "text": "Die Stoffmenge ergibt sich aus n(x) = m(x) / M(x)",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 8."
+        },
+        {
+          "text": "1 mol Wasser und 1 mol Wasserstoff haben die gleiche Masse",
+          "korrekt": false,
+          "erklaerung": "Gleiche Teilchenzahl, aber verschiedene Massen (wie ein Dutzend Eier und ein Dutzend Flaschen)."
+        },
+        {
+          "text": "Das Mol ist eine Masseneinheit wie das Gramm",
+          "korrekt": false,
+          "erklaerung": "Das Mol ist eine Mengeneinheit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 6–10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-006",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Wie ergibt sich die Avogadro-Konstante N_A?",
+      "optionen": [
+        {
+          "text": "1 g geteilt durch die atomare Masseneinheit u",
+          "korrekt": true,
+          "erklaerung": "N_A = 0,001 kg / 1,660540 · 10⁻²⁷ kg = 6,022 · 10²³ mol⁻¹."
+        },
+        {
+          "text": "Die atomare Masseneinheit u geteilt durch 1 g",
+          "korrekt": false,
+          "erklaerung": "Das ergäbe den Kehrwert."
+        },
+        {
+          "text": "12 g multipliziert mit der atomaren Masseneinheit u",
+          "korrekt": false,
+          "erklaerung": "Hier wurde multipliziert statt dividiert."
+        },
+        {
+          "text": "Masse eines Wasserstoffatoms mal 1836",
+          "korrekt": false,
+          "erklaerung": "Das ist ungefähr die Protonenmasse in Elektronenmassen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-007",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Wie groß ist die molare Masse von CO₂? (C: 12 g/mol, O: 16 g/mol)",
+      "optionen": [
+        {
+          "text": "44 g/mol",
+          "korrekt": true,
+          "erklaerung": "12 + 2 · 16 = 44."
+        },
+        {
+          "text": "28 g/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Sauerstoff nur einmal gezählt."
+        },
+        {
+          "text": "56 g/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde (12 + 16) · 2 gerechnet, also auch C doppelt."
+        },
+        {
+          "text": "40 g/mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Kohlenstoff doppelt gezählt: 2 · 12 + 16."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-008",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Welche Stoffmenge entspricht 54,045 g Wasser? (M = 18,015 g/mol)",
+      "optionen": [
+        {
+          "text": "3 mol",
+          "korrekt": true,
+          "erklaerung": "n = m / M = 54,045 g / 18,015 g/mol = 3 mol."
+        },
+        {
+          "text": "0,33 mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde M / m statt m / M gerechnet."
+        },
+        {
+          "text": "973,6 mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde m · M statt m / M gerechnet."
+        },
+        {
+          "text": "54 mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nicht durch die molare Masse geteilt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 9–11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-009",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Welche Masse haben 0,5 mol Wasser? (M = 18,015 g/mol)",
+      "optionen": [
+        {
+          "text": "9,0 g",
+          "korrekt": true,
+          "erklaerung": "m = n · M = 0,5 mol · 18,015 g/mol."
+        },
+        {
+          "text": "36,03 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde M / n statt n · M gerechnet."
+        },
+        {
+          "text": "18,015 g",
+          "korrekt": false,
+          "erklaerung": "Das ist die Masse von 1 mol."
+        },
+        {
+          "text": "0,028 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde n / M statt n · M gerechnet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-010",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Wie groß ist der Massenanteil von Wasserstoff in Wasser? (H: 1 g/mol, O: 16 g/mol)",
+      "optionen": [
+        {
+          "text": "11,1 %",
+          "korrekt": true,
+          "erklaerung": "2 · 1 g / 18 g = 0,111."
+        },
+        {
+          "text": "5,6 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Index 2 vergessen: 1 / 18."
+        },
+        {
+          "text": "12,5 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde durch die Masse des Sauerstoffs statt der ganzen Verbindung geteilt: 2 / 16."
+        },
+        {
+          "text": "66,7 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Anteil an der Stoffmenge (2 von 3 Atomen), nicht an der Masse."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-011",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Weg von der Analyse zur chemischen Formel treffen zu?",
+      "optionen": [
+        {
+          "text": "Die Analyse liefert relative Massenanteile, keine Formel",
+          "korrekt": true,
+          "erklaerung": "Schritt 1 auf Folie 16."
+        },
+        {
+          "text": "Die Massenanteile werden mit den molaren Massen in Stoffmengen umgerechnet",
+          "korrekt": true,
+          "erklaerung": "Schritt 2 auf Folie 16."
+        },
+        {
+          "text": "Das einfachste ganzzahlige Verhältnis der Stoffmengen ergibt die empirische Formel",
+          "korrekt": true,
+          "erklaerung": "Schritt 3 auf Folie 16."
+        },
+        {
+          "text": "Die empirische Formel ist immer auch die Molekularformel",
+          "korrekt": false,
+          "erklaerung": "Das muss mit weiteren Methoden geprüft werden."
+        },
+        {
+          "text": "Die Massenanteile ergeben ohne Umrechnung das Atomverhältnis",
+          "korrekt": false,
+          "erklaerung": "Erst die Umrechnung in Stoffmengen ergibt das Verhältnis."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v07-012",
+      "einheit": "V07 Stöchiometrie",
+      "typ": "single",
+      "frage": "Eine Verbindung besteht zu 75 % aus Kohlenstoff und zu 25 % aus Wasserstoff (C: 12 g/mol, H: 1 g/mol). Welche empirische Formel hat sie?",
+      "optionen": [
+        {
+          "text": "CH₄",
+          "korrekt": true,
+          "erklaerung": "75 / 12 = 6,25 mol C und 25 / 1 = 25 mol H; das Verhältnis ist 1 : 4."
+        },
+        {
+          "text": "C₃H",
+          "korrekt": false,
+          "erklaerung": "Hier wurde das Massenverhältnis 75 : 25 direkt als Atomverhältnis genommen."
+        },
+        {
+          "text": "CH₃",
+          "korrekt": false,
+          "erklaerung": "25 / 6,25 ergibt 4, nicht 3."
+        },
+        {
+          "text": "C₄H",
+          "korrekt": false,
+          "erklaerung": "Das Verhältnis ist umgekehrt: viermal so viel H wie C."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

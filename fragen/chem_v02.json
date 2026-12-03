@@ -1,0 +1,434 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v02-001",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "multi",
+      "frage": "Welche Aussagen gehören zu Daltons Atomtheorie (1803)?",
+      "optionen": [
+        {
+          "text": "Elemente bestehen aus kleinen, nicht weiter zerlegbaren Atomen",
+          "korrekt": true,
+          "erklaerung": "Erstes Postulat; die Atome eines Elements sind einander gleich."
+        },
+        {
+          "text": "Bei einer chemischen Reaktion werden Atome verbunden oder getrennt, aber nicht zerstört",
+          "korrekt": true,
+          "erklaerung": "Zweites Postulat."
+        },
+        {
+          "text": "Eine Verbindung besteht immer aus denselben Atomsorten in festem Verhältnis",
+          "korrekt": true,
+          "erklaerung": "Drittes Postulat."
+        },
+        {
+          "text": "Atome bestehen aus einem positiven Kern und einer Elektronenhülle",
+          "korrekt": false,
+          "erklaerung": "Das ist das Modell von Rutherford (1911)."
+        },
+        {
+          "text": "Bei einer chemischen Reaktion werden Atome ineinander umgewandelt",
+          "korrekt": false,
+          "erklaerung": "Nach Dalton werden Atome gerade nicht ineinander umgewandelt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-002",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "Kohlenstoff bildet mit Sauerstoff CO und CO₂. Je Gramm Kohlenstoff stehen die Sauerstoffmassen im Verhältnis 1 : 2. Welches Gesetz beschreibt das?",
+      "optionen": [
+        {
+          "text": "Gesetz der multiplen Proportionen",
+          "korrekt": true,
+          "erklaerung": "Gehen zwei Elemente mehrere Verbindungen ein, stehen die Massen in einem ganzzahligen Verhältnis."
+        },
+        {
+          "text": "Gesetz der konstanten Proportionen",
+          "korrekt": false,
+          "erklaerung": "Es besagt, dass eine bestimmte Verbindung stets dasselbe Massenverhältnis hat."
+        },
+        {
+          "text": "Gesetz der Erhaltung der Masse",
+          "korrekt": false,
+          "erklaerung": "Es besagt, dass sich die Gesamtmasse bei einer Reaktion nicht ändert."
+        },
+        {
+          "text": "Gesetz der Atommasseneinheit",
+          "korrekt": false,
+          "erklaerung": "Ein solches Gesetz gibt es nicht; u ist eine Einheit (1/12 der Masse von ¹²C)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-003",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "12 g Kohlenstoff reagieren vollständig mit 32 g Sauerstoff zu Kohlenstoffdioxid. Wie viel CO₂ entsteht?",
+      "optionen": [
+        {
+          "text": "44 g",
+          "korrekt": true,
+          "erklaerung": "Gesetz der Erhaltung der Masse: Die Produkte wiegen so viel wie die Ausgangsstoffe, 12 g + 32 g."
+        },
+        {
+          "text": "20 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde subtrahiert statt addiert."
+        },
+        {
+          "text": "32 g",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt die Masse des Kohlenstoffs."
+        },
+        {
+          "text": "12 g",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt die Masse des Sauerstoffs."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-004",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "Welches Atommodell beschreibt das Atom als positive, gleichmäßig verteilte Masse, in die Elektronen eingebettet sind?",
+      "optionen": [
+        {
+          "text": "Das Modell von Thomson",
+          "korrekt": true,
+          "erklaerung": "Das sogenannte Rosinenkuchenmodell, Folie 5."
+        },
+        {
+          "text": "Das Modell von Rutherford",
+          "korrekt": false,
+          "erklaerung": "Rutherford beschreibt einen massereichen positiven Kern und eine Hülle."
+        },
+        {
+          "text": "Das Modell von Bohr",
+          "korrekt": false,
+          "erklaerung": "Bohr beschreibt Elektronen auf definierten Schalen."
+        },
+        {
+          "text": "Das Modell von Dalton",
+          "korrekt": false,
+          "erklaerung": "Bei Dalton sind Atome unteilbar und haben keine innere Struktur."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 5, 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-005",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "In welcher zeitlichen Reihenfolge wurden die Atommodelle entwickelt?",
+      "optionen": [
+        {
+          "text": "Dalton → Thomson → Rutherford → Bohr → Schrödinger",
+          "korrekt": true,
+          "erklaerung": "So zeigt es die Übersicht auf Folie 25."
+        },
+        {
+          "text": "Thomson → Dalton → Rutherford → Bohr → Schrödinger",
+          "korrekt": false,
+          "erklaerung": "Dalton (1803) kam vor Thomson (1903)."
+        },
+        {
+          "text": "Dalton → Rutherford → Thomson → Bohr → Schrödinger",
+          "korrekt": false,
+          "erklaerung": "Thomson (1903) kam vor Rutherford (1911)."
+        },
+        {
+          "text": "Dalton → Thomson → Bohr → Rutherford → Schrödinger",
+          "korrekt": false,
+          "erklaerung": "Bohr entwickelte das Modell von Rutherford weiter."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-006",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "Wie verteilen sich Masse und Volumen im Atom nach Rutherford?",
+      "optionen": [
+        {
+          "text": "Der Kern enthält fast die gesamte Masse, die Elektronen beanspruchen fast das gesamte Volumen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf den Folien 10 und 11."
+        },
+        {
+          "text": "Die Elektronen enthalten fast die gesamte Masse, der Kern beansprucht fast das gesamte Volumen",
+          "korrekt": false,
+          "erklaerung": "Elektronen haben nur eine sehr geringe Masse."
+        },
+        {
+          "text": "Masse und Volumen verteilen sich gleichmäßig über das ganze Atom",
+          "korrekt": false,
+          "erklaerung": "Das entspricht eher dem Modell von Thomson."
+        },
+        {
+          "text": "Kern und Hülle enthalten jeweils etwa die Hälfte der Masse",
+          "korrekt": false,
+          "erklaerung": "Die Nukleonen im Kern machen nahezu die gesamte Atommasse aus."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 10–11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-007",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "Ein Natriumatom hat die Massenzahl A = 23 und die Ordnungszahl Z = 11. Wie viele Neutronen hat es?",
+      "optionen": [
+        {
+          "text": "12",
+          "korrekt": true,
+          "erklaerung": "Neutronen = A − Z = 23 − 11 = 12."
+        },
+        {
+          "text": "11",
+          "korrekt": false,
+          "erklaerung": "Das ist die Zahl der Protonen (und Elektronen im neutralen Atom)."
+        },
+        {
+          "text": "23",
+          "korrekt": false,
+          "erklaerung": "Das ist die Zahl aller Nukleonen, also Protonen und Neutronen zusammen."
+        },
+        {
+          "text": "34",
+          "korrekt": false,
+          "erklaerung": "Hier wurden A und Z addiert statt subtrahiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 12–13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-008",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "Sauerstoff hat die Ordnungszahl 8. Wie viele Elektronen hat ein Oxid-Ion O²⁻?",
+      "optionen": [
+        {
+          "text": "10",
+          "korrekt": true,
+          "erklaerung": "8 Protonen; zwei zusätzliche Elektronen ergeben die Ladung 2−."
+        },
+        {
+          "text": "6",
+          "korrekt": false,
+          "erklaerung": "Hier wurden zwei Elektronen abgezogen. Das ergäbe eine positive Ladung."
+        },
+        {
+          "text": "8",
+          "korrekt": false,
+          "erklaerung": "So viele Elektronen hat das neutrale Sauerstoffatom."
+        },
+        {
+          "text": "16",
+          "korrekt": false,
+          "erklaerung": "Das ist die Massenzahl, also Protonen plus Neutronen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-009",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Isotopen treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Isotope eines Elements haben die gleiche Anzahl an Protonen",
+          "korrekt": true,
+          "erklaerung": "Die Ordnungszahl bleibt immer gleich."
+        },
+        {
+          "text": "Isotope unterscheiden sich in der Anzahl der Neutronen und damit in der Massenzahl",
+          "korrekt": true,
+          "erklaerung": "Beispiel ¹²C und ¹³C."
+        },
+        {
+          "text": "Fluor, Beryllium und Natrium sind isotopenreine Elemente",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 17."
+        },
+        {
+          "text": "Isotope eines Elements haben unterschiedliche Ordnungszahlen",
+          "korrekt": false,
+          "erklaerung": "Die Ordnungszahl ist bei allen Isotopen gleich."
+        },
+        {
+          "text": "Isotope unterscheiden sich in der Zahl der Elektronen im neutralen Atom",
+          "korrekt": false,
+          "erklaerung": "Im neutralen Atom gilt Elektronen = Protonen, also gleich."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-010",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "Wie ist die atomare Masseneinheit u heute festgelegt?",
+      "optionen": [
+        {
+          "text": "Als 1/12 der Masse eines ¹²C-Atoms",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 18."
+        },
+        {
+          "text": "Als Masse eines Wasserstoffatoms",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff war Daltons ursprüngliche Referenz, nicht die heutige Festlegung."
+        },
+        {
+          "text": "Als 1/16 der Masse eines Sauerstoffatoms",
+          "korrekt": false,
+          "erklaerung": "Sauerstoff ist nicht die Referenz der heutigen Einheit."
+        },
+        {
+          "text": "Als Masse eines Elektrons",
+          "korrekt": false,
+          "erklaerung": "Elektronen haben nur eine sehr geringe Masse und sind nicht die Referenz."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-011",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "multi",
+      "frage": "Welche Aussagen gehören zum Bohr’schen Atommodell?",
+      "optionen": [
+        {
+          "text": "Elektronen bewegen sich auf konzentrischen, definierten Bahnen um den Kern",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 19."
+        },
+        {
+          "text": "Die Schalen heißen von innen nach außen 1, 2, 3 … bzw. K, L, M …",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 19."
+        },
+        {
+          "text": "Fällt ein angeregtes Elektron zurück, wird eine genau definierte Energiemenge frei",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 24."
+        },
+        {
+          "text": "Das Modell erklärt Atome mit vielen Elektronen besonders gut",
+          "korrekt": false,
+          "erklaerung": "Es erklärt das Wasserstoffatom gut, bei mehreren Elektronen scheitert es."
+        },
+        {
+          "text": "Für Elektronen lassen sich nur Aufenthaltsbereiche angeben",
+          "korrekt": false,
+          "erklaerung": "Das ist das Modell von Schrödinger."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 19, 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v02-012",
+      "einheit": "V02 Aufbau der Atome",
+      "typ": "single",
+      "frage": "Die Wellenlänge einer elektromagnetischen Strahlung wird halbiert. Was passiert mit ihrer Frequenz?",
+      "optionen": [
+        {
+          "text": "Sie verdoppelt sich",
+          "korrekt": true,
+          "erklaerung": "ν = c / λ: Bei halber Wellenlänge ist die Frequenz doppelt so groß."
+        },
+        {
+          "text": "Sie halbiert sich ebenfalls",
+          "korrekt": false,
+          "erklaerung": "Frequenz und Wellenlänge sind umgekehrt proportional."
+        },
+        {
+          "text": "Sie bleibt gleich",
+          "korrekt": false,
+          "erklaerung": "Die Frequenz hängt von der Wellenlänge ab."
+        },
+        {
+          "text": "Sie vervierfacht sich",
+          "korrekt": false,
+          "erklaerung": "Der Zusammenhang ist linear umgekehrt, nicht quadratisch."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

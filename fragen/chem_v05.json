@@ -1,0 +1,541 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v05-001",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Welche Bindung entsteht typischerweise zwischen zwei Nichtmetallen?",
+      "optionen": [
+        {
+          "text": "Kovalente Bindung",
+          "korrekt": true,
+          "erklaerung": "Die Atome teilen sich ein Elektronenpaar."
+        },
+        {
+          "text": "Ionenbindung",
+          "korrekt": false,
+          "erklaerung": "Sie entsteht zwischen Metallen und Nichtmetallen."
+        },
+        {
+          "text": "Metallische Bindung",
+          "korrekt": false,
+          "erklaerung": "Sie entsteht zwischen Metallatomen."
+        },
+        {
+          "text": "Gar keine Bindung",
+          "korrekt": false,
+          "erklaerung": "Nichtmetalle verbinden sich sehr wohl, z. B. zu HCl."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 3",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-002",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Was stellt ein Bindungsstrich in einer Valenzstrichformel (Lewis-Formel) dar?",
+      "optionen": [
+        {
+          "text": "Ein Elektronenpaar, also 2 Elektronen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 5."
+        },
+        {
+          "text": "Ein einzelnes Elektron",
+          "korrekt": false,
+          "erklaerung": "Ein Strich steht für zwei Elektronen."
+        },
+        {
+          "text": "Ein Proton, das zwischen den Atomen liegt",
+          "korrekt": false,
+          "erklaerung": "Striche stellen Elektronen dar."
+        },
+        {
+          "text": "Eine Ladung von +1 oder −1",
+          "korrekt": false,
+          "erklaerung": "Ladungen werden mit + und − angegeben."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-003",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Chlor steht in der 7. Hauptgruppe. Wie viele kovalente Bindungen bildet ein Chloratom nach der (8 – N)-Regel?",
+      "optionen": [
+        {
+          "text": "1",
+          "korrekt": true,
+          "erklaerung": "8 − 7 = 1, z. B. im HCl."
+        },
+        {
+          "text": "7",
+          "korrekt": false,
+          "erklaerung": "Das ist die Zahl der Valenzelektronen N, nicht 8 − N."
+        },
+        {
+          "text": "15",
+          "korrekt": false,
+          "erklaerung": "Hier wurde 8 + N statt 8 − N gerechnet."
+        },
+        {
+          "text": "8",
+          "korrekt": false,
+          "erklaerung": "Das ist die Elektronenzahl des Oktetts."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-004",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Übergang zwischen Ionenbindung und kovalenter Bindung treffen zu?",
+      "optionen": [
+        {
+          "text": "Der Übergang ist fließend, meist gibt es Anteile von beiden Bindungstypen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 9."
+        },
+        {
+          "text": "CsF gilt als klassisches Beispiel einer Ionenbindung",
+          "korrekt": true,
+          "erklaerung": "Cs⁺ und F⁻ liegen als Ionen vor."
+        },
+        {
+          "text": "Im Cl₂-Molekül liegt eine klassische kovalente Bindung vor",
+          "korrekt": true,
+          "erklaerung": "Die Elektronen werden gleichmäßig geteilt."
+        },
+        {
+          "text": "Eine Verbindung ist immer entweder rein ionisch oder rein kovalent",
+          "korrekt": false,
+          "erklaerung": "Viele Verbindungen liegen dazwischen."
+        },
+        {
+          "text": "NaCl gilt als klassisches Beispiel einer kovalenten Bindung",
+          "korrekt": false,
+          "erklaerung": "NaCl ist eine Ionenverbindung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-005",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Welche der beiden Ionenverbindungen hat den größeren kovalenten Anteil?",
+      "optionen": [
+        {
+          "text": "NaI, da kleines Kation und großes Anion stärker polarisierbar sind",
+          "korrekt": true,
+          "erklaerung": "Höhere gegenseitige Polarisierbarkeit bedeutet mehr kovalenten Charakter."
+        },
+        {
+          "text": "CsF, da großes Kation und kleines Anion stärker polarisierbar sind",
+          "korrekt": false,
+          "erklaerung": "CsF ist nur gering polarisierbar und klassisch ionisch."
+        },
+        {
+          "text": "Beide gleich, da beide aus einem Alkalimetall und einem Halogen bestehen",
+          "korrekt": false,
+          "erklaerung": "Die Größe der Ionen entscheidet über die Polarisierbarkeit."
+        },
+        {
+          "text": "CsF, da Fluor das kleinste Kation bildet",
+          "korrekt": false,
+          "erklaerung": "Fluor bildet ein Anion, kein Kation."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-006",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Welches Atom trägt in BrCl die negative Partialladung δ−?",
+      "optionen": [
+        {
+          "text": "Das Chloratom",
+          "korrekt": true,
+          "erklaerung": "Chlor ist etwas kleiner als Brom und zieht die Elektronen stärker an."
+        },
+        {
+          "text": "Das Bromatom",
+          "korrekt": false,
+          "erklaerung": "Brom zieht die Elektronen schwächer an und wird δ+."
+        },
+        {
+          "text": "Beide Atome gleichermaßen",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Br₂, nicht für BrCl."
+        },
+        {
+          "text": "Keines, die Bindung ist völlig unpolar",
+          "korrekt": false,
+          "erklaerung": "Die Bindung ist leicht polarisiert, das Molekül ist ein Dipol."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-007",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Welchem Element hat Pauling die Elektronegativität 4 zugeordnet?",
+      "optionen": [
+        {
+          "text": "Fluor",
+          "korrekt": true,
+          "erklaerung": "Die übrigen Elemente werden damit verglichen."
+        },
+        {
+          "text": "Chlor",
+          "korrekt": false,
+          "erklaerung": "Chlor ist weniger elektronegativ als Fluor."
+        },
+        {
+          "text": "Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Sauerstoff ist weniger elektronegativ als Fluor."
+        },
+        {
+          "text": "Francium",
+          "korrekt": false,
+          "erklaerung": "Francium hat die geringste Elektronegativität."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-008",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Elektronegativität im Periodensystem treffen zu?",
+      "optionen": [
+        {
+          "text": "Innerhalb einer Gruppe nimmt sie nach unten ab",
+          "korrekt": true,
+          "erklaerung": "Gleichzeitig nimmt der metallische Charakter zu."
+        },
+        {
+          "text": "Innerhalb einer Periode nimmt sie nach rechts zu",
+          "korrekt": true,
+          "erklaerung": "Gleichzeitig nimmt der metallische Charakter ab."
+        },
+        {
+          "text": "Francium hat die geringste Elektronegativität",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 12."
+        },
+        {
+          "text": "Innerhalb einer Periode nimmt der metallische Charakter nach rechts zu",
+          "korrekt": false,
+          "erklaerung": "Er nimmt ab, die Elektronegativität nimmt zu."
+        },
+        {
+          "text": "Die EN-Werte sind physikalisch exakt gemessene Größen",
+          "korrekt": false,
+          "erklaerung": "Sie sind relativ und wurden zum Vergleich festgelegt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-009",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Zwei Atome haben die EN-Werte 3,0 und 0,9. Welche Differenz und welcher Bindungstyp ergeben sich?",
+      "optionen": [
+        {
+          "text": "2,1 – überwiegend ionisch",
+          "korrekt": true,
+          "erklaerung": "3,0 − 0,9 = 2,1; das liegt über 1,7."
+        },
+        {
+          "text": "2,1 – überwiegend kovalent",
+          "korrekt": false,
+          "erklaerung": "Über 1,7 überwiegt der ionische Anteil."
+        },
+        {
+          "text": "3,9 – überwiegend ionisch",
+          "korrekt": false,
+          "erklaerung": "Hier wurde addiert statt subtrahiert."
+        },
+        {
+          "text": "3,3 – überwiegend ionisch",
+          "korrekt": false,
+          "erklaerung": "Hier wurde dividiert statt subtrahiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-010",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Welche Formalladung trägt das Stickstoffatom im Ammonium-Ion NH₄⁺?",
+      "optionen": [
+        {
+          "text": "+1",
+          "korrekt": true,
+          "erklaerung": "N bildet 4 statt (8 − 5) = 3 Bindungen; dafür bekommt es die Formalladung +1."
+        },
+        {
+          "text": "−1",
+          "korrekt": false,
+          "erklaerung": "Mehr Bindungen als erlaubt ergeben eine positive Formalladung."
+        },
+        {
+          "text": "0",
+          "korrekt": false,
+          "erklaerung": "Die (8 – N)-Regel ist am Stickstoff verletzt; deshalb gibt es eine Formalladung."
+        },
+        {
+          "text": "+4",
+          "korrekt": false,
+          "erklaerung": "Die Formalladung gibt nur die eine zusätzliche Bindung wieder."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 14–15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-011",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Arten von Ladungen treffen zu?",
+      "optionen": [
+        {
+          "text": "Partialladungen entstehen durch unterschiedliche Elektronegativitäten",
+          "korrekt": true,
+          "erklaerung": "Beispiel HCl: H ist δ+, Cl ist δ−."
+        },
+        {
+          "text": "Die Ionenladung von CO₃²⁻ gilt für das gesamte Teilchen",
+          "korrekt": true,
+          "erklaerung": "Nicht nur der Sauerstoff ist negativ."
+        },
+        {
+          "text": "Mehr Bindungen als nach der (8 – N)-Regel ergeben eine positive Formalladung",
+          "korrekt": true,
+          "erklaerung": "Weniger Bindungen ergeben eine negative."
+        },
+        {
+          "text": "Partialladungen werden wie Ionenladungen mit + und − ohne δ geschrieben",
+          "korrekt": false,
+          "erklaerung": "Partialladungen werden mit δ+ und δ− geschrieben."
+        },
+        {
+          "text": "Formalladungen sollen in einer Lewis-Formel möglichst häufig auftreten",
+          "korrekt": false,
+          "erklaerung": "Sie sollen möglichst reduziert werden."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-012",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Wie viele Valenzelektronen hat das Molekül H₂SO₄ insgesamt? (S und O je 6, H je 1)",
+      "optionen": [
+        {
+          "text": "32",
+          "korrekt": true,
+          "erklaerung": "1 · 6 + 4 · 6 + 2 · 1 = 32."
+        },
+        {
+          "text": "31",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur ein Wasserstoffatom gezählt."
+        },
+        {
+          "text": "14",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Sauerstoff nur einmal gezählt."
+        },
+        {
+          "text": "44",
+          "korrekt": false,
+          "erklaerung": "Das ist die Elektronenzahl für die Edelgaskonfiguration aller Atome."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-013",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Für H₂SO₄ braucht man für die Edelgaskonfiguration 44 Elektronen, vorhanden sind 32 Valenzelektronen. Wie viele Bindungen hat das Molekül?",
+      "optionen": [
+        {
+          "text": "6",
+          "korrekt": true,
+          "erklaerung": "44 − 32 = 12 Bindungselektronen; je Bindung 2 Elektronen: 6 Bindungen."
+        },
+        {
+          "text": "12",
+          "korrekt": false,
+          "erklaerung": "Das sind die Bindungselektronen; sie müssen noch durch 2 geteilt werden."
+        },
+        {
+          "text": "22",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur 44 durch 2 geteilt."
+        },
+        {
+          "text": "38",
+          "korrekt": false,
+          "erklaerung": "Hier wurde addiert und dann halbiert: (44 + 32) / 2."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-014",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Mesomerie treffen zu?",
+      "optionen": [
+        {
+          "text": "Die tatsächliche Struktur liegt zwischen den mesomeren Grenzformeln",
+          "korrekt": true,
+          "erklaerung": "Grenzformeln werden mit Doppelpfeilen verbunden."
+        },
+        {
+          "text": "Zwischen den Grenzformeln werden nur Elektronen umverteilt",
+          "korrekt": true,
+          "erklaerung": "Die räumliche Anordnung der Atome bleibt gleich."
+        },
+        {
+          "text": "Zwei benachbarte Atome tragen nie die gleiche Formalladung",
+          "korrekt": true,
+          "erklaerung": "Eine der Regeln auf Folie 21."
+        },
+        {
+          "text": "Je mehr Formalladungen eine Grenzformel hat, desto wahrscheinlicher ist sie",
+          "korrekt": false,
+          "erklaerung": "Je mehr Formalladungen, desto unwahrscheinlicher."
+        },
+        {
+          "text": "Atome mit hoher Elektronegativität tragen bevorzugt eine positive Formalladung",
+          "korrekt": false,
+          "erklaerung": "Sie sollten keine positive Formalladung tragen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 20–21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v05-015",
+      "einheit": "V05 Kovalente Bindung",
+      "typ": "single",
+      "frage": "Wie werden binäre anorganische Verbindungen benannt?",
+      "optionen": [
+        {
+          "text": "Zuerst das weniger elektronegative Element, dann das elektronegativere mit -id",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 22."
+        },
+        {
+          "text": "Zuerst das elektronegativere Element, dann das weniger elektronegative mit -id",
+          "korrekt": false,
+          "erklaerung": "Die Reihenfolge ist umgekehrt."
+        },
+        {
+          "text": "Zuerst das Element mit der höheren Ordnungszahl, dann das andere mit -at",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Elektronegativität, die Endung ist -id."
+        },
+        {
+          "text": "Immer mit dem Trivialnamen, systematische Namen gibt es nicht",
+          "korrekt": false,
+          "erklaerung": "Systematische Namen gibt es; Trivialnamen sind Kurzformen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

@@ -84,6 +84,306 @@
         }
       ],
       "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_1_Einleitung.pdf",
+      "onedrive_id": "9F60B120118A338F!sbd170fb7ec404d839aaf517dca83e891",
+      "geaendert": "2026-10-05T18:31:51Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V01 Einleitung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v01.json",
+          "id_praefix": "chem-v01"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_2_Atomaufbau.pdf",
+      "onedrive_id": "9F60B120118A338F!s7f75a816528c4a96861f03728489cd6a",
+      "geaendert": "2025-08-26T19:16:03Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V02 Aufbau der Atome",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v02.json",
+          "id_praefix": "chem-v02"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_3_PSE.pdf",
+      "onedrive_id": "9F60B120118A338F!s77988b315c9b45cc83453d7525c88022",
+      "geaendert": "2025-08-26T19:16:39Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V03 Periodensystem und Orbitaltheorie",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v03.json",
+          "id_praefix": "chem-v03"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_4_Ionenbindung.pdf",
+      "onedrive_id": "9F60B120118A338F!s4e942aa7f2bb4543bb466d1333b4657e",
+      "geaendert": "2025-08-26T19:17:33Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V04 Atomeigenschaften und Ionenbindung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v04.json",
+          "id_praefix": "chem-v04"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_5_KovalenteBindung.pdf",
+      "onedrive_id": "9F60B120118A338F!s76c8bc6826854480bf2d60002e915c9c",
+      "geaendert": "2025-08-26T19:18:15Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V05 Kovalente Bindung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v05.json",
+          "id_praefix": "chem-v05"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_6_Metallbindung.pdf",
+      "onedrive_id": "9F60B120118A338F!sce4f2ed23bd0475a8259288ec09dfbf0",
+      "geaendert": "2026-10-22T20:07:31Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V06 Molekülorbitale und Metallbindung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v06.json",
+          "id_praefix": "chem-v06"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_7_Stoechiometrie.pdf",
+      "onedrive_id": "9F60B120118A338F!s946077c5ac454d0a84bcca7ebf463a60",
+      "geaendert": "2026-10-26T10:50:01Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V07 Stöchiometrie",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v07.json",
+          "id_praefix": "chem-v07"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_8_Stoechiometrie_II.pdf",
+      "onedrive_id": "9F60B120118A338F!s23b0b7478ad14f90a999f60d9fe84bf0",
+      "geaendert": "2026-11-02T13:04:22Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V08 Stöchiometrie II",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v08.json",
+          "id_praefix": "chem-v08"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_9_Energieumsatz.pdf",
+      "onedrive_id": "9F60B120118A338F!sba77cf9f38a04ca0b57fb5778ddc4ec5",
+      "geaendert": "2025-08-26T19:21:42Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V09 Energieumsatz chemischer Reaktionen",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v09.json",
+          "id_praefix": "chem-v09"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_10_Aggregatzustaende.pdf",
+      "onedrive_id": "9F60B120118A338F!sd48c4bad1bce445097949993c4410cc6",
+      "geaendert": "2025-08-26T19:22:27Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V10 Aggregatzustände",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v10.json",
+          "id_praefix": "chem-v10"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_11_Loesungen.pdf",
+      "onedrive_id": "9F60B120118A338F!s4ce7df14f0ef4220b109a10c03c423d3",
+      "geaendert": "2026-11-09T10:33:49Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V11 Lösungen",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v11.json",
+          "id_praefix": "chem-v11"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_12_ChemischeReaktionen.pdf",
+      "onedrive_id": "9F60B120118A338F!sbc45fe28f9ca4b0680f78c60d4ab051a",
+      "geaendert": "2025-08-26T19:23:59Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V12 Chemische Reaktionen I (Thermodynamik und Kinetik)",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v12.json",
+          "id_praefix": "chem-v12"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_13_Chemische Reaktionen_II.pdf",
+      "onedrive_id": "9F60B120118A338F!sa28ddcd2930d488fbc8d8e96ae16c548",
+      "geaendert": "2025-11-16T11:49:16Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v13.json",
+          "id_praefix": "chem-v13"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_14_SaeurenBasen.pdf",
+      "onedrive_id": "9F60B120118A338F!s9392b479d8d8422489d95c586a0215b6",
+      "geaendert": "2025-08-26T19:25:02Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V14 Säuren und Basen I",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v14.json",
+          "id_praefix": "chem-v14"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_15_SaeurenBasen_II.pdf",
+      "onedrive_id": "9F60B120118A338F!sd1c414087e984d93a56a9ad36b0dc65a",
+      "geaendert": "2025-08-26T19:25:42Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V15 Säuren und Basen II",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v15.json",
+          "id_praefix": "chem-v15"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_16_Elektronenuebertragung.pdf",
+      "onedrive_id": "9F60B120118A338F!sa3090985f8bc478ea585393547c84a85",
+      "geaendert": "2025-08-26T19:26:39Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V16 Elektronenübertragung (Redox)",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v16.json",
+          "id_praefix": "chem-v16"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_17_Hauptgruppen.pdf",
+      "onedrive_id": "9F60B120118A338F!s8323358ad7f247f188ddbd422f9f0bb5",
+      "geaendert": "2025-09-08T19:31:49Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V17 Hauptgruppenelemente I (1.–4. Gruppe)",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v17.json",
+          "id_praefix": "chem-v17"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_18_Hauptgruppen_II.pdf",
+      "onedrive_id": "9F60B120118A338F!sd12f92b989754d768f96083f46234c4c",
+      "geaendert": "2025-09-08T19:31:05Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V18 Hauptgruppenelemente II (5.–8. Gruppe)",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v18.json",
+          "id_praefix": "chem-v18"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_19_Nebengruppen.pdf",
+      "onedrive_id": "9F60B120118A338F!s6b3d2f6512b249588a88e931fdb2ba56",
+      "geaendert": "2025-08-26T19:27:23Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v19.json",
+          "id_praefix": "chem-v19"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Chemie/Vorlesungsfolien/Vorlesung_20_Komplexverbindungen.pdf",
+      "onedrive_id": "9F60B120118A338F!se1108591ce544ab68ba749728a8fd2fb",
+      "geaendert": "2025-08-26T19:28:03Z",
+      "teilbereich": "Chemie",
+      "einheiten": [
+        {
+          "einheit": "V20 Komplexverbindungen",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/chem_v20.json",
+          "id_praefix": "chem-v20"
+        }
+      ],
+      "verarbeitet_am": "2026-12-03"
     }
   ]
 }

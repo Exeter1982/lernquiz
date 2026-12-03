@@ -1,0 +1,405 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v19-001",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "single",
+      "frage": "Welche Gruppen des Periodensystems bilden die Nebengruppenelemente (Übergangsmetalle)?",
+      "optionen": [
+        {
+          "text": "Die Gruppen 3 bis 12",
+          "korrekt": true,
+          "erklaerung": "Hier werden schrittweise die d- und f-Orbitale besetzt."
+        },
+        {
+          "text": "Die Gruppen 1 und 2",
+          "korrekt": false,
+          "erklaerung": "Das sind die Alkali- und Erdalkalimetalle."
+        },
+        {
+          "text": "Die Gruppen 13 bis 18",
+          "korrekt": false,
+          "erklaerung": "Das sind Hauptgruppen (3. bis 8. Hauptgruppe)."
+        },
+        {
+          "text": "Nur die Gruppe 12",
+          "korrekt": false,
+          "erklaerung": "Die 12. Gruppe ist nur die letzte Nebengruppe."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-002",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Übergangsmetall und Verwendung nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Titan: Stahl und Prothesen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Wolfram: Glühbirnen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Quecksilber: Leuchtstoffröhren",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 4."
+        },
+        {
+          "text": "Silber: elektrische Leitungen und Rohre",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Folie für Kupfer; Silber für Spiegel und Schmuck."
+        },
+        {
+          "text": "Kupfer: Glühbirnen",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Folie für Wolfram."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-003",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "single",
+      "frage": "Warum sind die Atomradien der Übergangsmetalle etwas kleiner als die vergleichbarer Hauptgruppenelemente derselben Periode?",
+      "optionen": [
+        {
+          "text": "Die inneren d-Orbitale werden besetzt, die Kernanziehung ist stärker",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 5."
+        },
+        {
+          "text": "Übergangsmetalle haben weniger Protonen im Kern",
+          "korrekt": false,
+          "erklaerung": "Sie haben mehr Protonen als z. B. Calcium."
+        },
+        {
+          "text": "Die äußerste Schale ist bei ihnen noch leer",
+          "korrekt": false,
+          "erklaerung": "Die äußerste Schale ist bereits besetzt."
+        },
+        {
+          "text": "Ihre Elektronen werden vollständig an Nachbaratome abgegeben",
+          "korrekt": false,
+          "erklaerung": "Das erklärt die Radien der Atome nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-004",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Oxidationsstufen der Übergangsmetalle treffen zu?",
+      "optionen": [
+        {
+          "text": "Am wichtigsten ist die Oxidationsstufe +II",
+          "korrekt": true,
+          "erklaerung": "Beide 4s-Elektronen werden abgegeben."
+        },
+        {
+          "text": "In der Mitte der Reihe (Cr, Mn, Fe) ist die Vielfalt am größten",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Mangan kann alle Valenzelektronen abgeben und erreicht +VII",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 6."
+        },
+        {
+          "text": "Zink tritt bevorzugt in vielen verschiedenen Oxidationsstufen auf",
+          "korrekt": false,
+          "erklaerung": "Zink kommt fast nur als +II vor; der d-Block ist voll."
+        },
+        {
+          "text": "Scandium bildet vor allem die Oxidationsstufe +VII",
+          "korrekt": false,
+          "erklaerung": "Scandium gibt alle drei Valenzelektronen ab: +III."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 5–6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-005",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "single",
+      "frage": "Wofür wird Titandioxid (TiO₂) vor allem verwendet?",
+      "optionen": [
+        {
+          "text": "Als Weißpigment in Farben und Zahnpasta",
+          "korrekt": true,
+          "erklaerung": "Diskutiert wird derzeit nanoskaliges TiO₂."
+        },
+        {
+          "text": "Als starkes Oxidationsmittel im Labor",
+          "korrekt": false,
+          "erklaerung": "Das ist Kaliumpermanganat (KMnO₄)."
+        },
+        {
+          "text": "Als Glühfaden in klassischen Glühbirnen",
+          "korrekt": false,
+          "erklaerung": "Dafür wird Wolfram verwendet."
+        },
+        {
+          "text": "Als leuchtende Füllung in Leuchtstoffröhren",
+          "korrekt": false,
+          "erklaerung": "Dafür wird Quecksilber verwendet."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-006",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "single",
+      "frage": "Ein Element kommt bei 60 kg Körpergewicht mit insgesamt 1,2 g vor. Wie ist es einzuordnen?",
+      "optionen": [
+        {
+          "text": "Spurenelement, 20 mg/kg",
+          "korrekt": true,
+          "erklaerung": "1200 mg / 60 kg = 20 mg/kg, also unter 50 mg/kg."
+        },
+        {
+          "text": "Mengenelement, 20 mg/kg",
+          "korrekt": false,
+          "erklaerung": "Unter 50 mg/kg ist es ein Spurenelement."
+        },
+        {
+          "text": "Mengenelement, 72 mg/kg",
+          "korrekt": false,
+          "erklaerung": "Hier wurde multipliziert statt geteilt."
+        },
+        {
+          "text": "Spurenelement, 0,02 mg/kg",
+          "korrekt": false,
+          "erklaerung": "Hier wurden Gramm nicht in Milligramm umgerechnet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-007",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "single",
+      "frage": "Welche Aussage zu Chrom trifft zu?",
+      "optionen": [
+        {
+          "text": "Cr³⁺ ist essentiell, Cr⁶⁺ ist stark toxisch und krebsauslösend",
+          "korrekt": true,
+          "erklaerung": "Cr³⁺ ist wichtig für den Kohlenhydratstoffwechsel."
+        },
+        {
+          "text": "Cr⁶⁺ ist essentiell, Cr³⁺ ist stark toxisch",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Chrom muss fast immer als Nahrungsergänzung zugeführt werden",
+          "korrekt": false,
+          "erklaerung": "Die Versorgung über die Nahrung reicht meist aus."
+        },
+        {
+          "text": "Chrom ist Zentralatom im Hämoglobin",
+          "korrekt": false,
+          "erklaerung": "Das ist Eisen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-008",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "single",
+      "frage": "Welche biologische Funktion hat Mangan laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Als Mangan-Calcium-Cluster bei der Sauerstoffproduktion in der Photosynthese",
+          "korrekt": true,
+          "erklaerung": "Mn₄CaO₅-Cluster; außerdem Lewis-Säure und Elektronenüberträger."
+        },
+        {
+          "text": "Als Bestandteil von Vitamin B₁₂",
+          "korrekt": false,
+          "erklaerung": "Das ist Cobalt."
+        },
+        {
+          "text": "Als Zentralatom des Hämoglobins für den Sauerstofftransport",
+          "korrekt": false,
+          "erklaerung": "Das ist Eisen."
+        },
+        {
+          "text": "Als Stabilisator des Insulins im Zuckerstoffwechsel",
+          "korrekt": false,
+          "erklaerung": "Das ist Zink."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-009",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "single",
+      "frage": "Wodurch entsteht der typische „Eisengeruch“?",
+      "optionen": [
+        {
+          "text": "Durch organische Eisenverbindungen mit Hautfett und Speichel",
+          "korrekt": true,
+          "erklaerung": "Nicht durch das Eisen selbst."
+        },
+        {
+          "text": "Durch das metallische Eisen selbst",
+          "korrekt": false,
+          "erklaerung": "Laut Vorlesung riecht nicht das Eisen selbst."
+        },
+        {
+          "text": "Durch Ferritin, das an der Hautoberfläche frei wird",
+          "korrekt": false,
+          "erklaerung": "Ferritin speichert Eisen in den Zellen."
+        },
+        {
+          "text": "Durch Eisen-Schwefel-Komplexe in Enzymen",
+          "korrekt": false,
+          "erklaerung": "Sie kommen in Enzymen vor, nicht als Geruch."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-010",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Spurenelement und biologischer Rolle stimmen?",
+      "optionen": [
+        {
+          "text": "Cobalt: Bestandteil von Vitamin B₁₂ (Cobalamin)",
+          "korrekt": true,
+          "erklaerung": "Aufnahme zwingend über die Nahrung."
+        },
+        {
+          "text": "Eisen: Zentralatom im Hämoglobin und Myoglobin",
+          "korrekt": true,
+          "erklaerung": "Für Sauerstofftransport und -speicherung."
+        },
+        {
+          "text": "Kupfer: Bestandteil von Hämocyanin („blaues Blut“)",
+          "korrekt": true,
+          "erklaerung": "Enzym zum Sauerstofftransport."
+        },
+        {
+          "text": "Zink: Bestandteil von Vitamin B₁₂",
+          "korrekt": false,
+          "erklaerung": "Das ist Cobalt."
+        },
+        {
+          "text": "Mangan: Zentralatom im Hämoglobin",
+          "korrekt": false,
+          "erklaerung": "Das ist Eisen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 11–13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v19-011",
+      "einheit": "V19 Nebengruppenelemente und Spurenelemente",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Zink treffen zu?",
+      "optionen": [
+        {
+          "text": "Es tritt vor allem in der Oxidationsstufe +II auf",
+          "korrekt": true,
+          "erklaerung": "Die d-Orbitale sind voll, die s-Elektronen werden abgegeben."
+        },
+        {
+          "text": "Es stabilisiert Insulin",
+          "korrekt": true,
+          "erklaerung": "Schlüsselrolle im Fett-, Zucker- und Eiweißstoffwechsel."
+        },
+        {
+          "text": "Ein Mangel erhöht das Infektionsrisiko",
+          "korrekt": true,
+          "erklaerung": "Auch Wachstumsstörungen, Blutarmut und trockene Haut."
+        },
+        {
+          "text": "Bei Infekten sinkt der Zinkbedarf",
+          "korrekt": false,
+          "erklaerung": "Bei Infekten und Operationen ist der Bedarf hoch."
+        },
+        {
+          "text": "Zink ist Bestandteil von Vitamin B₁₂",
+          "korrekt": false,
+          "erklaerung": "Das ist Cobalt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

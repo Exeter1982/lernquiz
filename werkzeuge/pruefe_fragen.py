@@ -22,7 +22,8 @@ WURZEL = pathlib.Path(__file__).resolve().parent.parent
 SCHEMA = WURZEL / "format" / "fragenformat.schema.json"
 VERBOTEN = re.compile(r"\b(alle (oben )?genannten|keine der (oben )?genannten|keine davon|alle davon)\b", re.I)
 # Optionen, die nur auf andere Optionen verweisen ("A und B", "Antworten 1 und 3")
-VERWEIS = re.compile(r"^\s*(antwort(en)?|option(en)?)?\s*([a-f]|[1-6])\s*(und|,|&)\s*([a-f]|[1-6])\s*\.?\s*$", re.I)
+# Dezimalzahlen wie "4,5" sind kein Verweis: nach dem Komma muss ein Leerzeichen folgen
+VERWEIS = re.compile(r"^\s*(antwort(en)?|option(en)?)?\s*([a-f]|[1-6])(\s*(und|&)\s*|\s*,\s+)([a-f]|[1-6])\s*\.?\s*$", re.I)
 LAENGE_FAKTOR = 1.35  # richtige Option mehr als 35 % länger als die längste falsche → Warnung
 
 

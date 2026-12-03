@@ -1,0 +1,536 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v03-001",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Wie viele Elektronen fasst die Schale mit n = 3 höchstens? Die Formel lautet 2·n².",
+      "optionen": [
+        {
+          "text": "18",
+          "korrekt": true,
+          "erklaerung": "2 · 3² = 2 · 9 = 18. Das entspricht der M-Schale mit 8 (+10) Elektronen."
+        },
+        {
+          "text": "9",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt der Faktor 2 (nur n² gerechnet)."
+        },
+        {
+          "text": "6",
+          "korrekt": false,
+          "erklaerung": "Hier wurde 2 · n statt 2 · n² gerechnet."
+        },
+        {
+          "text": "36",
+          "korrekt": false,
+          "erklaerung": "Hier wurde (2 · n)² statt 2 · n² gerechnet."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-002",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Wonach sind die Elemente im Periodensystem aufgelistet?",
+      "optionen": [
+        {
+          "text": "Nach ihrer Ordnungszahl, also der Zahl der Protonen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 5 und in der Zusammenfassung."
+        },
+        {
+          "text": "Nach ihrer Massenzahl, also der Zahl der Nukleonen",
+          "korrekt": false,
+          "erklaerung": "Die Massenzahl ist nicht das Ordnungskriterium."
+        },
+        {
+          "text": "Nach der Zahl der Neutronen im Atomkern",
+          "korrekt": false,
+          "erklaerung": "Die Neutronenzahl variiert sogar zwischen Isotopen."
+        },
+        {
+          "text": "Nach der Zahl ihrer Außenelektronen",
+          "korrekt": false,
+          "erklaerung": "Die Außenelektronen bestimmen die Gruppe, nicht die Reihenfolge."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 5, 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-003",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Gruppen und Perioden des Periodensystems treffen zu?",
+      "optionen": [
+        {
+          "text": "Elemente einer Gruppe haben gleich viele Elektronen auf der Außenschale",
+          "korrekt": true,
+          "erklaerung": "Deshalb stehen sie in einer Spalte."
+        },
+        {
+          "text": "Elemente einer Gruppe verhalten sich chemisch sehr ähnlich",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Die Perioden (Zeilen) entsprechen den Schalen K, L, M usw.",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Eine Periode ist eine Spalte des Periodensystems",
+          "korrekt": false,
+          "erklaerung": "Perioden sind Zeilen, Gruppen sind Spalten."
+        },
+        {
+          "text": "Elemente einer Periode haben gleich viele Außenelektronen",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Elemente einer Gruppe."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-004",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Wie werden die Gruppen nach IUPAC nummeriert?",
+      "optionen": [
+        {
+          "text": "Von 1 bis 18, die Nebengruppen eingeschlossen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 7."
+        },
+        {
+          "text": "Mit römischen Ziffern, nur die Hauptgruppen",
+          "korrekt": false,
+          "erklaerung": "Das ist die klassische Form nach Mendelejew."
+        },
+        {
+          "text": "Von 1 bis 8, die Nebengruppen ausgenommen",
+          "korrekt": false,
+          "erklaerung": "Nach IUPAC zählen die Nebengruppen mit."
+        },
+        {
+          "text": "Mit den Buchstaben K, L, M usw.",
+          "korrekt": false,
+          "erklaerung": "So werden die Schalen bezeichnet, nicht die Gruppen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-005",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Welche neue Betrachtung braucht man, um das Bohr’sche Atommodell zu erweitern?",
+      "optionen": [
+        {
+          "text": "Den Welle-Teilchen-Dualismus aus der Quantentheorie",
+          "korrekt": true,
+          "erklaerung": "Elementarteilchen werden zugleich als Teilchen und als Welle betrachtet."
+        },
+        {
+          "text": "Die Unteilbarkeit der Atome nach Dalton",
+          "korrekt": false,
+          "erklaerung": "Das ist ein älteres Modell, keine Erweiterung."
+        },
+        {
+          "text": "Die gleichmäßig verteilte positive Masse nach Thomson",
+          "korrekt": false,
+          "erklaerung": "Auch das ist ein älteres Modell."
+        },
+        {
+          "text": "Das Gesetz der Erhaltung der Masse",
+          "korrekt": false,
+          "erklaerung": "Es beschreibt Reaktionen, nicht den Bau der Atomhülle."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 9–10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-006",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Die Geschwindigkeit eines Elektrons verdoppelt sich. Wie ändert sich seine de-Broglie-Wellenlänge λ = h / (m · v)?",
+      "optionen": [
+        {
+          "text": "Sie halbiert sich",
+          "korrekt": true,
+          "erklaerung": "λ ist umgekehrt proportional zu v."
+        },
+        {
+          "text": "Sie verdoppelt sich",
+          "korrekt": false,
+          "erklaerung": "λ und v sind umgekehrt proportional, nicht proportional."
+        },
+        {
+          "text": "Sie viertelt sich",
+          "korrekt": false,
+          "erklaerung": "v steht nicht im Quadrat in der Formel."
+        },
+        {
+          "text": "Sie bleibt gleich",
+          "korrekt": false,
+          "erklaerung": "λ hängt von der Geschwindigkeit ab."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-007",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Was ist nach Schrödinger ein Orbital?",
+      "optionen": [
+        {
+          "text": "Die Wellenfunktion für ein Elektron im Atom",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 13."
+        },
+        {
+          "text": "Eine feste Kreisbahn des Elektrons um den Kern",
+          "korrekt": false,
+          "erklaerung": "Das ist die Vorstellung von Bohr."
+        },
+        {
+          "text": "Die Gruppe von Elementen mit gleich vielen Außenelektronen",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Gruppe des Periodensystems."
+        },
+        {
+          "text": "Der positiv geladene Kern des Atoms",
+          "korrekt": false,
+          "erklaerung": "Das Orbital beschreibt ein Elektron, nicht den Kern."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-008",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Welche Quantenzahl beschreibt die Orientierung eines Orbitals?",
+      "optionen": [
+        {
+          "text": "Die Magnetquantenzahl m",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 19."
+        },
+        {
+          "text": "Die Nebenquantenzahl l",
+          "korrekt": false,
+          "erklaerung": "Sie beschreibt die Unterschale."
+        },
+        {
+          "text": "Die Hauptquantenzahl n",
+          "korrekt": false,
+          "erklaerung": "Sie beschreibt die Schale und den mittleren Abstand vom Kern."
+        },
+        {
+          "text": "Die Spinquantenzahl s",
+          "korrekt": false,
+          "erklaerung": "Sie beschreibt den Spin des Elektrons."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-009",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Welche Werte kann die Nebenquantenzahl l für n = 3 annehmen?",
+      "optionen": [
+        {
+          "text": "0, 1 und 2",
+          "korrekt": true,
+          "erklaerung": "l läuft von 0 bis n − 1."
+        },
+        {
+          "text": "1, 2 und 3",
+          "korrekt": false,
+          "erklaerung": "l beginnt bei 0, nicht bei 1."
+        },
+        {
+          "text": "0, 1, 2 und 3",
+          "korrekt": false,
+          "erklaerung": "l geht nur bis n − 1, nicht bis n."
+        },
+        {
+          "text": "−1, 0 und +1",
+          "korrekt": false,
+          "erklaerung": "Das sind Werte der Magnetquantenzahl für l = 1."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-010",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Wie viele Orbitale hat eine d-Unterschale (l = 2)?",
+      "optionen": [
+        {
+          "text": "5",
+          "korrekt": true,
+          "erklaerung": "Anzahl der Orbitale = 2l + 1 = 5."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "So viele Orbitale hat die p-Unterschale (l = 1)."
+        },
+        {
+          "text": "2",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wert von l, nicht die Zahl der Orbitale."
+        },
+        {
+          "text": "10",
+          "korrekt": false,
+          "erklaerung": "So viele Elektronen fasst die d-Unterschale."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 15–16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-011",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Quantenzahlen treffen zu?",
+      "optionen": [
+        {
+          "text": "Die Hauptquantenzahl n beschreibt die Schale und den mittleren Abstand vom Kern",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 19."
+        },
+        {
+          "text": "Die Spinquantenzahl s kann +1/2 oder −1/2 sein",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 18."
+        },
+        {
+          "text": "Ein Atomorbital ist durch die Quantenzahlen n, l und m festgelegt",
+          "korrekt": true,
+          "erklaerung": "Für ein Elektron braucht man zusätzlich s."
+        },
+        {
+          "text": "Die Nebenquantenzahl l kann Werte von 1 bis n annehmen",
+          "korrekt": false,
+          "erklaerung": "l läuft von 0 bis n − 1."
+        },
+        {
+          "text": "Die Magnetquantenzahl m beschreibt den Spin des Elektrons",
+          "korrekt": false,
+          "erklaerung": "Den Spin beschreibt die Spinquantenzahl s."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 14–19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-012",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Was besagt das Pauli-Prinzip?",
+      "optionen": [
+        {
+          "text": "Zwei Elektronen eines Atoms stimmen nie in allen vier Quantenzahlen überein",
+          "korrekt": true,
+          "erklaerung": "Beispiel Helium: Die beiden Elektronen unterscheiden sich im Spin."
+        },
+        {
+          "text": "Orbitale einer Unterschale werden zuerst mit parallelen Spins besetzt",
+          "korrekt": false,
+          "erklaerung": "Das ist die Hund-Regel."
+        },
+        {
+          "text": "Jede Schale fasst höchstens 2·n² Elektronen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Besetzungsgrenze der Schalen."
+        },
+        {
+          "text": "Elektronen bewegen sich auf festen Bahnen um den Kern",
+          "korrekt": false,
+          "erklaerung": "Das ist das Bohr’sche Atommodell."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-013",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Was besagt die Hund-Regel für die Besetzung der Orbitale?",
+      "optionen": [
+        {
+          "text": "Maximale Multiplizität, also möglichst viele ungepaarte, parallele Spins",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 20."
+        },
+        {
+          "text": "Zwei Elektronen dürfen nicht in allen Quantenzahlen übereinstimmen",
+          "korrekt": false,
+          "erklaerung": "Das ist das Pauli-Prinzip."
+        },
+        {
+          "text": "Ein Orbital wird immer zuerst mit zwei Elektronen gefüllt",
+          "korrekt": false,
+          "erklaerung": "Erst wird jedes Orbital einfach besetzt."
+        },
+        {
+          "text": "Die Orbitale werden von außen nach innen befüllt",
+          "korrekt": false,
+          "erklaerung": "Sie werden vom Kern aus befüllt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-014",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "multi",
+      "frage": "Wie viele Elektronen fassen die Unterschalen höchstens? Welche Zuordnungen stimmen?",
+      "optionen": [
+        {
+          "text": "s-Unterschale: 2 Elektronen",
+          "korrekt": true,
+          "erklaerung": "1 Orbital mit je 2 Elektronen."
+        },
+        {
+          "text": "p-Unterschale: 6 Elektronen",
+          "korrekt": true,
+          "erklaerung": "3 Orbitale mit je 2 Elektronen."
+        },
+        {
+          "text": "d-Unterschale: 10 Elektronen",
+          "korrekt": true,
+          "erklaerung": "5 Orbitale mit je 2 Elektronen."
+        },
+        {
+          "text": "p-Unterschale: 3 Elektronen",
+          "korrekt": false,
+          "erklaerung": "3 ist die Zahl der Orbitale, nicht der Elektronen."
+        },
+        {
+          "text": "d-Unterschale: 5 Elektronen",
+          "korrekt": false,
+          "erklaerung": "5 ist die Zahl der Orbitale, nicht der Elektronen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v03-015",
+      "einheit": "V03 Periodensystem und Orbitaltheorie",
+      "typ": "single",
+      "frage": "Welche Elektronenkonfiguration hat Magnesium (12 Elektronen)?",
+      "optionen": [
+        {
+          "text": "1s² 2s² 2p⁶ 3s²",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 24."
+        },
+        {
+          "text": "1s² 2s² 2p⁸",
+          "korrekt": false,
+          "erklaerung": "Eine p-Unterschale fasst höchstens 6 Elektronen."
+        },
+        {
+          "text": "1s² 2s² 2p⁶ 3p²",
+          "korrekt": false,
+          "erklaerung": "Nach 2p wird zuerst 3s befüllt (s < p)."
+        },
+        {
+          "text": "1s² 2s⁴ 2p⁶",
+          "korrekt": false,
+          "erklaerung": "Eine s-Unterschale fasst höchstens 2 Elektronen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

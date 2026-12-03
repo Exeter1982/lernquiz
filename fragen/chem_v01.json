@@ -1,0 +1,400 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v01-001",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Wie definiert die Vorlesung Chemie?",
+      "optionen": [
+        {
+          "text": "Naturwissenschaft von der Charakterisierung, Zusammensetzung und Umwandlung von Stoffen",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 21. Kernaspekt ist die chemische Reaktion."
+        },
+        {
+          "text": "Naturwissenschaft von den physikalischen Prinzipien, die Stoffen zugrunde liegen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt das Teilgebiet physikalische Chemie."
+        },
+        {
+          "text": "Naturwissenschaft von den Vorgängen in und um lebende Organismen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt das Teilgebiet Biochemie."
+        },
+        {
+          "text": "Naturwissenschaft von der Bestimmung von Stoffen und ihrer Konzentration",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt das Teilgebiet analytische Chemie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-002",
+      "einheit": "V01 Einleitung",
+      "typ": "multi",
+      "frage": "Welche der folgenden Stoffe sind laut Definition der Vorlesung reine Stoffe?",
+      "optionen": [
+        {
+          "text": "Eisen",
+          "korrekt": true,
+          "erklaerung": "Ein Element. Nur Elemente und Verbindungen sind reine Stoffe."
+        },
+        {
+          "text": "Wasser (H₂O)",
+          "korrekt": true,
+          "erklaerung": "Eine Verbindung aus unterschiedlichen Elementen in definierter Zusammensetzung."
+        },
+        {
+          "text": "Messing",
+          "korrekt": false,
+          "erklaerung": "Eine Legierung, also ein homogenes Gemisch."
+        },
+        {
+          "text": "Luft",
+          "korrekt": false,
+          "erklaerung": "Ein Gasgemisch, also ein homogenes Gemisch."
+        },
+        {
+          "text": "Milch",
+          "korrekt": false,
+          "erklaerung": "Ein kolloidales Gemisch (Emulsion)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 27–28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-003",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Zu welcher Art von Gemisch zählt die Vorlesung Milch?",
+      "optionen": [
+        {
+          "text": "Kolloidales Gemisch (Emulsion)",
+          "korrekt": true,
+          "erklaerung": "Ein heterogenes Gemisch aus besonders fein verteilten Phasen."
+        },
+        {
+          "text": "Homogenes Gemisch (Lösung)",
+          "korrekt": false,
+          "erklaerung": "Milch erscheint einheitlich, besteht aber aus fein verteilten Phasen."
+        },
+        {
+          "text": "Reiner Stoff (Verbindung)",
+          "korrekt": false,
+          "erklaerung": "Milch besteht aus vielen verschiedenen Stoffen."
+        },
+        {
+          "text": "Grobes heterogenes Gemisch",
+          "korrekt": false,
+          "erklaerung": "Die Phasen sind nicht optisch erkennbar wie bei Müsli oder Kräutersalz."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-004",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Mehl wird in kaltes Wasser eingerührt und setzt sich nach einiger Zeit am Boden ab. Welche Art von heterogenem Gemisch lag vor?",
+      "optionen": [
+        {
+          "text": "Suspension",
+          "korrekt": true,
+          "erklaerung": "Ein Festkörper in einer Flüssigkeit."
+        },
+        {
+          "text": "Emulsion",
+          "korrekt": false,
+          "erklaerung": "Eine Emulsion besteht aus nicht mischbaren Flüssigkeiten."
+        },
+        {
+          "text": "Gemenge",
+          "korrekt": false,
+          "erklaerung": "Ein Gemenge besteht aus mehreren nicht mischbaren Festkörpern."
+        },
+        {
+          "text": "Aerosol",
+          "korrekt": false,
+          "erklaerung": "Ein Aerosol besteht aus festen oder flüssigen Teilchen in einem Gas."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-005",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Öl und Essig werden für eine Vinaigrette kräftig geschüttelt. Welches heterogene Gemisch entsteht?",
+      "optionen": [
+        {
+          "text": "Emulsion",
+          "korrekt": true,
+          "erklaerung": "Eine Mischung mehrerer nicht mischbarer Flüssigkeiten."
+        },
+        {
+          "text": "Suspension",
+          "korrekt": false,
+          "erklaerung": "Eine Suspension enthält einen Festkörper in einer Flüssigkeit."
+        },
+        {
+          "text": "Schaum",
+          "korrekt": false,
+          "erklaerung": "Ein Schaum enthält Gas in einer Flüssigkeit oder in einem Festkörper."
+        },
+        {
+          "text": "Homogenes Gemisch",
+          "korrekt": false,
+          "erklaerung": "Öl und Essig mischen sich nicht, die Phasen trennen sich wieder."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-006",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Wie lässt sich laut Vorlesung Salz von Sand trennen?",
+      "optionen": [
+        {
+          "text": "Durch Extrahieren: Das Salz löst sich in Wasser, der Sand bleibt zurück",
+          "korrekt": true,
+          "erklaerung": "So nennt es Folie 31 als Beispiel."
+        },
+        {
+          "text": "Durch Destillieren: Salz und Sand haben verschiedene Siedepunkte",
+          "korrekt": false,
+          "erklaerung": "Destillation trennt homogene Gemische aus Flüssigkeiten."
+        },
+        {
+          "text": "Durch Chromatographie: Salz und Sand haben verschiedene Polaritäten",
+          "korrekt": false,
+          "erklaerung": "Chromatographie trennt gelöste Stoffe in homogenen Gemischen."
+        },
+        {
+          "text": "Durch Sieben: Salzkörner und Sandkörner sind verschieden groß",
+          "korrekt": false,
+          "erklaerung": "Die Korngrößen sind ähnlich. Die Folie nennt hier das Extrahieren."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-007",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Weinbrand wird aus Wein gewonnen. Welches Trennverfahren steckt dahinter, und welches Prinzip nutzt es?",
+      "optionen": [
+        {
+          "text": "Destillation, die unterschiedliche Siedepunkte nutzt",
+          "korrekt": true,
+          "erklaerung": "So nennt es Folie 32 mit dem Beispiel Weinbrand."
+        },
+        {
+          "text": "Kristallisation, die teilweises Eindampfen nutzt",
+          "korrekt": false,
+          "erklaerung": "Kristallisation erzeugt Feststoffe, Beispiel Honig."
+        },
+        {
+          "text": "Chromatographie, die unterschiedliche Polaritäten nutzt",
+          "korrekt": false,
+          "erklaerung": "Damit werden gelöste Stoffe aufgetrennt, kein Alkohol gewonnen."
+        },
+        {
+          "text": "Extraktion, die nicht mischbare Lösungsmittel nutzt",
+          "korrekt": false,
+          "erklaerung": "Bei der Weinbrandherstellung wird kein zweites Lösungsmittel eingesetzt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-008",
+      "einheit": "V01 Einleitung",
+      "typ": "multi",
+      "frage": "Welche Verfahren nennt die Vorlesung zur Trennung homogener Gemische?",
+      "optionen": [
+        {
+          "text": "Extraktion",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 32."
+        },
+        {
+          "text": "Kristallisation",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 32."
+        },
+        {
+          "text": "Destillation",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 32."
+        },
+        {
+          "text": "Chromatographie",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 32."
+        },
+        {
+          "text": "Dekantieren",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Verfahren für heterogene Gemische (Folie 31)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-009",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Warum trennt sich eine Mayonnaise nicht in Öl und Wasser?",
+      "optionen": [
+        {
+          "text": "Ein Emulgator verbindet lipophile und hydrophile Stoffe",
+          "korrekt": true,
+          "erklaerung": "So erklärt es Folie 23."
+        },
+        {
+          "text": "Öl und Wasser lösen sich beim Rühren vollständig ineinander",
+          "korrekt": false,
+          "erklaerung": "Öl und Wasser bleiben getrennte Phasen, es entsteht eine Emulsion."
+        },
+        {
+          "text": "Denaturierte Proteine halten eingeschlagene Luftblasen fest",
+          "korrekt": false,
+          "erklaerung": "Das erklärt Eischnee (Folie 24), nicht Mayonnaise."
+        },
+        {
+          "text": "Das Salz kristallisiert aus und bindet das Öl",
+          "korrekt": false,
+          "erklaerung": "Davon ist auf der Folie nicht die Rede."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-010",
+      "einheit": "V01 Einleitung",
+      "typ": "single",
+      "frage": "Warum hält steif geschlagenes Eiweiß Luft fest?",
+      "optionen": [
+        {
+          "text": "Entfaltete Proteine richten unpolare Teile zur Luft und polare zum Wasser aus",
+          "korrekt": true,
+          "erklaerung": "Durch die Denaturierung entstehen grenzflächenaktive Stoffe, die Schaumblasen stabilisieren."
+        },
+        {
+          "text": "Entfaltete Proteine richten polare Teile zur Luft und unpolare zum Wasser aus",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Unpolare Aminosäuren gehen in die Luft, polare ins Wasser."
+        },
+        {
+          "text": "Ein Emulgator verbindet das Fett im Eiweiß mit dem Wasser",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Mayonnaise, nicht den Eischnee."
+        },
+        {
+          "text": "Die Luft löst sich beim Schlagen vollständig im Eiweiß",
+          "korrekt": false,
+          "erklaerung": "Die Luft bleibt als Blasen erhalten, es entsteht ein Schaum."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v01-011",
+      "einheit": "V01 Einleitung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Modellen in den Naturwissenschaften trifft die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Vereinfachte Modelle dienen dem besseren Verständnis der Realität",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 33."
+        },
+        {
+          "text": "Man unterscheidet materielle und ideelle Modelle",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 33."
+        },
+        {
+          "text": "Modelle bilden die Wirklichkeit nicht zu 100 % richtig ab",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 33."
+        },
+        {
+          "text": "Ideelle Modelle sind zum Beispiel 3D-Modelle von Stoffen",
+          "korrekt": false,
+          "erklaerung": "3D-Modelle sind materielle Modelle."
+        },
+        {
+          "text": "Ein gutes Modell bildet die Wirklichkeit vollständig ab",
+          "korrekt": false,
+          "erklaerung": "Modelle sind immer Vereinfachungen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

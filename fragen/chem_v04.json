@@ -1,0 +1,536 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v04-001",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Im Br₂-Molekül sind die Atomkerne 228 pm voneinander entfernt. Wie groß ist der Kovalenzradius von Brom?",
+      "optionen": [
+        {
+          "text": "114 pm",
+          "korrekt": true,
+          "erklaerung": "Der Kovalenzradius ist die Hälfte der Bindungslänge: 228 pm / 2."
+        },
+        {
+          "text": "228 pm",
+          "korrekt": false,
+          "erklaerung": "Das ist die ganze Bindungslänge; sie muss noch halbiert werden."
+        },
+        {
+          "text": "456 pm",
+          "korrekt": false,
+          "erklaerung": "Hier wurde verdoppelt statt halbiert."
+        },
+        {
+          "text": "57 pm",
+          "korrekt": false,
+          "erklaerung": "Hier wurde zweimal halbiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-002",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Wie unterscheidet sich der van-der-Waals-Radius vom Kovalenzradius?",
+      "optionen": [
+        {
+          "text": "Er ist größer und wird über die Abstände zwischen Molekülen gemessen",
+          "korrekt": true,
+          "erklaerung": "Die Abstoßung der Elektronenhüllen bewirkt den größeren Radius."
+        },
+        {
+          "text": "Er ist kleiner und wird über die Bindungslänge im Molekül gemessen",
+          "korrekt": false,
+          "erklaerung": "Die Bindungslänge im Molekül ergibt den Kovalenzradius."
+        },
+        {
+          "text": "Er ist gleich groß, wird aber am Kristallgitter gemessen",
+          "korrekt": false,
+          "erklaerung": "Am Kristallgitter werden Ionenradien bestimmt."
+        },
+        {
+          "text": "Er ist größer und unabhängig von der Umgebung des Atoms",
+          "korrekt": false,
+          "erklaerung": "Atomradien hängen immer von der Umgebung ab."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-003",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Atomradius im Periodensystem treffen zu?",
+      "optionen": [
+        {
+          "text": "In einer Gruppe nimmt er mit steigender Ordnungszahl zu",
+          "korrekt": true,
+          "erklaerung": "Mit jeder Periode kommt eine Schale hinzu."
+        },
+        {
+          "text": "In einer Periode nimmt er mit steigender Ordnungszahl ab",
+          "korrekt": true,
+          "erklaerung": "Die steigende Kernladung zieht die Elektronen näher heran."
+        },
+        {
+          "text": "In einer Periode nimmt er mit steigender Ordnungszahl zu",
+          "korrekt": false,
+          "erklaerung": "Die Elektronen kommen auf dieselbe Schale, die Kernladung steigt: Der Radius sinkt."
+        },
+        {
+          "text": "In einer Gruppe bleibt er gleich, weil die Valenzelektronen gleich sind",
+          "korrekt": false,
+          "erklaerung": "Die Zahl der Schalen nimmt zu, damit auch der Radius."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-004",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Was beschreibt die erste Ionisierungsenergie?",
+      "optionen": [
+        {
+          "text": "Die Energie, um einem Atom das erste Elektron zu entfernen",
+          "korrekt": true,
+          "erklaerung": "Dabei entsteht ein einfach positiv geladenes Ion (Kation)."
+        },
+        {
+          "text": "Die Energie, die bei der Aufnahme eines Elektrons frei wird",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Elektronenaffinität."
+        },
+        {
+          "text": "Die Energie, um ein Elektron auf eine höhere Schale zu heben",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Anregung, keine Ionisierung."
+        },
+        {
+          "text": "Die Energie, um einem Kation ein weiteres Elektron zu entfernen",
+          "korrekt": false,
+          "erklaerung": "Das ist die zweite Ionisierungsenergie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-005",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Wie verändert sich die erste Ionisierungsenergie innerhalb einer Gruppe von oben nach unten?",
+      "optionen": [
+        {
+          "text": "Sie nimmt ab, weil die Elektronen weiter vom Kern entfernt sind",
+          "korrekt": true,
+          "erklaerung": "Die Anziehung wird schwächer, die Elektronen lassen sich leichter entfernen."
+        },
+        {
+          "text": "Sie nimmt zu, weil die Kernladung mit jeder Periode steigt",
+          "korrekt": false,
+          "erklaerung": "Die größere Entfernung zum Kern überwiegt: Die Energie sinkt."
+        },
+        {
+          "text": "Sie bleibt gleich, weil die Zahl der Außenelektronen gleich ist",
+          "korrekt": false,
+          "erklaerung": "Die Entfernung zum Kern ändert sich und damit die Energie."
+        },
+        {
+          "text": "Sie nimmt zu, weil die Elektronen näher am Kern liegen",
+          "korrekt": false,
+          "erklaerung": "Innerhalb einer Gruppe liegen die Außenelektronen nach unten weiter außen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-006",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Was beschreibt die Elektronenaffinität?",
+      "optionen": [
+        {
+          "text": "Die Energie, die bei der Aufnahme eines zusätzlichen Elektrons frei wird oder nötig ist",
+          "korrekt": true,
+          "erklaerung": "Dabei entsteht ein Anion."
+        },
+        {
+          "text": "Die Energie, die nötig ist, um einem Atom ein Elektron zu entfernen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Ionisierungsenergie."
+        },
+        {
+          "text": "Die Anziehung zwischen zwei Ionen im Kristallgitter",
+          "korrekt": false,
+          "erklaerung": "Das ist die Grundlage der Ionenbindung."
+        },
+        {
+          "text": "Die Zahl der Elektronen, die ein Atom höchstens aufnehmen kann",
+          "korrekt": false,
+          "erklaerung": "Die Elektronenaffinität ist eine Energie, keine Anzahl."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-007",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Elektronenaffinität treffen zu?",
+      "optionen": [
+        {
+          "text": "Kleinere Atome sind elektronenaffiner",
+          "korrekt": true,
+          "erklaerung": "Die Elektronen sind dem positiven Kern näher."
+        },
+        {
+          "text": "Innerhalb einer Periode nimmt die Elektronenaffinität zu",
+          "korrekt": true,
+          "erklaerung": "Die Atome werden in der Periode kleiner."
+        },
+        {
+          "text": "Ob Energie frei wird oder nötig ist, hängt stark von der Elektronenkonfiguration ab",
+          "korrekt": true,
+          "erklaerung": "Leere, volle oder halbbesetzte Schalen spielen eine Rolle."
+        },
+        {
+          "text": "Innerhalb einer Gruppe nimmt die Elektronenaffinität nach unten zu",
+          "korrekt": false,
+          "erklaerung": "Sie nimmt innerhalb einer Gruppe ab."
+        },
+        {
+          "text": "Edelgase nehmen besonders leicht ein zusätzliches Elektron auf",
+          "korrekt": false,
+          "erklaerung": "Edelgase sind ein Sonderfall: Ihre Schale ist voll besetzt und sehr stabil."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-008",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Zu welchem Edelgas ist das Chlorid-Ion Cl⁻ isoelektronisch?",
+      "optionen": [
+        {
+          "text": "Argon",
+          "korrekt": true,
+          "erklaerung": "Cl⁻ hat die Konfiguration 1s² 2s² 2p⁶ 3s² 3p⁶ wie Argon."
+        },
+        {
+          "text": "Neon",
+          "korrekt": false,
+          "erklaerung": "Zu Neon ist das Natrium-Ion Na⁺ isoelektronisch."
+        },
+        {
+          "text": "Krypton",
+          "korrekt": false,
+          "erklaerung": "Krypton hat deutlich mehr Elektronen als Cl⁻."
+        },
+        {
+          "text": "Helium",
+          "korrekt": false,
+          "erklaerung": "Helium hat nur 2 Elektronen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-009",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "multi",
+      "frage": "Welche einatomigen Ionen bilden Metallatome der 1. bis 3. Hauptgruppe?",
+      "optionen": [
+        {
+          "text": "Na⁺",
+          "korrekt": true,
+          "erklaerung": "Natrium (1. Gruppe) gibt ein Elektron ab."
+        },
+        {
+          "text": "Mg²⁺",
+          "korrekt": true,
+          "erklaerung": "Magnesium (2. Gruppe) gibt zwei Elektronen ab."
+        },
+        {
+          "text": "Al³⁺",
+          "korrekt": true,
+          "erklaerung": "Aluminium (3. Gruppe) gibt drei Elektronen ab."
+        },
+        {
+          "text": "Cl⁻",
+          "korrekt": false,
+          "erklaerung": "Chlor ist ein Nichtmetall und bildet ein Anion."
+        },
+        {
+          "text": "S²⁻",
+          "korrekt": false,
+          "erklaerung": "Schwefel ist ein Nichtmetall und bildet ein Anion."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-010",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Bei welcher Bindungsart werden Elektronen auf ein anderes Atom übertragen, sodass ein Salz entsteht?",
+      "optionen": [
+        {
+          "text": "Ionenbindung",
+          "korrekt": true,
+          "erklaerung": "Elektrostatische Anziehung hält die Ionen zusammen."
+        },
+        {
+          "text": "Kovalente Bindung",
+          "korrekt": false,
+          "erklaerung": "Hier teilen sich Atome ein Elektronenpaar, es entsteht ein Molekül."
+        },
+        {
+          "text": "Metallische Bindung",
+          "korrekt": false,
+          "erklaerung": "Hier bildet sich ein Elektronengas zwischen den Atomen."
+        },
+        {
+          "text": "Edelgasbindung",
+          "korrekt": false,
+          "erklaerung": "Edelgase sind reaktionsträge (inert) und gehen kaum Bindungen ein."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-011",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Wie groß ist die Koordinationszahl im Natriumchlorid-Kristall?",
+      "optionen": [
+        {
+          "text": "6",
+          "korrekt": true,
+          "erklaerung": "Jedes Ion ist von sechs Gegenionen umgeben."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "Das ist nicht die Koordinationszahl von NaCl."
+        },
+        {
+          "text": "8",
+          "korrekt": false,
+          "erklaerung": "Das ist nicht die Koordinationszahl von NaCl."
+        },
+        {
+          "text": "2",
+          "korrekt": false,
+          "erklaerung": "Ein Ion hat im Kristall mehr als zwei Nachbarn."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-012",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Wie verhält sich der Radius eines Ions zum Radius des ungeladenen Atoms?",
+      "optionen": [
+        {
+          "text": "Kationen sind stets kleiner, Anionen stets größer",
+          "korrekt": true,
+          "erklaerung": "So steht es auf den Folien 21 und 22."
+        },
+        {
+          "text": "Kationen sind stets größer, Anionen stets kleiner",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Kationen und Anionen sind stets kleiner",
+          "korrekt": false,
+          "erklaerung": "Anionen sind größer als das Atom."
+        },
+        {
+          "text": "Kationen und Anionen sind gleich groß wie das Atom",
+          "korrekt": false,
+          "erklaerung": "Die Zahl der Elektronen verändert den Radius."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 21–22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-013",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Wie heißt das Ion Fe³⁺?",
+      "optionen": [
+        {
+          "text": "Eisen(III)-Ion",
+          "korrekt": true,
+          "erklaerung": "Bilden Metalle mehrere Kationen, wird die Ladung in Klammern angegeben."
+        },
+        {
+          "text": "Eisen(II)-Ion",
+          "korrekt": false,
+          "erklaerung": "Das ist Fe²⁺."
+        },
+        {
+          "text": "Ferrid-Ion",
+          "korrekt": false,
+          "erklaerung": "Die Endung -id steht für einatomige Anionen."
+        },
+        {
+          "text": "Eisenium-Ion",
+          "korrekt": false,
+          "erklaerung": "Die Endung -onium steht für protonierte Ionen wie NH₄⁺."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-014",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "multi",
+      "frage": "Welche Namen sind richtig zugeordnet?",
+      "optionen": [
+        {
+          "text": "Cl⁻: Chlorid",
+          "korrekt": true,
+          "erklaerung": "Lateinischer Elementname mit Endung -id."
+        },
+        {
+          "text": "S²⁻: Sulfid",
+          "korrekt": true,
+          "erklaerung": "Lateinischer Elementname mit Endung -id."
+        },
+        {
+          "text": "NH₄⁺: Ammonium-Ion",
+          "korrekt": true,
+          "erklaerung": "Protoniertes Ammoniak, Endung -onium."
+        },
+        {
+          "text": "OH⁻: Oxid",
+          "korrekt": false,
+          "erklaerung": "OH⁻ heißt Hydroxid."
+        },
+        {
+          "text": "PH₄⁺: Phosphid",
+          "korrekt": false,
+          "erklaerung": "PH₄⁺ heißt Phosphonium-Ion."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 24–25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v04-015",
+      "einheit": "V04 Atomeigenschaften und Ionenbindung",
+      "typ": "single",
+      "frage": "Wie heißt die Verbindung Fe₂O₃?",
+      "optionen": [
+        {
+          "text": "Eisen(III)-oxid",
+          "korrekt": true,
+          "erklaerung": "3 O²⁻ ergeben 6 negative Ladungen, verteilt auf 2 Fe: je 3+."
+        },
+        {
+          "text": "Eisen(II)-oxid",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Ladung aus der Zahl der Eisenatome abgelesen."
+        },
+        {
+          "text": "Eisen(VI)-oxid",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die 6 negativen Ladungen nicht auf 2 Eisenatome verteilt."
+        },
+        {
+          "text": "Eisen(III)-hydroxid",
+          "korrekt": false,
+          "erklaerung": "Ein Hydroxid enthält OH⁻-Ionen, Fe₂O₃ enthält O²⁻."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

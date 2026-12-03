@@ -1,0 +1,434 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v08-001",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Gleichung 2 H₂ + O₂ → 2 H₂O treffen zu?",
+      "optionen": [
+        {
+          "text": "Die Koeffizienten vor den Formeln geben die Zahl der beteiligten Moleküle an",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 6."
+        },
+        {
+          "text": "Der Index 2 in H₂O bedeutet zwei Wasserstoffatome im Molekül",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 7."
+        },
+        {
+          "text": "Auf beiden Seiten stehen 4 H-Atome und 2 O-Atome",
+          "korrekt": true,
+          "erklaerung": "Die Gleichung ist ausgeglichen (Erhaltung der Masse)."
+        },
+        {
+          "text": "2 mol Wasserstoff reagieren mit 2 mol Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Es reagieren 2 mol H₂ mit 1 mol O₂."
+        },
+        {
+          "text": "Die Edukte stehen hinter dem Reaktionspfeil",
+          "korrekt": false,
+          "erklaerung": "Edukte stehen vor, Produkte hinter dem Pfeil."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folien 4–7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-002",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "Wie viel Sauerstoff (O₂) braucht man, um 4 mol Wasserstoff (H₂) vollständig zu Wasser umzusetzen?",
+      "optionen": [
+        {
+          "text": "2 mol",
+          "korrekt": true,
+          "erklaerung": "Verhältnis H₂ : O₂ = 2 : 1, also 4 mol : 2 mol."
+        },
+        {
+          "text": "4 mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde ein Verhältnis von 1 : 1 angenommen."
+        },
+        {
+          "text": "8 mol",
+          "korrekt": false,
+          "erklaerung": "Hier wurde das Verhältnis umgedreht."
+        },
+        {
+          "text": "1 mol",
+          "korrekt": false,
+          "erklaerung": "Das reicht nur für 2 mol H₂."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-003",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "Welche Gleichung für die Bildung von Ammoniak ist richtig ausgeglichen?",
+      "optionen": [
+        {
+          "text": "N₂ + 3 H₂ → 2 NH₃",
+          "korrekt": true,
+          "erklaerung": "Links und rechts je 2 N und 6 H."
+        },
+        {
+          "text": "N₂ + H₂ → NH₃",
+          "korrekt": false,
+          "erklaerung": "Nicht ausgeglichen: links 2 N und 2 H, rechts 1 N und 3 H."
+        },
+        {
+          "text": "N₂ + 3 H₂ → NH₃",
+          "korrekt": false,
+          "erklaerung": "Links 2 N und 6 H, rechts nur 1 N und 3 H."
+        },
+        {
+          "text": "2 N₂ + 3 H₂ → 2 NH₃",
+          "korrekt": false,
+          "erklaerung": "Links 4 N, rechts nur 2 N."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 8",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-004",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "Wie viele O₂-Moleküle braucht man für die vollständige Verbrennung eines Moleküls Glucose (C₆H₁₂O₆) zu CO₂ und H₂O?",
+      "optionen": [
+        {
+          "text": "6",
+          "korrekt": true,
+          "erklaerung": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O; links und rechts je 18 O-Atome."
+        },
+        {
+          "text": "12",
+          "korrekt": false,
+          "erklaerung": "Das ist die Zahl der zusätzlichen O-Atome, nicht der O₂-Moleküle."
+        },
+        {
+          "text": "9",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Sauerstoff in der Glucose vergessen: 18 / 2."
+        },
+        {
+          "text": "18",
+          "korrekt": false,
+          "erklaerung": "Das ist die Zahl aller O-Atome auf der Produktseite."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-005",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "Was lässt sich direkt aus einer Reaktionsgleichung ablesen?",
+      "optionen": [
+        {
+          "text": "Die Stoffmengen der reagierenden Stoffe in mol",
+          "korrekt": true,
+          "erklaerung": "Massen ergeben sich erst über die molaren Massen."
+        },
+        {
+          "text": "Die Massen der reagierenden Stoffe in Gramm",
+          "korrekt": false,
+          "erklaerung": "Dafür braucht man zusätzlich die molaren Massen."
+        },
+        {
+          "text": "Die Ausbeute der Reaktion in Prozent",
+          "korrekt": false,
+          "erklaerung": "Die Ausbeute hängt von der tatsächlichen Produktmenge ab."
+        },
+        {
+          "text": "Die räumliche Anordnung der Atome in den Produkten",
+          "korrekt": false,
+          "erklaerung": "Summenformeln enthalten keine räumliche Information."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-006",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "Nach 2 H₂ + O₂ → 2 H₂O reagieren 4 g H₂ vollständig. Wie viel Wasser entsteht? (M(H₂) = 2 g/mol, M(H₂O) = 18 g/mol)",
+      "optionen": [
+        {
+          "text": "36 g",
+          "korrekt": true,
+          "erklaerung": "4 g / 2 g/mol = 2 mol H₂ ergeben 2 mol H₂O; 2 mol · 18 g/mol = 36 g."
+        },
+        {
+          "text": "18 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde aus 2 mol H₂ nur 1 mol H₂O gerechnet."
+        },
+        {
+          "text": "72 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die 4 g als 4 mol genommen."
+        },
+        {
+          "text": "4 g",
+          "korrekt": false,
+          "erklaerung": "Die Masse des Sauerstoffs kommt hinzu."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 6, 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-007",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "Theoretisch möglich sind 20 g Produkt, erhalten wurden 15 g. Wie hoch ist die prozentuale Ausbeute?",
+      "optionen": [
+        {
+          "text": "75 %",
+          "korrekt": true,
+          "erklaerung": "15 g / 20 g · 100 % = 75 %."
+        },
+        {
+          "text": "133 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde theoretisch durch tatsächlich geteilt (Kehrwert)."
+        },
+        {
+          "text": "25 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Verlust, nicht die Ausbeute."
+        },
+        {
+          "text": "0,75 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Faktor 100 % vergessen bzw. doppelt geteilt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-008",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "multi",
+      "frage": "Welche Gründe für eine geringere Ausbeute im Labor nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Ungenaue Einwaagen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 12."
+        },
+        {
+          "text": "Verluste bei der Aufreinigung",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 12."
+        },
+        {
+          "text": "Nebenreaktionen",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 12."
+        },
+        {
+          "text": "Das Gesetz der Erhaltung der Masse gilt im Labor nicht",
+          "korrekt": false,
+          "erklaerung": "Es gilt immer; die Verluste haben andere Gründe."
+        },
+        {
+          "text": "Die Koeffizienten der Reaktionsgleichung ändern sich",
+          "korrekt": false,
+          "erklaerung": "Die Koeffizienten sind festgelegt."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-009",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "0,5 mol NaCl werden zu 250 mL Lösung gelöst. Wie groß ist die Stoffmengenkonzentration?",
+      "optionen": [
+        {
+          "text": "2 mol/L",
+          "korrekt": true,
+          "erklaerung": "c = n / V = 0,5 mol / 0,25 L."
+        },
+        {
+          "text": "0,125 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde n · V statt n / V gerechnet."
+        },
+        {
+          "text": "0,002 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde das Volumen nicht in Liter umgerechnet (0,5 / 250)."
+        },
+        {
+          "text": "0,5 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde das Volumen nicht berücksichtigt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-010",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "Wie stellt man eine Lösung bestimmter Konzentration im Messkolben richtig her?",
+      "optionen": [
+        {
+          "text": "Stoff einwiegen, in wenig Lösungsmittel lösen, dann bis zur Eichmarke auffüllen",
+          "korrekt": true,
+          "erklaerung": "Die Konzentration bezieht sich auf das Volumen der ganzen Lösung."
+        },
+        {
+          "text": "Stoff einwiegen und in das volle berechnete Volumen Lösungsmittel geben",
+          "korrekt": false,
+          "erklaerung": "Dann stimmt das Endvolumen nicht, weil der Stoff Volumen beiträgt."
+        },
+        {
+          "text": "Erst bis zur Eichmarke auffüllen, dann den Stoff zugeben und lösen",
+          "korrekt": false,
+          "erklaerung": "Das Volumen wäre dann größer als vorgesehen."
+        },
+        {
+          "text": "Stoff in Lösungsmittel lösen und das Volumen danach nur abschätzen",
+          "korrekt": false,
+          "erklaerung": "Das Endvolumen muss genau eingestellt werden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-011",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "single",
+      "frage": "100 mL einer Stammlösung mit 1 mol/L werden mit Wasser auf 500 mL verdünnt. Wie groß ist die neue Konzentration?",
+      "optionen": [
+        {
+          "text": "0,2 mol/L",
+          "korrekt": true,
+          "erklaerung": "c₂ = c₁ · V₁ / V₂ = 1 mol/L · 100 mL / 500 mL."
+        },
+        {
+          "text": "5 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde V₂ / V₁ statt V₁ / V₂ gerechnet."
+        },
+        {
+          "text": "0,25 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurden nur die zugegebenen 400 mL als V₂ genommen."
+        },
+        {
+          "text": "1 mol/L",
+          "korrekt": false,
+          "erklaerung": "Beim Verdünnen bleibt die Stoffmenge gleich, nicht die Konzentration."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 16–17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v08-012",
+      "einheit": "V08 Stöchiometrie II",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Verdünnen einer Stammlösung treffen zu?",
+      "optionen": [
+        {
+          "text": "Die Stoffmenge des gelösten Stoffs bleibt gleich",
+          "korrekt": true,
+          "erklaerung": "Es wird nur Lösungsmittel zugegeben."
+        },
+        {
+          "text": "Das Gesamtvolumen wird größer",
+          "korrekt": true,
+          "erklaerung": "V₂ ist größer als V₁."
+        },
+        {
+          "text": "Die Konzentration sinkt",
+          "korrekt": true,
+          "erklaerung": "c₂ = n / V₂ mit größerem V₂."
+        },
+        {
+          "text": "Die Stoffmenge sinkt im gleichen Maß wie die Konzentration",
+          "korrekt": false,
+          "erklaerung": "Die Stoffmenge bleibt gleich."
+        },
+        {
+          "text": "Stammlösungen sind nur ungefähr abgemessene Lösungen",
+          "korrekt": false,
+          "erklaerung": "Stammlösungen sind genau abgemessen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v13-001",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum chemischen Gleichgewicht treffen zu?",
+      "optionen": [
+        {
+          "text": "Hin- und Rückreaktion laufen gleich schnell weiter",
+          "korrekt": true,
+          "erklaerung": "Es ist ein dynamisches Gleichgewicht."
+        },
+        {
+          "text": "Die Konzentrationen bleiben konstant",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 6."
+        },
+        {
+          "text": "Reversible Reaktionen werden mit einem Doppelpfeil dargestellt",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 5."
+        },
+        {
+          "text": "Im Gleichgewicht kommen Hin- und Rückreaktion zum Stillstand",
+          "korrekt": false,
+          "erklaerung": "Beide laufen weiter, nur gleich schnell."
+        },
+        {
+          "text": "Im Gleichgewicht sind die Konzentrationen von Edukten und Produkten gleich",
+          "korrekt": false,
+          "erklaerung": "Konstant heißt nicht gleich groß."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 5–6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-002",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Wie lautet das Massenwirkungsgesetz für A₂ + X₂ ⇄ 2 AX?",
+      "optionen": [
+        {
+          "text": "K = c²(AX) / (c(A₂) · c(X₂))",
+          "korrekt": true,
+          "erklaerung": "Produkte im Zähler, Koeffizient 2 als Exponent."
+        },
+        {
+          "text": "K = c(A₂) · c(X₂) / c²(AX)",
+          "korrekt": false,
+          "erklaerung": "Per Konvention stehen die Produkte im Zähler."
+        },
+        {
+          "text": "K = c(AX) / (c(A₂) · c(X₂))",
+          "korrekt": false,
+          "erklaerung": "Der Koeffizient 2 fehlt als Exponent."
+        },
+        {
+          "text": "K = 2 · c(AX) / (c(A₂) + c(X₂))",
+          "korrekt": false,
+          "erklaerung": "Konzentrationen werden multipliziert, Koeffizienten werden Exponenten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 9–10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-003",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Wie hängt die Gleichgewichtskonstante K mit den Geschwindigkeitskonstanten zusammen?",
+      "optionen": [
+        {
+          "text": "K = k_h / k_r",
+          "korrekt": true,
+          "erklaerung": "Im Gleichgewicht ist v_h = v_r."
+        },
+        {
+          "text": "K = k_r / k_h",
+          "korrekt": false,
+          "erklaerung": "Die Konstante der Hinreaktion steht im Zähler."
+        },
+        {
+          "text": "K = k_h · k_r",
+          "korrekt": false,
+          "erklaerung": "Die Konstanten werden dividiert."
+        },
+        {
+          "text": "K = k_h − k_r",
+          "korrekt": false,
+          "erklaerung": "Die Konstanten werden dividiert, nicht subtrahiert."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-004",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Für A₂ + X₂ ⇄ 2 AX gilt im Gleichgewicht: c(AX) = 0,4 mol/L, c(A₂) = 0,1 mol/L, c(X₂) = 0,2 mol/L. Wie groß ist K?",
+      "optionen": [
+        {
+          "text": "8",
+          "korrekt": true,
+          "erklaerung": "K = 0,4² / (0,1 · 0,2) = 0,16 / 0,02."
+        },
+        {
+          "text": "20",
+          "korrekt": false,
+          "erklaerung": "Hier wurde c(AX) nicht quadriert."
+        },
+        {
+          "text": "0,125",
+          "korrekt": false,
+          "erklaerung": "Hier wurden Edukte durch Produkte geteilt (Kehrwert)."
+        },
+        {
+          "text": "40",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Koeffizient 2 als Faktor statt als Exponent genommen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 9–10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-005",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Gleichgewichtskonstante K_c treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie ist temperaturabhängig",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 10."
+        },
+        {
+          "text": "Sie wird mit Stoffmengenkonzentrationen in mol/L berechnet",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 11."
+        },
+        {
+          "text": "Sie wird experimentell bestimmt",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 11."
+        },
+        {
+          "text": "Im Massenwirkungsgesetz stehen die Edukte im Zähler",
+          "korrekt": false,
+          "erklaerung": "Per Konvention stehen die Produkte im Zähler."
+        },
+        {
+          "text": "Sie gilt nur für Feststoffe, nicht für Gase",
+          "korrekt": false,
+          "erklaerung": "Sie gilt für Gase und Lösungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 10–11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-006",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Warum tauchen Feststoffe in einem heterogenen Gleichgewicht nicht im Massenwirkungsgesetz auf?",
+      "optionen": [
+        {
+          "text": "Ihre Konzentration ist bei konstantem Druck und Temperatur konstant und steckt in K_c",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 14."
+        },
+        {
+          "text": "Feststoffe nehmen an Gleichgewichtsreaktionen grundsätzlich nicht teil",
+          "korrekt": false,
+          "erklaerung": "Sie reagieren mit, ihre Konzentration ist nur konstant."
+        },
+        {
+          "text": "Feststoffe lösen sich im Gleichgewicht vollständig auf",
+          "korrekt": false,
+          "erklaerung": "Sie bleiben als eigene Phase erhalten."
+        },
+        {
+          "text": "Ihre Konzentration ist so groß, dass sie K_c unendlich machen würde",
+          "korrekt": false,
+          "erklaerung": "Ihre Konzentration ist konstant und wird in K_c einbezogen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-007",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Fettsäure + Glycerin ⇄ Fett + Wasser. Wie lässt sich die Ausbeute an Fett erhöhen?",
+      "optionen": [
+        {
+          "text": "Wasser laufend aus dem Gemisch entfernen",
+          "korrekt": true,
+          "erklaerung": "Das Gleichgewicht stellt sich neu ein und weicht nach rechts aus."
+        },
+        {
+          "text": "Zusätzlich Wasser zugeben",
+          "korrekt": false,
+          "erklaerung": "Das verschiebt das Gleichgewicht nach links."
+        },
+        {
+          "text": "Zusätzlich Fett zugeben",
+          "korrekt": false,
+          "erklaerung": "Mehr Produkt verschiebt das Gleichgewicht zu den Edukten."
+        },
+        {
+          "text": "Glycerin aus dem Gemisch entfernen",
+          "korrekt": false,
+          "erklaerung": "Weniger Edukt verschiebt das Gleichgewicht nach links."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-008",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "2 SO₂(g) + O₂(g) ⇄ 2 SO₃(g). Wohin verschiebt sich das Gleichgewicht bei höherem Druck?",
+      "optionen": [
+        {
+          "text": "In Richtung der Produkte (SO₃)",
+          "korrekt": true,
+          "erklaerung": "Rechts stehen 2 Gasteilchen, links 3: Höherer Druck begünstigt die Seite mit weniger Teilchen."
+        },
+        {
+          "text": "In Richtung der Edukte (SO₂ und O₂)",
+          "korrekt": false,
+          "erklaerung": "Das passiert bei niedrigerem Druck."
+        },
+        {
+          "text": "Gar nicht, Druck beeinflusst Gasgleichgewichte nicht",
+          "korrekt": false,
+          "erklaerung": "Bei Gasreaktionen verschiebt Druck das Gleichgewicht."
+        },
+        {
+          "text": "Es stellt sich gar kein Gleichgewicht mehr ein",
+          "korrekt": false,
+          "erklaerung": "Es stellt sich ein neues Gleichgewicht ein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-009",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Die Ammoniaksynthese ist exotherm (ΔH⁰ = −92,4 kJ/mol). Was passiert bei Temperaturerhöhung?",
+      "optionen": [
+        {
+          "text": "Das Gleichgewicht verschiebt sich nach links zu N₂ und H₂",
+          "korrekt": true,
+          "erklaerung": "Die endotherme Rückreaktion wird begünstigt."
+        },
+        {
+          "text": "Das Gleichgewicht verschiebt sich nach rechts zu NH₃",
+          "korrekt": false,
+          "erklaerung": "Das passiert bei Temperaturverringerung."
+        },
+        {
+          "text": "Das Gleichgewicht ändert sich nicht, nur die Geschwindigkeit",
+          "korrekt": false,
+          "erklaerung": "K ist temperaturabhängig, das Gleichgewicht verschiebt sich."
+        },
+        {
+          "text": "Die Reaktion wird endotherm",
+          "korrekt": false,
+          "erklaerung": "ΔH der Hinreaktion bleibt negativ."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-010",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Wie lautet das Löslichkeitsprodukt für CaF₂ ⇄ Ca²⁺ + 2 F⁻?",
+      "optionen": [
+        {
+          "text": "L = c(Ca²⁺) · c²(F⁻)",
+          "korrekt": true,
+          "erklaerung": "Die Zahl der F⁻-Ionen geht als Potenz ein."
+        },
+        {
+          "text": "L = c(Ca²⁺) · c(F⁻)",
+          "korrekt": false,
+          "erklaerung": "Der Faktor 2 bei F⁻ fehlt als Exponent."
+        },
+        {
+          "text": "L = c(Ca²⁺) · 2 · c(F⁻)",
+          "korrekt": false,
+          "erklaerung": "Die Zahl der Ionen geht als Exponent ein, nicht als Faktor."
+        },
+        {
+          "text": "L = c²(Ca²⁺) · c(F⁻)",
+          "korrekt": false,
+          "erklaerung": "Der Exponent gehört zu F⁻, nicht zu Ca²⁺."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-011",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "single",
+      "frage": "Silberchlorid hat L = 1,6 · 10⁻¹⁰ mol²/L². Wie groß ist c(Ag⁺) in der gesättigten Lösung?",
+      "optionen": [
+        {
+          "text": "1,3 · 10⁻⁵ mol/L",
+          "korrekt": true,
+          "erklaerung": "c(Ag⁺) = c(Cl⁻) = √L."
+        },
+        {
+          "text": "8 · 10⁻¹¹ mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde L halbiert statt die Wurzel gezogen."
+        },
+        {
+          "text": "1,6 · 10⁻¹⁰ mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde L direkt als Konzentration genommen."
+        },
+        {
+          "text": "2,6 · 10⁻²⁰ mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde L quadriert statt die Wurzel gezogen."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 20–22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v13-012",
+      "einheit": "V13 Chemische Reaktionen II (Gleichgewicht)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Vergleich von Ionenprodukt und Löslichkeitsprodukt L treffen zu?",
+      "optionen": [
+        {
+          "text": "Ionenprodukt < L: Die Lösung ist ungesättigt, es kann mehr gelöst werden",
+          "korrekt": true,
+          "erklaerung": "Fall a."
+        },
+        {
+          "text": "Ionenprodukt = L: Die Lösung ist gesättigt und im Gleichgewicht",
+          "korrekt": true,
+          "erklaerung": "Fall b."
+        },
+        {
+          "text": "Ionenprodukt > L: Substanz fällt aus, bis L wieder erreicht ist",
+          "korrekt": true,
+          "erklaerung": "Fall c."
+        },
+        {
+          "text": "Ionenprodukt > L: Die Lösung ist ungesättigt",
+          "korrekt": false,
+          "erklaerung": "Dann ist sie übersättigt."
+        },
+        {
+          "text": "Ionenprodukt < L: Die Substanz fällt aus",
+          "korrekt": false,
+          "erklaerung": "Bei kleinerem Ionenprodukt kann sich mehr lösen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

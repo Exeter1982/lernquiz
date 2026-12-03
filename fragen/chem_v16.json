@@ -1,0 +1,468 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v16-001",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Wem werden bei der Bestimmung von Oxidationszahlen die Bindungselektronen zugeordnet?",
+      "optionen": [
+        {
+          "text": "Dem elektronegativeren Element",
+          "korrekt": true,
+          "erklaerung": "Bei gleichen Atomen werden die Elektronen geteilt."
+        },
+        {
+          "text": "Dem weniger elektronegativen Element",
+          "korrekt": false,
+          "erklaerung": "Die Elektronen gehen an das elektronegativere Element."
+        },
+        {
+          "text": "Immer dem Atom mit der höheren Ordnungszahl",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Elektronegativität."
+        },
+        {
+          "text": "Beiden Atomen zu gleichen Teilen, auch bei verschiedenen Elementen",
+          "korrekt": false,
+          "erklaerung": "Geteilt wird nur bei gleichen Atomen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-002",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "multi",
+      "frage": "Welche Regeln zur Bestimmung von Oxidationszahlen treffen zu?",
+      "optionen": [
+        {
+          "text": "Elemente und einzelne ungeladene Atome haben die Oxidationszahl 0",
+          "korrekt": true,
+          "erklaerung": "Regel 2."
+        },
+        {
+          "text": "Fluor hat in Verbindungen die Oxidationszahl −I",
+          "korrekt": true,
+          "erklaerung": "Nicht als Element F₂."
+        },
+        {
+          "text": "Die Summe der Oxidationszahlen eines mehratomigen Ions ist gleich seiner Ladung",
+          "korrekt": true,
+          "erklaerung": "Regel 4."
+        },
+        {
+          "text": "Sauerstoff hat immer die Oxidationszahl −II",
+          "korrekt": false,
+          "erklaerung": "Ausnahme sind O–O-Bindungen wie in H₂O₂."
+        },
+        {
+          "text": "Bei einatomigen Ionen ist die Oxidationszahl immer 0",
+          "korrekt": false,
+          "erklaerung": "Sie entspricht der Ionenladung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 5–6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-003",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Welche Oxidationszahl hat Schwefel in H₂SO₄?",
+      "optionen": [
+        {
+          "text": "+VI",
+          "korrekt": true,
+          "erklaerung": "2 · (+I) + S + 4 · (−II) = 0, also S = +VI."
+        },
+        {
+          "text": "+VIII",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die beiden Wasserstoffatome vergessen."
+        },
+        {
+          "text": "−VI",
+          "korrekt": false,
+          "erklaerung": "Das Vorzeichen stimmt nicht: Schwefel ist hier weniger elektronegativ als Sauerstoff."
+        },
+        {
+          "text": "+IV",
+          "korrekt": false,
+          "erklaerung": "Hier wurden nur drei Sauerstoffatome gezählt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-004",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Welche Oxidationszahl hat Phosphor im Phosphat-Ion PO₄³⁻?",
+      "optionen": [
+        {
+          "text": "+V",
+          "korrekt": true,
+          "erklaerung": "P + 4 · (−II) = −3, also P = +V."
+        },
+        {
+          "text": "+VIII",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Ladung −3 des Ions nicht berücksichtigt."
+        },
+        {
+          "text": "+XI",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Ladung mit falschem Vorzeichen eingesetzt."
+        },
+        {
+          "text": "−III",
+          "korrekt": false,
+          "erklaerung": "Die Ionenladung gilt für das ganze Ion, nicht für den Phosphor."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 7",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-005",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Welche Oxidationszahl hat Sauerstoff in Wasserstoffperoxid (H₂O₂)?",
+      "optionen": [
+        {
+          "text": "−I",
+          "korrekt": true,
+          "erklaerung": "2 · (+I) + 2 · O = 0, also O = −I; Ausnahme wegen der O–O-Bindung."
+        },
+        {
+          "text": "−II",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Sauerstoff in den meisten Verbindungen, nicht in H₂O₂."
+        },
+        {
+          "text": "0",
+          "korrekt": false,
+          "erklaerung": "0 gilt für elementaren Sauerstoff (O₂)."
+        },
+        {
+          "text": "+I",
+          "korrekt": false,
+          "erklaerung": "Das ist die Oxidationszahl des Wasserstoffs."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-006",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Was ist ein Oxidationsmittel?",
+      "optionen": [
+        {
+          "text": "Ein Stoff, der dem Partner Elektronen entzieht und selbst reduziert wird",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 9."
+        },
+        {
+          "text": "Ein Stoff, der dem Partner Elektronen übergibt und selbst oxidiert wird",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Reduktionsmittel."
+        },
+        {
+          "text": "Ein Stoff, der dem Partner Elektronen entzieht und selbst oxidiert wird",
+          "korrekt": false,
+          "erklaerung": "Wer Elektronen aufnimmt, wird reduziert."
+        },
+        {
+          "text": "Ein Stoff, der immer Sauerstoff an den Partner abgibt",
+          "korrekt": false,
+          "erklaerung": "Redox-Reaktionen brauchen keinen Sauerstoff."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-007",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Redox-Reaktionen treffen zu?",
+      "optionen": [
+        {
+          "text": "Oxidation und Reduktion treten immer gemeinsam auf",
+          "korrekt": true,
+          "erklaerung": "Elektronen werden immer übertragen."
+        },
+        {
+          "text": "Die Zahl der übertragenen Elektronen bleibt konstant",
+          "korrekt": true,
+          "erklaerung": "Abgegebene Elektronen werden aufgenommen."
+        },
+        {
+          "text": "Elektronen müssen nicht vollständig übertragen werden",
+          "korrekt": true,
+          "erklaerung": "Auch polare kovalente Bindungen zählen."
+        },
+        {
+          "text": "Ein Reduktionsmittel nimmt Elektronen auf",
+          "korrekt": false,
+          "erklaerung": "Es gibt Elektronen ab und wird oxidiert."
+        },
+        {
+          "text": "Eine Oxidation setzt immer Sauerstoff voraus",
+          "korrekt": false,
+          "erklaerung": "So war die ursprüngliche Bedeutung; heute zählt der Elektronenübergang."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 8–9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-008",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "3 Br₂ + 6 OH⁻ → 5 Br⁻ + BrO₃⁻ + 3 H₂O. Um welche Art Redox-Reaktion handelt es sich?",
+      "optionen": [
+        {
+          "text": "Disproportionierung",
+          "korrekt": true,
+          "erklaerung": "Brom wird gleichzeitig zu Br⁻ reduziert und zu BrO₃⁻ oxidiert."
+        },
+        {
+          "text": "Komproportionierung",
+          "korrekt": false,
+          "erklaerung": "Dabei reagieren zwei Stoffe zu einem gemeinsamen Produkt."
+        },
+        {
+          "text": "Neutralisation",
+          "korrekt": false,
+          "erklaerung": "Es werden Elektronen übertragen, nicht nur Protonen."
+        },
+        {
+          "text": "Elektrolyse",
+          "korrekt": false,
+          "erklaerung": "Die Reaktion läuft ohne angelegte Spannung ab."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-009",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Welche Oxidationszahl hat Mangan im Braunstein (MnO₂)?",
+      "optionen": [
+        {
+          "text": "+IV",
+          "korrekt": true,
+          "erklaerung": "Mn + 2 · (−II) = 0. Er entsteht aus MnO₄⁻ (+VII) und Mn²⁺ (+II)."
+        },
+        {
+          "text": "+II",
+          "korrekt": false,
+          "erklaerung": "Das ist die Oxidationszahl im Mn²⁺-Ion."
+        },
+        {
+          "text": "+VII",
+          "korrekt": false,
+          "erklaerung": "Das ist die Oxidationszahl im Permanganat-Ion MnO₄⁻."
+        },
+        {
+          "text": "−IV",
+          "korrekt": false,
+          "erklaerung": "Das Vorzeichen stimmt nicht: Mangan ist weniger elektronegativ als Sauerstoff."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-010",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "multi",
+      "frage": "Was gilt für die galvanische Zelle aus Zink und Cu(II)-Ionen?",
+      "optionen": [
+        {
+          "text": "An der Anode wird Zink zu Zn²⁺ oxidiert",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 17."
+        },
+        {
+          "text": "An der Kathode werden Cu²⁺-Ionen zu Kupfer reduziert",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 17."
+        },
+        {
+          "text": "Die Reaktion läuft freiwillig ab und erzeugt Strom",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 17."
+        },
+        {
+          "text": "Die Elektronen wandern von der Kathode zur Anode",
+          "korrekt": false,
+          "erklaerung": "Sie wandern von der Anode zur Kathode."
+        },
+        {
+          "text": "An der Anode werden Cu²⁺-Ionen reduziert",
+          "korrekt": false,
+          "erklaerung": "An der Anode findet die Oxidation des Zinks statt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-011",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "E⁰(Cu²⁺/Cu) = +0,34 V, E⁰(Zn²⁺/Zn) = −0,76 V. Wie groß ist die EMK der Zelle?",
+      "optionen": [
+        {
+          "text": "1,10 V",
+          "korrekt": true,
+          "erklaerung": "Differenz der Normpotentiale: 0,34 V − (−0,76 V)."
+        },
+        {
+          "text": "0,42 V",
+          "korrekt": false,
+          "erklaerung": "Hier wurde 0,76 − 0,34 gerechnet, das Vorzeichen von Zink fehlt."
+        },
+        {
+          "text": "−1,10 V",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Zink minus Kupfer gerechnet."
+        },
+        {
+          "text": "−0,42 V",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Potentiale addiert statt subtrahiert."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-012",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Welche Referenzelektrode dient als Bezug für die Normpotentiale?",
+      "optionen": [
+        {
+          "text": "Die Norm-Wasserstoff-Elektrode",
+          "korrekt": true,
+          "erklaerung": "Wasserstoffgas an einer Platinelektrode."
+        },
+        {
+          "text": "Eine Zinkelektrode in Zinksulfat-Lösung",
+          "korrekt": false,
+          "erklaerung": "Zink ist eine Halbzelle, nicht die Referenz."
+        },
+        {
+          "text": "Eine Kupferelektrode in Kupfersulfat-Lösung",
+          "korrekt": false,
+          "erklaerung": "Kupfer ist eine Halbzelle, nicht die Referenz."
+        },
+        {
+          "text": "Eine Platinelektrode in reinem Wasser",
+          "korrekt": false,
+          "erklaerung": "Die Referenz enthält Wasserstoffgas."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v16-013",
+      "einheit": "V16 Elektronenübertragung (Redox)",
+      "typ": "single",
+      "frage": "Was geschieht bei der Elektrolyse an der Kathode?",
+      "optionen": [
+        {
+          "text": "Sie ist negativ geladen; dort findet die Reduktion statt",
+          "korrekt": true,
+          "erklaerung": "Die Elektrode gibt Elektronen ab."
+        },
+        {
+          "text": "Sie ist positiv geladen; dort findet die Oxidation statt",
+          "korrekt": false,
+          "erklaerung": "Das gilt für die Anode."
+        },
+        {
+          "text": "Sie ist negativ geladen; dort findet die Oxidation statt",
+          "korrekt": false,
+          "erklaerung": "An der Kathode wird reduziert."
+        },
+        {
+          "text": "Sie ist positiv geladen; dort findet die Reduktion statt",
+          "korrekt": false,
+          "erklaerung": "Die Kathode ist bei der Elektrolyse negativ."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

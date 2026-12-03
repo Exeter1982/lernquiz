@@ -1,0 +1,468 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Chemie",
+  "material": {
+    "titel": "Allgemeine & Anorganische Chemie – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10"
+  },
+  "fragen": [
+    {
+      "id": "chem-v15-001",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Worin unterscheidet sich Essigsäure von einem starken Elektrolyten wie NaCl?",
+      "optionen": [
+        {
+          "text": "Sie dissoziiert in Wasser nicht vollständig",
+          "korrekt": true,
+          "erklaerung": "Nicht alle Moleküle geben ihr Proton ab."
+        },
+        {
+          "text": "Sie dissoziiert in Wasser vollständig in Ionen",
+          "korrekt": false,
+          "erklaerung": "Das gilt für starke Elektrolyte wie NaCl."
+        },
+        {
+          "text": "Sie löst sich in Wasser überhaupt nicht",
+          "korrekt": false,
+          "erklaerung": "Essigsäure löst sich, dissoziiert aber nur teilweise."
+        },
+        {
+          "text": "Sie gibt in Wasser OH⁻-Ionen ab",
+          "korrekt": false,
+          "erklaerung": "Essigsäure ist eine Säure und gibt Protonen ab."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-002",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Essigsäure (0,1 mol/L, 25 °C) ist zu 1,34 % dissoziiert. Wie groß ist c(H₃O⁺)?",
+      "optionen": [
+        {
+          "text": "1,34 · 10⁻³ mol/L",
+          "korrekt": true,
+          "erklaerung": "0,1 mol/L · 0,0134."
+        },
+        {
+          "text": "0,134 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 1,34 statt mit 0,0134 gerechnet."
+        },
+        {
+          "text": "1,34 · 10⁻² mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Ausgangskonzentration 0,1 mol/L nicht berücksichtigt."
+        },
+        {
+          "text": "7,46 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde 0,1 durch 0,0134 geteilt."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-003",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "multi",
+      "frage": "Welche Säuren nennt die Vorlesung als starke Säuren?",
+      "optionen": [
+        {
+          "text": "HCl",
+          "korrekt": true,
+          "erklaerung": "Salzsäure."
+        },
+        {
+          "text": "H₂SO₄",
+          "korrekt": true,
+          "erklaerung": "Schwefelsäure."
+        },
+        {
+          "text": "HNO₃",
+          "korrekt": true,
+          "erklaerung": "Salpetersäure."
+        },
+        {
+          "text": "Essigsäure (HOAc)",
+          "korrekt": false,
+          "erklaerung": "Essigsäure ist eine schwache Säure."
+        },
+        {
+          "text": "HCN",
+          "korrekt": false,
+          "erklaerung": "Blausäure ist eine schwache Säure."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-004",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Für HA + H₂O ⇌ H₃O⁺ + A⁻ liegt das Gleichgewicht weit auf der Seite der Edukte. Was folgt daraus?",
+      "optionen": [
+        {
+          "text": "HA ist eine schwache Säure",
+          "korrekt": true,
+          "erklaerung": "Nur ein kleiner Teil gibt sein Proton ab."
+        },
+        {
+          "text": "HA ist eine starke Säure",
+          "korrekt": false,
+          "erklaerung": "Bei starken Säuren liegt das Gleichgewicht auf der Produktseite."
+        },
+        {
+          "text": "HA ist eine starke Base",
+          "korrekt": false,
+          "erklaerung": "HA gibt Protonen ab, ist also eine Säure."
+        },
+        {
+          "text": "Die Lösung ist neutral",
+          "korrekt": false,
+          "erklaerung": "Ein Teil von HA dissoziiert; die Lösung ist sauer."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-005",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Essigsäure hat pKs = 4,75. Welchen pH-Wert hat eine Lösung mit c(HA) = 0,1 mol/L? (pH = ½ · (pKs − lg c(HA)))",
+      "optionen": [
+        {
+          "text": "2,9",
+          "korrekt": true,
+          "erklaerung": "½ · (4,75 − (−1)) = ½ · 5,75 ≈ 2,9."
+        },
+        {
+          "text": "1,0",
+          "korrekt": false,
+          "erklaerung": "Das wäre der pH-Wert einer starken Säure gleicher Konzentration."
+        },
+        {
+          "text": "5,8",
+          "korrekt": false,
+          "erklaerung": "Hier fehlt der Faktor ½."
+        },
+        {
+          "text": "1,9",
+          "korrekt": false,
+          "erklaerung": "Hier wurde lg 0,1 = −1 mit falschem Vorzeichen eingesetzt: ½ · (4,75 − 1)."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-006",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Wozu dienen Pufferlösungen?",
+      "optionen": [
+        {
+          "text": "Sie halten den pH-Wert über längere Zeit konstant",
+          "korrekt": true,
+          "erklaerung": "Sie können zugegebene Säuren und Basen neutralisieren."
+        },
+        {
+          "text": "Sie stellen den pH-Wert einmalig auf genau 7 ein",
+          "korrekt": false,
+          "erklaerung": "Den pH-Wert einzustellen ist einfach; schwierig ist, ihn zu halten."
+        },
+        {
+          "text": "Sie zeigen den pH-Wert durch einen Farbumschlag an",
+          "korrekt": false,
+          "erklaerung": "Das tun Indikatoren."
+        },
+        {
+          "text": "Sie beschleunigen Säure-Base-Reaktionen",
+          "korrekt": false,
+          "erklaerung": "Puffer halten den pH-Wert, sie katalysieren nicht."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-007",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Wo liegt der Pufferbereich der Essigsäure laut Titrationskurve?",
+      "optionen": [
+        {
+          "text": "Zwischen pH 4,5 und 5,5",
+          "korrekt": true,
+          "erklaerung": "Dort liegen etwa äquimolare Mengen Essigsäure und Acetat vor."
+        },
+        {
+          "text": "Zwischen pH 6,5 und 7,5",
+          "korrekt": false,
+          "erklaerung": "Das ist der Bereich um den Neutralpunkt."
+        },
+        {
+          "text": "Zwischen pH 8 und 9",
+          "korrekt": false,
+          "erklaerung": "Dort liegt der Äquivalenzpunkt der Titration (pH 8,5)."
+        },
+        {
+          "text": "Zwischen pH 1 und 2",
+          "korrekt": false,
+          "erklaerung": "So sauer sind Essigsäure-Lösungen nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-008",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu mehrprotonigen Säuren treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie haben mehr als ein dissoziierbares Proton pro Molekül",
+          "korrekt": true,
+          "erklaerung": "Beispiele: H₂SO₄, H₃PO₄."
+        },
+        {
+          "text": "Die Dissoziation erfolgt schrittweise",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 13."
+        },
+        {
+          "text": "Keine mehrprotonige Säure gibt in Wasser alle Protonen vollständig ab",
+          "korrekt": true,
+          "erklaerung": "Steht auf Folie 14."
+        },
+        {
+          "text": "Bei Kohlensäure liegt das Gleichgewicht stark auf Seiten der Kohlensäure",
+          "korrekt": false,
+          "erklaerung": "Es liegt stark auf Seiten des CO₂."
+        },
+        {
+          "text": "Alle Protonen werden in einem einzigen Schritt abgegeben",
+          "korrekt": false,
+          "erklaerung": "Die Dissoziation verläuft schrittweise."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 13–14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-009",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "multi",
+      "frage": "Wie reagieren wässrige Lösungen dieser Salze? Welche Zuordnungen stimmen?",
+      "optionen": [
+        {
+          "text": "NaCl: neutral",
+          "korrekt": true,
+          "erklaerung": "Salz aus starker Säure und starker Base."
+        },
+        {
+          "text": "Natriumacetat (NaAcO): basisch",
+          "korrekt": true,
+          "erklaerung": "Acetat ist die konjugierte Base einer schwachen Säure."
+        },
+        {
+          "text": "Ammoniumchlorid (NH₄Cl): sauer",
+          "korrekt": true,
+          "erklaerung": "NH₄⁺ ist die konjugierte Säure einer schwachen Base."
+        },
+        {
+          "text": "KNO₃: sauer",
+          "korrekt": false,
+          "erklaerung": "KNO₃ stammt aus starker Säure und starker Base und reagiert neutral."
+        },
+        {
+          "text": "Natriumacetat (NaAcO): sauer",
+          "korrekt": false,
+          "erklaerung": "Acetat reagiert mit Wasser zu AcOH und OH⁻, also basisch."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folien 16, 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-010",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Wo befindet sich bei einer Titration die Lösung mit bekannter Konzentration?",
+      "optionen": [
+        {
+          "text": "In der Bürette",
+          "korrekt": true,
+          "erklaerung": "Die Probe mit unbekannter Konzentration ist im Erlenmeyerkolben."
+        },
+        {
+          "text": "Im Erlenmeyerkolben",
+          "korrekt": false,
+          "erklaerung": "Dort ist die Probe mit unbekannter Konzentration."
+        },
+        {
+          "text": "Im Messkolben neben der Probe",
+          "korrekt": false,
+          "erklaerung": "Titriert wird aus der Bürette in den Erlenmeyerkolben."
+        },
+        {
+          "text": "Im pH-Meter",
+          "korrekt": false,
+          "erklaerung": "Das pH-Meter misst nur."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-011",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "20 mL Salzsäure werden mit Natronlauge (0,1 mol/L) titriert. Bis zum Äquivalenzpunkt werden 10 mL verbraucht. Wie groß ist c(HCl)?",
+      "optionen": [
+        {
+          "text": "0,05 mol/L",
+          "korrekt": true,
+          "erklaerung": "c(HCl) = 0,1 mol/L · 10 mL / 20 mL."
+        },
+        {
+          "text": "0,2 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Volumina vertauscht."
+        },
+        {
+          "text": "0,1 mol/L",
+          "korrekt": false,
+          "erklaerung": "Das gilt nur bei gleichem Verbrauch und Probevolumen."
+        },
+        {
+          "text": "0,5 mol/L",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur das Volumenverhältnis 10 / 20 genommen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-012",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Bei welchem pH-Wert liegt der Äquivalenzpunkt, wenn Essigsäure mit Natronlauge titriert wird?",
+      "optionen": [
+        {
+          "text": "Bei pH 8,5",
+          "korrekt": true,
+          "erklaerung": "Schwache Säure mit starker Base: Das Acetat reagiert basisch."
+        },
+        {
+          "text": "Bei pH 7",
+          "korrekt": false,
+          "erklaerung": "Das gilt für starke Säure mit starker Base."
+        },
+        {
+          "text": "Bei pH 5,5",
+          "korrekt": false,
+          "erklaerung": "Das gilt für schwache Base mit starker Säure."
+        },
+        {
+          "text": "Bei pH 4,75",
+          "korrekt": false,
+          "erklaerung": "Das ist der pKs-Wert, nicht der Äquivalenzpunkt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "chem-v15-013",
+      "einheit": "V15 Säuren und Basen II",
+      "typ": "single",
+      "frage": "Welcher Indikator eignet sich laut Vorlesung für die Titration von Ammoniak mit Salzsäure?",
+      "optionen": [
+        {
+          "text": "Methylrot",
+          "korrekt": true,
+          "erklaerung": "Der Äquivalenzpunkt liegt bei pH 5,5."
+        },
+        {
+          "text": "Phenolphthalein",
+          "korrekt": false,
+          "erklaerung": "Er passt zur Titration von Essigsäure mit Natronlauge (pH 8,5)."
+        },
+        {
+          "text": "Bromthymolblau",
+          "korrekt": false,
+          "erklaerung": "Er passt zur Titration starke Säure mit starker Base (pH 7)."
+        },
+        {
+          "text": "Lackmus",
+          "korrekt": false,
+          "erklaerung": "Lackmus wird in der Vorlesung nicht genannt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 21–24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}
