@@ -1,0 +1,232 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Fragenkatalog Modul G01/LB01 Pflanzliche Lebensmittel (Stand 01.12.)",
+    "stand": "2026-12-01",
+    "hinweis": "Testlauf: Der Fragenkatalog enthält nur Fragen, keine Antworten. Die Antworten stammen deshalb aus allgemeinem Fachwissen und müssen mit dem Vorlesungsskript abgeglichen werden."
+  },
+  "fragen": [
+    {
+      "id": "lmp-getreide-001",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche der folgenden Pflanzen zählen zu den Pseudogetreiden?",
+      "optionen": [
+        {
+          "text": "Buchweizen",
+          "korrekt": true,
+          "erklaerung": "Buchweizen gehört zu den Knöterichgewächsen (Polygonaceae) und ist damit kein Süßgras, also Pseudogetreide."
+        },
+        {
+          "text": "Amaranth",
+          "korrekt": true,
+          "erklaerung": "Amaranth gehört zu den Fuchsschwanzgewächsen (Amaranthaceae)."
+        },
+        {
+          "text": "Quinoa",
+          "korrekt": true,
+          "erklaerung": "Quinoa gehört zu den Fuchsschwanzgewächsen (Amaranthaceae). Ältere Quellen ordnen sie den Gänsefußgewächsen (Chenopodiaceae) zu."
+        },
+        {
+          "text": "Hirse",
+          "korrekt": false,
+          "erklaerung": "Hirse ist ein Süßgras (Poaceae) und damit echtes Getreide."
+        },
+        {
+          "text": "Dinkel",
+          "korrekt": false,
+          "erklaerung": "Dinkel ist eine Weizenart und damit echtes Getreide."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Fragenkatalog Nr. 27–28",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Familienzuordnung von Quinoa mit dem Skript abgleichen (Amaranthaceae vs. Chenopodiaceae)."
+    },
+    {
+      "id": "lmp-getreide-002",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Aminosäure ist in allen Getreidearten die (erst)limitierende Aminosäure?",
+      "optionen": [
+        {
+          "text": "Lysin",
+          "korrekt": true,
+          "erklaerung": "Getreideprotein enthält zu wenig Lysin. Deshalb ist es biologisch nicht so hochwertig."
+        },
+        {
+          "text": "Methionin",
+          "korrekt": false,
+          "erklaerung": "Methionin ist typischerweise in Leguminosen limitierend. Deshalb ergänzen sich Getreide und Hülsenfrüchte gut."
+        },
+        {
+          "text": "Leucin",
+          "korrekt": false,
+          "erklaerung": "Leucin ist in Getreide ausreichend vorhanden. Mais enthält davon sogar besonders viel."
+        },
+        {
+          "text": "Valin",
+          "korrekt": false,
+          "erklaerung": "Valin ist in Getreide nicht limitierend."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Fragenkatalog Nr. 43",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+    },
+    {
+      "id": "lmp-getreide-003",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wie heißt das Speicherprotein des Weizens und aus welchen zwei Fraktionen besteht es?",
+      "optionen": [
+        {
+          "text": "Gluten (Kleber), bestehend aus Gliadinen und Gluteninen",
+          "korrekt": true,
+          "erklaerung": "Gliadine (Prolamine) und Glutenine (Gluteline) bilden zusammen mit Wasser den Kleber."
+        },
+        {
+          "text": "Gluten (Kleber), bestehend aus Albuminen und Globulinen",
+          "korrekt": false,
+          "erklaerung": "Albumine und Globuline sind lösliche Osborne-Fraktionen, aber nicht die Kleberproteine."
+        },
+        {
+          "text": "Secalin, bestehend aus Prolaminen und Glutelinen",
+          "korrekt": false,
+          "erklaerung": "Secalin ist das Prolamin des Roggens, nicht das Speicherprotein des Weizens."
+        },
+        {
+          "text": "Zein, bestehend aus Gliadinen und Hordeinen",
+          "korrekt": false,
+          "erklaerung": "Zein ist das Prolamin des Maises, Hordein das der Gerste."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Fragenkatalog Nr. 44–45",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+    },
+    {
+      "id": "lmp-kartoffel-001",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Enzyme sind an der enzymatischen Bräunung beteiligt und wie heißt das entstehende Bräunungspigment?",
+      "optionen": [
+        {
+          "text": "Polyphenoloxidasen; es entstehen Melanine",
+          "korrekt": true,
+          "erklaerung": "Polyphenoloxidasen oxidieren mit Luftsauerstoff Phenole zu Chinonen. Diese polymerisieren zu braunen Melaninen."
+        },
+        {
+          "text": "Polyphenoloxidasen; es entstehen Melanoidine",
+          "korrekt": false,
+          "erklaerung": "Melanoidine sind die braunen Endprodukte der nicht-enzymatischen Maillard-Reaktion."
+        },
+        {
+          "text": "Amylasen; es entstehen Melanoidine",
+          "korrekt": false,
+          "erklaerung": "Amylasen bauen Stärke ab und verursachen keine Bräunung. Melanoidine stammen aus der Maillard-Reaktion."
+        },
+        {
+          "text": "Lipoxygenasen; es entstehen Carotinoide",
+          "korrekt": false,
+          "erklaerung": "Lipoxygenasen oxidieren Fettsäuren und bauen Carotinoide eher ab, statt sie zu bilden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Fragenkatalog Nr. 20",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+    },
+    {
+      "id": "lmp-kartoffel-002",
+      "einheit": "Kartoffel und Kartoffelerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Maßnahmen tragen dazu bei, die Acrylamidbildung in Kartoffelerzeugnissen zu verringern?",
+      "optionen": [
+        {
+          "text": "Beim Frittieren eine Temperatur von etwa 175 °C nicht überschreiten",
+          "korrekt": true,
+          "erklaerung": "Acrylamid entsteht verstärkt bei hohen Temperaturen. Faustregel: „Vergolden statt verkohlen“."
+        },
+        {
+          "text": "Rohe Kartoffeln vor dem Frittieren wässern oder blanchieren",
+          "korrekt": true,
+          "erklaerung": "Dabei werden reduzierende Zucker und Asparagin, die Ausgangsstoffe der Bildung, teilweise ausgelaugt."
+        },
+        {
+          "text": "Kartoffeln nicht unter etwa 8 °C lagern",
+          "korrekt": true,
+          "erklaerung": "In der Kälte steigt der Gehalt an reduzierenden Zuckern („Kältesüße“). Das fördert die Acrylamidbildung."
+        },
+        {
+          "text": "Kartoffeln vor der Zubereitung im Kühlschrank bei etwa 4 °C lagern",
+          "korrekt": false,
+          "erklaerung": "Kühlschranklagerung führt zur Kältesüße und erhöht damit das Acrylamid-Risiko."
+        },
+        {
+          "text": "Einen möglichst dunklen Bräunungsgrad anstreben",
+          "korrekt": false,
+          "erklaerung": "Je dunkler die Bräunung, desto mehr Acrylamid ist in der Regel entstanden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Fragenkatalog Nr. 19",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Temperatur- und Lagerwerte mit dem Skript abgleichen."
+    },
+    {
+      "id": "lmp-getreide-004",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Was versteht man unter „Mutterkorn“?",
+      "optionen": [
+        {
+          "text": "Die Dauerform (Sklerotium) des Pilzes Claviceps purpurea, die giftige Ergotalkaloide enthält",
+          "korrekt": true,
+          "erklaerung": "Mutterkorn befällt vor allem Roggen. Die Ergotalkaloide können Durchblutungsstörungen, Krämpfe und Halluzinationen auslösen (Ergotismus)."
+        },
+        {
+          "text": "Ein besonders großes, nährstoffreiches Roggenkorn, das bevorzugt als Saatgut verwendet wird",
+          "korrekt": false,
+          "erklaerung": "Das Mutterkorn ist kein Getreidekorn, sondern ein Pilzgebilde in der Ähre."
+        },
+        {
+          "text": "Ein Schimmelpilzbefall bei feuchter Lagerung, bei dem sich Aflatoxine bilden",
+          "korrekt": false,
+          "erklaerung": "Aflatoxine stammen von Aspergillus-Arten. Mutterkorn wird von Claviceps purpurea gebildet, und zwar auf dem Feld."
+        },
+        {
+          "text": "Eine durch Insektenfraß verkümmerte Ähre, deren Körner viele Bitterstoffe enthalten",
+          "korrekt": false,
+          "erklaerung": "Mutterkorn wird durch einen Pilz verursacht, nicht durch Insekten."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Fragenkatalog Nr. 33",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+    }
+  ]
+}

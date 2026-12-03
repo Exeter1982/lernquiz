@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lernquiz-fragen-v1",
+  "title": "Lernquiz – Fragendatei (Format-Version 1)",
+  "type": "object",
+  "required": [
+    "format",
+    "formatVersion",
+    "teilbereich",
+    "material",
+    "fragen"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "format": {
+      "const": "lernquiz-fragen"
+    },
+    "formatVersion": {
+      "const": 1
+    },
+    "teilbereich": {
+      "enum": [
+        "Chemie",
+        "Lebensmittellehre (pflanzlich)",
+        "Lebensmittellehre (tierisch)",
+        "Lebensmitteltechnik",
+        "Haushaltswissenschaften",
+        "BWL",
+        "Psychologie",
+        "Kommunizieren und Beraten"
+      ]
+    },
+    "material": {
+      "type": "object",
+      "description": "Woraus die Fragen erzeugt wurden.",
+      "required": [
+        "titel"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "titel": {
+          "type": "string",
+          "minLength": 3
+        },
+        "stand": {
+          "type": "string",
+          "description": "Datum oder Version des Materials, z. B. 2026-11-05"
+        },
+        "hinweis": {
+          "type": "string"
+        }
+      }
+    },
+    "fragen": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/frage"
+      }
+    }
+  },
+  "$defs": {
+    "frage": {
+      "type": "object",
+      "required": [
+        "id",
+        "einheit",
+        "typ",
+        "frage",
+        "optionen",
+        "schwierigkeit",
+        "niveau",
+        "quelle",
+        "beleg",
+        "status",
+        "version"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Dauerhaft gleichbleibende Kennung, z. B. bwl-v02-007. Nie wiederverwenden."
+        },
+        "einheit": {
+          "type": "string",
+          "minLength": 2,
+          "description": "Vorlesung/Kapitel, z. B. 'V02 Typologie und Ziele des Unternehmens'"
+        },
+        "typ": {
+          "enum": [
+            "single",
+            "multi"
+          ],
+          "description": "single = genau eine richtige Option; multi = mindestens eine richtige und mindestens eine falsche Option"
+        },
+        "frage": {
+          "type": "string",
+          "minLength": 10
+        },
+        "optionen": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "korrekt",
+              "erklaerung"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "korrekt": {
+                "type": "boolean"
+              },
+              "erklaerung": {
+                "type": "string",
+                "minLength": 5
+              }
+            }
+          }
+        },
+        "schwierigkeit": {
+          "enum": [
+            1,
+            2,
+            3
+          ],
+          "description": "1 = leicht, 2 = mittel, 3 = schwer"
+        },
+        "niveau": {
+          "enum": [
+            "wissen",
+            "verstehen",
+            "anwenden"
+          ]
+        },
+        "quelle": {
+          "type": "string",
+          "minLength": 3,
+          "description": "Fundstelle im Material, z. B. 'Folie 42' (aufgedruckte Foliennummer)"
+        },
+        "beleg": {
+          "enum": [
+            "material",
+            "fachwissen"
+          ],
+          "description": "material = Antwort steht im Material; fachwissen = Antwort stammt aus allgemeinem Fachwissen und muss besonders geprüft werden"
+        },
+        "status": {
+          "enum": [
+            "entwurf",
+            "geprueft",
+            "verworfen"
+          ]
+        },
+        "version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "anmerkung": {
+          "type": "string",
+          "description": "Interner Hinweis für die Prüfung, wird Lernenden nicht angezeigt"
+        }
+      }
+    }
+  }
+}

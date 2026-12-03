@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lernquiz Prototyp</title>
+<style>
+/* VOICE: ruhiges Lernwerkzeug, sachlich und freundlich
+   IDEA: Übungsheft
+   PICTURE: die aktuelle Frage selbst
+   COLOUR and TYPE: weißer Grund, Grün-Teal als einziger Akzent, Systemschrift
+   LAYOUT: eine Spalte, zuerst fürs Handy */
+:root{
+  --bg:#f5f6f4; --card:#ffffff; --text:#1c2320; --muted:#56615c; --line:#dce1de;
+  --accent:#1d7558; --accent-ink:#ffffff; --accent-soft:#e2f0ea;
+  --ok:#1b7442; --ok-soft:#e4f3e9; --bad:#b0261c; --bad-soft:#fbe8e6;
+  --warn:#7a5000; --warn-soft:#fff3d6;
+  --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.05),0 3px 10px rgba(0,0,0,.04);
+  color-scheme:light;
+}
+:root[data-theme=dark]{
+  --bg:#111513; --card:#1a1f1d; --text:#e6ebe8; --muted:#a2aca7; --line:#2d3531;
+  --accent:#4dc29a; --accent-ink:#0a1912; --accent-soft:#1b3028;
+  --ok:#62d090; --ok-soft:#163021; --bad:#ff8b80; --bad-soft:#3a1c1a;
+  --warn:#f0c36a; --warn-soft:#372c15; --shadow:none; color-scheme:dark;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme=light]){
+    --bg:#111513; --card:#1a1f1d; --text:#e6ebe8; --muted:#a2aca7; --line:#2d3531;
+    --accent:#4dc29a; --accent-ink:#0a1912; --accent-soft:#1b3028;
+    --ok:#62d090; --ok-soft:#163021; --bad:#ff8b80; --bad-soft:#3a1c1a;
+    --warn:#f0c36a; --warn-soft:#372c15; --shadow:none; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--text);-webkit-text-size-adjust:100%;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:16px 16px 56px}
+.kopf{margin:6px 0 14px}
+h1{font-size:1.4rem;margin:0;letter-spacing:-.01em}
+h2{font-size:1.08rem;margin:0 0 10px}
+h3{font-size:1rem;margin:18px 0 6px}
+.sub{color:var(--muted);font-size:.9rem;margin:0}
+.hinweis{background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:8px 12px;font-size:.88rem;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:10px}
+.tb{font:inherit;color:inherit;text-align:left;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:13px 14px;box-shadow:var(--shadow);min-height:64px}
+.tb:hover{border-color:var(--accent)}
+.tb:focus-visible,.btn:focus-visible,.link:focus-visible,.opt:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.tb[aria-disabled=true]{cursor:default;opacity:.5;box-shadow:none}
+.tb[aria-disabled=true]:hover{border-color:var(--line)}
+.tb strong{display:block;font-weight:600}
+.tb span{font-size:.84rem;color:var(--muted)}
+.btn{font:inherit;font-weight:600;cursor:pointer;border-radius:10px;padding:10px 18px;min-height:44px;border:1.5px solid var(--accent);background:var(--accent);color:var(--accent-ink);display:inline-flex;align-items:center;gap:8px}
+.btn.zweit{background:transparent;color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:default}
+.link{font:inherit;background:none;border:0;padding:0;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.zeile{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rechts{justify-content:flex-end}
+fieldset{border:0;margin:0 0 14px;padding:0}
+legend{font-weight:600;margin-bottom:6px;padding:0}
+.wahl{display:flex;align-items:flex-start;gap:8px;padding:5px 0}
+.wahl input{margin-top:4px;accent-color:var(--accent);width:18px;height:18px;flex:none}
+select,input[type=text],input[type=number]{font:inherit;font-size:16px;padding:9px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text);width:100%}
+textarea{font:inherit;font-size:16px;width:100%;min-height:96px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.felder{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px 14px;margin-bottom:10px}
+.feld label{display:block;font-size:.88rem;font-weight:600;margin-bottom:3px}
+.feld small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+.schritt{display:flex;gap:10px;align-items:baseline}
+.schritt b.nr{flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center;font-size:.9rem}
+.fortschritt{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.fortschritt i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
+@media (prefers-reduced-motion: reduce){.fortschritt i{transition:none}}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.badge{font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--accent-soft);color:var(--text);border:1px solid var(--line)}
+.badge.warn{background:var(--warn-soft);color:var(--warn);border-color:transparent}
+.frage{font-size:1.1rem;font-weight:600;margin:4px 0 6px}
+.typhinweis{font-size:.86rem;color:var(--muted);margin:0 0 12px}
+ul.opts{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.opt{font:inherit;color:inherit;text-align:left;cursor:pointer;width:100%;display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card)}
+.opt:hover{border-color:var(--accent)}
+.opt[aria-checked=true]{border-color:var(--accent);background:var(--accent-soft)}
+.mark{flex:none;width:22px;height:22px;border:2px solid var(--muted);border-radius:50%;margin-top:1px;display:grid;place-items:center;font-size:13px;font-weight:800;line-height:1}
+.multi .mark{border-radius:6px}
+.opt[aria-checked=true]:not([data-icon]) .mark{border-color:var(--accent);background:var(--accent);color:var(--accent-ink)}
+.opt[aria-checked=true]:not([data-icon]) .mark::after{content:"✓"}
+.opt.gesperrt{cursor:default}
+.opt.gesperrt:hover{border-color:inherit}
+.opt.richtig{border-color:var(--ok);background:var(--ok-soft)}
+.opt.richtig .mark{border-color:var(--ok);background:var(--ok);color:var(--card)}
+.opt.falsch{border-color:var(--bad);background:var(--bad-soft)}
+.opt.falsch .mark{border-color:var(--bad);background:var(--bad);color:var(--card)}
+.opt.verpasst{border-color:var(--ok);border-style:dashed}
+.opt.verpasst .mark{border-color:var(--ok);color:var(--ok)}
+.opt.neutral{opacity:.8}
+.erkl{margin:6px 6px 2px 48px;font-size:.92rem;color:var(--muted)}
+.erkl b{color:var(--text);font-weight:600}
+.banner{border-radius:10px;padding:10px 14px;margin:4px 0 12px;font-weight:600}
+.banner.ok{background:var(--ok-soft);color:var(--ok)}
+.banner.bad{background:var(--bad-soft);color:var(--bad)}
+.quelle{font-size:.88rem;color:var(--muted);margin:10px 0 0}
+details.melden{margin-top:16px;font-size:.92rem}
+details.melden summary{cursor:pointer;color:var(--muted)}
+details.melden textarea{margin:8px 0}
+.aktionen{position:sticky;bottom:0;background:linear-gradient(to top,var(--bg) 70%,transparent);padding:14px 0 8px;margin-top:6px;display:flex;justify-content:flex-end;gap:10px}
+.score{font-size:2.3rem;font-weight:700;margin:0}
+.liste{list-style:none;padding:0;margin:0}
+.liste>li{border-top:1px solid var(--line);padding:10px 0}
+.liste summary{cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+.liste .icon{flex:none;font-weight:800;width:22px;text-align:center}
+.icon.ok{color:var(--ok)} .icon.bad{color:var(--bad)}
+.fehlerliste{color:var(--bad);font-size:.9rem;margin:8px 0 0;padding-left:20px}
+.erfolg{color:var(--ok);font-weight:600;margin:10px 0 0}
+.fuss{color:var(--muted);font-size:.85rem;margin-top:22px}
+.kleintext{font-size:.88rem;color:var(--muted)}
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px;z-index:10}
+.dialog{background:var(--card);color:var(--text);border-radius:var(--radius);padding:18px;max-width:420px;width:100%}
+.dialog p{margin:0 0 14px}
+@media (max-width:480px){ .erkl{margin-left:12px} .frage{font-size:1.04rem} }
+</style>
+</head>
+<body>
+<main>
+  <div class="kopf">
+    <h1>Lernquiz</h1>
+    <p class="sub">Prototyp · Multiple-Choice-Training nach Teilbereichen</p>
+  </div>
+  <div id="app" aria-live="polite"></div>
+</main>
+
+<script type="application/json" id="daten">[{"format":"lernquiz-fragen","formatVersion":1,"teilbereich":"BWL","material":{"titel":"Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27, Vorlesungen 1–2","stand":"2026-11-05","hinweis":"Testlauf: von Claude erzeugt, noch nicht geprüft. Foliennummern = aufgedruckte Nummern unten links."},"fragen":[{"id":"bwl-v01-001","einheit":"V01 Grundlagen der ABWL","typ":"single","frage":"Wie wird ein Betrieb in der Vorlesung definiert?","optionen":[{"text":"Als planvoll organisierte Wirtschaftseinheit, in der Produktionsfaktoren kombiniert werden, um Güter und Dienstleistungen herzustellen und abzusetzen.","korrekt":true,"erklaerung":"Genau so lautet die Definition auf der Folie."},{"text":"Als rechtlich selbstständige Einheit, die im Handelsregister eingetragen ist und ihre erwirtschafteten Gewinne an die Gesellschafter ausschüttet.","korrekt":false,"erklaerung":"Rechtsform und Handelsregister gehören nicht zur Definition. Auch Non-Profit-Betriebe sind Betriebe."},{"text":"Als Gesamtheit aller Marktteilnehmer, die auf dem Beschaffungs-, Absatz- und Kapitalmarkt regelmäßig miteinander Güter und Leistungen austauschen.","korrekt":false,"erklaerung":"Das beschreibt das Marktsystem. Der Betrieb ist in dieses System nur eingebettet."},{"text":"Als wissenschaftliche Lehre vom Wirtschaften, die untersucht, wie Unternehmen mit knappen Ressourcen und unendlichen Bedürfnissen umgehen.","korrekt":false,"erklaerung":"Das ist die Betriebswirtschaftslehre („Lehre vom Wirtschaften der Betriebe“, Folie 9), nicht der Betrieb selbst."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Folie 10","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v01-002","einheit":"V01 Grundlagen der ABWL","typ":"single","frage":"Wann ist das finanzielle Gleichgewicht eines Betriebs laut Vorlesung gewahrt?","optionen":[{"text":"Wenn langfristig die Einzahlungen mindestens so hoch sind wie die Auszahlungen.","korrekt":true,"erklaerung":"Einzahlungen ≥ Auszahlungen (langfristig). Sonst droht Zahlungsunfähigkeit, und der Betrieb muss seine Tätigkeit einstellen."},{"text":"Wenn der Betrieb in jedem einzelnen Monat einen Gewinn erwirtschaftet.","korrekt":false,"erklaerung":"Es geht um Zahlungsströme und um die lange Frist, nicht um den Gewinn einzelner Monate."},{"text":"Wenn die Erträge eines Geschäftsjahres höher sind als die Aufwendungen.","korrekt":false,"erklaerung":"Ertrag > Aufwand beschreibt eine Wirtschaftlichkeit über 1 (Gewinn), nicht die Zahlungsfähigkeit."},{"text":"Wenn das Eigenkapital des Betriebs größer ist als das Fremdkapital.","korrekt":false,"erklaerung":"Die Kapitalstruktur ist nicht das Kriterium der Folie. Entscheidend sind Ein- und Auszahlungen."}],"schwierigkeit":1,"niveau":"verstehen","quelle":"Folie 11","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v01-003","einheit":"V01 Grundlagen der ABWL","typ":"multi","frage":"Welche der folgenden Betriebsarten zählen laut Vorlesung zu den Dienstleistungsbetrieben?","optionen":[{"text":"Handelsbetriebe","korrekt":true,"erklaerung":"Handelsbetriebe stellen nichts her, sie verteilen Güter. Deshalb gehören sie zu den Dienstleistungsbetrieben."},{"text":"Verkehrsbetriebe","korrekt":true,"erklaerung":"Verkehrsbetriebe stehen auf der Folie bei den Dienstleistungsbetrieben."},{"text":"Versicherungsbetriebe","korrekt":true,"erklaerung":"Versicherungsbetriebe stehen auf der Folie bei den Dienstleistungsbetrieben."},{"text":"Verbrauchsgüterbetriebe","korrekt":false,"erklaerung":"Sie stellen Sachgüter her und sind damit Sachleistungsbetriebe."},{"text":"Rohstoffgewinnungsbetriebe","korrekt":false,"erklaerung":"Sie zählen zu den Sachleistungsbetrieben (wie Produktionsmittel- und Verbrauchsgüterbetriebe)."}],"schwierigkeit":2,"niveau":"wissen","quelle":"Folie 12","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v01-004","einheit":"V01 Grundlagen der ABWL","typ":"single","frage":"Ein Händler kauft Ware bei einem anderen Unternehmer für netto 1.000 € zzgl. Umsatzsteuer und verkauft sie für netto 1.500 € zzgl. Umsatzsteuer weiter. Wie hoch ist seine Zahllast an das Finanzamt? (Vereinfacht wie in der Vorlesung mit 20 % gerechnet.)","optionen":[{"text":"100 €","korrekt":true,"erklaerung":"Ausgangsumsatzsteuer 20 % von 1.500 € = 300 €, minus Vorsteuer 20 % von 1.000 € = 200 €. Die Zahllast beträgt 100 €."},{"text":"300 €","korrekt":false,"erklaerung":"Das ist nur die Ausgangsumsatzsteuer. Die gezahlte Vorsteuer (200 €) darf abgezogen werden."},{"text":"200 €","korrekt":false,"erklaerung":"Das ist die Vorsteuer, nicht die Zahllast."},{"text":"500 €","korrekt":false,"erklaerung":"Das ist die Differenz der Nettopreise (Rohgewinn), keine Steuer."}],"schwierigkeit":2,"niveau":"anwenden","quelle":"Folien 15–17","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v01-005","einheit":"V01 Grundlagen der ABWL","typ":"single","frage":"Im Eichenschrank-Beispiel der Vorlesung verkauft die Privatperson W einen Schrank an den Antiquitätenhändler A. Warum fällt bei diesem Verkauf keine Umsatzsteuer an?","optionen":[{"text":"Weil W keine Unternehmerin ist und Umsatzsteuer nur anfällt, wenn Unternehmer Umsätze tätigen.","korrekt":true,"erklaerung":"Laut Folie 14 fällt USt nur an, wenn Unternehmer Umsätze tätigen. W verkauft aus ihrem privaten Hausrat."},{"text":"Weil gebrauchte Gegenstände aus einem Haushalt grundsätzlich von der Umsatzsteuer befreit sind.","korrekt":false,"erklaerung":"Eine solche Befreiung gibt es nicht. Entscheidend ist, dass W keine Unternehmerin ist. Beim Weiterverkauf durch A fällt für denselben Schrank USt an."},{"text":"Weil A als Unternehmer die Umsatzsteuer für diesen Kauf selbst an das Finanzamt abführt.","korrekt":false,"erklaerung":"Für den Kauf von W entsteht gar keine USt. A führt erst beim eigenen Verkauf an B USt ab (4.000 €)."},{"text":"Weil der Kaufpreis von 10.000 € unter der Grenze für umsatzsteuerpflichtige Geschäfte liegt.","korrekt":false,"erklaerung":"Eine solche Betragsgrenze spielt im Beispiel keine Rolle. Der Grund ist, dass W Privatperson ist."}],"schwierigkeit":2,"niveau":"verstehen","quelle":"Folien 14, 16–17","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v01-006","einheit":"V01 Grundlagen der ABWL","typ":"single","frage":"Wer trägt im Eichenschrank-Beispiel der Vorlesung wirtschaftlich die gesamte Umsatzsteuer von 6.000 €?","optionen":[{"text":"Die Privatperson C, weil sie als Endabnehmer keinen Vorsteuerabzug geltend machen kann.","korrekt":true,"erklaerung":"C zahlt 36.000 € brutto. A (4.000 €) und B (2.000 €) führen die Steuer nur ab, B holt sich die gezahlte Vorsteuer zurück."},{"text":"Der Kunsthändler B, weil er beim Verkauf an C die 6.000 € an das Finanzamt abführen muss.","korrekt":false,"erklaerung":"B führt nur seine Zahllast von 2.000 € ab (6.000 € minus 4.000 € Vorsteuer), und auch diese hat C bezahlt."},{"text":"Händler A und Kunsthändler B gemeinsam, weil beide Unternehmer im Sinne des UStG sind.","korrekt":false,"erklaerung":"A und B führen die Steuer ab, tragen sie aber nicht. Sie wird über den Preis an C weitergegeben."},{"text":"Niemand, weil sich Vorsteuer und Umsatzsteuer über die Handelskette gegenseitig aufheben.","korrekt":false,"erklaerung":"Das Finanzamt erhält insgesamt 6.000 € (4.000 € von A + 2.000 € von B). Bezahlt werden sie vom Endverbraucher C."}],"schwierigkeit":2,"niveau":"verstehen","quelle":"Folie 17","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v01-007","einheit":"V01 Grundlagen der ABWL","typ":"single","frage":"Im Milch-Beispiel der Vorlesung erhöht jede Stufe der Kette ihre Preise um 10 %. Warum steigt der Endverbraucherpreis trotzdem um 38 % (von 1,00 € auf 1,38 € je Liter)?","optionen":[{"text":"Weil jede Stufe die 10 % auf ihren schon erhöhten Einkaufspreis aufschlägt, sodass die Aufschläge aufeinander aufbauen.","korrekt":true,"erklaerung":"Jede Stufe rechnet (erhöhter Einkaufspreis + eigene Marge) × 1,1. Die Aufschläge der Vorstufen werden also immer wieder mit 10 % beaufschlagt."},{"text":"Weil auf jeder Stufe zusätzlich zu den 10 % auch noch die Umsatzsteuer auf den Preis aufgeschlagen wird.","korrekt":false,"erklaerung":"Die Umsatzsteuer kommt im Milch-Beispiel nicht vor. Der Effekt entsteht allein durch die verketteten 10-%-Aufschläge."},{"text":"Weil der Einzelhandel als letzte Stufe deutlich mehr als 10 % aufschlägt, um seine höheren Kosten auszugleichen.","korrekt":false,"erklaerung":"Im Beispiel schlagen alle Stufen gleichmäßig 10 % auf, auch der Einzelhandel."},{"text":"Weil die gestiegenen Energiekosten dem Endverbraucher am Ende noch einmal gesondert in Rechnung gestellt werden.","korrekt":false,"erklaerung":"Es gibt keine gesonderte Berechnung. Die 38 % entstehen durch das Aufeinanderaufbauen der Aufschläge."}],"schwierigkeit":3,"niveau":"verstehen","quelle":"Folie 18","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-001","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"multi","frage":"Welche Entscheidungen zählen laut Vorlesung zu den konstitutiven Entscheidungen eines Unternehmens?","optionen":[{"text":"Die Standortwahl","korrekt":true,"erklaerung":"Konstitutive Entscheidungen setzen langfristig gültige Rahmenbedingungen. Die Standortwahl gehört dazu."},{"text":"Die Wahl der Rechtsform","korrekt":true,"erklaerung":"Die Wahl der Rechtsform ist eine der drei konstitutiven Entscheidungen auf der Folie."},{"text":"Die Gestaltung der Organisation","korrekt":true,"erklaerung":"Die Gestaltung der Organisation ist ebenfalls konstitutiv. Ändert sie sich, spricht man von Restrukturierung/Reorganisation."},{"text":"Die Festlegung der monatlichen Bestellmengen","korrekt":false,"erklaerung":"Das ist eine laufende Entscheidung, die innerhalb der konstitutiven Rahmenbedingungen getroffen wird."},{"text":"Die Auswahl des Werbemotivs für die nächste Kampagne","korrekt":false,"erklaerung":"Das ist eine kurzfristige, laufende Entscheidung und setzt keinen langfristigen Rahmen."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Folie 23","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-002","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"multi","frage":"Welche Rechtsformen ordnet die Übersicht der Vorlesung den Kapitalgesellschaften zu?","optionen":[{"text":"Gesellschaft mit beschränkter Haftung (GmbH)","korrekt":true,"erklaerung":"Die GmbH ist eine Kapitalgesellschaft."},{"text":"Aktiengesellschaft (AG)","korrekt":true,"erklaerung":"Die AG ist eine Kapitalgesellschaft."},{"text":"Kommanditgesellschaft auf Aktien (KGaA)","korrekt":true,"erklaerung":"Die KGaA steht in der Übersicht bei den Kapitalgesellschaften."},{"text":"GmbH & Co. KG","korrekt":false,"erklaerung":"Sie steht in der Übersicht bei den Mischformen, obwohl „GmbH“ im Namen vorkommt."},{"text":"Offene Handelsgesellschaft (OHG)","korrekt":false,"erklaerung":"Die OHG ist eine Personengesellschaft und gehört damit zu den Personenunternehmen."}],"schwierigkeit":2,"niveau":"wissen","quelle":"Folie 24","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-003","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"multi","frage":"In welchen Punkten unterscheiden sich Rechtsformen laut Vorlesung unter anderem?","optionen":[{"text":"Haftungsumfang (beschränkt/unbeschränkt)","korrekt":true,"erklaerung":"Der Haftungsumfang steht als erstes Kriterium auf der Folie."},{"text":"Rechnungslegung, Prüfung und Publizität","korrekt":true,"erklaerung":"Dieses Kriterium steht auf der Folie und wird auch in der Zusammenfassung genannt."},{"text":"Weiterbestand beim Ausscheiden eines Gesellschafters","korrekt":true,"erklaerung":"Auch dieses Kriterium nennt die Folie."},{"text":"Höhe des gesetzlichen Mindestlohns für die Beschäftigten","korrekt":false,"erklaerung":"Der Mindestlohn gilt unabhängig von der Rechtsform und ist kein Unterscheidungsmerkmal."},{"text":"Wahl des Unternehmensstandorts","korrekt":false,"erklaerung":"Die Standortwahl ist eine eigene konstitutive Entscheidung und kein Merkmal, in dem sich Rechtsformen unterscheiden."}],"schwierigkeit":2,"niveau":"wissen","quelle":"Folie 25","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-004","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Welche Aussage zu den Versionen des ökonomischen Prinzips trifft laut Vorlesung zu?","optionen":[{"text":"Beim Maximumprinzip ist der Input gegeben, beim Minimumprinzip ist der Output gegeben.","korrekt":true,"erklaerung":"Genau diese „Erkenntnis“ formuliert Folie 27."},{"text":"Beim Maximumprinzip ist der Output gegeben, beim Minimumprinzip ist der Input gegeben.","korrekt":false,"erklaerung":"Hier sind die beiden Prinzipien vertauscht. Maximum: gegebener Input → größtmöglicher Output."},{"text":"Beim Optimumprinzip sind sowohl der Input als auch der Output fest vorgegeben.","korrekt":false,"erklaerung":"Beim Optimumprinzip ist nichts fest vorgegeben. Gesucht ist ein möglichst günstiges Verhältnis von Output zu Input."},{"text":"Alle drei Prinzipien verlangen, den Output unabhängig vom eingesetzten Input zu maximieren.","korrekt":false,"erklaerung":"Das ökonomische Prinzip bezieht sich immer auf das Verhältnis von Output und Input (Folie 13)."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Folien 26–27","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-005","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Eine Mensa soll ein festgelegtes Menü für 500 Gäste mit möglichst geringem Wareneinsatz zubereiten. Welche Version des ökonomischen Prinzips liegt vor?","optionen":[{"text":"Minimumprinzip","korrekt":true,"erklaerung":"Der Output (500 Menüs) ist gegeben, der Input (Wareneinsatz) soll minimiert werden."},{"text":"Maximumprinzip","korrekt":false,"erklaerung":"Beim Maximumprinzip wäre der Input gegeben (z. B. ein festes Budget) und der Output würde maximiert."},{"text":"Optimumprinzip","korrekt":false,"erklaerung":"Beim Optimumprinzip wäre weder Input noch Output fest. Hier ist der Output aber vorgegeben."}],"schwierigkeit":1,"niveau":"anwenden","quelle":"Folien 26–27","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-006","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Wie definiert die Vorlesung den Begriff „Stakeholder“?","optionen":[{"text":"Als Anspruchsgruppen, also alle Subjekte und Gruppen, die Ansprüche gegenüber dem Unternehmen haben.","korrekt":true,"erklaerung":"So steht es auf Folie 28. Beispiele: Mitarbeiter, Geschäftsführung, Kunden, Lieferanten, Gewerkschaften, Staat."},{"text":"Als die Eigentümer bzw. Anteilseigner, die Kapital in das Unternehmen eingebracht haben.","korrekt":false,"erklaerung":"Das sind Shareholder. Sie sind nur eine von vielen Stakeholder-Gruppen."},{"text":"Als alle Personen, die in dem Unternehmen beschäftigt sind, von der Geschäftsführung bis zur Durchführungsebene.","korrekt":false,"erklaerung":"Beschäftigte sind Stakeholder, aber auch Externe wie Kunden, Lieferanten oder der Staat gehören dazu."},{"text":"Als die Kunden und Lieferanten, mit denen das Unternehmen laufende Verträge abgeschlossen hat.","korrekt":false,"erklaerung":"Zu eng gefasst. Auch Gruppen ohne Vertrag mit dem Unternehmen, z. B. Gewerkschaften oder der Staat, sind Stakeholder."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Folien 28, 37","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-007","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Mit welcher Phase beginnt und mit welcher Phase endet der Lebenszyklus eines Unternehmens laut Vorlesung?","optionen":[{"text":"Er beginnt mit der Gründungsphase und endet mit der Liquidationsphase.","korrekt":true,"erklaerung":"So steht es im Lebenszyklus-Diagramm und in der Zusammenfassung (Folie 37)."},{"text":"Er beginnt mit der Wachstumsphase und endet mit der Schrumpfungsphase.","korrekt":false,"erklaerung":"Wachstum und Schrumpfung sind Phasen innerhalb des Zyklus, nicht Anfang und Ende."},{"text":"Er beginnt mit der Gründungsphase und endet mit dem Turn-around.","korrekt":false,"erklaerung":"Der Turn-around ist ein möglicher Ausweg aus der Krise, nicht das Ende des Lebenszyklus."},{"text":"Er beginnt mit der Umsatzphase und endet mit der Krise.","korrekt":false,"erklaerung":"Vor der Umsatzphase liegen Gründung und Wachstum. Auf die Krise folgt Turn-around oder Liquidation."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Folien 29, 37","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-008","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Welcher Leitungsebene ordnet die Vorlesung Abteilungsleiterinnen und Abteilungsleiter zu?","optionen":[{"text":"Mittlere Leitungsebene","korrekt":true,"erklaerung":"Bereichsleiter, Hauptabteilungsleiter und Abteilungsleiter bilden die mittlere Leitungsebene."},{"text":"Obere Leitungsebene","korrekt":false,"erklaerung":"Dazu gehören Inhaber, Vorstand und Geschäftsführer."},{"text":"Untere Leitungsebene","korrekt":false,"erklaerung":"Dazu gehören Gruppenleiter, Meister und Vorarbeiter."},{"text":"Durchführungsebene","korrekt":false,"erklaerung":"Dazu gehören Arbeiter und Sachbearbeiter ohne Leitungsfunktion."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Folie 30","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-009","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"multi","frage":"Welche Ziele nennt die Vorlesung als Formalziele (Erfolgsziele) eines Unternehmens?","optionen":[{"text":"Produktivität","korrekt":true,"erklaerung":"Die Produktivität ist eines der drei Formalziele."},{"text":"Wirtschaftlichkeit","korrekt":true,"erklaerung":"Die Wirtschaftlichkeit ist eines der drei Formalziele."},{"text":"Rentabilität und Gewinn","korrekt":true,"erklaerung":"Rentabilität und Gewinn sind das dritte Formalziel."},{"text":"Marktziele","korrekt":false,"erklaerung":"Marktziele sind Leistungsziele und gehören damit zu den Sachzielen."},{"text":"Finanzziele","korrekt":false,"erklaerung":"Finanzziele (z. B. Kapitalbeschaffung) zählen in der Übersicht zu den Sachzielen."}],"schwierigkeit":2,"niveau":"wissen","quelle":"Folien 40, 47","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-010","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Worin unterscheidet sich die Produktivität von der Wirtschaftlichkeit?","optionen":[{"text":"Die Produktivität ist ein mengenmäßiges Verhältnis (Arbeitsergebnis/Einsatzmenge), die Wirtschaftlichkeit ein wertmäßiges (Ertrag/Aufwand).","korrekt":true,"erklaerung":"Produktivität vergleicht Mengen (Folie 41), Wirtschaftlichkeit vergleicht Werte (Folie 42)."},{"text":"Die Produktivität ist ein wertmäßiges Verhältnis (Ertrag/Aufwand), die Wirtschaftlichkeit ein mengenmäßiges (Arbeitsergebnis/Einsatzmenge).","korrekt":false,"erklaerung":"Hier sind die beiden Kennzahlen vertauscht."},{"text":"Die Produktivität setzt den Gewinn ins Verhältnis zum Kapital, die Wirtschaftlichkeit die Stückzahl zu den Arbeitsstunden.","korrekt":false,"erklaerung":"Gewinn/Kapital ist die Rentabilität. Stück/Arbeitsstunde ist eine Teilproduktivität."},{"text":"Beide Kennzahlen messen dasselbe Verhältnis, werden aber in unterschiedlichen Branchen jeweils anders bezeichnet.","korrekt":false,"erklaerung":"Es sind zwei verschiedene Formalziele mit unterschiedlichen Formeln."}],"schwierigkeit":2,"niveau":"verstehen","quelle":"Folien 41–42","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-011","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Ein Catering-Betrieb hat in einem Monat Erträge von 60.000 € und Aufwendungen von 48.000 €. Welche Aussage zur Wirtschaftlichkeit trifft zu?","optionen":[{"text":"Sie beträgt 1,25, der Betrieb arbeitet also mit Gewinn.","korrekt":true,"erklaerung":"60.000 € / 48.000 € = 1,25. Ist der Wert größer als 1, wird ein Gewinn erzielt."},{"text":"Sie beträgt 0,8, der Betrieb arbeitet also mit Verlust.","korrekt":false,"erklaerung":"Hier wurde Aufwand/Ertrag gerechnet. Richtig ist Ertrag/Aufwand."},{"text":"Sie beträgt 1,25, der Betrieb arbeitet also mit Verlust.","korrekt":false,"erklaerung":"Der Wert stimmt, die Deutung nicht: Über 1 bedeutet Gewinn, unter 1 Verlust."},{"text":"Sie beträgt 12.000 €, das entspricht dem Monatsgewinn.","korrekt":false,"erklaerung":"12.000 € ist der absolute Gewinn. Die Wirtschaftlichkeit ist eine dimensionslose Verhältniszahl."}],"schwierigkeit":2,"niveau":"anwenden","quelle":"Folie 42","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-012","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Ein Unternehmen erzielt einen Gewinn von 30.000 €. Das durchschnittlich eingesetzte Kapital beträgt 250.000 € (50.000 € Eigenkapital, 200.000 € Fremdkapital). Wie hoch ist die Rentabilität nach der Formel der Vorlesung?","optionen":[{"text":"12 %","korrekt":true,"erklaerung":"30.000 € / 250.000 € × 100 = 12 %. Wie im CROP-AG-Beispiel (40.000 € / 210.000 € ≈ 19 %) wird das gesamte eingesetzte Kapital zugrunde gelegt."},{"text":"60 %","korrekt":false,"erklaerung":"Hier wurde nur auf das Eigenkapital bezogen (Eigenkapitalrentabilität). Die Folienformel verwendet das gesamte durchschnittlich eingesetzte Kapital."},{"text":"15 %","korrekt":false,"erklaerung":"Hier wurde nur auf das Fremdkapital bezogen. Das ist keine der Formeln aus der Vorlesung."},{"text":"8,3 %","korrekt":false,"erklaerung":"Hier wurde Kapital durch Gewinn geteilt (Kehrwert). Richtig ist Gewinn / Kapital × 100."}],"schwierigkeit":3,"niveau":"anwenden","quelle":"Folie 43","beleg":"material","status":"entwurf","version":1},{"id":"bwl-v02-013","einheit":"V02 Typologie und Ziele des Unternehmens","typ":"single","frage":"Ein Unternehmen will gleichzeitig die Kosten senken und die Produktqualität deutlich erhöhen. Wie ist die Beziehung zwischen diesen beiden Zielen typischerweise einzuordnen?","optionen":[{"text":"Konkurrierend","korrekt":true,"erklaerung":"Höhere Qualität erfordert meist mehr Aufwand. Fördert man das eine Ziel, beeinträchtigt man das andere."},{"text":"Komplementär","korrekt":false,"erklaerung":"Komplementär wären Ziele, die sich gegenseitig fördern, z. B. Kundenzufriedenheit und Wiederkaufrate."},{"text":"Indifferent","korrekt":false,"erklaerung":"Indifferent wären Ziele, die sich nicht beeinflussen. Kosten und Qualität hängen aber zusammen."}],"schwierigkeit":2,"niveau":"anwenden","quelle":"Folien 45, 47","beleg":"fachwissen","status":"entwurf","version":1,"anmerkung":"Die Folien nennen nur die Begriffe komplementär/konkurrierend/indifferent. Die Definitionen wurden in der Vorlesung mündlich erklärt; bitte mit der Mitschrift abgleichen."}]},{"format":"lernquiz-fragen","formatVersion":1,"teilbereich":"Lebensmittellehre (pflanzlich)","material":{"titel":"Fragenkatalog Modul G01/LB01 Pflanzliche Lebensmittel (Stand 01.12.)","stand":"2026-12-01","hinweis":"Testlauf: Der Fragenkatalog enthält nur Fragen, keine Antworten. Die Antworten stammen deshalb aus allgemeinem Fachwissen und müssen mit dem Vorlesungsskript abgeglichen werden."},"fragen":[{"id":"lmp-getreide-001","einheit":"Getreide und Getreideerzeugnisse","typ":"multi","frage":"Welche der folgenden Pflanzen zählen zu den Pseudogetreiden?","optionen":[{"text":"Buchweizen","korrekt":true,"erklaerung":"Buchweizen gehört zu den Knöterichgewächsen (Polygonaceae) und ist damit kein Süßgras, also Pseudogetreide."},{"text":"Amaranth","korrekt":true,"erklaerung":"Amaranth gehört zu den Fuchsschwanzgewächsen (Amaranthaceae)."},{"text":"Quinoa","korrekt":true,"erklaerung":"Quinoa gehört zu den Fuchsschwanzgewächsen (Amaranthaceae). Ältere Quellen ordnen sie den Gänsefußgewächsen (Chenopodiaceae) zu."},{"text":"Hirse","korrekt":false,"erklaerung":"Hirse ist ein Süßgras (Poaceae) und damit echtes Getreide."},{"text":"Dinkel","korrekt":false,"erklaerung":"Dinkel ist eine Weizenart und damit echtes Getreide."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Fragenkatalog Nr. 27–28","beleg":"fachwissen","status":"entwurf","version":1,"anmerkung":"Familienzuordnung von Quinoa mit dem Skript abgleichen (Amaranthaceae vs. Chenopodiaceae)."},{"id":"lmp-getreide-002","einheit":"Getreide und Getreideerzeugnisse","typ":"single","frage":"Welche Aminosäure ist in allen Getreidearten die (erst)limitierende Aminosäure?","optionen":[{"text":"Lysin","korrekt":true,"erklaerung":"Getreideprotein enthält zu wenig Lysin. Deshalb ist es biologisch nicht so hochwertig."},{"text":"Methionin","korrekt":false,"erklaerung":"Methionin ist typischerweise in Leguminosen limitierend. Deshalb ergänzen sich Getreide und Hülsenfrüchte gut."},{"text":"Leucin","korrekt":false,"erklaerung":"Leucin ist in Getreide ausreichend vorhanden. Mais enthält davon sogar besonders viel."},{"text":"Valin","korrekt":false,"erklaerung":"Valin ist in Getreide nicht limitierend."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Fragenkatalog Nr. 43","beleg":"fachwissen","status":"entwurf","version":1,"anmerkung":"Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."},{"id":"lmp-getreide-003","einheit":"Getreide und Getreideerzeugnisse","typ":"single","frage":"Wie heißt das Speicherprotein des Weizens und aus welchen zwei Fraktionen besteht es?","optionen":[{"text":"Gluten (Kleber), bestehend aus Gliadinen und Gluteninen","korrekt":true,"erklaerung":"Gliadine (Prolamine) und Glutenine (Gluteline) bilden zusammen mit Wasser den Kleber."},{"text":"Gluten (Kleber), bestehend aus Albuminen und Globulinen","korrekt":false,"erklaerung":"Albumine und Globuline sind lösliche Osborne-Fraktionen, aber nicht die Kleberproteine."},{"text":"Secalin, bestehend aus Prolaminen und Glutelinen","korrekt":false,"erklaerung":"Secalin ist das Prolamin des Roggens, nicht das Speicherprotein des Weizens."},{"text":"Zein, bestehend aus Gliadinen und Hordeinen","korrekt":false,"erklaerung":"Zein ist das Prolamin des Maises, Hordein das der Gerste."}],"schwierigkeit":2,"niveau":"wissen","quelle":"Fragenkatalog Nr. 44–45","beleg":"fachwissen","status":"entwurf","version":1,"anmerkung":"Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."},{"id":"lmp-kartoffel-001","einheit":"Kartoffel und Kartoffelerzeugnisse","typ":"single","frage":"Welche Enzyme sind an der enzymatischen Bräunung beteiligt und wie heißt das entstehende Bräunungspigment?","optionen":[{"text":"Polyphenoloxidasen; es entstehen Melanine","korrekt":true,"erklaerung":"Polyphenoloxidasen oxidieren mit Luftsauerstoff Phenole zu Chinonen. Diese polymerisieren zu braunen Melaninen."},{"text":"Polyphenoloxidasen; es entstehen Melanoidine","korrekt":false,"erklaerung":"Melanoidine sind die braunen Endprodukte der nicht-enzymatischen Maillard-Reaktion."},{"text":"Amylasen; es entstehen Melanoidine","korrekt":false,"erklaerung":"Amylasen bauen Stärke ab und verursachen keine Bräunung. Melanoidine stammen aus der Maillard-Reaktion."},{"text":"Lipoxygenasen; es entstehen Carotinoide","korrekt":false,"erklaerung":"Lipoxygenasen oxidieren Fettsäuren und bauen Carotinoide eher ab, statt sie zu bilden."}],"schwierigkeit":2,"niveau":"wissen","quelle":"Fragenkatalog Nr. 20","beleg":"fachwissen","status":"entwurf","version":1,"anmerkung":"Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."},{"id":"lmp-kartoffel-002","einheit":"Kartoffel und Kartoffelerzeugnisse","typ":"multi","frage":"Welche Maßnahmen tragen dazu bei, die Acrylamidbildung in Kartoffelerzeugnissen zu verringern?","optionen":[{"text":"Beim Frittieren eine Temperatur von etwa 175 °C nicht überschreiten","korrekt":true,"erklaerung":"Acrylamid entsteht verstärkt bei hohen Temperaturen. Faustregel: „Vergolden statt verkohlen“."},{"text":"Rohe Kartoffeln vor dem Frittieren wässern oder blanchieren","korrekt":true,"erklaerung":"Dabei werden reduzierende Zucker und Asparagin, die Ausgangsstoffe der Bildung, teilweise ausgelaugt."},{"text":"Kartoffeln nicht unter etwa 8 °C lagern","korrekt":true,"erklaerung":"In der Kälte steigt der Gehalt an reduzierenden Zuckern („Kältesüße“). Das fördert die Acrylamidbildung."},{"text":"Kartoffeln vor der Zubereitung im Kühlschrank bei etwa 4 °C lagern","korrekt":false,"erklaerung":"Kühlschranklagerung führt zur Kältesüße und erhöht damit das Acrylamid-Risiko."},{"text":"Einen möglichst dunklen Bräunungsgrad anstreben","korrekt":false,"erklaerung":"Je dunkler die Bräunung, desto mehr Acrylamid ist in der Regel entstanden."}],"schwierigkeit":2,"niveau":"verstehen","quelle":"Fragenkatalog Nr. 19","beleg":"fachwissen","status":"entwurf","version":1,"anmerkung":"Temperatur- und Lagerwerte mit dem Skript abgleichen."},{"id":"lmp-getreide-004","einheit":"Getreide und Getreideerzeugnisse","typ":"single","frage":"Was versteht man unter „Mutterkorn“?","optionen":[{"text":"Die Dauerform (Sklerotium) des Pilzes Claviceps purpurea, die giftige Ergotalkaloide enthält","korrekt":true,"erklaerung":"Mutterkorn befällt vor allem Roggen. Die Ergotalkaloide können Durchblutungsstörungen, Krämpfe und Halluzinationen auslösen (Ergotismus)."},{"text":"Ein besonders großes, nährstoffreiches Roggenkorn, das bevorzugt als Saatgut verwendet wird","korrekt":false,"erklaerung":"Das Mutterkorn ist kein Getreidekorn, sondern ein Pilzgebilde in der Ähre."},{"text":"Ein Schimmelpilzbefall bei feuchter Lagerung, bei dem sich Aflatoxine bilden","korrekt":false,"erklaerung":"Aflatoxine stammen von Aspergillus-Arten. Mutterkorn wird von Claviceps purpurea gebildet, und zwar auf dem Feld."},{"text":"Eine durch Insektenfraß verkümmerte Ähre, deren Körner viele Bitterstoffe enthalten","korrekt":false,"erklaerung":"Mutterkorn wird durch einen Pilz verursacht, nicht durch Insekten."}],"schwierigkeit":1,"niveau":"wissen","quelle":"Fragenkatalog Nr. 33","beleg":"fachwissen","status":"entwurf","version":1,"anmerkung":"Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."}]}]</script>
+<script>
+{
+"use strict";
+const TEILBEREICHE = ["Chemie","Lebensmittellehre (pflanzlich)","Lebensmittellehre (tierisch)","Lebensmitteltechnik","Haushaltswissenschaften","BWL","Psychologie","Kommunizieren und Beraten"];
+const KUERZEL = {"Chemie":"chem","Lebensmittellehre (pflanzlich)":"lmp","Lebensmittellehre (tierisch)":"lmt","Lebensmitteltechnik":"ltech","Haushaltswissenschaften":"hw","BWL":"bwl","Psychologie":"psy","Kommunizieren und Beraten":"kub"};
+const NIVEAUS = ["wissen","verstehen","anwenden"], BELEGE = ["material","fachwissen"], STATI = ["entwurf","geprueft","verworfen"];
+const SCHWIERIG = {1:"leicht",2:"mittel",3:"schwer"};
+const app = document.getElementById("app");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mischen = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const plural = (n, eins, mehr) => n + " " + (n === 1 ? eins : mehr);
+
+const speicher = {
+  get(k, d) { try { const v = localStorage.getItem("lernquiz." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem("lernquiz." + k, JSON.stringify(v)); } catch (e) {} }
+};
+
+const fragen = new Map();
+let fortschritt = speicher.get("fortschritt", {});
+let meldungen = speicher.get("meldungen", []);
+let baukasten = speicher.get("baukasten2", {});
+let importHinweis = null;
+let sitzung = null;
+
+/* ---------- eigener Dialog (confirm() ist im Artefakt gesperrt) ---------- */
+function bestaetige(text, ja) {
+  return new Promise(res => {
+    const d = document.createElement("div");
+    d.className = "overlay";
+    d.innerHTML = "<div class=\"dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"dlgText\"><p id=\"dlgText\">" + esc(text) + "</p><div class=\"zeile rechts\"><button class=\"btn zweit\" data-a=\"0\">Abbrechen</button><button class=\"btn\" data-a=\"1\">" + esc(ja) + "</button></div></div>";
+    document.body.appendChild(d);
+    const taste = e => { if (e.key === "Escape") fertig(false); };
+    const fertig = v => { d.remove(); document.removeEventListener("keydown", taste); res(v); };
+    document.addEventListener("keydown", taste);
+    d.addEventListener("click", e => { const b = e.target.closest("button[data-a]"); if (b) fertig(b.dataset.a === "1"); else if (e.target === d) fertig(false); });
+    d.querySelector("[data-a=\"1\"]").focus();
+  });
+}
+
+function kopiere(text, btn, ersatz) {
+  const label = btn.textContent;
+  const ok = () => { btn.textContent = "Kopiert ✓"; setTimeout(() => { btn.textContent = label; }, 2500); };
+  const nein = () => { if (ersatz) { ersatz.focus(); ersatz.select(); } btn.textContent = "Bitte markieren und kopieren"; setTimeout(() => { btn.textContent = label; }, 3500); };
+  try { navigator.clipboard.writeText(text).then(ok, nein); } catch (e) { nein(); }
+}
+
+/* ---------- Prompt-Baukasten ---------- */
+/*PROMPT-START*/
+function bauePrompt(o) {
+  const E = o.einheit, P = o.praefix;
+  const beispiel = {
+    format: "lernquiz-fragen", formatVersion: 1, teilbereich: o.teilbereich,
+    material: { titel: o.material, stand: "JJJJ-MM-TT" },
+    fragen: [{
+      id: P + "-001", einheit: E, typ: "single",
+      frage: "Ein Catering-Betrieb hat in einem Monat Erträge von 60.000 € und Aufwendungen von 48.000 €. Welche Aussage zur Wirtschaftlichkeit trifft zu?",
+      optionen: [
+        { text: "Sie beträgt 1,25, der Betrieb arbeitet also mit Gewinn.", korrekt: true, erklaerung: "60.000 € / 48.000 € = 1,25. Ist der Wert größer als 1, wird ein Gewinn erzielt." },
+        { text: "Sie beträgt 0,8, der Betrieb arbeitet also mit Verlust.", korrekt: false, erklaerung: "Hier wurde Aufwand/Ertrag gerechnet. Richtig ist Ertrag/Aufwand." },
+        { text: "Sie beträgt 1,25, der Betrieb arbeitet also mit Verlust.", korrekt: false, erklaerung: "Der Wert stimmt, die Deutung nicht: Über 1 bedeutet Gewinn." },
+        { text: "Sie beträgt 12.000 €, das entspricht dem Monatsgewinn.", korrekt: false, erklaerung: "12.000 € ist der absolute Gewinn. Die Wirtschaftlichkeit ist eine Verhältniszahl." }
+      ],
+      schwierigkeit: 2, niveau: "anwenden", quelle: "Folie 42", beleg: "material", status: "entwurf", version: 1
+    }]
+  };
+  const L = [];
+  L.push("Du erstellst Multiple-Choice-Lernfragen für Studierende aus dem angehängten Vorlesungsmaterial.", "");
+  L.push("KONTEXT");
+  L.push("- Teilbereich: " + o.teilbereich);
+  L.push("- Einheit: " + E);
+  L.push("- Material: " + o.material);
+  L.push("- ID-Präfix: " + P + " → IDs fortlaufend: " + P + "-001, " + P + "-002, …");
+  L.push("- Anzahl: " + o.anzahl + " Fragen, etwa zwei Drittel \"single\" (genau eine Option richtig) und ein Drittel \"multi\" (mehrere Optionen richtig)");
+  if (o.katalog) L.push("- Zusätzlich angehängt: der Fragenkatalog des Moduls");
+  if (o.mitschrift) L.push("- Zusätzlich angehängt: eine Mitschrift aus der Vorlesung");
+  L.push("", "INHALTLICHE REGELN");
+  L.push("1. Frage nur ab, was im Material steht. Erfinde nichts dazu.");
+  L.push("2. Gib bei jeder Frage die Fundstelle an (\"quelle\"), z. B. \"Folie 42\". Verwende die auf der Folie AUFGEDRUCKTE Nummer, nicht die Seitenzahl des PDFs." + (o.mitschrift ? " Für Inhalte aus der Mitschrift: \"Mitschrift\" und das Thema." : ""));
+  L.push("3. \"beleg\": \"material\", wenn die richtige Antwort im Material steht. \"beleg\": \"fachwissen\", wenn du dafür Wissen außerhalb des Materials brauchst; erkläre dann im Feld \"anmerkung\", was im Material fehlt.");
+  L.push("4. Überspringe Folien ohne prüfbaren Inhalt (Titelfolien, offene Diskussionsfragen, Bilder ohne Text).");
+  L.push("5. Frage Wichtiges ab (Definitionen, Zusammenhänge, Rechenwege), keine Nebensächlichkeiten.");
+  L.push("6. Niveau: etwa 40 % \"wissen\", 35 % \"verstehen\", 25 % \"anwenden\" (neue Situationen und Zahlen, nicht die Folienbeispiele wörtlich). Schwierigkeit: etwa 30 % 1, 50 % 2, 20 % 3.");
+  L.push("7. Enthält das Material Formeln oder Rechenwege, stelle auch Rechenaufgaben als \"single\": das richtige Ergebnis plus falsche Optionen aus typischen Rechenfehlern (Kehrwert, falsche Bezugsgröße, falsche Einheit, vergessener Faktor). Rechne jede Aufgabe zweimal nach.");
+  if (o.katalog) L.push("8. Der Fragenkatalog legt fest, was prüfungsrelevant ist. Decke möglichst viele Katalogfragen ab und nenne sie in \"quelle\", z. B. \"Fragenkatalog Nr. 27; Folie 14\". Die richtigen Antworten müssen aus den Folien bzw. dem Skript stammen. Steht eine Antwort dort nicht, setze \"beleg\": \"fachwissen\". Aufzählungsfragen (\"Nennen Sie vier …\") eignen sich gut für \"multi\".");
+  L.push("", "REGELN FÜR DIE ANTWORTOPTIONEN");
+  L.push("- \"single\": 3–4 Optionen, genau eine richtig. \"multi\": 4–5 Optionen, mindestens eine richtig und mindestens eine falsch.");
+  L.push("- Falsche Optionen müssen plausibel sein: typische Verwechslungen, vertauschte Begriffe, Rechenfehler, Begriffe aus benachbarten Folien.");
+  L.push("- Alle Optionen etwa gleich lang und im gleichen Stil. Die richtige darf NICHT die längste oder genaueste sein.");
+  L.push("- Verboten: \"Alle genannten\", \"Keine der genannten\", \"A und B\", doppelte Verneinungen, Verweise auf andere Optionen (die App mischt die Reihenfolge).");
+  L.push("- Jede Option bekommt eine eigene \"erklaerung\" (1–2 Sätze): warum richtig bzw. falsch; bei falschen, wohin der Begriff stattdessen gehört.");
+  L.push("", "AUSGABE");
+  L.push("Gib ausschließlich gültiges JSON aus, ohne Text davor oder danach. Das Beispiel zeigt nur das Format, nicht den Inhalt:", "");
+  L.push(JSON.stringify(beispiel, null, 2), "");
+  L.push("Pflichtfelder jeder Frage: id, einheit, typ (single|multi), frage, optionen (je Option: text, korrekt, erklaerung), schwierigkeit (1|2|3), niveau (wissen|verstehen|anwenden), quelle, beleg (material|fachwissen), status (immer \"entwurf\"), version (immer 1). Optional: anmerkung.", "");
+  L.push("SELBSTKONTROLLE VOR DER AUSGABE");
+  L.push("Prüfe jede Frage: Ist die als richtig markierte Option laut Material eindeutig richtig? Ist bei \"single\" genau eine Option richtig? Stimmen alle Rechnungen? Ist die richtige Option nicht auffällig länger als die anderen? Korrigiere Fehler vor der Ausgabe.");
+  return L.join("\n");
+}
+/*PROMPT-END*/
+
+function praefixVorschlag(tb, einheit) {
+  const w = (einheit || "").trim().split(/\s+/)[0] || "";
+  const s = w.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 14);
+  return (KUERZEL[tb] || "x") + (s ? "-" + s : "");
+}
+
+/* ---------- Formatprüfung ---------- */
+function pruefeDatei(d) {
+  const f = [];
+  const fehler = (wo, msg) => f.push(wo ? wo + ": " + msg : msg);
+  if (typeof d !== "object" || d === null || Array.isArray(d)) { fehler("", "Die Datei enthält kein JSON-Objekt."); return { fehler: f, fragen: [] }; }
+  if (d.format !== "lernquiz-fragen") fehler("format", "muss \"lernquiz-fragen\" sein");
+  if (d.formatVersion !== 1) fehler("formatVersion", "muss 1 sein");
+  if (!TEILBEREICHE.includes(d.teilbereich)) fehler("teilbereich", "„" + (d.teilbereich ?? "fehlt") + "“ ist kein bekannter Teilbereich");
+  if (!d.material || typeof d.material.titel !== "string" || !d.material.titel.trim()) fehler("material.titel", "fehlt");
+  if (!Array.isArray(d.fragen) || d.fragen.length === 0) { fehler("fragen", "fehlt oder ist leer"); return { fehler: f, fragen: [] }; }
+  const ids = new Set(), ok = [];
+  d.fragen.forEach((q, i) => {
+    const wo = "Frage " + (i + 1) + (q && typeof q.id === "string" ? " (" + q.id + ")" : "");
+    if (!q || typeof q !== "object") { fehler(wo, "ist kein Objekt"); return; }
+    if (typeof q.id !== "string" || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(q.id)) fehler(wo, "id fehlt oder enthält unzulässige Zeichen (erlaubt: a–z, 0–9, Bindestrich)");
+    else if (ids.has(q.id)) fehler(wo, "id kommt in der Datei doppelt vor");
+    ids.add(q.id);
+    for (const k of ["einheit", "frage", "quelle"]) if (typeof q[k] !== "string" || !q[k].trim()) fehler(wo, "„" + k + "“ fehlt");
+    if (!["single", "multi"].includes(q.typ)) fehler(wo, "typ muss \"single\" oder \"multi\" sein");
+    if (![1, 2, 3].includes(q.schwierigkeit)) fehler(wo, "schwierigkeit muss 1, 2 oder 3 sein");
+    if (!NIVEAUS.includes(q.niveau)) fehler(wo, "niveau muss wissen, verstehen oder anwenden sein");
+    if (!BELEGE.includes(q.beleg)) fehler(wo, "beleg muss material oder fachwissen sein");
+    if (!STATI.includes(q.status)) fehler(wo, "status muss entwurf, geprueft oder verworfen sein");
+    if (!Number.isInteger(q.version) || q.version < 1) fehler(wo, "version muss eine ganze Zahl ab 1 sein");
+    if (!Array.isArray(q.optionen) || q.optionen.length < 2 || q.optionen.length > 6) fehler(wo, "braucht 2 bis 6 Antwortoptionen");
+    else {
+      q.optionen.forEach((o, j) => {
+        if (!o || typeof o.text !== "string" || !o.text.trim()) fehler(wo, "Option " + (j + 1) + " hat keinen Text");
+        if (!o || typeof o.korrekt !== "boolean") fehler(wo, "Option " + (j + 1) + ": „korrekt“ muss true oder false sein");
+        if (!o || typeof o.erklaerung !== "string" || !o.erklaerung.trim()) fehler(wo, "Option " + (j + 1) + " hat keine Erklärung");
+      });
+      const n = q.optionen.filter(o => o && o.korrekt === true).length;
+      if (q.typ === "single" && n !== 1) fehler(wo, "Typ „single“ braucht genau eine richtige Option (gefunden: " + n + ")");
+      if (q.typ === "multi" && n < 1) fehler(wo, "Typ „multi“ braucht mindestens eine richtige Option");
+      if (q.typ === "multi" && n === q.optionen.length) fehler(wo, "bei „multi“ muss mindestens eine Option falsch sein");
+    }
+    ok.push(Object.assign({}, q, { teilbereich: d.teilbereich, materialTitel: d.material ? d.material.titel : "" }));
+  });
+  return { fehler: f, fragen: f.length ? [] : ok };
+}
+
+function leseJson(text) {
+  const t = text.trim().replace(/^```(?:json)?\s*/i, "").replace(/\s*```\s*$/, "");
+  try { return JSON.parse(t); }
+  catch (e1) {
+    const a = t.indexOf("{"), b = t.lastIndexOf("}");
+    if (a >= 0 && b > a) return JSON.parse(t.slice(a, b + 1));
+    throw e1;
+  }
+}
+
+function ladeDatei(d) {
+  const r = pruefeDatei(d);
+  r.neu = 0; r.ersetzt = 0;
+  r.fragen.forEach(q => { if (fragen.has(q.id)) r.ersetzt++; else r.neu++; fragen.set(q.id, q); });
+  return r;
+}
+
+/* ---------- Hilfsfunktionen ---------- */
+const aktiveFragen = tb => [...fragen.values()].filter(q => q.teilbereich === tb && q.status !== "verworfen");
+const istRichtig = (q, gew) => q.optionen.every((o, k) => o.korrekt === gew.has(k));
+
+function speichereErgebnis(q, richtig) {
+  const e = fortschritt[q.id] || { r: 0, f: 0 };
+  if (richtig) e.r++; else e.f++;
+  e.letzte = richtig; e.v = q.version;
+  fortschritt[q.id] = e;
+  speicher.set("fortschritt", fortschritt);
+}
+
+function feedbackHtml(q, reihenfolge, gew) {
+  return "<ul class=\"opts " + q.typ + "\">" + reihenfolge.map(k => {
+    const o = q.optionen[k], g = gew.has(k);
+    let cls = "neutral", icon = "", label = "Falsche Option, nicht gewählt";
+    if (o.korrekt && g) { cls = "richtig"; icon = "✓"; label = "Richtig gewählt"; }
+    else if (!o.korrekt && g) { cls = "falsch"; icon = "✗"; label = "Falsch gewählt"; }
+    else if (o.korrekt && !g) { cls = "verpasst"; icon = "✓"; label = "Richtig, aber nicht gewählt"; }
+    return "<li><div class=\"opt gesperrt " + cls + "\" data-icon=\"" + icon + "\"><span class=\"mark\" aria-hidden=\"true\">" + icon + "</span><span>" + esc(o.text) + "</span></div>" +
+      "<p class=\"erkl\"><b>" + label + ".</b> " + esc(o.erklaerung) + "</p></li>";
+  }).join("") + "</ul>";
+}
+
+function auswertung(q, gew) {
+  if (istRichtig(q, gew)) return { cls: "ok", text: "Richtig!" };
+  if (q.typ === "single") return { cls: "bad", text: "Leider falsch." };
+  const r = q.optionen.filter((o, k) => o.korrekt && gew.has(k)).length;
+  const alle = q.optionen.filter(o => o.korrekt).length;
+  const f = q.optionen.filter((o, k) => !o.korrekt && gew.has(k)).length;
+  return { cls: "bad", text: "Nicht ganz: " + r + " von " + alle + " richtigen Optionen gewählt" + (f ? ", " + f + " falsche dazu." : ".") };
+}
+
+const quelleHtml = q => "<p class=\"quelle\">Quelle: " + esc(q.quelle) + (q.materialTitel ? " · " + esc(q.materialTitel) : "") + "</p>";
+
+function metaHtml(q) {
+  let h = "<span class=\"badge\">" + esc(q.einheit) + "</span><span class=\"badge\">" + SCHWIERIG[q.schwierigkeit] + "</span>";
+  if (q.beleg === "fachwissen") h += "<span class=\"badge warn\">Antwort nicht direkt aus den Folien</span>";
+  if (q.status === "entwurf") h += "<span class=\"badge warn\">Entwurf, ungeprüft</span>";
+  return "<div class=\"meta\">" + h + "</div>";
+}
+
+/* ---------- Startseite ---------- */
+function zeigeStart() {
+  sitzung = null;
+  const karten = TEILBEREICHE.map(tb => {
+    const qs = aktiveFragen(tb), n = qs.length;
+    const bearb = qs.filter(q => fortschritt[q.id]).length;
+    const sub = n ? plural(n, "Frage", "Fragen") + " · " + bearb + " bearbeitet" : "noch keine Fragen";
+    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong>" + esc(tb) + "</strong><span>" + sub + "</span></button>";
+  }).join("");
+  let imp = "";
+  if (importHinweis) {
+    imp = importHinweis.fehler.length
+      ? "<p class=\"fehlerliste\" style=\"padding:0\"><b>Abgelehnt (" + plural(importHinweis.fehler.length, "Fehler", "Fehler") + "):</b></p><ul class=\"fehlerliste\">" + importHinweis.fehler.slice(0, 12).map(x => "<li>" + esc(x) + "</li>").join("") + (importHinweis.fehler.length > 12 ? "<li>… und " + (importHinweis.fehler.length - 12) + " weitere</li>" : "") + "</ul>"
+      : "<p class=\"erfolg\">" + esc(importHinweis.text) + "</p>";
+  }
+  const meld = meldungen.length ? "<section class=\"card\"><details><summary><b>Gemeldete Fragen (" + meldungen.length + ")</b></summary><ul>" +
+    meldungen.map(m => "<li><code>" + esc(m.id) + "</code>: " + esc(m.text) + "</li>").join("") +
+    "</ul><div class=\"zeile\"><button class=\"btn zweit\" id=\"meldKopieren\">Als Text kopieren</button><button class=\"link\" id=\"meldLeeren\">Liste leeren</button></div></details></section>" : "";
+  const b = baukasten, tbB = TEILBEREICHE.includes(b.tb) ? b.tb : "BWL";
+  app.innerHTML =
+    "<div class=\"hinweis\">Prototyp: Alle Fragen sind Entwürfe und noch nicht geprüft.</div>" +
+    "<h2>Teilbereich wählen</h2><div class=\"grid\">" + karten + "</div>" +
+    "<section class=\"card\" id=\"ki\"><details" + (importHinweis ? " open" : "") + "><summary><h2 style=\"display:inline\">Neue Fragen von Hand mit KI erzeugen</h2></summary>" +
+    "<p class=\"kleintext\">Für zwischendurch. Später übernimmt Claude diesen Weg automatisch.</p>" +
+    "<h3 class=\"schritt\"><b class=\"nr\">1</b>Prompt zusammenstellen</h3>" +
+    "<form id=\"bauForm\"><div class=\"felder\">" +
+    "<div class=\"feld\"><label for=\"bTb\">Teilbereich</label><select id=\"bTb\">" + TEILBEREICHE.map(t => "<option" + (t === tbB ? " selected" : "") + ">" + esc(t) + "</option>").join("") + "</select></div>" +
+    "<div class=\"feld\"><label for=\"bEinheit\">Einheit</label><input type=\"text\" id=\"bEinheit\" value=\"" + esc(b.einheit || "") + "\" placeholder=\"z. B. V03 Forschung und Entwicklung\"></div>" +
+    "<div class=\"feld\"><label for=\"bMaterial\">Material</label><input type=\"text\" id=\"bMaterial\" value=\"" + esc(b.material || "") + "\" placeholder=\"z. B. ABWL Vorlesungsfolien WS 26/27\"></div>" +
+    "<div class=\"feld\"><label for=\"bPraefix\">ID-Präfix</label><input type=\"text\" id=\"bPraefix\" value=\"" + esc(b.praefix || praefixVorschlag(tbB, b.einheit)) + "\"><small>Wird automatisch vorgeschlagen. Pro Einheit anders, sonst überschreiben sich Fragen.</small></div>" +
+    "<div class=\"feld\"><label for=\"bAnzahl\">Anzahl Fragen</label><input type=\"number\" id=\"bAnzahl\" min=\"3\" max=\"30\" value=\"" + esc(b.anzahl || 12) + "\"></div>" +
+    "</div><fieldset><legend>Was lädst du zusätzlich zu den Folien hoch?</legend>" +
+    "<label class=\"wahl\"><input type=\"checkbox\" id=\"bKatalog\"" + (b.katalog ? " checked" : "") + "><span>Fragenkatalog des Moduls</span></label>" +
+    "<label class=\"wahl\"><input type=\"checkbox\" id=\"bMitschrift\"" + (b.mitschrift ? " checked" : "") + "><span>Eigene Mitschrift</span></label></fieldset>" +
+    "<p class=\"fehlerliste\" id=\"bFehler\" hidden style=\"padding:0\"></p>" +
+    "<button class=\"btn\" type=\"submit\">Prompt erstellen</button></form>" +
+    "<div id=\"bAusgabe\" hidden><textarea id=\"bText\" readonly rows=\"8\" style=\"margin-top:12px\"></textarea><div class=\"zeile\" style=\"margin-top:8px\"><button class=\"btn\" id=\"bKopieren\">Prompt kopieren</button></div></div>" +
+    "<h3 class=\"schritt\"><b class=\"nr\">2</b>In der KI ausführen</h3>" +
+    "<p style=\"margin:0\">Neuen Chat öffnen (z. B. Claude), das <b>PDF der Vorlesung anhängen</b>, den Prompt einfügen und senden. Danach die komplette Antwort kopieren.</p>" +
+    "<h3 class=\"schritt\"><b class=\"nr\">3</b>Antwort hier einfügen</h3>" +
+    "<textarea id=\"jsonText\" placeholder=\"Antwort der KI hier einfügen\"></textarea>" +
+    "<div class=\"zeile\" style=\"margin-top:8px\"><button class=\"btn\" id=\"jsonLaden\">Prüfen und laden</button><label class=\"btn zweit\" tabindex=\"0\" id=\"dateiLabel\">oder .json-Datei wählen<input type=\"file\" accept=\".json,application/json,text/plain\" id=\"datei\" hidden></label></div>" +
+    imp + "<p class=\"kleintext\">Fehlerhafte Antworten werden mit Begründung abgelehnt. Geladene Fragen bleiben im Prototyp nur bis zum Neuladen der Seite.</p></details></section>" + meld +
+    "<p class=\"fuss\">Der Lernfortschritt wird im Prototyp nur in diesem Browser gespeichert. Im fertigen System liegt er im Benutzerkonto. <button class=\"link\" id=\"reset\">Fortschritt zurücksetzen</button></p>";
+
+  app.querySelectorAll(".tb").forEach(bt => bt.addEventListener("click", () => { if (bt.getAttribute("aria-disabled") !== "true") zeigeEinstellungen(bt.dataset.tb); }));
+  verdrahteBaukasten();
+  const inp = document.getElementById("datei");
+  document.getElementById("dateiLabel").addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); inp.click(); } });
+  inp.addEventListener("change", () => {
+    const file = inp.files[0]; if (!file) return;
+    if (file.type === "application/pdf" || /\.pdf$/i.test(file.name)) { importHinweis = { fehler: [PDF_HINWEIS], text: "" }; zeigeStart(); return; }
+    file.text().then(t => importiereText(t, file.name));
+  });
+  document.getElementById("jsonLaden").addEventListener("click", () => importiereText(document.getElementById("jsonText").value, "eingefügtem Text"));
+  document.getElementById("reset").addEventListener("click", () => bestaetige("Lernfortschritt in diesem Browser wirklich löschen?", "Löschen").then(ja => { if (ja) { fortschritt = {}; speicher.set("fortschritt", fortschritt); zeigeStart(); } }));
+  const mk = document.getElementById("meldKopieren");
+  if (mk) {
+    mk.addEventListener("click", () => kopiere(meldungen.map(m => m.id + " (v" + m.version + "): " + m.text).join("\n"), mk, null));
+    document.getElementById("meldLeeren").addEventListener("click", () => { meldungen = []; speicher.set("meldungen", meldungen); zeigeStart(); });
+  }
+  if (importHinweis) document.getElementById("jsonLaden").scrollIntoView({ block: "center" });
+}
+
+function verdrahteBaukasten() {
+  const tbEl = document.getElementById("bTb"), einEl = document.getElementById("bEinheit"), prEl = document.getElementById("bPraefix");
+  let praefixHand = !!baukasten.praefixHand;
+  const aktualisierePraefix = () => { if (!praefixHand) prEl.value = praefixVorschlag(tbEl.value, einEl.value); };
+  tbEl.addEventListener("change", aktualisierePraefix);
+  einEl.addEventListener("input", aktualisierePraefix);
+  prEl.addEventListener("input", () => { praefixHand = prEl.value.trim() !== ""; });
+  document.getElementById("bauForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const o = {
+      teilbereich: tbEl.value, einheit: einEl.value.trim(), material: document.getElementById("bMaterial").value.trim(),
+      praefix: prEl.value.trim().toLowerCase(), anzahl: Math.min(30, Math.max(3, +document.getElementById("bAnzahl").value || 12)),
+      katalog: document.getElementById("bKatalog").checked, mitschrift: document.getElementById("bMitschrift").checked
+    };
+    const fe = [];
+    if (!o.einheit) fe.push("Bitte die Einheit angeben (z. B. V03 Forschung und Entwicklung).");
+    if (!o.material) fe.push("Bitte das Material angeben (Titel des Foliensatzes).");
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(o.praefix)) fe.push("Das ID-Präfix darf nur a–z, 0–9 und Bindestriche enthalten.");
+    const fEl = document.getElementById("bFehler");
+    fEl.hidden = !fe.length; fEl.textContent = fe.join(" ");
+    if (fe.length) return;
+    baukasten = { tb: o.teilbereich, einheit: o.einheit, material: o.material, praefix: o.praefix, praefixHand, anzahl: o.anzahl, katalog: o.katalog, mitschrift: o.mitschrift };
+    speicher.set("baukasten2", baukasten);
+    const txt = document.getElementById("bText");
+    txt.value = bauePrompt(o);
+    document.getElementById("bAusgabe").hidden = false;
+    txt.scrollIntoView({ block: "nearest" });
+  });
+  document.getElementById("bKopieren").addEventListener("click", e => { const t = document.getElementById("bText"); kopiere(t.value, e.currentTarget, t); });
+}
+
+const PDF_HINWEIS = "Das ist ein PDF (Folien). Hier gehört nicht das Material hinein, sondern die Antwort der KI. Das PDF lädst du in Schritt 2 im KI-Chat hoch, zusammen mit dem Prompt aus Schritt 1. Die Antwort der KI kopierst du dann hierher.";
+
+function importiereText(text, name) {
+  if (/^\s*%PDF/.test(text)) { importHinweis = { fehler: [PDF_HINWEIS], text: "" }; zeigeStart(); return; }
+  if (!text.trim()) { importHinweis = { fehler: ["Das Feld ist leer. Bitte die Antwort der KI einfügen."], text: "" }; zeigeStart(); return; }
+  let d;
+  try { d = leseJson(text); }
+  catch (e) {
+    const abgeschnitten = !/\}\s*(```)?\s*$/.test(text.trim());
+    importHinweis = { fehler: ["Kein gültiges JSON (" + e.message + ")." + (abgeschnitten ? " Die Antwort wirkt abgeschnitten: KI um weniger Fragen bitten oder „weiter“ schreiben und beide Teile zusammensetzen." : " Häufige Ursache: Text vor oder nach dem JSON, oder die Antwort wurde nicht vollständig kopiert.")], text: "" };
+    zeigeStart(); return;
+  }
+  const r = ladeDatei(d);
+  importHinweis = r.fehler.length ? { fehler: r.fehler, text: "" }
+    : { fehler: [], text: plural(r.fragen.length, "Frage", "Fragen") + " aus " + name + " geladen → " + d.teilbereich + (r.ersetzt ? " (" + r.neu + " neu, " + r.ersetzt + " mit gleicher ID ersetzt)" : "") + "." };
+  zeigeStart();
+}
+
+/* ---------- Einstellungen ---------- */
+function zeigeEinstellungen(tb) {
+  const qs = aktiveFragen(tb);
+  const einheiten = [...new Set(qs.map(q => q.einheit))].sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
+  const nFalsch = qs.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false).length;
+  const nNeu = qs.filter(q => !fortschritt[q.id]).length;
+  app.innerHTML =
+    "<p><button class=\"link\" id=\"zurueck\">← Alle Teilbereiche</button></p>" +
+    "<section class=\"card\"><h2>" + esc(tb) + "</h2><form id=\"einst\">" +
+    "<fieldset><legend>Einheiten</legend>" + einheiten.map((e, i) =>
+      "<label class=\"wahl\"><input type=\"checkbox\" name=\"einheit\" value=\"" + i + "\" checked><span>" + esc(e) + " <span class=\"kleintext\">(" + qs.filter(q => q.einheit === e).length + ")</span></span></label>").join("") + "</fieldset>" +
+    "<fieldset><legend>Welche Fragen?</legend>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"alle\" checked><span>Alle</span></label>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"falsch\"" + (nFalsch ? "" : " disabled") + "><span>Zuletzt falsch beantwortet <span class=\"kleintext\">(" + nFalsch + ")</span></span></label>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"neu\"" + (nNeu ? "" : " disabled") + "><span>Noch nie bearbeitet <span class=\"kleintext\">(" + nNeu + ")</span></span></label></fieldset>" +
+    "<fieldset><legend>Modus</legend>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"lernen\" checked><span><b>Lernmodus</b>: Auflösung und Erklärungen nach jeder Frage</span></label>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"pruefung\"><span><b>Prüfungsmodus</b>: Auswertung erst am Ende</span></label></fieldset>" +
+    "<fieldset><legend><label for=\"anzahl\">Anzahl Fragen</label></legend><select id=\"anzahl\" style=\"width:auto\"><option value=\"5\">5</option><option value=\"10\" selected>10</option><option value=\"20\">20</option><option value=\"0\">Alle</option></select></fieldset>" +
+    "<p class=\"fehlerliste\" id=\"leer\" hidden style=\"padding:0\">Keine passenden Fragen. Bitte die Auswahl ändern.</p>" +
+    "<div class=\"zeile rechts\"><button class=\"btn\" type=\"submit\">Los geht’s</button></div></form></section>";
+  document.getElementById("zurueck").addEventListener("click", zeigeStart);
+  document.getElementById("einst").addEventListener("submit", e => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const gewE = new Set(fd.getAll("einheit").map(i => einheiten[+i]));
+    const auswahl = fd.get("auswahl"), modus = fd.get("modus"), anzahl = +document.getElementById("anzahl").value;
+    let pool = qs.filter(q => gewE.has(q.einheit));
+    if (auswahl === "falsch") pool = pool.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false);
+    if (auswahl === "neu") pool = pool.filter(q => !fortschritt[q.id]);
+    if (!pool.length) { document.getElementById("leer").hidden = false; return; }
+    pool = mischen(pool);
+    if (anzahl) pool = pool.slice(0, anzahl);
+    starteSitzung(tb, pool, modus);
+  });
+}
+
+/* ---------- Quiz ---------- */
+function starteSitzung(tb, liste, modus) {
+  sitzung = { tb, modus, liste, i: 0, antworten: [], reihenfolge: new Map() };
+  liste.forEach(q => sitzung.reihenfolge.set(q.id, mischen(q.optionen.map((_, k) => k))));
+  zeigeFrage();
+}
+
+function zeigeFrage() {
+  const s = sitzung, q = s.liste[s.i];
+  s.gew = new Set(); s.phase = "antworten";
+  const letzte = s.i === s.liste.length - 1;
+  app.innerHTML =
+    "<div class=\"zeile\" style=\"justify-content:space-between\"><button class=\"link\" id=\"abbruch\">← Abbrechen</button><span class=\"kleintext\">Frage " + (s.i + 1) + " von " + s.liste.length + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</span></div>" +
+    "<div class=\"fortschritt\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"" + s.liste.length + "\" aria-valuenow=\"" + s.i + "\"><i style=\"width:" + (100 * s.i / s.liste.length) + "%\"></i></div>" +
+    "<section class=\"card\">" + metaHtml(q) +
+    "<p class=\"frage\" id=\"fragetext\">" + esc(q.frage) + "</p><div id=\"auswertung\"></div>" +
+    "<p class=\"typhinweis\">" + (q.typ === "multi" ? "Mehrere Antworten können richtig sein." : "Genau eine Antwort ist richtig.") + "</p>" +
+    "<div id=\"optionen\"><ul class=\"opts " + q.typ + "\" role=\"" + (q.typ === "multi" ? "group" : "radiogroup") + "\" aria-labelledby=\"fragetext\">" +
+    s.reihenfolge.get(q.id).map(k => "<li><button class=\"opt\" role=\"" + (q.typ === "multi" ? "checkbox" : "radio") + "\" aria-checked=\"false\" data-k=\"" + k + "\"><span class=\"mark\" aria-hidden=\"true\"></span><span>" + esc(q.optionen[k].text) + "</span></button></li>").join("") + "</ul></div>" +
+    "<div id=\"quelle\"></div>" +
+    "<details class=\"melden\"><summary>Frage melden (Fehler, unklar, veraltet)</summary><textarea id=\"meldText\" placeholder=\"Was stimmt nicht? Z. B. „Option 2 ist laut Skript auch richtig“\"></textarea><button class=\"btn zweit\" id=\"meldSenden\">Meldung speichern</button> <span id=\"meldOk\" class=\"kleintext\"></span></details>" +
+    "</section>" +
+    "<div class=\"aktionen\"><button class=\"btn\" id=\"haupt\" disabled>" + (s.modus === "lernen" ? "Antwort prüfen" : (letzte ? "Abgeben" : "Weiter")) + "</button></div>";
+
+  document.getElementById("abbruch").addEventListener("click", () => {
+    if (!s.antworten.length) { zeigeStart(); return; }
+    bestaetige("Sitzung abbrechen? Bereits beantwortete Fragen bleiben im Fortschritt gespeichert.", "Abbrechen").then(ja => { if (ja) zeigeStart(); });
+  });
+  app.querySelectorAll("button.opt").forEach(b => b.addEventListener("click", () => waehle(+b.dataset.k)));
+  document.getElementById("haupt").addEventListener("click", hauptAktion);
+  document.getElementById("meldSenden").addEventListener("click", () => {
+    const t = document.getElementById("meldText").value.trim();
+    if (!t) return;
+    meldungen.push({ id: q.id, version: q.version, text: t, zeit: new Date().toISOString() });
+    speicher.set("meldungen", meldungen);
+    document.getElementById("meldText").value = "";
+    document.getElementById("meldOk").textContent = "Gespeichert. Im fertigen System landet die Meldung bei dir im Admin-Bereich.";
+  });
+}
+
+function waehle(k) {
+  const s = sitzung, q = s.liste[s.i];
+  if (s.phase !== "antworten") return;
+  if (q.typ === "single") s.gew = new Set([k]);
+  else if (s.gew.has(k)) s.gew.delete(k); else s.gew.add(k);
+  app.querySelectorAll("button.opt").forEach(b => b.setAttribute("aria-checked", String(s.gew.has(+b.dataset.k))));
+  document.getElementById("haupt").disabled = s.gew.size === 0;
+}
+
+function weiter() {
+  const s = sitzung;
+  if (s.i === s.liste.length - 1) zeigeErgebnis();
+  else { s.i++; zeigeFrage(); window.scrollTo(0, 0); }
+}
+
+function hauptAktion() {
+  const s = sitzung, q = s.liste[s.i], h = document.getElementById("haupt");
+  if (s.phase === "fertig") { weiter(); return; }
+  const richtig = istRichtig(q, s.gew);
+  s.antworten.push({ q, gew: new Set(s.gew), richtig });
+  speichereErgebnis(q, richtig);
+  if (s.modus !== "lernen") { weiter(); return; }
+  const a = auswertung(q, s.gew);
+  document.getElementById("optionen").innerHTML = feedbackHtml(q, s.reihenfolge.get(q.id), s.gew);
+  document.getElementById("auswertung").innerHTML = "<div class=\"banner " + a.cls + "\" role=\"status\">" + esc(a.text) + "</div>";
+  document.getElementById("quelle").innerHTML = quelleHtml(q);
+  s.phase = "fertig";
+  h.textContent = s.i === s.liste.length - 1 ? "Zum Ergebnis" : "Nächste Frage";
+  h.focus();
+}
+
+/* ---------- Ergebnis ---------- */
+function zeigeErgebnis() {
+  const s = sitzung, n = s.antworten.length, r = s.antworten.filter(a => a.richtig).length;
+  const proz = Math.round(100 * r / n);
+  const falsche = s.antworten.filter(a => !a.richtig).map(a => a.q);
+  app.innerHTML =
+    "<section class=\"card\"><p class=\"kleintext\">" + esc(s.tb) + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</p>" +
+    "<p class=\"score\">" + r + " / " + n + "</p><p class=\"sub\">" + proz + " % richtig" + (proz >= 80 ? ". Sehr gut!" : proz >= 50 ? ". Weiter so!" : ". Die falsch beantworteten Fragen lohnen eine Wiederholung.") + "</p>" +
+    "<div class=\"zeile\" style=\"margin-top:14px\">" + (falsche.length ? "<button class=\"btn\" id=\"wdh\">Falsche wiederholen (" + falsche.length + ")</button>" : "") + "<button class=\"btn zweit\" id=\"start\">Zur Übersicht</button></div></section>" +
+    "<section class=\"card\"><h2>Alle Fragen dieser Runde</h2><ul class=\"liste\">" +
+    s.antworten.map(a => "<li><details><summary><span class=\"icon " + (a.richtig ? "ok\" aria-label=\"richtig\">✓" : "bad\" aria-label=\"falsch\">✗") + "</span><span>" + esc(a.q.frage) + "</span></summary>" +
+      feedbackHtml(a.q, s.reihenfolge.get(a.q.id), a.gew) + quelleHtml(a.q) + "</details></li>").join("") +
+    "</ul></section>";
+  document.getElementById("start").addEventListener("click", zeigeStart);
+  const w = document.getElementById("wdh");
+  if (w) w.addEventListener("click", () => starteSitzung(s.tb, mischen(falsche), "lernen"));
+  window.scrollTo(0, 0);
+}
+
+/* ---------- Tastatur ---------- */
+document.addEventListener("keydown", e => {
+  if (!sitzung || !document.getElementById("haupt") || document.querySelector(".overlay")) return;
+  const tag = (e.target.tagName || "").toLowerCase();
+  if (tag === "textarea" || tag === "input" || tag === "select") return;
+  if (/^[1-6]$/.test(e.key)) {
+    const b = app.querySelectorAll("button.opt")[+e.key - 1];
+    if (b) waehle(+b.dataset.k);
+  } else if (e.key === "Enter" && tag !== "button" && tag !== "summary") {
+    const h = document.getElementById("haupt");
+    if (h && !h.disabled) h.click();
+  }
+});
+
+/* ---------- Start ---------- */
+try {
+  const dateien = JSON.parse(document.getElementById("daten").textContent);
+  dateien.forEach(d => { const r = ladeDatei(d); if (r.fehler.length) console.warn("Eingebettete Datei fehlerhaft:", r.fehler); });
+} catch (e) { console.error("Eingebettete Fragen konnten nicht gelesen werden", e); }
+zeigeStart();
+}
+</script>
+</body>
+</html>

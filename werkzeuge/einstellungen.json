@@ -1,0 +1,17 @@
+{
+  "drive_ordner_name": "FH",
+  "drive_ordner_id": null,
+  "materialuebersicht_id": "1zZMjWmviXIFrMBELAKt2IGV4oX733Q-tWNLw5Zsvfgo",
+  "artefakt_slug": "5e56278d-6fea-4f78-9c5d-e56f7b734d2a",
+  "fragen_pro_vorlesung": 12,
+  "kuerzel": {
+    "Chemie": "chem",
+    "Lebensmittellehre (pflanzlich)": "lmp",
+    "Lebensmittellehre (tierisch)": "lmt",
+    "Lebensmitteltechnik": "ltech",
+    "Haushaltswissenschaften": "hw",
+    "BWL": "bwl",
+    "Psychologie": "psy",
+    "Kommunizieren und Beraten": "kub"
+  }
+}

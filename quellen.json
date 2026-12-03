@@ -1,0 +1,23 @@
+{
+  "hinweis": "Verzeichnis der bereits zu Fragen verarbeiteten Materialien. Wird von /neue-fragen gepflegt.",
+  "quellen": [
+    {
+      "datei": "ABWL Vorlesungsfolien WS 26/27, Vorlesungen 1–2",
+      "drive_id": null,
+      "drive_geaendert": null,
+      "teilbereich": "BWL",
+      "fragendatei": "fragen/bwl_v01-v02.json",
+      "id_praefixe": ["bwl-v01", "bwl-v02"],
+      "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "Fragenkatalog Modul G01/LB01 Pflanzliche Lebensmittel (Stand 01.12.)",
+      "drive_id": null,
+      "drive_geaendert": null,
+      "teilbereich": "Lebensmittellehre (pflanzlich)",
+      "fragendatei": "fragen/lm-pflanzlich_test.json",
+      "id_praefixe": ["lmp-getreide", "lmp-kartoffel"],
+      "verarbeitet_am": "2026-12-03"
+    }
+  ]
+}

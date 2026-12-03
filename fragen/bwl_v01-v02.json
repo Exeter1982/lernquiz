@@ -1,0 +1,708 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "BWL",
+  "material": {
+    "titel": "Allgemeine Betriebswirtschaftslehre – Vorlesungsfolien WS 26/27, Vorlesungen 1–2",
+    "stand": "2026-11-05",
+    "hinweis": "Testlauf: von Claude erzeugt, noch nicht geprüft. Foliennummern = aufgedruckte Nummern unten links."
+  },
+  "fragen": [
+    {
+      "id": "bwl-v01-001",
+      "einheit": "V01 Grundlagen der ABWL",
+      "typ": "single",
+      "frage": "Wie wird ein Betrieb in der Vorlesung definiert?",
+      "optionen": [
+        {
+          "text": "Als planvoll organisierte Wirtschaftseinheit, in der Produktionsfaktoren kombiniert werden, um Güter und Dienstleistungen herzustellen und abzusetzen.",
+          "korrekt": true,
+          "erklaerung": "Genau so lautet die Definition auf der Folie."
+        },
+        {
+          "text": "Als rechtlich selbstständige Einheit, die im Handelsregister eingetragen ist und ihre erwirtschafteten Gewinne an die Gesellschafter ausschüttet.",
+          "korrekt": false,
+          "erklaerung": "Rechtsform und Handelsregister gehören nicht zur Definition. Auch Non-Profit-Betriebe sind Betriebe."
+        },
+        {
+          "text": "Als Gesamtheit aller Marktteilnehmer, die auf dem Beschaffungs-, Absatz- und Kapitalmarkt regelmäßig miteinander Güter und Leistungen austauschen.",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt das Marktsystem. Der Betrieb ist in dieses System nur eingebettet."
+        },
+        {
+          "text": "Als wissenschaftliche Lehre vom Wirtschaften, die untersucht, wie Unternehmen mit knappen Ressourcen und unendlichen Bedürfnissen umgehen.",
+          "korrekt": false,
+          "erklaerung": "Das ist die Betriebswirtschaftslehre („Lehre vom Wirtschaften der Betriebe“, Folie 9), nicht der Betrieb selbst."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v01-002",
+      "einheit": "V01 Grundlagen der ABWL",
+      "typ": "single",
+      "frage": "Wann ist das finanzielle Gleichgewicht eines Betriebs laut Vorlesung gewahrt?",
+      "optionen": [
+        {
+          "text": "Wenn langfristig die Einzahlungen mindestens so hoch sind wie die Auszahlungen.",
+          "korrekt": true,
+          "erklaerung": "Einzahlungen ≥ Auszahlungen (langfristig). Sonst droht Zahlungsunfähigkeit, und der Betrieb muss seine Tätigkeit einstellen."
+        },
+        {
+          "text": "Wenn der Betrieb in jedem einzelnen Monat einen Gewinn erwirtschaftet.",
+          "korrekt": false,
+          "erklaerung": "Es geht um Zahlungsströme und um die lange Frist, nicht um den Gewinn einzelner Monate."
+        },
+        {
+          "text": "Wenn die Erträge eines Geschäftsjahres höher sind als die Aufwendungen.",
+          "korrekt": false,
+          "erklaerung": "Ertrag > Aufwand beschreibt eine Wirtschaftlichkeit über 1 (Gewinn), nicht die Zahlungsfähigkeit."
+        },
+        {
+          "text": "Wenn das Eigenkapital des Betriebs größer ist als das Fremdkapital.",
+          "korrekt": false,
+          "erklaerung": "Die Kapitalstruktur ist nicht das Kriterium der Folie. Entscheidend sind Ein- und Auszahlungen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v01-003",
+      "einheit": "V01 Grundlagen der ABWL",
+      "typ": "multi",
+      "frage": "Welche der folgenden Betriebsarten zählen laut Vorlesung zu den Dienstleistungsbetrieben?",
+      "optionen": [
+        {
+          "text": "Handelsbetriebe",
+          "korrekt": true,
+          "erklaerung": "Handelsbetriebe stellen nichts her, sie verteilen Güter. Deshalb gehören sie zu den Dienstleistungsbetrieben."
+        },
+        {
+          "text": "Verkehrsbetriebe",
+          "korrekt": true,
+          "erklaerung": "Verkehrsbetriebe stehen auf der Folie bei den Dienstleistungsbetrieben."
+        },
+        {
+          "text": "Versicherungsbetriebe",
+          "korrekt": true,
+          "erklaerung": "Versicherungsbetriebe stehen auf der Folie bei den Dienstleistungsbetrieben."
+        },
+        {
+          "text": "Verbrauchsgüterbetriebe",
+          "korrekt": false,
+          "erklaerung": "Sie stellen Sachgüter her und sind damit Sachleistungsbetriebe."
+        },
+        {
+          "text": "Rohstoffgewinnungsbetriebe",
+          "korrekt": false,
+          "erklaerung": "Sie zählen zu den Sachleistungsbetrieben (wie Produktionsmittel- und Verbrauchsgüterbetriebe)."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v01-004",
+      "einheit": "V01 Grundlagen der ABWL",
+      "typ": "single",
+      "frage": "Ein Händler kauft Ware bei einem anderen Unternehmer für netto 1.000 € zzgl. Umsatzsteuer und verkauft sie für netto 1.500 € zzgl. Umsatzsteuer weiter. Wie hoch ist seine Zahllast an das Finanzamt? (Vereinfacht wie in der Vorlesung mit 20 % gerechnet.)",
+      "optionen": [
+        {
+          "text": "100 €",
+          "korrekt": true,
+          "erklaerung": "Ausgangsumsatzsteuer 20 % von 1.500 € = 300 €, minus Vorsteuer 20 % von 1.000 € = 200 €. Die Zahllast beträgt 100 €."
+        },
+        {
+          "text": "300 €",
+          "korrekt": false,
+          "erklaerung": "Das ist nur die Ausgangsumsatzsteuer. Die gezahlte Vorsteuer (200 €) darf abgezogen werden."
+        },
+        {
+          "text": "200 €",
+          "korrekt": false,
+          "erklaerung": "Das ist die Vorsteuer, nicht die Zahllast."
+        },
+        {
+          "text": "500 €",
+          "korrekt": false,
+          "erklaerung": "Das ist die Differenz der Nettopreise (Rohgewinn), keine Steuer."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 15–17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v01-005",
+      "einheit": "V01 Grundlagen der ABWL",
+      "typ": "single",
+      "frage": "Im Eichenschrank-Beispiel der Vorlesung verkauft die Privatperson W einen Schrank an den Antiquitätenhändler A. Warum fällt bei diesem Verkauf keine Umsatzsteuer an?",
+      "optionen": [
+        {
+          "text": "Weil W keine Unternehmerin ist und Umsatzsteuer nur anfällt, wenn Unternehmer Umsätze tätigen.",
+          "korrekt": true,
+          "erklaerung": "Laut Folie 14 fällt USt nur an, wenn Unternehmer Umsätze tätigen. W verkauft aus ihrem privaten Hausrat."
+        },
+        {
+          "text": "Weil gebrauchte Gegenstände aus einem Haushalt grundsätzlich von der Umsatzsteuer befreit sind.",
+          "korrekt": false,
+          "erklaerung": "Eine solche Befreiung gibt es nicht. Entscheidend ist, dass W keine Unternehmerin ist. Beim Weiterverkauf durch A fällt für denselben Schrank USt an."
+        },
+        {
+          "text": "Weil A als Unternehmer die Umsatzsteuer für diesen Kauf selbst an das Finanzamt abführt.",
+          "korrekt": false,
+          "erklaerung": "Für den Kauf von W entsteht gar keine USt. A führt erst beim eigenen Verkauf an B USt ab (4.000 €)."
+        },
+        {
+          "text": "Weil der Kaufpreis von 10.000 € unter der Grenze für umsatzsteuerpflichtige Geschäfte liegt.",
+          "korrekt": false,
+          "erklaerung": "Eine solche Betragsgrenze spielt im Beispiel keine Rolle. Der Grund ist, dass W Privatperson ist."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 14, 16–17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v01-006",
+      "einheit": "V01 Grundlagen der ABWL",
+      "typ": "single",
+      "frage": "Wer trägt im Eichenschrank-Beispiel der Vorlesung wirtschaftlich die gesamte Umsatzsteuer von 6.000 €?",
+      "optionen": [
+        {
+          "text": "Die Privatperson C, weil sie als Endabnehmer keinen Vorsteuerabzug geltend machen kann.",
+          "korrekt": true,
+          "erklaerung": "C zahlt 36.000 € brutto. A (4.000 €) und B (2.000 €) führen die Steuer nur ab, B holt sich die gezahlte Vorsteuer zurück."
+        },
+        {
+          "text": "Der Kunsthändler B, weil er beim Verkauf an C die 6.000 € an das Finanzamt abführen muss.",
+          "korrekt": false,
+          "erklaerung": "B führt nur seine Zahllast von 2.000 € ab (6.000 € minus 4.000 € Vorsteuer), und auch diese hat C bezahlt."
+        },
+        {
+          "text": "Händler A und Kunsthändler B gemeinsam, weil beide Unternehmer im Sinne des UStG sind.",
+          "korrekt": false,
+          "erklaerung": "A und B führen die Steuer ab, tragen sie aber nicht. Sie wird über den Preis an C weitergegeben."
+        },
+        {
+          "text": "Niemand, weil sich Vorsteuer und Umsatzsteuer über die Handelskette gegenseitig aufheben.",
+          "korrekt": false,
+          "erklaerung": "Das Finanzamt erhält insgesamt 6.000 € (4.000 € von A + 2.000 € von B). Bezahlt werden sie vom Endverbraucher C."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v01-007",
+      "einheit": "V01 Grundlagen der ABWL",
+      "typ": "single",
+      "frage": "Im Milch-Beispiel der Vorlesung erhöht jede Stufe der Kette ihre Preise um 10 %. Warum steigt der Endverbraucherpreis trotzdem um 38 % (von 1,00 € auf 1,38 € je Liter)?",
+      "optionen": [
+        {
+          "text": "Weil jede Stufe die 10 % auf ihren schon erhöhten Einkaufspreis aufschlägt, sodass die Aufschläge aufeinander aufbauen.",
+          "korrekt": true,
+          "erklaerung": "Jede Stufe rechnet (erhöhter Einkaufspreis + eigene Marge) × 1,1. Die Aufschläge der Vorstufen werden also immer wieder mit 10 % beaufschlagt."
+        },
+        {
+          "text": "Weil auf jeder Stufe zusätzlich zu den 10 % auch noch die Umsatzsteuer auf den Preis aufgeschlagen wird.",
+          "korrekt": false,
+          "erklaerung": "Die Umsatzsteuer kommt im Milch-Beispiel nicht vor. Der Effekt entsteht allein durch die verketteten 10-%-Aufschläge."
+        },
+        {
+          "text": "Weil der Einzelhandel als letzte Stufe deutlich mehr als 10 % aufschlägt, um seine höheren Kosten auszugleichen.",
+          "korrekt": false,
+          "erklaerung": "Im Beispiel schlagen alle Stufen gleichmäßig 10 % auf, auch der Einzelhandel."
+        },
+        {
+          "text": "Weil die gestiegenen Energiekosten dem Endverbraucher am Ende noch einmal gesondert in Rechnung gestellt werden.",
+          "korrekt": false,
+          "erklaerung": "Es gibt keine gesonderte Berechnung. Die 38 % entstehen durch das Aufeinanderaufbauen der Aufschläge."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-001",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "multi",
+      "frage": "Welche Entscheidungen zählen laut Vorlesung zu den konstitutiven Entscheidungen eines Unternehmens?",
+      "optionen": [
+        {
+          "text": "Die Standortwahl",
+          "korrekt": true,
+          "erklaerung": "Konstitutive Entscheidungen setzen langfristig gültige Rahmenbedingungen. Die Standortwahl gehört dazu."
+        },
+        {
+          "text": "Die Wahl der Rechtsform",
+          "korrekt": true,
+          "erklaerung": "Die Wahl der Rechtsform ist eine der drei konstitutiven Entscheidungen auf der Folie."
+        },
+        {
+          "text": "Die Gestaltung der Organisation",
+          "korrekt": true,
+          "erklaerung": "Die Gestaltung der Organisation ist ebenfalls konstitutiv. Ändert sie sich, spricht man von Restrukturierung/Reorganisation."
+        },
+        {
+          "text": "Die Festlegung der monatlichen Bestellmengen",
+          "korrekt": false,
+          "erklaerung": "Das ist eine laufende Entscheidung, die innerhalb der konstitutiven Rahmenbedingungen getroffen wird."
+        },
+        {
+          "text": "Die Auswahl des Werbemotivs für die nächste Kampagne",
+          "korrekt": false,
+          "erklaerung": "Das ist eine kurzfristige, laufende Entscheidung und setzt keinen langfristigen Rahmen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-002",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "multi",
+      "frage": "Welche Rechtsformen ordnet die Übersicht der Vorlesung den Kapitalgesellschaften zu?",
+      "optionen": [
+        {
+          "text": "Gesellschaft mit beschränkter Haftung (GmbH)",
+          "korrekt": true,
+          "erklaerung": "Die GmbH ist eine Kapitalgesellschaft."
+        },
+        {
+          "text": "Aktiengesellschaft (AG)",
+          "korrekt": true,
+          "erklaerung": "Die AG ist eine Kapitalgesellschaft."
+        },
+        {
+          "text": "Kommanditgesellschaft auf Aktien (KGaA)",
+          "korrekt": true,
+          "erklaerung": "Die KGaA steht in der Übersicht bei den Kapitalgesellschaften."
+        },
+        {
+          "text": "GmbH & Co. KG",
+          "korrekt": false,
+          "erklaerung": "Sie steht in der Übersicht bei den Mischformen, obwohl „GmbH“ im Namen vorkommt."
+        },
+        {
+          "text": "Offene Handelsgesellschaft (OHG)",
+          "korrekt": false,
+          "erklaerung": "Die OHG ist eine Personengesellschaft und gehört damit zu den Personenunternehmen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-003",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "multi",
+      "frage": "In welchen Punkten unterscheiden sich Rechtsformen laut Vorlesung unter anderem?",
+      "optionen": [
+        {
+          "text": "Haftungsumfang (beschränkt/unbeschränkt)",
+          "korrekt": true,
+          "erklaerung": "Der Haftungsumfang steht als erstes Kriterium auf der Folie."
+        },
+        {
+          "text": "Rechnungslegung, Prüfung und Publizität",
+          "korrekt": true,
+          "erklaerung": "Dieses Kriterium steht auf der Folie und wird auch in der Zusammenfassung genannt."
+        },
+        {
+          "text": "Weiterbestand beim Ausscheiden eines Gesellschafters",
+          "korrekt": true,
+          "erklaerung": "Auch dieses Kriterium nennt die Folie."
+        },
+        {
+          "text": "Höhe des gesetzlichen Mindestlohns für die Beschäftigten",
+          "korrekt": false,
+          "erklaerung": "Der Mindestlohn gilt unabhängig von der Rechtsform und ist kein Unterscheidungsmerkmal."
+        },
+        {
+          "text": "Wahl des Unternehmensstandorts",
+          "korrekt": false,
+          "erklaerung": "Die Standortwahl ist eine eigene konstitutive Entscheidung und kein Merkmal, in dem sich Rechtsformen unterscheiden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-004",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Welche Aussage zu den Versionen des ökonomischen Prinzips trifft laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Beim Maximumprinzip ist der Input gegeben, beim Minimumprinzip ist der Output gegeben.",
+          "korrekt": true,
+          "erklaerung": "Genau diese „Erkenntnis“ formuliert Folie 27."
+        },
+        {
+          "text": "Beim Maximumprinzip ist der Output gegeben, beim Minimumprinzip ist der Input gegeben.",
+          "korrekt": false,
+          "erklaerung": "Hier sind die beiden Prinzipien vertauscht. Maximum: gegebener Input → größtmöglicher Output."
+        },
+        {
+          "text": "Beim Optimumprinzip sind sowohl der Input als auch der Output fest vorgegeben.",
+          "korrekt": false,
+          "erklaerung": "Beim Optimumprinzip ist nichts fest vorgegeben. Gesucht ist ein möglichst günstiges Verhältnis von Output zu Input."
+        },
+        {
+          "text": "Alle drei Prinzipien verlangen, den Output unabhängig vom eingesetzten Input zu maximieren.",
+          "korrekt": false,
+          "erklaerung": "Das ökonomische Prinzip bezieht sich immer auf das Verhältnis von Output und Input (Folie 13)."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 26–27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-005",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Eine Mensa soll ein festgelegtes Menü für 500 Gäste mit möglichst geringem Wareneinsatz zubereiten. Welche Version des ökonomischen Prinzips liegt vor?",
+      "optionen": [
+        {
+          "text": "Minimumprinzip",
+          "korrekt": true,
+          "erklaerung": "Der Output (500 Menüs) ist gegeben, der Input (Wareneinsatz) soll minimiert werden."
+        },
+        {
+          "text": "Maximumprinzip",
+          "korrekt": false,
+          "erklaerung": "Beim Maximumprinzip wäre der Input gegeben (z. B. ein festes Budget) und der Output würde maximiert."
+        },
+        {
+          "text": "Optimumprinzip",
+          "korrekt": false,
+          "erklaerung": "Beim Optimumprinzip wäre weder Input noch Output fest. Hier ist der Output aber vorgegeben."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folien 26–27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-006",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Wie definiert die Vorlesung den Begriff „Stakeholder“?",
+      "optionen": [
+        {
+          "text": "Als Anspruchsgruppen, also alle Subjekte und Gruppen, die Ansprüche gegenüber dem Unternehmen haben.",
+          "korrekt": true,
+          "erklaerung": "So steht es auf Folie 28. Beispiele: Mitarbeiter, Geschäftsführung, Kunden, Lieferanten, Gewerkschaften, Staat."
+        },
+        {
+          "text": "Als die Eigentümer bzw. Anteilseigner, die Kapital in das Unternehmen eingebracht haben.",
+          "korrekt": false,
+          "erklaerung": "Das sind Shareholder. Sie sind nur eine von vielen Stakeholder-Gruppen."
+        },
+        {
+          "text": "Als alle Personen, die in dem Unternehmen beschäftigt sind, von der Geschäftsführung bis zur Durchführungsebene.",
+          "korrekt": false,
+          "erklaerung": "Beschäftigte sind Stakeholder, aber auch Externe wie Kunden, Lieferanten oder der Staat gehören dazu."
+        },
+        {
+          "text": "Als die Kunden und Lieferanten, mit denen das Unternehmen laufende Verträge abgeschlossen hat.",
+          "korrekt": false,
+          "erklaerung": "Zu eng gefasst. Auch Gruppen ohne Vertrag mit dem Unternehmen, z. B. Gewerkschaften oder der Staat, sind Stakeholder."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 28, 37",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-007",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Mit welcher Phase beginnt und mit welcher Phase endet der Lebenszyklus eines Unternehmens laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Er beginnt mit der Gründungsphase und endet mit der Liquidationsphase.",
+          "korrekt": true,
+          "erklaerung": "So steht es im Lebenszyklus-Diagramm und in der Zusammenfassung (Folie 37)."
+        },
+        {
+          "text": "Er beginnt mit der Wachstumsphase und endet mit der Schrumpfungsphase.",
+          "korrekt": false,
+          "erklaerung": "Wachstum und Schrumpfung sind Phasen innerhalb des Zyklus, nicht Anfang und Ende."
+        },
+        {
+          "text": "Er beginnt mit der Gründungsphase und endet mit dem Turn-around.",
+          "korrekt": false,
+          "erklaerung": "Der Turn-around ist ein möglicher Ausweg aus der Krise, nicht das Ende des Lebenszyklus."
+        },
+        {
+          "text": "Er beginnt mit der Umsatzphase und endet mit der Krise.",
+          "korrekt": false,
+          "erklaerung": "Vor der Umsatzphase liegen Gründung und Wachstum. Auf die Krise folgt Turn-around oder Liquidation."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 29, 37",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-008",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Welcher Leitungsebene ordnet die Vorlesung Abteilungsleiterinnen und Abteilungsleiter zu?",
+      "optionen": [
+        {
+          "text": "Mittlere Leitungsebene",
+          "korrekt": true,
+          "erklaerung": "Bereichsleiter, Hauptabteilungsleiter und Abteilungsleiter bilden die mittlere Leitungsebene."
+        },
+        {
+          "text": "Obere Leitungsebene",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Inhaber, Vorstand und Geschäftsführer."
+        },
+        {
+          "text": "Untere Leitungsebene",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Gruppenleiter, Meister und Vorarbeiter."
+        },
+        {
+          "text": "Durchführungsebene",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Arbeiter und Sachbearbeiter ohne Leitungsfunktion."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-009",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "multi",
+      "frage": "Welche Ziele nennt die Vorlesung als Formalziele (Erfolgsziele) eines Unternehmens?",
+      "optionen": [
+        {
+          "text": "Produktivität",
+          "korrekt": true,
+          "erklaerung": "Die Produktivität ist eines der drei Formalziele."
+        },
+        {
+          "text": "Wirtschaftlichkeit",
+          "korrekt": true,
+          "erklaerung": "Die Wirtschaftlichkeit ist eines der drei Formalziele."
+        },
+        {
+          "text": "Rentabilität und Gewinn",
+          "korrekt": true,
+          "erklaerung": "Rentabilität und Gewinn sind das dritte Formalziel."
+        },
+        {
+          "text": "Marktziele",
+          "korrekt": false,
+          "erklaerung": "Marktziele sind Leistungsziele und gehören damit zu den Sachzielen."
+        },
+        {
+          "text": "Finanzziele",
+          "korrekt": false,
+          "erklaerung": "Finanzziele (z. B. Kapitalbeschaffung) zählen in der Übersicht zu den Sachzielen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 40, 47",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-010",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Worin unterscheidet sich die Produktivität von der Wirtschaftlichkeit?",
+      "optionen": [
+        {
+          "text": "Die Produktivität ist ein mengenmäßiges Verhältnis (Arbeitsergebnis/Einsatzmenge), die Wirtschaftlichkeit ein wertmäßiges (Ertrag/Aufwand).",
+          "korrekt": true,
+          "erklaerung": "Produktivität vergleicht Mengen (Folie 41), Wirtschaftlichkeit vergleicht Werte (Folie 42)."
+        },
+        {
+          "text": "Die Produktivität ist ein wertmäßiges Verhältnis (Ertrag/Aufwand), die Wirtschaftlichkeit ein mengenmäßiges (Arbeitsergebnis/Einsatzmenge).",
+          "korrekt": false,
+          "erklaerung": "Hier sind die beiden Kennzahlen vertauscht."
+        },
+        {
+          "text": "Die Produktivität setzt den Gewinn ins Verhältnis zum Kapital, die Wirtschaftlichkeit die Stückzahl zu den Arbeitsstunden.",
+          "korrekt": false,
+          "erklaerung": "Gewinn/Kapital ist die Rentabilität. Stück/Arbeitsstunde ist eine Teilproduktivität."
+        },
+        {
+          "text": "Beide Kennzahlen messen dasselbe Verhältnis, werden aber in unterschiedlichen Branchen jeweils anders bezeichnet.",
+          "korrekt": false,
+          "erklaerung": "Es sind zwei verschiedene Formalziele mit unterschiedlichen Formeln."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 41–42",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-011",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Ein Catering-Betrieb hat in einem Monat Erträge von 60.000 € und Aufwendungen von 48.000 €. Welche Aussage zur Wirtschaftlichkeit trifft zu?",
+      "optionen": [
+        {
+          "text": "Sie beträgt 1,25, der Betrieb arbeitet also mit Gewinn.",
+          "korrekt": true,
+          "erklaerung": "60.000 € / 48.000 € = 1,25. Ist der Wert größer als 1, wird ein Gewinn erzielt."
+        },
+        {
+          "text": "Sie beträgt 0,8, der Betrieb arbeitet also mit Verlust.",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Aufwand/Ertrag gerechnet. Richtig ist Ertrag/Aufwand."
+        },
+        {
+          "text": "Sie beträgt 1,25, der Betrieb arbeitet also mit Verlust.",
+          "korrekt": false,
+          "erklaerung": "Der Wert stimmt, die Deutung nicht: Über 1 bedeutet Gewinn, unter 1 Verlust."
+        },
+        {
+          "text": "Sie beträgt 12.000 €, das entspricht dem Monatsgewinn.",
+          "korrekt": false,
+          "erklaerung": "12.000 € ist der absolute Gewinn. Die Wirtschaftlichkeit ist eine dimensionslose Verhältniszahl."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 42",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-012",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Ein Unternehmen erzielt einen Gewinn von 30.000 €. Das durchschnittlich eingesetzte Kapital beträgt 250.000 € (50.000 € Eigenkapital, 200.000 € Fremdkapital). Wie hoch ist die Rentabilität nach der Formel der Vorlesung?",
+      "optionen": [
+        {
+          "text": "12 %",
+          "korrekt": true,
+          "erklaerung": "30.000 € / 250.000 € × 100 = 12 %. Wie im CROP-AG-Beispiel (40.000 € / 210.000 € ≈ 19 %) wird das gesamte eingesetzte Kapital zugrunde gelegt."
+        },
+        {
+          "text": "60 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur auf das Eigenkapital bezogen (Eigenkapitalrentabilität). Die Folienformel verwendet das gesamte durchschnittlich eingesetzte Kapital."
+        },
+        {
+          "text": "15 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur auf das Fremdkapital bezogen. Das ist keine der Formeln aus der Vorlesung."
+        },
+        {
+          "text": "8,3 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Kapital durch Gewinn geteilt (Kehrwert). Richtig ist Gewinn / Kapital × 100."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "anwenden",
+      "quelle": "Folie 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "bwl-v02-013",
+      "einheit": "V02 Typologie und Ziele des Unternehmens",
+      "typ": "single",
+      "frage": "Ein Unternehmen will gleichzeitig die Kosten senken und die Produktqualität deutlich erhöhen. Wie ist die Beziehung zwischen diesen beiden Zielen typischerweise einzuordnen?",
+      "optionen": [
+        {
+          "text": "Konkurrierend",
+          "korrekt": true,
+          "erklaerung": "Höhere Qualität erfordert meist mehr Aufwand. Fördert man das eine Ziel, beeinträchtigt man das andere."
+        },
+        {
+          "text": "Komplementär",
+          "korrekt": false,
+          "erklaerung": "Komplementär wären Ziele, die sich gegenseitig fördern, z. B. Kundenzufriedenheit und Wiederkaufrate."
+        },
+        {
+          "text": "Indifferent",
+          "korrekt": false,
+          "erklaerung": "Indifferent wären Ziele, die sich nicht beeinflussen. Kosten und Qualität hängen aber zusammen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folien 45, 47",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Die Folien nennen nur die Begriffe komplementär/konkurrierend/indifferent. Die Definitionen wurden in der Vorlesung mündlich erklärt; bitte mit der Mitschrift abgleichen."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# Vorlesungsmaterial gehört nicht ins Repository
+*.pdf
+*.zip
+
+__pycache__/
+.DS_Store
