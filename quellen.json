@@ -1,22 +1,40 @@
 {
-  "hinweis": "Verzeichnis der bereits zu Fragen verarbeiteten Materialien. Wird von /neue-fragen gepflegt.",
+  "hinweis": "Verzeichnis der bereits zu Fragen verarbeiteten Materialien. Wird von /neue-fragen gepflegt. Eine Datei kann mehrere Vorlesungen enthalten: dann steht jede verarbeitete Einheit unter 'einheiten'.",
   "quellen": [
     {
-      "datei": "ABWL Vorlesungsfolien WS 26/27, Vorlesungen 1–2",
-      "drive_id": null,
-      "drive_geaendert": null,
+      "datei": "FH/BWL/ABWL_WS 26-27_Oec.pdf",
+      "onedrive_id": "9F60B120118A338F!s2dca25991fb8416ca71389f71e07d61e",
+      "geaendert": "2026-11-05T12:43:16Z",
       "teilbereich": "BWL",
-      "fragendatei": "fragen/bwl_v01-v02.json",
-      "id_praefixe": ["bwl-v01", "bwl-v02"],
+      "einheiten": [
+        {
+          "einheit": "V01 Grundlagen der ABWL",
+          "folien": "bis 19",
+          "fragendatei": "fragen/bwl_v01-v02.json",
+          "id_praefix": "bwl-v01"
+        },
+        {
+          "einheit": "V02 Typologie und Ziele des Unternehmens",
+          "folien": "bis 47",
+          "fragendatei": "fragen/bwl_v01-v02.json",
+          "id_praefix": "bwl-v02"
+        }
+      ],
       "verarbeitet_am": "2026-12-03"
     },
     {
-      "datei": "Fragenkatalog Modul G01/LB01 Pflanzliche Lebensmittel (Stand 01.12.)",
-      "drive_id": null,
-      "drive_geaendert": null,
+      "datei": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+      "onedrive_id": "9F60B120118A338F!se8ed518eb4904aab8627acd4336bdebe",
+      "geaendert": "2026-11-17T15:04:53Z",
       "teilbereich": "Lebensmittellehre (pflanzlich)",
-      "fragendatei": "fragen/lm-pflanzlich_test.json",
-      "id_praefixe": ["lmp-getreide", "lmp-kartoffel"],
+      "einheiten": [
+        {
+          "einheit": "Testlauf Fragenkatalog (Getreide, Kartoffel)",
+          "folien": "Nr. 19–20, 27–28, 33, 43–45",
+          "fragendatei": "fragen/lm-pflanzlich_test.json",
+          "id_praefix": "lmp-getreide, lmp-kartoffel"
+        }
+      ],
       "verarbeitet_am": "2026-12-03"
     }
   ]

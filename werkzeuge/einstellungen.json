@@ -1,7 +1,24 @@
 {
-  "drive_ordner_name": "FH",
-  "drive_ordner_id": null,
-  "materialuebersicht_id": "1zZMjWmviXIFrMBELAKt2IGV4oX733Q-tWNLw5Zsvfgo",
+  "quelle": "OneDrive über den Microsoft-365-Connector",
+  "onedrive": {
+    "drive_id": "9F60B120118A338F",
+    "ordner_id": "9F60B120118A338F!s49699ace450b40d99fd139789bedc911",
+    "ordner_pfad": "FH"
+  },
+  "ordner_zu_teilbereich": {
+    "FH/BWL": "BWL",
+    "FH/Chemie": "Chemie",
+    "FH/Kommunizieren und Beraten": "Kommunizieren und Beraten",
+    "FH/Lebensmittellehre/pflanzlich": "Lebensmittellehre (pflanzlich)",
+    "FH/Lebensmittellehre/tierisch": "Lebensmittellehre (tierisch)",
+    "FH/Lebensmittellehre/Allgemein": "nachfragen: pflanzlich oder tierisch",
+    "FH/Lebensmitteltechnik": "Lebensmitteltechnik",
+    "FH/Psychologie und Grundlagen Haushaltswissenschaft/Psychologie": "Psychologie",
+    "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft": "Haushaltswissenschaften"
+  },
+  "ordner_ignorieren": ["Projektanweisungen", "Anki", "übungen bearbeitet"],
+  "ergaenzend": ["Videos-Transkripte"],
+  "materialuebersicht_google_id": "1zZMjWmviXIFrMBELAKt2IGV4oX733Q-tWNLw5Zsvfgo",
   "artefakt_slug": "5e56278d-6fea-4f78-9c5d-e56f7b734d2a",
   "fragen_pro_vorlesung": 12,
   "kuerzel": {

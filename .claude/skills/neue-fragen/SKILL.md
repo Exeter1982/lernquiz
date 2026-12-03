@@ -1,15 +1,16 @@
 ---
 name: neue-fragen
-description: Holt neues Vorlesungsmaterial aus dem Google-Drive-Ordner "FH", lässt den Nutzer auswählen, erzeugt daraus Multiple-Choice-Fragen für das Lernquiz, prüft sie, baut die App neu und veröffentlicht sie. Verwenden bei "/neue-fragen", "neue Fragen", "neues Material", "Quiz aktualisieren".
+description: Holt neues Vorlesungsmaterial aus dem OneDrive-Ordner "FH", lässt den Nutzer auswählen, erzeugt daraus Multiple-Choice-Fragen für das Lernquiz, prüft sie, baut die App neu und veröffentlicht sie. Verwenden bei "/neue-fragen", "neue Fragen", "neues Material", "Quiz aktualisieren".
 ---
 
-# Neue Fragen aus Drive-Material erzeugen
+# Neue Fragen aus OneDrive-Material erzeugen
 
-Ziel: Aus neuem Vorlesungsmaterial entstehen geprüfte Multiple-Choice-Fragen im Format
-`format/fragenformat.schema.json`, die App wird neu gebaut und veröffentlicht. Der Nutzer klickt nur aus,
-welches Material verarbeitet wird. Sprache gegenüber dem Nutzer: Deutsch, per du, kurz.
+Ziel: Aus neuem Vorlesungsmaterial entstehen Multiple-Choice-Fragen im Format
+`format/fragenformat.schema.json`. Danach wird die App neu gebaut und veröffentlicht. Der Nutzer klickt nur
+aus, welches Material verarbeitet wird. Sprache gegenüber dem Nutzer: Deutsch, per du, kurz.
 
 Einstellungen stehen in `werkzeuge/einstellungen.json`. Bereits verarbeitetes Material steht in `quellen.json`.
+Ein Argument wie `/neue-fragen BWL` schränkt auf diesen Teilbereich ein.
 
 ## 1. Stand holen
 
@@ -18,70 +19,93 @@ Einstellungen stehen in `werkzeuge/einstellungen.json`. Bereits verarbeitetes Ma
 
 ## 2. Neues Material finden
 
-- Google-Drive-Connector: Ordner `drive_ordner_id` (falls `null`: Ordner mit dem Namen `drive_ordner_name`
-  suchen; die gefundene ID in `einstellungen.json` eintragen). Alle PDFs darin und in Unterordnern auflisten.
-- Die Tabelle `materialuebersicht_id` lesen (nur lesen, nie ändern). Sie ordnet Dateien einem Fach zu und
-  enthält eine Spalte „Relevanz“. Dateien mit Relevanz „niedrig“ nicht vorschlagen, außer der Nutzer will es.
-- **Neu** ist eine Datei, deren Drive-ID nicht in `quellen.json` steht. **Geändert** ist eine Datei, deren
-  Änderungsdatum neuer ist als `drive_geaendert` in `quellen.json`.
-- Findet sich der Ordner nicht: dem Nutzer sagen, dass der Ordner „FH“ im verbundenen Google-Konto nicht
-  sichtbar ist, und fragen, in welchem Konto er liegt. Nicht weiterraten.
+- **Zugriff:** Microsoft-365-Connector (OneDrive).
+  - Ordner auflisten: `read_resource` mit `file:///<drive_id>/<ordner_id>`, Unterordner ebenso.
+  - Dateien suchen: `sharepoint_search`. Er liefert `lastModifiedDateTime` und `folderPath`.
+- **Fehlt der Connector** oder findet sich der Ordner nicht: Das dem Nutzer sagen und nach dem richtigen
+  Konto fragen. Nicht weiterraten.
+- **Teilbereich:** Aus dem Ordnerpfad nach `ordner_zu_teilbereich` (längster passender Pfad gewinnt). Bei
+  „nachfragen“ den Nutzer fragen.
+  - Ordner in `ordner_ignorieren` überspringen.
+  - Ordner in `ergaenzend` (z. B. Vorlesungstranskripte) nie als eigenes Material vorschlagen, nur als
+    Ergänzung (siehe 4).
+- **Hinweise:** Jeder Fachordner kann eine Datei `ilias-stand.md` haben. Ihr Abschnitt „Neu seit dem letzten
+  Abgleich“ zeigt, was neu ist.
+- **Ganze-Semester-Dateien:** Manche PDFs enthalten das ganze Semester (z. B. BWL-Skript, 175 Folien).
+  - Das Inhaltsverzeichnis bzw. die Kapitelfolien lesen.
+  - Jede Vorlesung als eigenen Eintrag anbieten.
+  - Fertige Einheiten stehen in `quellen.json` unter `einheiten`.
+- **Neu** ist eine Datei oder Einheit, die nicht in `quellen.json` steht.
+- **Geändert** ist eine Datei, deren `lastModifiedDateTime` neuer ist als `geaendert` in `quellen.json`.
+  Dann nur die betroffenen Einheiten anbieten.
+- **Doppelte Dateien** mit gleichem Namen in anderen Ordnern (z. B. eigene bearbeitete Kopien): nur das
+  Original im Fachordner anbieten.
 
 ## 3. Nutzer wählt aus
 
-- Zuerst eine nummerierte Liste im Chat zeigen: Nr., Fach, Datei, neu/geändert, Relevanz.
-- Dann mit `AskUserQuestion` (multiSelect) auswählen lassen: bis zu 4 Fragen mit je bis zu 4 Dateien,
-  nach Fach gruppiert. Bei mehr als 16 Dateien in Runden, wichtige (Relevanz „hoch“) zuerst. Über „Other“
-  kann der Nutzer auch Nummern eintippen („1–5, 9“).
-- Nur ausgewählte Dateien weiterverarbeiten.
+- Zuerst eine nummerierte Liste im Chat zeigen: Nr., Teilbereich, Datei bzw. Vorlesung, neu/geändert.
+- Dann mit `AskUserQuestion` (multiSelect) auswählen lassen.
+  - Bis zu 4 Fragen mit je bis zu 4 Einträgen, nach Teilbereich gruppiert.
+  - Bei mehr als 16 Einträgen in Runden, die neuesten zuerst.
+  - Über „Other“ kann der Nutzer auch Nummern eintippen („1–5, 9“).
+- Nur Ausgewähltes weiterverarbeiten.
 
-## 4. Fragen erzeugen (pro Datei)
+## 4. Fragen erzeugen (pro Vorlesung)
 
-- PDF mit dem Drive-Connector herunterladen, in einen eigenen leeren Ordner im Scratchpad (nicht ins Repo).
-- Folien mit dem Read-Tool seitenweise ansehen (`pages`, höchstens 20 Seiten je Aufruf), damit auch
-  Grafiken, Tabellen und Formeln erfasst werden. Die aufgedruckte Foliennummer notieren.
-- **Regeln: exakt die aus `prompt/PROMPT-VORLAGE.md`, Abschnitt „Prompt“.** Kurz:
+- **Lesen:** Folien mit `read_resource` lesen, in Abschnitten über `startPage`/`endPage`.
+  - Jede Seite beginnt mit der **aufgedruckten Foliennummer**. Die kommt in `quelle`, nicht die PDF-Seite.
+  - Der Connector liefert nur Text. Folien, deren Aussage in einer Grafik steckt und aus dem Text nicht
+    eindeutig wird, nicht abfragen.
+  - PDFs nie ins Repository legen.
+- **Regeln:** Exakt die aus `prompt/PROMPT-VORLAGE.md`, Abschnitt „Prompt“. Kurz:
   - nur Multiple Choice: etwa ⅔ `single`, ⅓ `multi`
-  - nur abfragen, was im Material steht; `quelle` = aufgedruckte Foliennummer
-  - Rechenwege als `single` mit typischen Rechenfehlern als falschen Optionen
-  - falsche Optionen plausibel, alle Optionen gleich lang; richtige nicht die längste
+  - nur abfragen, was im Material steht
+  - Rechenwege als `single`, mit typischen Rechenfehlern als falschen Optionen
+  - falsche Optionen plausibel; alle Optionen gleich lang, die richtige nicht die längste
   - jede Option mit eigener `erklaerung`
   - `status` immer `"entwurf"`, `version` 1
-- Anzahl: `fragen_pro_vorlesung` (Richtwert), bei kurzen Foliensätzen weniger, bei sehr langen mehr.
-- Einheit: Nummer und Thema der Vorlesung, z. B. `"V03 Forschung und Entwicklung"`.
-- ID-Präfix: `kuerzel[Fach]` + `-` + Kurzform der Einheit, z. B. `bwl-v03`. IDs fortlaufend `bwl-v03-001`.
-  **Vorhandene IDs nie wiederverwenden** (vorher in `fragen/` nachsehen).
-- Datei: `fragen/<kuerzel>_<einheit-kurz>.json`, z. B. `fragen/bwl_v03.json`.
-  - Bei geändertem Material: die bestehende Datei überarbeiten.
+- **Ergänzungen:**
+  - Gibt es zum Fach einen Fragenkatalog, ihn heranziehen (Regel 8 der Vorlage).
+  - Transkripte der Vorlesung dürfen Schwerpunkte zeigen. Sie haben Hörfehler: Fakten und Zahlen immer von
+    der Folie.
+- **Anzahl:** `fragen_pro_vorlesung` als Richtwert. Bei kurzen Foliensätzen weniger, bei sehr langen mehr.
+- **Einheit:** Nummer und Thema der Vorlesung, z. B. `"V03 Forschung und Entwicklung"`.
+- **ID-Präfix:** `kuerzel[Teilbereich]` + `-` + Kurzform der Einheit, z. B. `bwl-v03`. IDs fortlaufend:
+  `bwl-v03-001`. **Vorhandene IDs nie wiederverwenden** (vorher in `fragen/` nachsehen).
+- **Datei:** `fragen/<kuerzel>_<einheit-kurz>.json`, z. B. `fragen/bwl_v03.json`.
+- **Geändertes Material:** die bestehende Datei überarbeiten.
   - Unveränderte Fragen behalten ihre ID und Version.
   - Inhaltlich geänderte Fragen: `version` + 1, `status` zurück auf `"entwurf"`.
-  - Entfallene Fragen: `status` `"verworfen"` (nicht löschen).
-- Gibt es zum Fach einen Fragenkatalog im Drive, ihn mit heranziehen (Regel 8 der Vorlage).
+  - Entfallene Fragen: `status` `"verworfen"`, nicht löschen.
 
 ## 5. Selbst prüfen
 
-- Jede Frage noch einmal gegen die Folie prüfen, die in `quelle` steht: Prüf-Prompt aus
-  `prompt/PROMPT-VORLAGE.md`. Fehler sofort korrigieren.
-- `python3 werkzeuge/pruefe_fragen.py` ausführen. Fehler beheben. Warnungen zur Länge der richtigen
+- Jede Frage noch einmal gegen die Folie prüfen, die in `quelle` steht. Dafür den Prüf-Prompt aus
+  `prompt/PROMPT-VORLAGE.md` nehmen. Fehler sofort korrigieren.
+- `python3 werkzeuge/pruefe_fragen.py` ausführen und Fehler beheben. Warnungen zur Länge der richtigen
   Option ernst nehmen und die Optionen angleichen.
 
 ## 6. App bauen und veröffentlichen
 
-- `python3 werkzeuge/baue_app.py` (bettet alle Fragen in `prototyp/index.html` ein, erneuert die Prompt-Vorlage).
-- `quellen.json` ergänzen: für jede verarbeitete Datei Name, `drive_id`, `drive_geaendert`, Fach,
-  Fragendatei, ID-Präfixe, Datum.
-- Commit mit einer Nachricht wie `Neue Fragen: BWL V03, V04 (24 Fragen)` und Push auf den aktuellen Branch.
-- Artefakt aktualisieren: `get_artifact` mit `artefakt_slug` für die aktuelle Version, dann `publish_files`
-  mit `slug`, `base_version` und der Datei `prototyp/index.html` als `index.html`. Ist das Artefakt
-  geteilt, `shared_live` mit dem Wert aus `get_artifact` mitgeben.
+- `python3 werkzeuge/baue_app.py`. Das bettet alle Fragen in `prototyp/index.html` ein und erneuert die
+  Prompt-Vorlage.
+- `quellen.json` ergänzen: Datei (Pfad ab `FH/`), `onedrive_id`, `geaendert`, Teilbereich, verarbeitete
+  `einheiten` (mit Folienbereich, Fragendatei, ID-Präfix), Datum.
+- Commit mit einer Nachricht wie `Neue Fragen: BWL V03, V04 (24 Fragen)`. Push auf den aktuellen Branch.
+  - Ist das nicht `main`: einen Pull Request nach `main` anlegen.
+  - Hat der Nutzer zugestimmt, ihn direkt zusammenführen.
+- Artefakt aktualisieren:
+  1. `get_artifact` mit `artefakt_slug` aufrufen, um die aktuelle Version zu holen.
+  2. `publish_files` mit `slug`, `base_version` und `prototyp/index.html` als `index.html`.
+  3. Ist das Artefakt geteilt, `shared_live` mit dem Wert aus `get_artifact` mitgeben.
 
 ## 7. Rückmeldung an den Nutzer
 
 Kurz auf Deutsch:
 
-- je Datei: Anzahl der Fragen und Einheit
+- je Vorlesung: Anzahl der Fragen
 - Fragen mit `beleg: "fachwissen"`, die besonders geprüft werden sollten
-- Warnungen der Prüfung
+- übersprungene Grafik-Folien, falls wichtig
 - der Link zur App
 
 Alle neuen Fragen sind Entwürfe, bis der Nutzer sie freigibt.
@@ -89,5 +113,5 @@ Alle neuen Fragen sind Entwürfe, bis der Nutzer sie freigibt.
 ## Grenzen
 
 - Nie bei ILIAS oder anderen Diensten anmelden und nie nach Passwörtern fragen.
-- Die Tabelle „Materialübersicht“ und andere Drive-Dateien nur lesen.
-- Material (PDFs) nie ins Repository einchecken, nur die erzeugten Fragen.
+- In OneDrive und Google Drive **nur lesen**. Nichts hochladen, umbenennen, verschieben oder löschen.
+- Material (PDFs, Transkripte) nie ins Repository einchecken, nur die erzeugten Fragen.

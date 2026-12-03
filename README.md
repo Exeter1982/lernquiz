@@ -14,13 +14,13 @@ Multiple-Choice-Training nach Teilbereichen, erzeugt aus Vorlesungsmaterial. All
 | `quellen.json` | Welche Materialien schon verarbeitet wurden |
 | `werkzeuge/pruefe_fragen.py` | Prüft alle Fragendateien |
 | `werkzeuge/baue_app.py` | Prüft und bettet die Fragen in die App ein, erneuert die Prompt-Vorlage |
-| `werkzeuge/einstellungen.json` | Drive-Ordner, Materialübersicht, Artefakt, ID-Kürzel |
+| `werkzeuge/einstellungen.json` | OneDrive-Ordner, Zuordnung Ordner → Teilbereich, Artefakt, ID-Kürzel |
 | `.claude/skills/neue-fragen/` | Ablauf für Claude Code: `/neue-fragen` |
 
 ## Neue Fragen
 
-**Automatisch:** In Claude Code (Sitzung mit diesem Repository und Google Drive) `/neue-fragen` eingeben.
-Claude zeigt neues Material aus dem Drive-Ordner „FH“. Du wählst aus. Dann erzeugt Claude die Fragen,
+**Automatisch:** In Claude Code (Sitzung mit diesem Repository und dem Microsoft-365-Connector für OneDrive) `/neue-fragen` eingeben.
+Claude zeigt neues Material aus dem OneDrive-Ordner „FH“. Du wählst aus. Dann erzeugt Claude die Fragen,
 prüft sie, baut die App neu und veröffentlicht sie.
 
 **Von Hand:** In der App „Neue Fragen von Hand mit KI erzeugen“ aufklappen und den drei Schritten folgen.
