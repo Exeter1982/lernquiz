@@ -1,0 +1,493 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Psychologie",
+  "material": {
+    "titel": "Psychologie (Modul G3) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-14",
+    "hinweis": "Die Folien haben keine aufgedruckten Nummern; „quelle“ nennt den Folientitel."
+  },
+  "fragen": [
+    {
+      "id": "psy-t04-001",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Wie definiert Allport (1954) die Sozialpsychologie?",
+      "optionen": [
+        {
+          "text": "Erklärt, wie andere Menschen Denken, Fühlen und Handeln beeinflussen",
+          "korrekt": true,
+          "erklaerung": "Durch ihre tatsächliche, vorgestellte oder implizite Anwesenheit."
+        },
+        {
+          "text": "Lehre von den sozialen Problemen einer Gesellschaft",
+          "korrekt": false,
+          "erklaerung": "Das ist eher Soziologie bzw. Sozialarbeit."
+        },
+        {
+          "text": "Erforschung psychischer Störungen in Gruppen",
+          "korrekt": false,
+          "erklaerung": "Davon spricht die Definition nicht."
+        },
+        {
+          "text": "Wissenschaft vom Lernen durch Beobachtung anderer",
+          "korrekt": false,
+          "erklaerung": "Das ist Beobachtungslernen, ein Teil der Lernpsychologie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Definition Sozialpsychologie“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-002",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Eine Person isst allein, stellt sich aber vor, wie ihre Freund:innen ihr Essen beurteilen würden, und wählt deshalb anders. Welche Form der Anwesenheit ist das?",
+      "optionen": [
+        {
+          "text": "Vorgestellte Anwesenheit",
+          "korrekt": true,
+          "erklaerung": "Die Person stellt sich vor, dass andere sie beobachten."
+        },
+        {
+          "text": "Tatsächliche Anwesenheit",
+          "korrekt": false,
+          "erklaerung": "Dafür müssten andere wirklich da sein."
+        },
+        {
+          "text": "Implizite Anwesenheit",
+          "korrekt": false,
+          "erklaerung": "Dabei wirken verinnerlichte Normen, ohne an konkrete Personen zu denken."
+        },
+        {
+          "text": "Fehlende Anwesenheit",
+          "korrekt": false,
+          "erklaerung": "Diese Form gibt es in der Definition nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Definition: Beispiel Ernährung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-003",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Jemand isst zum Frühstück wie selbstverständlich Brot, weil man das „eben so macht“. Welche Form der Anwesenheit anderer wirkt hier?",
+      "optionen": [
+        {
+          "text": "Implizite Anwesenheit",
+          "korrekt": true,
+          "erklaerung": "Verinnerlichte soziale Normen wirken, ohne an konkrete Personen zu denken."
+        },
+        {
+          "text": "Tatsächliche Anwesenheit",
+          "korrekt": false,
+          "erklaerung": "Es ist niemand anwesend."
+        },
+        {
+          "text": "Vorgestellte Anwesenheit",
+          "korrekt": false,
+          "erklaerung": "Die Person denkt nicht an konkrete Beobachter."
+        },
+        {
+          "text": "Keine; das ist reine Gewohnheit ohne sozialen Einfluss",
+          "korrekt": false,
+          "erklaerung": "Laut Folie ist das ein Beispiel für implizite Anwesenheit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Definition: Beispiel Ernährung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-004",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Was sind soziale Normen (Cialdini & Trost 1998)?",
+      "optionen": [
+        {
+          "text": "Geteilte Regeln und Standards einer Gruppe",
+          "korrekt": true,
+          "erklaerung": "Sie beeinflussen das Verhalten der Mitglieder und zeigen, was üblich oder erwünscht ist."
+        },
+        {
+          "text": "Gesetzlich festgelegte Verhaltensregeln mit Strafen",
+          "korrekt": false,
+          "erklaerung": "Soziale Normen sind nicht unbedingt Gesetze."
+        },
+        {
+          "text": "Angeborene Verhaltensweisen aller Menschen",
+          "korrekt": false,
+          "erklaerung": "Sie werden in einer Gruppe geteilt und gelernt."
+        },
+        {
+          "text": "Persönliche Vorlieben einzelner Menschen",
+          "korrekt": false,
+          "erklaerung": "Normen sind geteilt, nicht individuell."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Definition Soziale Normen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-005",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "In der Kantine wählen die meisten Kolleg:innen ein vegetarisches Gericht. Welche Norm ist das?",
+      "optionen": [
+        {
+          "text": "Deskriptive Norm",
+          "korrekt": true,
+          "erklaerung": "Sie beschreibt, was andere tatsächlich tun."
+        },
+        {
+          "text": "Injunktive Norm",
+          "korrekt": false,
+          "erklaerung": "Sie beschreibt, was man tun sollte."
+        },
+        {
+          "text": "Gesetzliche Norm",
+          "korrekt": false,
+          "erklaerung": "Es gibt kein Gesetz dazu."
+        },
+        {
+          "text": "Persönliche Norm",
+          "korrekt": false,
+          "erklaerung": "Es geht um das Verhalten der Gruppe."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Deskriptiv vs. injunktiv“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-006",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Was beschreiben injunktive Normen?",
+      "optionen": [
+        {
+          "text": "Wie man sich verhalten sollte",
+          "korrekt": true,
+          "erklaerung": "Soziale Erwartungen, z. B. möglichst wenig Essen wegzuwerfen."
+        },
+        {
+          "text": "Wie sich die meisten tatsächlich verhalten",
+          "korrekt": false,
+          "erklaerung": "Das sind deskriptive Normen."
+        },
+        {
+          "text": "Wie sich eine Person allein verhält",
+          "korrekt": false,
+          "erklaerung": "Normen beziehen sich auf Gruppen."
+        },
+        {
+          "text": "Welche Strafen auf ein Verhalten folgen",
+          "korrekt": false,
+          "erklaerung": "Das gehört zur operanten Konditionierung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Deskriptiv vs. injunktiv“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-007",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "multi",
+      "frage": "Welche Funktionen haben soziale Normen laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Orientierung, besonders bei Unsicherheit",
+          "korrekt": true,
+          "erklaerung": "Z. B. als Gast bei einer fremden Familie."
+        },
+        {
+          "text": "Zugehörigkeit: Anerkennung erhalten, Ablehnung vermeiden",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Verhaltenssteuerung, besonders wenn Normen präsent sind",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Schutz vor jeder Form von Gruppendruck",
+          "korrekt": false,
+          "erklaerung": "Normen üben eher Einfluss aus."
+        },
+        {
+          "text": "Ersatz für eigene Bedürfnisse",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Funktionen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-008",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Was ergab die Meta-Analyse von Robinson et al. (2014) zu Verzehrnormen?",
+      "optionen": [
+        {
+          "text": "Hohe Verzehrnormen führten zu höherer Nahrungsaufnahme",
+          "korrekt": true,
+          "erklaerung": "Niedrige Verzehrnormen im Mittel zu geringerer."
+        },
+        {
+          "text": "Verzehrnormen hatten keinen Einfluss auf die Menge",
+          "korrekt": false,
+          "erklaerung": "Sie beeinflussten die Menge."
+        },
+        {
+          "text": "Hohe Verzehrnormen führten zu geringerer Nahrungsaufnahme",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt."
+        },
+        {
+          "text": "Nur Kinder ließen sich von Verzehrnormen beeinflussen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Review und Meta-Analyse von Robinson et al. (2014)“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-009",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Was besagt die soziale Erleichterung (Zajonc 1965)?",
+      "optionen": [
+        {
+          "text": "Leistungsplus bei leichten, Leistungsminus bei schweren Aufgaben",
+          "korrekt": true,
+          "erklaerung": "Durch Zuschauer. Andere erhöhen die Aktivierung und begünstigen gut eingeübte Reaktionen."
+        },
+        {
+          "text": "Zuschauer verbessern die Leistung bei jeder Aufgabe",
+          "korrekt": false,
+          "erklaerung": "Bei schwierigen Aufgaben kann sie sinken (soziale Hemmung)."
+        },
+        {
+          "text": "Zuschauer verschlechtern die Leistung bei jeder Aufgabe",
+          "korrekt": false,
+          "erklaerung": "Bei einfachen Aufgaben kann sie steigen."
+        },
+        {
+          "text": "Zuschauer haben keinen Einfluss auf die Leistung",
+          "korrekt": false,
+          "erklaerung": "Die Anwesenheit anderer wirkt auf die Leistung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Soziale Erleichterung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-010",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Bei welcher Aufgabe ist laut sozialer Erleichterung eher eine bessere Leistung vor Publikum zu erwarten?",
+      "optionen": [
+        {
+          "text": "Möglichst oft eine 1-kg-Hantel heben",
+          "korrekt": true,
+          "erklaerung": "Einfache, gut gelernte Aufgabe."
+        },
+        {
+          "text": "Von 1013 in 27er-Schritten herunterzählen",
+          "korrekt": false,
+          "erklaerung": "Schwierige, wenig geübte Aufgabe: eher soziale Hemmung."
+        },
+        {
+          "text": "Eine neue Fremdsprache zum ersten Mal sprechen",
+          "korrekt": false,
+          "erklaerung": "Wenig geübte Aufgabe: eher soziale Hemmung."
+        },
+        {
+          "text": "Ein unbekanntes Rätsel lösen",
+          "korrekt": false,
+          "erklaerung": "Schwierige Aufgabe: eher soziale Hemmung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Soziale Erleichterung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-011",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Was ergab die Meta-Analyse von Ruddock et al. (2019) zum Essen in Gesellschaft?",
+      "optionen": [
+        {
+          "text": "Mit Freund:innen wurde mehr gegessen als allein",
+          "korrekt": true,
+          "erklaerung": "Mit Fremden oder Bekannten zeigte sich kein signifikanter Unterschied."
+        },
+        {
+          "text": "Mit Fremden wurde deutlich mehr gegessen als allein",
+          "korrekt": false,
+          "erklaerung": "Hier gab es keinen signifikanten Unterschied."
+        },
+        {
+          "text": "Allein wurde mehr gegessen als in Gesellschaft",
+          "korrekt": false,
+          "erklaerung": "Mit Freund:innen wurde mehr gegessen."
+        },
+        {
+          "text": "In Gesellschaft wurde immer weniger gegessen",
+          "korrekt": false,
+          "erklaerung": "Mit Freund:innen wurde mehr gegessen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Ruddock et al. (2019): Review und Meta-Analyse“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-012",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Was ist kognitive Dissonanz nach Festinger (1957)?",
+      "optionen": [
+        {
+          "text": "Unangenehme Spannung durch Widersprüche zwischen Kognitionen oder Verhalten",
+          "korrekt": true,
+          "erklaerung": "Sie motiviert dazu, die Dissonanz zu verringern."
+        },
+        {
+          "text": "Angenehmes Gefühl, wenn Überzeugung und Verhalten übereinstimmen",
+          "korrekt": false,
+          "erklaerung": "Das wäre Konsistenz, keine Dissonanz."
+        },
+        {
+          "text": "Unfähigkeit, Veränderungen im Blickfeld zu bemerken",
+          "korrekt": false,
+          "erklaerung": "Das ist Veränderungsblindheit."
+        },
+        {
+          "text": "Leistungssteigerung durch die Anwesenheit anderer",
+          "korrekt": false,
+          "erklaerung": "Das ist soziale Erleichterung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Kognitive Dissonanz“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-013",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Jemand isst Fleisch, obwohl ihm Tierwohl wichtig ist, und denkt: „Mein eigener Fleischkonsum macht kaum einen Unterschied.“ Welche Strategie der Dissonanzreduktion ist das?",
+      "optionen": [
+        {
+          "text": "Trivialisierung des Widerspruchs",
+          "korrekt": true,
+          "erklaerung": "Der Widerspruch wird kleingeredet."
+        },
+        {
+          "text": "Verhalten verändern",
+          "korrekt": false,
+          "erklaerung": "Dann würde er weniger oder kein Fleisch essen."
+        },
+        {
+          "text": "Einstellung verändern",
+          "korrekt": false,
+          "erklaerung": "Z. B. „Tierwohl ist mir doch nicht so wichtig.“"
+        },
+        {
+          "text": "Widersprüchliche Informationen vermeiden",
+          "korrekt": false,
+          "erklaerung": "Z. B. keine Berichte über Tierhaltung ansehen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Möglichkeiten der Dissonanzreduktion“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t04-014",
+      "einheit": "T04 Sozialpsychologie",
+      "typ": "single",
+      "frage": "Was zeigte das Experiment von Loughnan et al. (2010) nach dem Verzehr von Beef Jerky (statt Cashews)?",
+      "optionen": [
+        {
+          "text": "Weniger Tierarten wurden als moralisch schutzwürdig eingestuft",
+          "korrekt": true,
+          "erklaerung": "Im Mittel 13,5 statt 17,3 von 27."
+        },
+        {
+          "text": "Die Schmerzfähigkeit der Kuh wurde deutlich geringer eingeschätzt",
+          "korrekt": false,
+          "erklaerung": "Hier zeigte sich kein signifikanter Unterschied."
+        },
+        {
+          "text": "Mehr Tierarten wurden als moralisch schutzwürdig eingestuft",
+          "korrekt": false,
+          "erklaerung": "Es waren weniger."
+        },
+        {
+          "text": "Der Dissonanzprozess wurde direkt nachgewiesen",
+          "korrekt": false,
+          "erklaerung": "Das Experiment weist den Prozess nicht unmittelbar nach."
+        }
+      ],
+      "schwierigkeit": 3,
+      "niveau": "verstehen",
+      "quelle": "Folie „Experiment von Loughnan et al. (2010)“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

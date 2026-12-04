@@ -1,0 +1,494 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Psychologie",
+  "material": {
+    "titel": "Psychologie (Modul G3) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-19",
+    "hinweis": "Die Folien haben keine aufgedruckten Nummern; „quelle“ nennt den Folientitel."
+  },
+  "fragen": [
+    {
+      "id": "psy-t02-001",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Was ist Aufmerksamkeit laut Definition (Dorsch)?",
+      "optionen": [
+        {
+          "text": "Die Fähigkeit, Informationen auszuwählen und andere zu ignorieren",
+          "korrekt": true,
+          "erklaerung": "Als Grundlage für Wahrnehmung, Denken und Handeln."
+        },
+        {
+          "text": "Die Fähigkeit, alle Informationen gleichzeitig zu verarbeiten",
+          "korrekt": false,
+          "erklaerung": "Aufmerksamkeit ist gerade selektiv."
+        },
+        {
+          "text": "Die Umwandlung von Reizen in elektrische Signale",
+          "korrekt": false,
+          "erklaerung": "Das ist Transduktion."
+        },
+        {
+          "text": "Die Fähigkeit, Informationen langfristig zu speichern",
+          "korrekt": false,
+          "erklaerung": "Das ist Gedächtnis."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie „Definition Aufmerksamkeit“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-002",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Was beschreibt die Veränderungsblindheit (change blindness)?",
+      "optionen": [
+        {
+          "text": "Übersehen großer Veränderungen, wenn man woanders hinschaut",
+          "korrekt": true,
+          "erklaerung": "Zum Zeitpunkt des Wechsels nicht auf den Ort der Veränderung gerichtet."
+        },
+        {
+          "text": "Eine angeborene Störung des Farbensehens",
+          "korrekt": false,
+          "erklaerung": "Change blindness betrifft gesunde Menschen."
+        },
+        {
+          "text": "Ein Ausfall des Sehens im peripheren Gesichtsfeld",
+          "korrekt": false,
+          "erklaerung": "Das ähnelt der Ninio-Auslöschungsillusion."
+        },
+        {
+          "text": "Das Ergänzen fehlender Konturen zu einem Objekt",
+          "korrekt": false,
+          "erklaerung": "Das ist Wahrnehmungsorganisation."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Change blindness“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-003",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Wie funktioniert die Flicker-Aufgabe?",
+      "optionen": [
+        {
+          "text": "Zwei fast gleiche Bilder wechseln sich ab, dazwischen ein Störreiz",
+          "korrekt": true,
+          "erklaerung": "Der irrelevante Reiz (Distraktor oder Maskierung) provoziert Veränderungsblindheit."
+        },
+        {
+          "text": "Ein Bild wird immer schneller ein- und ausgeblendet",
+          "korrekt": false,
+          "erklaerung": "Es sind zwei Bilder, die sich in einem Detail unterscheiden."
+        },
+        {
+          "text": "Zwei Bilder werden nebeneinander gezeigt und verglichen",
+          "korrekt": false,
+          "erklaerung": "Sie werden abwechselnd gezeigt, mit Störreiz dazwischen."
+        },
+        {
+          "text": "Ein Video zeigt mehrere Personen, die sich bewegen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eher das Whodunnit-Video."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Change blindness: Flicker-Aufgabe“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-004",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Jemand riecht Vanille. Welche Art der Wahrnehmung ist das?",
+      "optionen": [
+        {
+          "text": "Olfaktorisch",
+          "korrekt": true,
+          "erklaerung": "Riechen mit der Nase, chemischer Reiz."
+        },
+        {
+          "text": "Gustatorisch",
+          "korrekt": false,
+          "erklaerung": "Das ist Schmecken mit der Zunge."
+        },
+        {
+          "text": "Taktil",
+          "korrekt": false,
+          "erklaerung": "Das ist Tasten bzw. Fühlen mit der Haut."
+        },
+        {
+          "text": "Auditiv",
+          "korrekt": false,
+          "erklaerung": "Das ist Hören mit den Ohren."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie „Arten der Wahrnehmung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-005",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Welcher Stimulus liegt der auditiven Wahrnehmung zugrunde?",
+      "optionen": [
+        {
+          "text": "Schallwellen (physikalisch)",
+          "korrekt": true,
+          "erklaerung": "Hören mit den Ohren."
+        },
+        {
+          "text": "Elektromagnetische Strahlung (physikalisch)",
+          "korrekt": false,
+          "erklaerung": "Grundlage der visuellen Wahrnehmung."
+        },
+        {
+          "text": "Mechanische Stimuli (physikalisch)",
+          "korrekt": false,
+          "erklaerung": "Grundlage der taktilen Wahrnehmung."
+        },
+        {
+          "text": "Flüchtige Substanzen (chemisch)",
+          "korrekt": false,
+          "erklaerung": "Grundlage der olfaktorischen Wahrnehmung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Arten der Wahrnehmung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-006",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Was kennzeichnet die Top-down-Verarbeitung?",
+      "optionen": [
+        {
+          "text": "Sie ist wissensgesteuert: Vorwissen und Erwartungen prägen die Deutung",
+          "korrekt": true,
+          "erklaerung": "Ebenso Erfahrungen und Kontext."
+        },
+        {
+          "text": "Sie ist reizgesteuert: einzelne Reizmerkmale werden zusammengefügt",
+          "korrekt": false,
+          "erklaerung": "Das ist Bottom-up."
+        },
+        {
+          "text": "Sie läuft immer erst nach der Bottom-up-Verarbeitung ab",
+          "korrekt": false,
+          "erklaerung": "Beide Prozesse wirken zusammen, nicht strikt nacheinander."
+        },
+        {
+          "text": "Sie wandelt Reize in elektrische Signale um",
+          "korrekt": false,
+          "erklaerung": "Das ist die Transduktion."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Prozess der Wahrnehmung: Zwei Verarbeitungsrichtungen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-007",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Bottom-up- und Top-down-Verarbeitung treffen zu?",
+      "optionen": [
+        {
+          "text": "Bottom-up geht von den aufgenommenen Sinnesreizen aus",
+          "korrekt": true,
+          "erklaerung": "Reizgesteuert."
+        },
+        {
+          "text": "Top-down wird von Wissen, Erfahrungen und Erwartungen beeinflusst",
+          "korrekt": true,
+          "erklaerung": "Wissensgesteuert."
+        },
+        {
+          "text": "Beide wirken bei der Wahrnehmung typischerweise zusammen",
+          "korrekt": true,
+          "erklaerung": "Sie sind nicht unabhängig voneinander."
+        },
+        {
+          "text": "Beide laufen strikt nacheinander ab",
+          "korrekt": false,
+          "erklaerung": "Sie sind nicht zeitlich strikt aufeinanderfolgend."
+        },
+        {
+          "text": "Top-down kommt nur bei optischen Täuschungen vor",
+          "korrekt": false,
+          "erklaerung": "Top-down wirkt bei jeder Wahrnehmung mit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Prozess der Wahrnehmung: Zwei Verarbeitungsrichtungen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-008",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Was bezeichnet „Transduktion“ im Wahrnehmungsprozess?",
+      "optionen": [
+        {
+          "text": "Umwandlung von Reizen in elektrische Signale",
+          "korrekt": true,
+          "erklaerung": "Am Rezeptor. Danach folgt die neuronale Verarbeitung."
+        },
+        {
+          "text": "Zusammensetzen von Formen zu einem Objekt",
+          "korrekt": false,
+          "erklaerung": "Das ist ein späterer Schritt der Verarbeitung."
+        },
+        {
+          "text": "Auswahl relevanter Informationen",
+          "korrekt": false,
+          "erklaerung": "Das ist Aufmerksamkeit."
+        },
+        {
+          "text": "Einfluss von Vorwissen auf die Deutung",
+          "korrekt": false,
+          "erklaerung": "Das ist Top-down-Verarbeitung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Prozess der Wahrnehmung: Bottom up“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-009",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Was zeigt die Checker-Shadow-Illusion (Adelson 1995)?",
+      "optionen": [
+        {
+          "text": "Gleiche Helligkeiten wirken je nach Kontext unterschiedlich",
+          "korrekt": true,
+          "erklaerung": "Vermuteter Schatten wird bei der Wahrnehmung berücksichtigt."
+        },
+        {
+          "text": "Das Auge kann Helligkeiten objektiv messen",
+          "korrekt": false,
+          "erklaerung": "Die Wahrnehmung ist keine 1:1-Abbildung."
+        },
+        {
+          "text": "Fehlende Konturen werden zu Objekten ergänzt",
+          "korrekt": false,
+          "erklaerung": "Das zeigt das Würfel-Beispiel."
+        },
+        {
+          "text": "Kultur beeinflusst die Deutung mehrdeutiger Bilder",
+          "korrekt": false,
+          "erklaerung": "Das zeigen kulturelle Einflüsse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Einfluss von Kontext und Erwartungen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-010",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Warum sahen Menschen das Kleid bei #dressgate in unterschiedlichen Farben?",
+      "optionen": [
+        {
+          "text": "Sie hatten unterschiedliche Annahmen über die Beleuchtung",
+          "korrekt": true,
+          "erklaerung": "Dieselbe Abbildung wurde deshalb unterschiedlich farbig wahrgenommen."
+        },
+        {
+          "text": "Ihre Bildschirme zeigten unterschiedliche Farben",
+          "korrekt": false,
+          "erklaerung": "Es war dieselbe Abbildung."
+        },
+        {
+          "text": "Ein Teil der Menschen war farbenblind",
+          "korrekt": false,
+          "erklaerung": "Auch Normalsichtige sahen unterschiedliche Farben."
+        },
+        {
+          "text": "Sie hatten das Kleid unterschiedlich lange angesehen",
+          "korrekt": false,
+          "erklaerung": "Entscheidend waren die Annahmen über das Licht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „#dressgate“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-011",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Welche biologische Grenze der visuellen Wahrnehmung nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Wir sehen nur einen kleinen Ausschnitt des elektromagnetischen Spektrums",
+          "korrekt": true,
+          "erklaerung": "Z. B. weder UV- noch Infrarotlicht."
+        },
+        {
+          "text": "Wir können nur drei Farben unterscheiden",
+          "korrekt": false,
+          "erklaerung": "Wir unterscheiden viele Farben."
+        },
+        {
+          "text": "Wir sehen nur Objekte, die sich bewegen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts auf der Folie."
+        },
+        {
+          "text": "Wir sehen im peripheren Gesichtsfeld schärfer als zentral",
+          "korrekt": false,
+          "erklaerung": "Im peripheren Gesichtsfeld werden Punkte teils gar nicht wahrgenommen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Biologische Möglichkeiten und Grenzen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "UV und Infrarot als Beispiele sind allgemeines Wissen."
+    },
+    {
+      "id": "psy-t02-012",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Wie objektiv ist die menschliche Wahrnehmung laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Sie ist ein aktiver, konstruktiver Prozess",
+          "korrekt": true,
+          "erklaerung": "Informationen werden ausgewählt, verarbeitet und interpretiert."
+        },
+        {
+          "text": "Sie ist eine 1:1-Abbildung der Umwelt",
+          "korrekt": false,
+          "erklaerung": "Genau das ist sie nicht."
+        },
+        {
+          "text": "Sie hängt allein von den Sinnesorganen ab",
+          "korrekt": false,
+          "erklaerung": "Auch Kontext, Vorwissen, Erwartungen und Kultur spielen mit."
+        },
+        {
+          "text": "Sie ist bei allen Menschen völlig gleich",
+          "korrekt": false,
+          "erklaerung": "Kulturelle Erfahrungen und Erwartungen unterscheiden sich."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Fazit: Wie objektiv ist die menschliche Wahrnehmung?“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-013",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Welches Ergebnis hatte die „Studie der Woche“ mit 179 Kindern (8–10 Jahre) und identischen Joghurt-Snacks?",
+      "optionen": [
+        {
+          "text": "Mit „Gesund + Spaß“-Etikett schmeckte der Snack am besten",
+          "korrekt": true,
+          "erklaerung": "Im Vergleich zu neutralem oder reinem Gesundheits-Etikett."
+        },
+        {
+          "text": "Mit neutralem Etikett schmeckte der Snack am besten",
+          "korrekt": false,
+          "erklaerung": "Er wurde schlechter bewertet als mit „Gesund + Spaß“."
+        },
+        {
+          "text": "Mit reinem Gesundheits-Etikett schmeckte er am besten",
+          "korrekt": false,
+          "erklaerung": "Er wurde schlechter bewertet als mit „Gesund + Spaß“."
+        },
+        {
+          "text": "Die Verpackung hatte keinen Einfluss auf das Urteil",
+          "korrekt": false,
+          "erklaerung": "Sie hatte einen Einfluss."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Studie der Woche“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t02-014",
+      "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+      "typ": "single",
+      "frage": "Was ergab die Metaanalyse von Packer et al. (2022) zu Figuren auf Kinderlebensmitteln?",
+      "optionen": [
+        {
+          "text": "Figuren führten zu höherer Geschmackspräferenz",
+          "korrekt": true,
+          "erklaerung": "Visuelle Verpackungshinweise beeinflussen die Geschmacksbewertung."
+        },
+        {
+          "text": "Figuren hatten keinen messbaren Einfluss",
+          "korrekt": false,
+          "erklaerung": "Der Unterschied war signifikant."
+        },
+        {
+          "text": "Figuren senkten die Geschmackspräferenz",
+          "korrekt": false,
+          "erklaerung": "Sie erhöhten sie."
+        },
+        {
+          "text": "Figuren wirkten nur bei gesunden Lebensmitteln",
+          "korrekt": false,
+          "erklaerung": "Untersucht wurden ernährungsphysiologisch ungünstige Lebensmittel."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Was zeigt die Forschung insgesamt?“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

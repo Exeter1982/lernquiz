@@ -1,0 +1,498 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Psychologie",
+  "material": {
+    "titel": "Psychologie (Modul G3) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-01",
+    "hinweis": "Die Folien haben keine aufgedruckten Nummern; „quelle“ nennt den Folientitel."
+  },
+  "fragen": [
+    {
+      "id": "psy-t03-001",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Wie wird „Lernen“ in der Vorlesung definiert (Dorsch)?",
+      "optionen": [
+        {
+          "text": "Relativ langfristige Veränderung im Verhaltenspotenzial durch Erfahrung",
+          "korrekt": true,
+          "erklaerung": "Prozesse, die dazu führen."
+        },
+        {
+          "text": "Kurzfristige Verhaltensänderung durch Müdigkeit oder Drogen",
+          "korrekt": false,
+          "erklaerung": "Lernen ist relativ langfristig und beruht auf Erfahrung."
+        },
+        {
+          "text": "Angeborene Reaktion auf einen bestimmten Reiz",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Reflex, nichts Gelerntes."
+        },
+        {
+          "text": "Auswahl von Informationen bei gleichzeitiger Ausblendung anderer",
+          "korrekt": false,
+          "erklaerung": "Das ist Aufmerksamkeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Definition Lernen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-002",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Was ist in Pawlows Experiment das Futter?",
+      "optionen": [
+        {
+          "text": "Der unkonditionierte Stimulus (US)",
+          "korrekt": true,
+          "erklaerung": "Es löst ohne Lernen Speichelfluss aus."
+        },
+        {
+          "text": "Der neutrale Stimulus (NS)",
+          "korrekt": false,
+          "erklaerung": "Das ist die Glocke vor dem Lernen."
+        },
+        {
+          "text": "Der konditionierte Stimulus (CS)",
+          "korrekt": false,
+          "erklaerung": "Das ist die Glocke nach dem Lernen."
+        },
+        {
+          "text": "Die konditionierte Reaktion (CR)",
+          "korrekt": false,
+          "erklaerung": "Das ist der Speichelfluss auf die Glocke."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Pawlows Experiment“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-003",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Eine Person isst immer Chips beim Serienabend. Nun bekommt sie schon beim Serienbeginn Lust auf Chips. Was ist der Serienbeginn jetzt?",
+      "optionen": [
+        {
+          "text": "Konditionierter Stimulus (CS)",
+          "korrekt": true,
+          "erklaerung": "Vorher neutral, durch Paarung mit dem Chipsgeschmack bedeutsam geworden."
+        },
+        {
+          "text": "Unkonditionierter Stimulus (US)",
+          "korrekt": false,
+          "erklaerung": "Das ist der Geschmack der Chips."
+        },
+        {
+          "text": "Konditionierte Reaktion (CR)",
+          "korrekt": false,
+          "erklaerung": "Das ist das Verlangen nach Chips."
+        },
+        {
+          "text": "Unkonditionierte Reaktion (UR)",
+          "korrekt": false,
+          "erklaerung": "Das ist das positive Geschmackserleben."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Relevanz im Kontext Ernährung (Beispiel)“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-004",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Was passiert bei der Löschung (Extinktion)?",
+      "optionen": [
+        {
+          "text": "Der CS kommt wiederholt ohne den US, die CR wird schwächer",
+          "korrekt": true,
+          "erklaerung": "Löschung ist nicht Vergessen; die Reaktion kann wieder auftreten."
+        },
+        {
+          "text": "Der CS wird wiederholt mit dem US gepaart",
+          "korrekt": false,
+          "erklaerung": "Das ist der Erwerb (Akquisition)."
+        },
+        {
+          "text": "Ähnliche Reize lösen ebenfalls die CR aus",
+          "korrekt": false,
+          "erklaerung": "Das ist Reizgeneralisierung."
+        },
+        {
+          "text": "Die gelernte Reaktion wird endgültig vergessen",
+          "korrekt": false,
+          "erklaerung": "Löschung ist ausdrücklich kein Vergessen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Wichtige Mechanismen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-005",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Die Person bekommt nun auch bei anderen Serien Lust auf Chips. Welcher Mechanismus ist das?",
+      "optionen": [
+        {
+          "text": "Reizgeneralisierung",
+          "korrekt": true,
+          "erklaerung": "Ähnliche Reize lösen ebenfalls die CR aus."
+        },
+        {
+          "text": "Reizdiskrimination",
+          "korrekt": false,
+          "erklaerung": "Dann käme das Verlangen nur bei der gewohnten Serie."
+        },
+        {
+          "text": "Löschung (Extinktion)",
+          "korrekt": false,
+          "erklaerung": "Dabei wird die CR schwächer."
+        },
+        {
+          "text": "Erwerb (Akquisition)",
+          "korrekt": false,
+          "erklaerung": "Damit ist der Aufbau der Verknüpfung gemeint."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Wichtige Mechanismen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-006",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Was besagt Thorndikes Effektgesetz?",
+      "optionen": [
+        {
+          "text": "Verhalten mit befriedigenden Folgen wird eher wiederholt",
+          "korrekt": true,
+          "erklaerung": "Ergebnis seiner Versuche mit Katzen in Problemkäfigen."
+        },
+        {
+          "text": "Ein neutraler Reiz löst nach Paarung eine Reaktion aus",
+          "korrekt": false,
+          "erklaerung": "Das ist klassische Konditionierung."
+        },
+        {
+          "text": "Verhalten wird durch Beobachtung anderer gelernt",
+          "korrekt": false,
+          "erklaerung": "Das ist Beobachtungslernen."
+        },
+        {
+          "text": "Jedes Verhalten wird nach einiger Zeit vergessen",
+          "korrekt": false,
+          "erklaerung": "Davon handelt das Effektgesetz nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Einführung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-007",
+      "einheit": "T03 Lernen",
+      "typ": "multi",
+      "frage": "Welche Aussagen beschreiben den Unterschied zwischen klassischer und operanter Konditionierung richtig?",
+      "optionen": [
+        {
+          "text": "Klassisch: Lernen durch Assoziation zweier Stimuli",
+          "korrekt": true,
+          "erklaerung": "Beispiel: Speichelfluss beim Glockenton."
+        },
+        {
+          "text": "Operant: Lernen durch Verknüpfung von Verhalten und Konsequenzen",
+          "korrekt": true,
+          "erklaerung": "Beispiel: Ratte drückt Hebel für Futter."
+        },
+        {
+          "text": "Klassisch betrifft unwillkürliches Verhalten wie Reflexe",
+          "korrekt": true,
+          "erklaerung": "Operant betrifft instrumentelles, oft zielgerichtetes Verhalten."
+        },
+        {
+          "text": "Operant betrifft vor allem Reflexe",
+          "korrekt": false,
+          "erklaerung": "Reflexe betreffen die klassische Konditionierung."
+        },
+        {
+          "text": "Klassische Konditionierung geht auf Skinner zurück",
+          "korrekt": false,
+          "erklaerung": "Sie geht auf Pawlow zurück; Skinner steht für operante Konditionierung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Verstärkungslernen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-008",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Ein Kind muss das Gemüse nicht mehr essen, sobald es den Tisch abräumt. Danach räumt es öfter ab. Was ist das?",
+      "optionen": [
+        {
+          "text": "Negative Verstärkung",
+          "korrekt": true,
+          "erklaerung": "Etwas Unangenehmes wird entfernt, das Verhalten wird wahrscheinlicher."
+        },
+        {
+          "text": "Positive Verstärkung",
+          "korrekt": false,
+          "erklaerung": "Dabei würde etwas Angenehmes hinzugefügt."
+        },
+        {
+          "text": "Typ-I-Bestrafung",
+          "korrekt": false,
+          "erklaerung": "Dabei wird etwas Unangenehmes hinzugefügt; das Verhalten wird seltener."
+        },
+        {
+          "text": "Typ-II-Bestrafung",
+          "korrekt": false,
+          "erklaerung": "Dabei wird etwas Angenehmes entfernt; das Verhalten wird seltener."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Verstärkung und Bestrafung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-009",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Ein Jugendlicher bekommt Handyverbot, weil er Süßigkeiten heimlich gegessen hat. Was ist das?",
+      "optionen": [
+        {
+          "text": "Typ-II-Bestrafung (indirekte Bestrafung)",
+          "korrekt": true,
+          "erklaerung": "Etwas Angenehmes wird entfernt, das Verhalten soll seltener werden."
+        },
+        {
+          "text": "Typ-I-Bestrafung (direkte Bestrafung)",
+          "korrekt": false,
+          "erklaerung": "Dabei wird etwas Unangenehmes hinzugefügt."
+        },
+        {
+          "text": "Negative Verstärkung",
+          "korrekt": false,
+          "erklaerung": "Dabei wird etwas Unangenehmes entfernt; das Verhalten wird häufiger."
+        },
+        {
+          "text": "Positive Verstärkung",
+          "korrekt": false,
+          "erklaerung": "Dabei wird etwas Angenehmes hinzugefügt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Verstärkung und Bestrafung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-010",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Was kennzeichnet einen sekundären Verstärker?",
+      "optionen": [
+        {
+          "text": "Er ist erlernt und stillt kein primäres Bedürfnis direkt",
+          "korrekt": true,
+          "erklaerung": "Z. B. gute Noten, Auszeichnungen, Geld."
+        },
+        {
+          "text": "Er wirkt „von Natur aus“, z. B. Nahrung oder Wärme",
+          "korrekt": false,
+          "erklaerung": "Das ist ein primärer Verstärker."
+        },
+        {
+          "text": "Er besteht aus Zuwendung, Lob und Aufmerksamkeit",
+          "korrekt": false,
+          "erklaerung": "Das sind soziale Verstärker."
+        },
+        {
+          "text": "Er besteht aus Aktivitäten wie Kino oder Sport",
+          "korrekt": false,
+          "erklaerung": "Das sind Aktivitätsverstärker."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Arten von Verstärkern“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-011",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Warum kann öffentliches Lob für eine Person eine Bestrafung sein?",
+      "optionen": [
+        {
+          "text": "Ob eine Konsequenz verstärkt, hängt von Person und Lerngeschichte ab",
+          "korrekt": true,
+          "erklaerung": "Wer Lob peinlich findet, erlebt es als direkte Bestrafung."
+        },
+        {
+          "text": "Lob ist grundsätzlich ein primärer Verstärker",
+          "korrekt": false,
+          "erklaerung": "Lob ist ein sozialer Verstärker, und seine Wirkung ist individuell."
+        },
+        {
+          "text": "Öffentliches Lob ist immer eine negative Verstärkung",
+          "korrekt": false,
+          "erklaerung": "Seine Wirkung hängt von der Person ab."
+        },
+        {
+          "text": "Lob wirkt nur bei Kindern verstärkend",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Individuelle Wirkung von Verstärkern“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-012",
+      "einheit": "T03 Lernen",
+      "typ": "multi",
+      "frage": "Welche vier Faktoren beeinflussen nach Banduras sozial-kognitiver Lerntheorie, ob beobachtetes Verhalten gelernt und nachgeahmt wird?",
+      "optionen": [
+        {
+          "text": "Aufmerksamkeit und Gedächtnis",
+          "korrekt": true,
+          "erklaerung": "Faktoren 1 und 2."
+        },
+        {
+          "text": "Motorische Reproduktionsfähigkeit",
+          "korrekt": true,
+          "erklaerung": "Faktor 3."
+        },
+        {
+          "text": "Motivation",
+          "korrekt": true,
+          "erklaerung": "Faktor 4."
+        },
+        {
+          "text": "Verstärkung und Bestrafung",
+          "korrekt": false,
+          "erklaerung": "Das sind Begriffe der operanten Konditionierung."
+        },
+        {
+          "text": "Intelligenz",
+          "korrekt": false,
+          "erklaerung": "Kein Faktor in Banduras Theorie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Entstehung“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-013",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Was zeigte Banduras Bobo-Doll-Experiment (1961)?",
+      "optionen": [
+        {
+          "text": "Kinder ahmten beobachtetes aggressives Verhalten deutlich häufiger nach",
+          "korrekt": true,
+          "erklaerung": "Auch ohne Anwesenheit des Modells."
+        },
+        {
+          "text": "Kinder wurden nur aggressiv, wenn sie dafür belohnt wurden",
+          "korrekt": false,
+          "erklaerung": "Beobachtung allein reichte zum Lernen."
+        },
+        {
+          "text": "Kinder ahmten nur das Verhalten anderer Kinder nach",
+          "korrekt": false,
+          "erklaerung": "Die Modelle waren Erwachsene."
+        },
+        {
+          "text": "Aggressives Verhalten war angeboren und nicht gelernt",
+          "korrekt": false,
+          "erklaerung": "Das Experiment zeigt das Gegenteil."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Banduras Bobo-Doll-Experiment (1961)“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t03-014",
+      "einheit": "T03 Lernen",
+      "typ": "single",
+      "frage": "Ein Kind isst Brokkoli, weil es sieht, dass seine Eltern ihn gern essen. Welche Lernform ist das?",
+      "optionen": [
+        {
+          "text": "Beobachtungslernen (Modelllernen)",
+          "korrekt": true,
+          "erklaerung": "Lernen durch Beobachtung des Verhaltens anderer."
+        },
+        {
+          "text": "Klassische Konditionierung",
+          "korrekt": false,
+          "erklaerung": "Dabei werden zwei Reize verknüpft."
+        },
+        {
+          "text": "Operante Konditionierung",
+          "korrekt": false,
+          "erklaerung": "Dabei wird Verhalten durch Konsequenzen gelernt."
+        },
+        {
+          "text": "Reizgeneralisierung",
+          "korrekt": false,
+          "erklaerung": "Ein Mechanismus der klassischen Konditionierung."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie „Relevanz im Kontext Ernährung (mögliche Beispiele)“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

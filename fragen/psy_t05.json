@@ -1,0 +1,532 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Psychologie",
+  "material": {
+    "titel": "Psychologie (Modul G3) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-29",
+    "hinweis": "Die Folien haben keine aufgedruckten Nummern; „quelle“ nennt den Folientitel."
+  },
+  "fragen": [
+    {
+      "id": "psy-t05-001",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Wie definiert Asendorpf (2019) Persönlichkeit?",
+      "optionen": [
+        {
+          "text": "Nichtpathologische Individualität in Verhalten und Erleben",
+          "korrekt": true,
+          "erklaerung": "Im Vergleich zu Menschen gleichen Alters und gleicher Kultur."
+        },
+        {
+          "text": "Gesamtheit aller psychischen Störungen eines Menschen",
+          "korrekt": false,
+          "erklaerung": "Persönlichkeit ist ausdrücklich nichtpathologisch."
+        },
+        {
+          "text": "Momentanes Erleben und Verhalten in einer bestimmten Situation",
+          "korrekt": false,
+          "erklaerung": "Das ist ein State, kein Trait."
+        },
+        {
+          "text": "Angeborenes Temperament, das sich nie verändert",
+          "korrekt": false,
+          "erklaerung": "Persönlichkeit kann sich verändern."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Definition Persönlichkeit“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-002",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Was unterscheidet einen Trait von einem State?",
+      "optionen": [
+        {
+          "text": "Trait: überdauernd; State: vorübergehend",
+          "korrekt": true,
+          "erklaerung": "Beispiel: Ängstlichkeit vs. momentane Angst."
+        },
+        {
+          "text": "Trait: vorübergehend; State: überdauernd",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Trait: angeboren; State: erlernt",
+          "korrekt": false,
+          "erklaerung": "Darum geht es bei der Unterscheidung nicht."
+        },
+        {
+          "text": "Trait: eher positiv; State: eher negativ",
+          "korrekt": false,
+          "erklaerung": "Beide können positiv oder negativ sein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Traits vs. States“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-003",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Eine Person ist vor einer Prüfung gerade sehr aufgeregt. Was beschreibt das?",
+      "optionen": [
+        {
+          "text": "Einen State",
+          "korrekt": true,
+          "erklaerung": "Momentanes Erleben, stark situationsabhängig."
+        },
+        {
+          "text": "Einen Trait",
+          "korrekt": false,
+          "erklaerung": "Ein Trait wäre eine überdauernde Tendenz, z. B. Ängstlichkeit."
+        },
+        {
+          "text": "Eine Big-Five-Dimension",
+          "korrekt": false,
+          "erklaerung": "Die Big Five beschreiben Traits."
+        },
+        {
+          "text": "Eine Persönlichkeitsstörung",
+          "korrekt": false,
+          "erklaerung": "Davon ist hier nicht die Rede."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Traits vs. States“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-004",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Was bestimmt laut Vorlesung Erleben und Verhalten?",
+      "optionen": [
+        {
+          "text": "Person, Situation und ihr Zusammenspiel",
+          "korrekt": true,
+          "erklaerung": "Persönlichkeit erlaubt keine eindeutige Vorhersage für eine konkrete Situation."
+        },
+        {
+          "text": "Allein die Persönlichkeit der Person",
+          "korrekt": false,
+          "erklaerung": "Auch die Situation wirkt mit."
+        },
+        {
+          "text": "Allein die jeweilige Situation",
+          "korrekt": false,
+          "erklaerung": "Auch Merkmale der Person wirken mit."
+        },
+        {
+          "text": "Allein die genetische Ausstattung",
+          "korrekt": false,
+          "erklaerung": "Davon spricht das Modell nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Wodurch wird Erleben und Verhalten bestimmt?“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-005",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Was besagt die psycholexikalische Hypothese?",
+      "optionen": [
+        {
+          "text": "Bedeutsame Persönlichkeitsunterschiede schlagen sich in der Sprache nieder",
+          "korrekt": true,
+          "erklaerung": "Je bedeutsamer eine Eigenschaft, desto eher gibt es Begriffe dafür."
+        },
+        {
+          "text": "Persönlichkeit lässt sich nur durch Beobachtung erfassen",
+          "korrekt": false,
+          "erklaerung": "Gerade die Sprache wird analysiert."
+        },
+        {
+          "text": "Jede Sprache hat genau fünf Wörter für Persönlichkeit",
+          "korrekt": false,
+          "erklaerung": "Es gibt tausende solcher Begriffe."
+        },
+        {
+          "text": "Persönlichkeit hängt von der Muttersprache ab",
+          "korrekt": false,
+          "erklaerung": "Die Sprache spiegelt Unterschiede, sie erzeugt sie nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Big Five: Lexikalischer Ansatz“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-006",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Mit welcher statistischen Methode wurden aus vielen Eigenschaftswörtern die fünf übergeordneten Dimensionen gewonnen?",
+      "optionen": [
+        {
+          "text": "Faktorenanalyse",
+          "korrekt": true,
+          "erklaerung": "Sie untersucht die Zusammenhänge zwischen Merkmalsausprägungen."
+        },
+        {
+          "text": "Meta-Analyse",
+          "korrekt": false,
+          "erklaerung": "Sie fasst Ergebnisse mehrerer Studien zusammen."
+        },
+        {
+          "text": "Mittelwertvergleich",
+          "korrekt": false,
+          "erklaerung": "Er vergleicht Gruppen, bildet keine Dimensionen."
+        },
+        {
+          "text": "Längsschnittanalyse",
+          "korrekt": false,
+          "erklaerung": "Sie untersucht Veränderungen über die Zeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Big Five: Lexikalischer Ansatz“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-007",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "multi",
+      "frage": "Welche Dimensionen gehören zu den Big Five?",
+      "optionen": [
+        {
+          "text": "Offenheit für Erfahrungen",
+          "korrekt": true,
+          "erklaerung": "Englisch: Openness to experience (O)."
+        },
+        {
+          "text": "Gewissenhaftigkeit",
+          "korrekt": true,
+          "erklaerung": "Englisch: Conscientiousness (C)."
+        },
+        {
+          "text": "Neurotizismus",
+          "korrekt": true,
+          "erklaerung": "Englisch: Neuroticism (N); außerdem Extraversion (E) und Verträglichkeit (A)."
+        },
+        {
+          "text": "Intelligenz",
+          "korrekt": false,
+          "erklaerung": "Keine Big-Five-Dimension."
+        },
+        {
+          "text": "Ehrlichkeit",
+          "korrekt": false,
+          "erklaerung": "Keine Big-Five-Dimension."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie „Big Five: Dimensionen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-008",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Eine Person plant ihre Einkäufe und Mahlzeiten genau und hält sich an gesundheitliche Vorsätze. Welche Big-Five-Dimension ist vermutlich hoch ausgeprägt?",
+      "optionen": [
+        {
+          "text": "Gewissenhaftigkeit",
+          "korrekt": true,
+          "erklaerung": "Organisiert, planungsorientiert, selbstdiszipliniert."
+        },
+        {
+          "text": "Offenheit für Erfahrungen",
+          "korrekt": false,
+          "erklaerung": "Betrifft die Neugier auf neue Lebensmittel und Gerichte."
+        },
+        {
+          "text": "Extraversion",
+          "korrekt": false,
+          "erklaerung": "Betrifft Geselligkeit, z. B. gemeinsame Mahlzeiten."
+        },
+        {
+          "text": "Verträglichkeit",
+          "korrekt": false,
+          "erklaerung": "Betrifft Rücksicht auf die Wünsche anderer."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Big Five: Gewissenhaftigkeit“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-009",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Eine Person probiert gern unbekannte Gerichte und neue Zubereitungsarten aus. Welche Big-Five-Dimension passt?",
+      "optionen": [
+        {
+          "text": "Offenheit für Erfahrungen",
+          "korrekt": true,
+          "erklaerung": "Neugierig auf Neues, experimentierfreudig."
+        },
+        {
+          "text": "Gewissenhaftigkeit (hoch)",
+          "korrekt": false,
+          "erklaerung": "Betrifft Planung und Selbstdisziplin."
+        },
+        {
+          "text": "Neurotizismus (hoch)",
+          "korrekt": false,
+          "erklaerung": "Betrifft das Erleben negativer Emotionen."
+        },
+        {
+          "text": "Verträglichkeit (hoch)",
+          "korrekt": false,
+          "erklaerung": "Betrifft kooperatives, rücksichtsvolles Verhalten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Big Five: Offenheit für Erfahrungen“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-010",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Welche Aussage zu Neurotizismus trifft zu?",
+      "optionen": [
+        {
+          "text": "Er gehört zur normalen Persönlichkeit",
+          "korrekt": true,
+          "erklaerung": "Hohe Ausprägung: leicht beunruhigt, stressanfällig."
+        },
+        {
+          "text": "Er ist eine psychische Erkrankung",
+          "korrekt": false,
+          "erklaerung": "Die Folie betont das Gegenteil."
+        },
+        {
+          "text": "Niedriger Neurotizismus bedeutet Introversion",
+          "korrekt": false,
+          "erklaerung": "Niedriger Neurotizismus heißt emotionale Stabilität."
+        },
+        {
+          "text": "Er beschreibt die Neugier auf neue Erfahrungen",
+          "korrekt": false,
+          "erklaerung": "Das ist Offenheit für Erfahrungen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Big Five: Neurotizismus“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-011",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Big-Five-Modell treffen zu?",
+      "optionen": [
+        {
+          "text": "Es beschreibt Dimensionen, keine Persönlichkeitstypen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Jede Person hat auf allen fünf Dimensionen eine Ausprägung",
+          "korrekt": true,
+          "erklaerung": "Daraus ergibt sich ein individuelles Profil."
+        },
+        {
+          "text": "Ob eine Ausprägung günstig ist, hängt von der Situation ab",
+          "korrekt": true,
+          "erklaerung": "Hohe Werte sind nicht grundsätzlich besser."
+        },
+        {
+          "text": "Hohe Ausprägungen sind immer besser als niedrige",
+          "korrekt": false,
+          "erklaerung": "Das stimmt laut Folie nicht."
+        },
+        {
+          "text": "Jede Person gehört genau einem von fünf Typen an",
+          "korrekt": false,
+          "erklaerung": "Die Big Five sind Dimensionen, keine Typen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Big Five-Modell“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-012",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Welche Dimensionen nehmen im jungen und mittleren Erwachsenenalter durchschnittlich zu (Bleidorn et al. 2022)?",
+      "optionen": [
+        {
+          "text": "Gewissenhaftigkeit und emotionale Stabilität",
+          "korrekt": true,
+          "erklaerung": "Die Social Investment Theory erklärt das mit neuen sozialen Rollen."
+        },
+        {
+          "text": "Neurotizismus und Offenheit für Erfahrungen",
+          "korrekt": false,
+          "erklaerung": "Neurotizismus ist das Gegenteil emotionaler Stabilität."
+        },
+        {
+          "text": "Extraversion und Neurotizismus",
+          "korrekt": false,
+          "erklaerung": "Laut Folie nehmen Gewissenhaftigkeit und emotionale Stabilität zu."
+        },
+        {
+          "text": "Keine; die Persönlichkeit ist ab 18 festgelegt",
+          "korrekt": false,
+          "erklaerung": "Sie kann sich auch im Erwachsenenalter verändern."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Big Five: Entwicklung über die Lebensspanne“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-013",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Was besagt die Social Investment Theory?",
+      "optionen": [
+        {
+          "text": "Neue soziale Rollen verändern die Persönlichkeit mit",
+          "korrekt": true,
+          "erklaerung": "Z. B. Beruf, Partnerschaft, Elternschaft."
+        },
+        {
+          "text": "Wer sozial investiert, wird wohlhabender",
+          "korrekt": false,
+          "erklaerung": "Es geht um Persönlichkeitsentwicklung."
+        },
+        {
+          "text": "Die Persönlichkeit ist genetisch festgelegt",
+          "korrekt": false,
+          "erklaerung": "Die Theorie betont den Einfluss sozialer Rollen."
+        },
+        {
+          "text": "Gruppen leisten mehr als Einzelne",
+          "korrekt": false,
+          "erklaerung": "Das betrifft eher die Sozialpsychologie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Big Five: Entwicklung über die Lebensspanne“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-014",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Was zeigte die Hawaii-Studie (Hampson et al. 2013)?",
+      "optionen": [
+        {
+          "text": "Geringe Gewissenhaftigkeit als Kind ging mit späteren Adipositaswerten einher",
+          "korrekt": true,
+          "erklaerung": "Und mit ungünstigeren Blutfettwerten rund 40 Jahre später."
+        },
+        {
+          "text": "Hohe Extraversion im Kindesalter schützte vor Übergewicht",
+          "korrekt": false,
+          "erklaerung": "Untersucht und berichtet wurde Gewissenhaftigkeit."
+        },
+        {
+          "text": "Persönlichkeit im Kindesalter hatte keinen Zusammenhang mit der Gesundheit",
+          "korrekt": false,
+          "erklaerung": "Es zeigte sich ein Zusammenhang."
+        },
+        {
+          "text": "Hohe Gewissenhaftigkeit führte zu ungünstigeren Blutfetten",
+          "korrekt": false,
+          "erklaerung": "Gering, nicht hoch."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie „Big Five: Bedeutung für die Gesundheit“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t05-015",
+      "einheit": "T05 Persönlichkeitspsychologie",
+      "typ": "single",
+      "frage": "Was ergab die Studie von Hu et al. (2018) mit computergenerierten Körpermodellen?",
+      "optionen": [
+        {
+          "text": "Schwereren Körpern wurden häufiger negative Eigenschaften zugeschrieben",
+          "korrekt": true,
+          "erklaerung": "Besonders bei der Gewissenhaftigkeit."
+        },
+        {
+          "text": "Schwereren Körpern wurden häufiger positive Eigenschaften zugeschrieben",
+          "korrekt": false,
+          "erklaerung": "Es waren negative."
+        },
+        {
+          "text": "Die Körperform hatte keinen Einfluss auf die Zuschreibung",
+          "korrekt": false,
+          "erklaerung": "Sie hatte einen Einfluss."
+        },
+        {
+          "text": "Die tatsächliche Persönlichkeit hing vom Gewicht ab",
+          "korrekt": false,
+          "erklaerung": "Untersucht wurden zugeschriebene, nicht tatsächliche Eigenschaften."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie „Persönlichkeitseinschätzung und Gewichtsstigma“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

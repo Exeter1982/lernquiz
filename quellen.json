@@ -819,6 +819,81 @@
         }
       ],
       "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Psychologie/Vorlesung/G3_VL_T01_2026_10_03_b.pdf",
+      "onedrive_id": "9F60B120118A338F!sbe6dd28f2e9b42f595318c723bfd7e5b",
+      "geaendert": "2026-10-03T15:44:49Z",
+      "teilbereich": "Psychologie",
+      "einheiten": [
+        {
+          "einheit": "T01 Einführung in die Psychologie",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/psy_t01.json",
+          "id_praefix": "psy-t01"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Psychologie/Vorlesung/G3_VL_T02_2026_10_19_h.pdf",
+      "onedrive_id": "9F60B120118A338F!s998da8bcfbe849798adfd35f604f48dc",
+      "geaendert": "2026-10-19T20:24:42Z",
+      "teilbereich": "Psychologie",
+      "einheiten": [
+        {
+          "einheit": "T02 Aufmerksamkeit und Wahrnehmung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/psy_t02.json",
+          "id_praefix": "psy-t02"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Psychologie/Vorlesung/G3_VL_T03_2026_11_01_d.pdf",
+      "onedrive_id": "9F60B120118A338F!s4334d878b93a4927a8921dcf8eaf02df",
+      "geaendert": "2026-11-01T11:58:31Z",
+      "teilbereich": "Psychologie",
+      "einheiten": [
+        {
+          "einheit": "T03 Lernen",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/psy_t03.json",
+          "id_praefix": "psy-t03"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Psychologie/Vorlesung/G3_VL_T04_2026_11_14_i.pdf",
+      "onedrive_id": "9F60B120118A338F!sdbda7747808e43be8e970daeb29ac6c4",
+      "geaendert": "2026-11-14T20:00:46Z",
+      "teilbereich": "Psychologie",
+      "einheiten": [
+        {
+          "einheit": "T04 Sozialpsychologie",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/psy_t04.json",
+          "id_praefix": "psy-t04"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Psychologie/Vorlesung/G3_VL_T05_2026_11_29_f.pdf",
+      "onedrive_id": "9F60B120118A338F!s547b69c415f34ceb8046a39a1c0bf071",
+      "geaendert": "2026-11-29T12:47:44Z",
+      "teilbereich": "Psychologie",
+      "einheiten": [
+        {
+          "einheit": "T05 Persönlichkeitspsychologie",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/psy_t05.json",
+          "id_praefix": "psy-t05"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
     }
   ]
 }

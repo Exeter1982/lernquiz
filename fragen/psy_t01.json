@@ -1,0 +1,226 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Psychologie",
+  "material": {
+    "titel": "Psychologie (Modul G3) – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-03",
+    "hinweis": "Die Folien haben keine aufgedruckten Nummern; „quelle“ nennt den Folientitel."
+  },
+  "fragen": [
+    {
+      "id": "psy-t01-001",
+      "einheit": "T01 Einführung in die Psychologie",
+      "typ": "single",
+      "frage": "Wie wird Psychologie in der Vorlesung definiert?",
+      "optionen": [
+        {
+          "text": "Wissenschaft des menschlichen Erlebens und Verhaltens",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Lehre von den psychischen Krankheiten und ihrer Behandlung",
+          "korrekt": false,
+          "erklaerung": "Das ist nur ein Teilgebiet (Klinische Psychologie)."
+        },
+        {
+          "text": "Wissenschaft vom Aufbau des menschlichen Gehirns",
+          "korrekt": false,
+          "erklaerung": "Das ist vor allem Neurowissenschaft."
+        },
+        {
+          "text": "Lehre von den Emotionen und Gefühlen des Menschen",
+          "korrekt": false,
+          "erklaerung": "Zu eng: Es geht um Erleben und Verhalten insgesamt."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie „Psychologie Definition“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t01-002",
+      "einheit": "T01 Einführung in die Psychologie",
+      "typ": "single",
+      "frage": "Was bedeuten die altgriechischen Wortbestandteile von „Psychologie“?",
+      "optionen": [
+        {
+          "text": "psyche = Seele, Geist; logos = Wort, Kunde, Wissenschaft",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "psyche = Körper, Leib; logos = Lehre, Wissenschaft",
+          "korrekt": false,
+          "erklaerung": "Psyche heißt Seele oder Geist."
+        },
+        {
+          "text": "psyche = Verhalten; logos = Beobachtung",
+          "korrekt": false,
+          "erklaerung": "Psyche heißt Seele oder Geist, logos Wort oder Wissenschaft."
+        },
+        {
+          "text": "psyche = Gefühl; logos = Vernunft, Denken",
+          "korrekt": false,
+          "erklaerung": "Psyche heißt Seele oder Geist."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie „Psychologie Definition“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t01-003",
+      "einheit": "T01 Einführung in die Psychologie",
+      "typ": "multi",
+      "frage": "Welche Faktoren wirken nach dem bio-psycho-sozialen Modell auf Erleben und Verhalten?",
+      "optionen": [
+        {
+          "text": "Biologische Faktoren",
+          "korrekt": true,
+          "erklaerung": "Z. B. Verarbeitung im Gehirn, Sinneszellen."
+        },
+        {
+          "text": "Psychologische Faktoren",
+          "korrekt": true,
+          "erklaerung": "Z. B. Emotionen, Persönlichkeitseigenschaften."
+        },
+        {
+          "text": "Soziale Faktoren",
+          "korrekt": true,
+          "erklaerung": "Z. B. andere Menschen, Kultur, soziale Situationen."
+        },
+        {
+          "text": "Ökonomische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Kein eigener Baustein des Modells."
+        },
+        {
+          "text": "Ökologische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Kein eigener Baustein des Modells."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie „Bio-psycho-soziales Modell“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t01-004",
+      "einheit": "T01 Einführung in die Psychologie",
+      "typ": "single",
+      "frage": "Die Frage „Welche Rolle spielen Kultur und soziale Situationen für unser Verhalten?“ betrifft welche Faktoren im bio-psycho-sozialen Modell?",
+      "optionen": [
+        {
+          "text": "Soziale Faktoren",
+          "korrekt": true,
+          "erklaerung": "Dazu gehören auch andere Menschen."
+        },
+        {
+          "text": "Biologische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Gehirn und Sinneszellen."
+        },
+        {
+          "text": "Psychologische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Emotionen und Persönlichkeit."
+        },
+        {
+          "text": "Kognitive Faktoren",
+          "korrekt": false,
+          "erklaerung": "Kein eigener Baustein des Modells."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Erleben und Verhalten: Beispiele“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t01-005",
+      "einheit": "T01 Einführung in die Psychologie",
+      "typ": "single",
+      "frage": "Die Frage „Mit welchen Sinneszellen nehmen wir unsere Umwelt wahr?“ betrifft welche Faktoren im bio-psycho-sozialen Modell?",
+      "optionen": [
+        {
+          "text": "Biologische Faktoren",
+          "korrekt": true,
+          "erklaerung": "Ebenso: Wie wird Schmerz im Gehirn verarbeitet?"
+        },
+        {
+          "text": "Soziale Faktoren",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören andere Menschen, Kultur und soziale Situationen."
+        },
+        {
+          "text": "Psychologische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Emotionen und Persönlichkeit."
+        },
+        {
+          "text": "Emotionale Faktoren",
+          "korrekt": false,
+          "erklaerung": "Emotionen gehören zu den psychologischen Faktoren."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie „Erleben und Verhalten: Beispiele“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "psy-t01-006",
+      "einheit": "T01 Einführung in die Psychologie",
+      "typ": "multi",
+      "frage": "Eine Person isst abends noch Schokolade, obwohl sie satt ist. Welche psychologischen Faktoren könnten laut Vorlesung eine Rolle spielen?",
+      "optionen": [
+        {
+          "text": "Lernen und Gewohnheiten",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Erwartungen bzw. Belohnung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Emotionen und Beeinflussung durch andere Personen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Der Nährstoffgehalt der Schokolade",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Eigenschaft des Lebensmittels, kein psychologischer Faktor."
+        },
+        {
+          "text": "Der Blutzuckerspiegel allein",
+          "korrekt": false,
+          "erklaerung": "Das ist ein biologischer Faktor."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Folie „Warum Psychologie … im Studium der Oecotrophologie?“",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}
