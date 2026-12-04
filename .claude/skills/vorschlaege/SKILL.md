@@ -58,6 +58,8 @@ Quelle und Anmerkung. Der Admin nimmt Vorschl√§ge an. Im Admin-Bereich (Vorschl√
   - Jede Option mit eigener `erklaerung`.
   - `status: "entwurf"`, `version: 1`, dazu **`"vorschlag": <Nummer>`**. Daran erkennt die Webversion,
     dass der Vorschlag im Quiz ist.
+  - Hat das Fach einen Lernkatalog (`kataloge/<kuerzel>.json`) und deckt die Frage eine Nummer ab:
+    `katalog` setzen.
 - **Einheit:** die genannte Einheit, wenn es sie im Fach gibt, sonst die passendste vorhandene
   (Schreibweise wie in den bestehenden Fragen, damit sie in der App zusammen erscheinen).
 - **Datei:** `fragen/<kuerzel>_vorschlaege.json`, eine Datei pro Fach (`kuerzel` aus

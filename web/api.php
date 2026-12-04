@@ -1,6 +1,6 @@
 <?php
 // JSON-Schnittstelle für das Quiz (assets/quiz.js).
-// GET  api.php?aktion=start          Fragen der eigenen Fächer und eigener Fortschritt
+// GET  api.php?aktion=start          Fragen und Lernkataloge der eigenen Fächer, eigener Fortschritt
 // POST api.php?aktion=ergebnis       {id, richtig}  Antwort speichern
 // POST api.php?aktion=melden         {id, text}     Fehler an einer Frage melden
 // POST api.php?aktion=zuruecksetzen                 eigenen Fortschritt löschen
@@ -52,6 +52,7 @@ if (!lq_ist_post()) {
         'nutzer' => ['email' => $u['email'], 'name' => $u['name'], 'admin' => $u['admin']],
         'faecher' => $u['faecher'],
         'fragen' => lq_fragen_fuer($u),
+        'kataloge' => (object)lq_kataloge_fuer($u),
         'fortschritt' => (object)$fortschritt,
         'csrf' => $csrf,
     ]);

@@ -39,7 +39,10 @@
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "10"
+      ]
     },
     {
       "id": "lmp-kartoffel-004",
@@ -73,7 +76,10 @@
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "11"
+      ]
     },
     {
       "id": "lmp-kartoffel-005",
@@ -112,7 +118,10 @@
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "10"
+      ]
     },
     {
       "id": "lmp-kartoffel-006",
@@ -151,7 +160,10 @@
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "12"
+      ]
     },
     {
       "id": "lmp-kartoffel-007",
@@ -185,7 +197,10 @@
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "13"
+      ]
     },
     {
       "id": "lmp-kartoffel-008",
@@ -214,7 +229,10 @@
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "13"
+      ]
     },
     {
       "id": "lmp-kartoffel-009",
@@ -248,7 +266,10 @@
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "14"
+      ]
     },
     {
       "id": "lmp-kartoffel-010",
@@ -282,7 +303,10 @@
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "15"
+      ]
     },
     {
       "id": "lmp-kartoffel-011",
@@ -316,7 +340,10 @@
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "15"
+      ]
     },
     {
       "id": "lmp-kartoffel-012",
@@ -350,7 +377,10 @@
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "16"
+      ]
     },
     {
       "id": "lmp-kartoffel-013",
@@ -384,7 +414,10 @@
       "quelle": "Folien 14–15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "16"
+      ]
     },
     {
       "id": "lmp-kartoffel-014",
@@ -423,7 +456,10 @@
       "quelle": "Folien 16–17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "17"
+      ]
     },
     {
       "id": "lmp-kartoffel-015",
@@ -457,7 +493,11 @@
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "18",
+        "19"
+      ]
     },
     {
       "id": "lmp-kartoffel-016",
@@ -491,7 +531,11 @@
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "18",
+        "19"
+      ]
     },
     {
       "id": "lmp-kartoffel-017",
@@ -530,7 +574,10 @@
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "20"
+      ]
     },
     {
       "id": "lmp-kartoffel-018",
@@ -564,7 +611,10 @@
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "21"
+      ]
     },
     {
       "id": "lmp-kartoffel-019",

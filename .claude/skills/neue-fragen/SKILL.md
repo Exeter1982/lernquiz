@@ -65,7 +65,9 @@ Ein Argument wie `/neue-fragen BWL` schränkt auf diesen Teilbereich ein.
   - jede Option mit eigener `erklaerung`
   - `status` immer `"entwurf"`, `version` 1
 - **Ergänzungen:**
-  - Gibt es zum Fach einen Fragenkatalog, ihn heranziehen (Regel 8 der Vorlage).
+  - Gibt es zum Fach einen Fragenkatalog, ihn heranziehen (Regel 8 der Vorlage). Gibt es dazu
+    `kataloge/<kuerzel>.json`, bei jeder Frage die abgedeckten Nummern in `katalog` eintragen
+    (siehe `/lernkatalog`).
   - Transkripte der Vorlesung dürfen Schwerpunkte zeigen. Sie haben Hörfehler: Fakten und Zahlen immer von
     der Folie.
 - **Anzahl:** `fragen_pro_vorlesung` als Richtwert. Bei kurzen Foliensätzen weniger, bei sehr langen mehr.

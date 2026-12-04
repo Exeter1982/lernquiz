@@ -10,6 +10,7 @@ Multiple-Choice-Training nach Teilbereichen, erzeugt aus Vorlesungsmaterial. All
 | `prototyp/index.html` | Prototyp: eine einzige Datei, läuft im Browser ohne Internet. Fragen sind eingebettet. |
 | `web/` | Webversion mit Benutzerbereich für sr-gesundheit.de (PHP + MySQL) |
 | `fragen/*.json` | Die Fragen, eine Datei pro Vorlesung bzw. Material |
+| `kataloge/*.json` | Lernkataloge der Fächer: nur Nummern und eigene Kurztitel, nicht der Wortlaut |
 | `format/fragenformat.schema.json` | Technische Beschreibung des Fragenformats (Version 1) |
 | `prompt/PROMPT-VORLAGE.md` | Regeln für die Fragen und Prüf-Prompt (automatisch erzeugt) |
 | `quellen.json` | Welche Materialien schon verarbeitet wurden |
@@ -20,6 +21,7 @@ Multiple-Choice-Training nach Teilbereichen, erzeugt aus Vorlesungsmaterial. All
 | `werkzeuge/einstellungen.json` | OneDrive-Ordner, Zuordnung Ordner → Teilbereich, Artefakt, ID-Kürzel |
 | `.claude/skills/neue-fragen/` | Ablauf für Claude Code: `/neue-fragen` |
 | `.claude/skills/vorschlaege/` | Ablauf für Claude Code: `/vorschlaege` (Fragenvorschläge der Nutzer einarbeiten) |
+| `.claude/skills/lernkatalog/` | Ablauf für Claude Code: `/lernkatalog` (Lernkatalog eines Fachs einbauen) |
 
 ## Neue Fragen
 
@@ -28,6 +30,21 @@ Claude zeigt neues Material aus dem OneDrive-Ordner „FH“. Du wählst aus. Da
 prüft sie, baut die App neu und veröffentlicht sie.
 
 **Von Hand:** In der App „Neue Fragen von Hand mit KI erzeugen“ aufklappen und den drei Schritten folgen.
+
+## Lernkatalog
+
+Hat ein Fach einen Lern- oder Fragenkatalog, gibt es dazu eine Datei `kataloge/<kürzel>.json` mit den
+Katalognummern und eigenen Kurztiteln. Jede Frage nennt im Feld `katalog` die Nummern, die sie abdeckt.
+
+- **In der App:** Fach wählen → „Nur Fragen aus dem Lernkatalog“. Die Katalogliste darunter zeigt je Nummer,
+  wie viele Fragen es gibt und wie viele du zuletzt richtig hattest. Mit „üben“ startest du nur diese Nummer.
+  Jede Katalogfrage trägt das Abzeichen „Lernkatalog Nr. …“.
+- **Admin:** Die Übersicht zeigt je Fach, wie viele Katalognummern Fragen haben. Unter *Fragen* lässt sich
+  nach Lernkatalog filtern.
+- **Neuen Katalog einbauen:** In Claude Code `/lernkatalog <Fach>` eingeben. Claude legt die Nummernliste an,
+  ordnet die vorhandenen Fragen zu und schreibt Fragen für die Lücken (`fragen/<kürzel>_katalog.json`).
+- **Stand:** Lebensmittellehre (pflanzlich), Fragenkatalog Modul G01/LB01: 78 von 78 abfragbaren Nummern
+  haben Fragen (Nr. 9 ist eine Datenbankübung und nicht als Multiple Choice abfragbar).
 
 ## Fragenformat in Kürze
 
@@ -40,6 +57,7 @@ prüft sie, baut die App neu und veröffentlicht sie.
   - `schwierigkeit` (1–3), `niveau` (wissen/verstehen/anwenden)
   - `quelle`: aufgedruckte Foliennummer
   - `beleg` (material/fachwissen), `status` (entwurf/geprueft/verworfen), `version`
+- Optional: `katalog` (Nummern im Lernkatalog des Fachs), `vorschlag` (Nummer eines Nutzervorschlags), `anmerkung`.
 - Die App mischt die Reihenfolge der Optionen. Optionen dürfen sich deshalb nicht aufeinander beziehen.
 - Korrektur einer Frage: `version` + 1. Entfallene Fragen: `status: "verworfen"`, nicht löschen.
 
@@ -47,6 +65,7 @@ prüft sie, baut die App neu und veröffentlicht sie.
 
 ```bash
 python3 werkzeuge/pruefe_fragen.py   # nur prüfen
+python3 werkzeuge/pruefe_fragen.py --abdeckung   # welche Lernkatalog-Nummern haben Fragen?
 python3 werkzeuge/baue_app.py        # prüfen, Prototyp und Webversion bauen, Prompt-Vorlage erneuern
 python3 werkzeuge/uebernehme_freigaben.py lernquiz-freigaben-JJJJ-MM-TT.json   # Freigaben ins Repository
 ```

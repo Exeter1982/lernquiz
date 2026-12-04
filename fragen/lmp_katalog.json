@@ -1,0 +1,1047 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "material": {
+    "titel": "Pflanzliche Lebensmittel (Modul G01/LB01) – Ergänzungen zum Fragenkatalog",
+    "stand": "2026-12-04"
+  },
+  "fragen": [
+    {
+      "id": "lmp-kat-001",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Was versteht man unter dem Genzentrum einer Kulturpflanze?",
+      "optionen": [
+        {
+          "text": "Das Herkunftsgebiet, aus dem die Kulturpflanze stammt",
+          "korrekt": true,
+          "erklaerung": "Die Vorlesung nennt die Herkunftsgebiete der Kulturpflanzen „sog. Genzentren“."
+        },
+        {
+          "text": "Das Gebiet mit der heute größten weltweiten Anbaufläche",
+          "korrekt": false,
+          "erklaerung": "Die Anbaufläche sagt nichts über die Herkunft; Gerste wird z. B. weit außerhalb ihrer Genzentren angebaut."
+        },
+        {
+          "text": "Die Genbank, in der das Saatgut einer Sorte gelagert wird",
+          "korrekt": false,
+          "erklaerung": "Genbanken sichern Saatgut, sind aber keine Herkunftsgebiete."
+        },
+        {
+          "text": "Das Bundessortenamt, das neue Sorten prüft und zulässt",
+          "korrekt": false,
+          "erklaerung": "Das Bundessortenamt lässt Sorten zu; mit der Herkunft der Art hat das nichts zu tun."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "5"
+      ]
+    },
+    {
+      "id": "lmp-kat-002",
+      "einheit": "Allgemeine Einführung",
+      "typ": "single",
+      "frage": "Wo liegen laut Vorlesung Genzentren der Gerste?",
+      "optionen": [
+        {
+          "text": "In Vorderasien, z. B. in Syrien, im Iran und im Irak",
+          "korrekt": true,
+          "erklaerung": "Genannt werden Syrien, Iran, Irak, Türkei, Indien und Äthiopien."
+        },
+        {
+          "text": "In Mittelamerika, z. B. in Mexiko und in Guatemala",
+          "korrekt": false,
+          "erklaerung": "Mittelamerika ist die Heimat des Maises, nicht der Gerste."
+        },
+        {
+          "text": "Im Andenraum Südamerikas, z. B. in Peru und Bolivien",
+          "korrekt": false,
+          "erklaerung": "Aus den Anden stammen z. B. Kartoffel und Quinoa, nicht die Gerste."
+        },
+        {
+          "text": "In Westeuropa, z. B. in Frankreich und in Spanien",
+          "korrekt": false,
+          "erklaerung": "Westeuropa ist ein Anbaugebiet, kein Genzentrum der Gerste."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "5"
+      ]
+    },
+    {
+      "id": "lmp-kat-003",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wofür wird Triticale laut Vorlesung vor allem verwendet?",
+      "optionen": [
+        {
+          "text": "Als Futtermittel",
+          "korrekt": true,
+          "erklaerung": "Die Folie hebt Futtermittel mit Ausrufezeichen hervor; daneben Stärke, Biogas und Brot."
+        },
+        {
+          "text": "Für Brot und Backwaren",
+          "korrekt": false,
+          "erklaerung": "Brot aus Triticale gibt es, die Hauptverwendung ist aber Futter. Bei Roggen sind Brot und Backwaren hervorgehoben."
+        },
+        {
+          "text": "Zum Brauen von Bier",
+          "korrekt": false,
+          "erklaerung": "Für Brauerei und Brennerei nennt die Vorlesung den Weizen, nicht Triticale."
+        },
+        {
+          "text": "Für Grieß und Couscous",
+          "korrekt": false,
+          "erklaerung": "Grieß, Bulgur und Couscous stammen aus Weizen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "24"
+      ]
+    },
+    {
+      "id": "lmp-kat-004",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von Getreide und Verwendung nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Reis – Sake und Arrak",
+          "korrekt": true,
+          "erklaerung": "Aus Reis werden Reiswein (Sake) und Branntwein (Arrak) hergestellt."
+        },
+        {
+          "text": "Roggen – Kornbrand und Kaffee-Ersatz",
+          "korrekt": true,
+          "erklaerung": "Neben Brot und Backwaren nennt die Folie Kornbranntwein, Grünfutter, Stärke und Kaffee-Ersatz."
+        },
+        {
+          "text": "Weizen – Bulgur und Couscous",
+          "korrekt": true,
+          "erklaerung": "Weizen wird auch als ganzes Korn, Grieß, Bulgur und Couscous verzehrt."
+        },
+        {
+          "text": "Mais – Kornbrand und Sake",
+          "korrekt": false,
+          "erklaerung": "Mais wird u. a. zu Polenta, Cornflakes, Popcorn, Stärke, Keimöl und Bioethanol verarbeitet."
+        },
+        {
+          "text": "Roggen – Polenta und Popcorn",
+          "korrekt": false,
+          "erklaerung": "Polenta und Popcorn werden aus Mais hergestellt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 8, 10, 14, 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "24"
+      ]
+    },
+    {
+      "id": "lmp-kat-005",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Aussage zur Verwendung von Reis trifft laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Für Backwaren eignet er sich nur in Kombination",
+          "korrekt": true,
+          "erklaerung": "Reis wird als Korn, Mehl oder Flocken gegessen; für Backwaren nur zusammen mit anderen Getreiden."
+        },
+        {
+          "text": "Er wird vor allem als Futtermittel angebaut",
+          "korrekt": false,
+          "erklaerung": "Futtermittel sind bei Mais und Triticale hervorgehoben, nicht bei Reis."
+        },
+        {
+          "text": "Aus ihm macht man vor allem Polenta und Popcorn",
+          "korrekt": false,
+          "erklaerung": "Polenta und Popcorn sind Maiserzeugnisse."
+        },
+        {
+          "text": "Er ist das wichtigste Brotgetreide Europas",
+          "korrekt": false,
+          "erklaerung": "Brot wird in Europa vor allem aus Weizen und Roggen gebacken."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "24"
+      ]
+    },
+    {
+      "id": "lmp-kat-006",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Inhaltsstoffen von Pseudogetreide treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Sie sind reich an Protein und Mineralstoffen",
+          "korrekt": true,
+          "erklaerung": "Amaranth und Quinoa enthalten z. B. 14–18 g Protein/100 g und viel Calcium, Eisen und Zink."
+        },
+        {
+          "text": "Ihr Fett hat viele mehrfach ungesättigte Fettsäuren",
+          "korrekt": true,
+          "erklaerung": "Die Folie nennt einen hohen Fettgehalt mit mehrfach ungesättigten Fettsäuren."
+        },
+        {
+          "text": "Amaranth und Quinoa enthalten Saponine",
+          "korrekt": true,
+          "erklaerung": "Beide enthalten Saponine; deshalb wird z. B. Quinoa vor dem Kochen gewaschen."
+        },
+        {
+          "text": "Ihr Klebereiweiß macht sie gut backfähig",
+          "korrekt": false,
+          "erklaerung": "Pseudogetreide haben keine Eigenbackfähigkeit; Buchweizen ist z. B. glutenfrei."
+        },
+        {
+          "text": "Buchweizen ist besonders reich an Gluten",
+          "korrekt": false,
+          "erklaerung": "Buchweizen ist glutenfrei und gehört zu den Knöterichgewächsen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 17–19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "29"
+      ]
+    },
+    {
+      "id": "lmp-kat-007",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welches Pseudogetreide hat laut Vorlesung den höchsten Fettgehalt?",
+      "optionen": [
+        {
+          "text": "Chia",
+          "korrekt": true,
+          "erklaerung": "Chia enthält 25–40 g Fett pro 100 g."
+        },
+        {
+          "text": "Amaranth",
+          "korrekt": false,
+          "erklaerung": "Amaranth liegt bei 7–10 g Fett pro 100 g."
+        },
+        {
+          "text": "Quinoa",
+          "korrekt": false,
+          "erklaerung": "Quinoa liegt bei 5–6 g Fett pro 100 g."
+        },
+        {
+          "text": "Buchweizen",
+          "korrekt": false,
+          "erklaerung": "Buchweizen hat mit 1,4–2,9 g Fett pro 100 g am wenigsten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folien 18–19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "29"
+      ]
+    },
+    {
+      "id": "lmp-kat-008",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wie hoch ist der Wassergehalt des Weizenkorns in der Totreife?",
+      "optionen": [
+        {
+          "text": "14–16 %",
+          "korrekt": true,
+          "erklaerung": "In der Totreife ist das Korn am trockensten."
+        },
+        {
+          "text": "20–25 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wassergehalt in der Vollreife."
+        },
+        {
+          "text": "etwa 30 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wassergehalt in der Gelb-, Teig- oder Wachsreife."
+        },
+        {
+          "text": "etwa 50 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wassergehalt in der Milchreife."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "31"
+      ]
+    },
+    {
+      "id": "lmp-kat-009",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "In welcher Reihenfolge durchläuft das Weizenkorn die Reifestadien?",
+      "optionen": [
+        {
+          "text": "Milchreife – Gelbreife – Vollreife – Totreife",
+          "korrekt": true,
+          "erklaerung": "Dabei sinkt der Wassergehalt von etwa 50 % auf 14–16 %."
+        },
+        {
+          "text": "Gelbreife – Milchreife – Totreife – Vollreife",
+          "korrekt": false,
+          "erklaerung": "Die Milchreife mit etwa 50 % Wasser kommt zuerst, die Totreife zuletzt."
+        },
+        {
+          "text": "Milchreife – Vollreife – Gelbreife – Totreife",
+          "korrekt": false,
+          "erklaerung": "Die Gelbreife (etwa 30 % Wasser) liegt vor der Vollreife (20–25 %)."
+        },
+        {
+          "text": "Vollreife – Milchreife – Gelbreife – Totreife",
+          "korrekt": false,
+          "erklaerung": "Die Vollreife folgt erst auf Milch- und Gelbreife."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "31"
+      ]
+    },
+    {
+      "id": "lmp-kat-010",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Getreideart hat laut Nährwerttabelle (ganzes Korn) den geringsten Ballaststoffgehalt?",
+      "optionen": [
+        {
+          "text": "Reis",
+          "korrekt": true,
+          "erklaerung": "Unpolierter Reis enthält 2,2 g Ballaststoffe pro 100 g."
+        },
+        {
+          "text": "Hirse",
+          "korrekt": false,
+          "erklaerung": "Hirse enthält 3,8 g Ballaststoffe pro 100 g, etwas mehr als Reis."
+        },
+        {
+          "text": "Mais",
+          "korrekt": false,
+          "erklaerung": "Mais enthält 9,7 g Ballaststoffe pro 100 g."
+        },
+        {
+          "text": "Roggen",
+          "korrekt": false,
+          "erklaerung": "Roggen gehört mit 13,2 g pro 100 g zu den ballaststoffreichsten Getreiden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 42",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "40"
+      ]
+    },
+    {
+      "id": "lmp-kat-011",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Zusammensetzung des ganzen Getreidekorns treffen laut Tabelle zu?",
+      "optionen": [
+        {
+          "text": "Kohlenhydrate sind mit 55–74 g/100 g der Hauptbestandteil",
+          "korrekt": true,
+          "erklaerung": "Die Werte reichen von 55,7 g (Hafer) bis 74,1 g (Reis)."
+        },
+        {
+          "text": "Weizen und Gerste enthalten jeweils rund 11 g Protein/100 g",
+          "korrekt": true,
+          "erklaerung": "Weizen 11,4 g, Gerste 11,2 g."
+        },
+        {
+          "text": "Hafer hat mit 2,9 g/100 g die meisten Mineralstoffe",
+          "korrekt": true,
+          "erklaerung": "Hafer liegt vor Gerste (2,3 g) und Roggen (1,9 g)."
+        },
+        {
+          "text": "Reis hat mit 7,8 g/100 g den höchsten Proteingehalt",
+          "korrekt": false,
+          "erklaerung": "Mit 7,8 g hat Reis den niedrigsten Proteingehalt der Tabelle."
+        },
+        {
+          "text": "Der Wassergehalt liegt bei etwa 25–30 g pro 100 g",
+          "korrekt": false,
+          "erklaerung": "Der Wassergehalt liegt bei 11–14 g pro 100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 42",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "40"
+      ]
+    },
+    {
+      "id": "lmp-kat-012",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wie setzt sich Getreidestärke laut Vorlesung zusammen?",
+      "optionen": [
+        {
+          "text": "20–40 % Amylose und 60–80 % Amylopektin",
+          "korrekt": true,
+          "erklaerung": "Amylopektin überwiegt; Stärke ist das wichtigste Reservekohlenhydrat im Mehlkörper."
+        },
+        {
+          "text": "60–80 % Amylose und 20–40 % Amylopektin",
+          "korrekt": false,
+          "erklaerung": "Die Anteile sind vertauscht: Amylopektin überwiegt."
+        },
+        {
+          "text": "je etwa 50 % Amylose und Amylopektin",
+          "korrekt": false,
+          "erklaerung": "Die Anteile sind nicht gleich; Amylopektin macht 60–80 % aus."
+        },
+        {
+          "text": "nur Amylopektin, ohne Anteil an Amylose",
+          "korrekt": false,
+          "erklaerung": "Getreidestärke enthält 20–40 % Amylose."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 44",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "41"
+      ]
+    },
+    {
+      "id": "lmp-kat-013",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Verteilung der Kohlenhydrate im Weizenkorn treffen laut Tabelle zu?",
+      "optionen": [
+        {
+          "text": "Im Mehlkörper sind rund 96 % der Kohlenhydrate Stärke",
+          "korrekt": true,
+          "erklaerung": "Der Mehlkörper enthält 95,8 % Stärke, kaum Cellulose (0,3 %)."
+        },
+        {
+          "text": "Im Keimling ist Saccharose das häufigste Kohlenhydrat",
+          "korrekt": true,
+          "erklaerung": "Der Keimling enthält 36,4 % Saccharose und 31,5 % Stärke."
+        },
+        {
+          "text": "Die Kleie enthält vor allem Hemicellulose und Cellulose",
+          "korrekt": true,
+          "erklaerung": "Kleie: 43,1 % Hemicellulose (inkl. Pentosane) und 35,2 % Cellulose."
+        },
+        {
+          "text": "Die Kleie besteht überwiegend aus Stärke",
+          "korrekt": false,
+          "erklaerung": "In der Kleie macht Stärke nur 14,1 % der Kohlenhydrate aus."
+        },
+        {
+          "text": "Der Mehlkörper ist besonders reich an Cellulose",
+          "korrekt": false,
+          "erklaerung": "Der Mehlkörper enthält nur 0,3 % Cellulose; sie steckt vor allem in der Kleie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 45",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "41",
+        "42"
+      ]
+    },
+    {
+      "id": "lmp-kat-014",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Wo im Getreidekorn befinden sich Hemicellulosen und Cellulose vor allem?",
+      "optionen": [
+        {
+          "text": "In der Kleie",
+          "korrekt": true,
+          "erklaerung": "Die Kleie enthält 43,1 % Hemicellulose und 35,2 % Cellulose."
+        },
+        {
+          "text": "Im Mehlkörper",
+          "korrekt": false,
+          "erklaerung": "Der Mehlkörper besteht fast nur aus Stärke (95,8 %)."
+        },
+        {
+          "text": "Im Keimling",
+          "korrekt": false,
+          "erklaerung": "Der Keimling enthält vor allem Saccharose und Stärke."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 45",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "42"
+      ]
+    },
+    {
+      "id": "lmp-kat-015",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Stoffe zählen laut Vorlesung zu den Ballaststoffen des Getreides?",
+      "optionen": [
+        {
+          "text": "Cellulose",
+          "korrekt": true,
+          "erklaerung": "Cellulose steckt vor allem in der Kleie."
+        },
+        {
+          "text": "Hemicellulose (inkl. Pentosane)",
+          "korrekt": true,
+          "erklaerung": "Hemicellulosen, einschließlich der Pentosane, sind der größte Ballaststoffanteil der Kleie."
+        },
+        {
+          "text": "Lignin",
+          "korrekt": true,
+          "erklaerung": "Lignin ist auf der Folie zu den Ballaststoffen aufgeführt."
+        },
+        {
+          "text": "Amylopektin",
+          "korrekt": false,
+          "erklaerung": "Amylopektin ist ein Bestandteil der Stärke und wird verdaut."
+        },
+        {
+          "text": "Saccharose",
+          "korrekt": false,
+          "erklaerung": "Saccharose ist ein verdaulicher Zucker, kein Ballaststoff."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 45–46",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "42"
+      ]
+    },
+    {
+      "id": "lmp-kat-016",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Angabe zum Fettgehalt von Getreide trifft laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Im Mittel 2 g/100 g, mehr haben Mais (4 g) und Hafer (7 g)",
+          "korrekt": true,
+          "erklaerung": "Mais und Hafer sind die Ausnahmen vom durchschnittlichen Fettgehalt."
+        },
+        {
+          "text": "Im Mittel 2 g/100 g, mehr haben Roggen (4 g) und Reis (7 g)",
+          "korrekt": false,
+          "erklaerung": "Roggen (1,7 g) und Reis (2,2 g) liegen beim Durchschnitt."
+        },
+        {
+          "text": "Im Mittel 7 g/100 g, weniger haben nur Weizen und Roggen",
+          "korrekt": false,
+          "erklaerung": "Der Durchschnitt liegt bei 2 g; 7 g erreicht nur Hafer."
+        },
+        {
+          "text": "Im Mittel 12 g/100 g, am meisten haben Hirse und Gerste",
+          "korrekt": false,
+          "erklaerung": "Getreide ist fettarm; 12 g wäre etwa der Wassergehalt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 54",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "46"
+      ]
+    },
+    {
+      "id": "lmp-kat-017",
+      "einheit": "Getreide und Getreideerzeugnisse",
+      "typ": "single",
+      "frage": "In welchem Teil des Getreidekorns ist die Fettkonzentration am höchsten?",
+      "optionen": [
+        {
+          "text": "Im Keimling",
+          "korrekt": true,
+          "erklaerung": "Die Konzentration nimmt vom Keimling über die Aleuronschicht zum Mehlkörper ab."
+        },
+        {
+          "text": "In der Aleuronschicht",
+          "korrekt": false,
+          "erklaerung": "Die Aleuronschicht liegt an zweiter Stelle, nach dem Keimling."
+        },
+        {
+          "text": "Im Mehlkörper",
+          "korrekt": false,
+          "erklaerung": "Der Mehlkörper hat die geringste Fettkonzentration."
+        },
+        {
+          "text": "In der Fruchtschale",
+          "korrekt": false,
+          "erklaerung": "Die Folie nennt Keimling, Aleuronschicht und Mehlkörper; der Keimling liegt vorn."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 54",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "46"
+      ]
+    },
+    {
+      "id": "lmp-kat-018",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Leguminose liefert laut Tabelle besonders viel Niacin und Vitamin E?",
+      "optionen": [
+        {
+          "text": "Erdnuss",
+          "korrekt": true,
+          "erklaerung": "Erdnüsse enthalten 14,7 mg Niacin und 10,5 mg Vitamin E pro 100 g."
+        },
+        {
+          "text": "Sojabohne",
+          "korrekt": false,
+          "erklaerung": "Die Sojabohne enthält 2,5 mg Niacin und 1,5 mg Vitamin E pro 100 g."
+        },
+        {
+          "text": "Linse",
+          "korrekt": false,
+          "erklaerung": "Linsen enthalten 2,2 mg Niacin und 1,1 mg Vitamin E pro 100 g."
+        },
+        {
+          "text": "Kichererbse",
+          "korrekt": false,
+          "erklaerung": "Kichererbsen enthalten 1,6 mg Niacin und 2,9 mg Vitamin E pro 100 g."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "57"
+      ]
+    },
+    {
+      "id": "lmp-kat-019",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welche Leguminose hat laut Tabelle den höchsten Eisengehalt?",
+      "optionen": [
+        {
+          "text": "Sojabohne",
+          "korrekt": true,
+          "erklaerung": "Reife Sojabohnen enthalten 10,0 mg Eisen pro 100 g."
+        },
+        {
+          "text": "Linse",
+          "korrekt": false,
+          "erklaerung": "Linsen enthalten 7,5 mg Eisen pro 100 g, weniger als Soja."
+        },
+        {
+          "text": "Erbse",
+          "korrekt": false,
+          "erklaerung": "Reife Erbsen enthalten 5,0 mg Eisen pro 100 g."
+        },
+        {
+          "text": "Erdnuss",
+          "korrekt": false,
+          "erklaerung": "Erdnüsse enthalten mit 1,9 mg Eisen pro 100 g am wenigsten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "57"
+      ]
+    },
+    {
+      "id": "lmp-kat-020",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Welcher Stoff zählt laut Vorlesung sowohl zu den bioaktiven Substanzen als auch zu den Antinutritiva?",
+      "optionen": [
+        {
+          "text": "Phytinsäure",
+          "korrekt": true,
+          "erklaerung": "Sie bindet Mineralstoffe, senkt aber auch Blutzucker und Cholesterin."
+        },
+        {
+          "text": "Lectine",
+          "korrekt": false,
+          "erklaerung": "Lectine stehen nur bei den Antinutritiva."
+        },
+        {
+          "text": "Ballaststoffe",
+          "korrekt": false,
+          "erklaerung": "Ballaststoffe stehen nur bei den bioaktiven Substanzen."
+        },
+        {
+          "text": "Cyanogene Glykoside",
+          "korrekt": false,
+          "erklaerung": "Cyanogene Glykoside stehen nur bei den Antinutritiva."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folien 25, 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "58"
+      ]
+    },
+    {
+      "id": "lmp-kat-021",
+      "einheit": "Leguminosen",
+      "typ": "multi",
+      "frage": "Welche Stoffe nennt die Vorlesung bei Leguminosen als Antinutritiva?",
+      "optionen": [
+        {
+          "text": "Lectine",
+          "korrekt": true,
+          "erklaerung": "Lectine stehen auf der Liste der Antinutritiva."
+        },
+        {
+          "text": "Trypsin-Inhibitoren",
+          "korrekt": true,
+          "erklaerung": "Sie gehören zu den Proteaseinhibitoren und hemmen die Eiweißverdauung."
+        },
+        {
+          "text": "Cyanogene Glykoside",
+          "korrekt": true,
+          "erklaerung": "Aus ihnen kann Blausäure freigesetzt werden."
+        },
+        {
+          "text": "Ballaststoffe",
+          "korrekt": false,
+          "erklaerung": "Ballaststoffe zählt die Vorlesung zu den bioaktiven Substanzen."
+        },
+        {
+          "text": "Globuline",
+          "korrekt": false,
+          "erklaerung": "Globuline sind Speicherproteine der Leguminosen, keine Antinutritiva."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "58"
+      ]
+    },
+    {
+      "id": "lmp-kat-022",
+      "einheit": "Leguminosen",
+      "typ": "single",
+      "frage": "Was versteht man unter Antinutritiva?",
+      "optionen": [
+        {
+          "text": "Stoffe, die Aufnahme oder Verwertung von Nährstoffen hemmen",
+          "korrekt": true,
+          "erklaerung": "Beispiele sind Trypsin-Inhibitoren (Eiweißverdauung) und Phytinsäure (Mineralstoffe)."
+        },
+        {
+          "text": "Stoffe, die als Nährstoff Energie für den Körper liefern",
+          "korrekt": false,
+          "erklaerung": "Das sind Nährstoffe wie Kohlenhydrate, Fette und Proteine."
+        },
+        {
+          "text": "Zusatzstoffe, die die Haltbarkeit von Lebensmitteln erhöhen",
+          "korrekt": false,
+          "erklaerung": "Das sind Konservierungsstoffe; Antinutritiva kommen natürlich in Pflanzen vor."
+        },
+        {
+          "text": "Pflanzenstoffe, die nur eine schützende Wirkung haben",
+          "korrekt": false,
+          "erklaerung": "Antinutritiva wirken ungünstig; manche, wie Phytinsäure, haben auch positive Effekte."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 25",
+      "beleg": "fachwissen",
+      "anmerkung": "Folie 25 nennt Beispiele für Antinutritiva, aber keine Definition. Definition aus allgemeinem Fachwissen.",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "58"
+      ]
+    },
+    {
+      "id": "lmp-kat-023",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Was bedeutet „Pflückreife“ bei Gemüse?",
+      "optionen": [
+        {
+          "text": "Erntereife vor der Genussreife; das Gemüse reift im Lager nach",
+          "korrekt": true,
+          "erklaerung": "So werden klimakterische Sorten wie Tomaten geerntet."
+        },
+        {
+          "text": "Der Zustand, in dem Gemüse optimal schmeckt und verzehrt wird",
+          "korrekt": false,
+          "erklaerung": "Das ist die Voll- bzw. Genussreife."
+        },
+        {
+          "text": "Der Zeitpunkt, ab dem Gemüse ohne Kühlung lange haltbar ist",
+          "korrekt": false,
+          "erklaerung": "Die Pflückreife betrifft den Erntezeitpunkt, nicht die Lagerfähigkeit."
+        },
+        {
+          "text": "Die Überreife, bei der sich Früchte leicht vom Stiel lösen",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist eine Ernte vor der Vollreife, nicht nach ihr."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "65"
+      ]
+    },
+    {
+      "id": "lmp-kat-024",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Wie definieren die Leitsätze „Gemüseerzeugnisse“?",
+      "optionen": [
+        {
+          "text": "Erzeugnisse aus Gemüse oder Gemüseteilen, die haltbar gemacht wurden",
+          "korrekt": true,
+          "erklaerung": "Gemeint sind Gemüse, Teile davon oder Zubereitungen, die durch ein geeignetes Verfahren haltbar gemacht wurden."
+        },
+        {
+          "text": "Frisches Gemüse, das gewaschen und verzehrfertig geschnitten wurde",
+          "korrekt": false,
+          "erklaerung": "Waschen und Schneiden allein machen Gemüse nicht haltbar."
+        },
+        {
+          "text": "Gemüse der Handelsklasse „Extra“ aus kontrolliertem Anbau",
+          "korrekt": false,
+          "erklaerung": "Handelsklassen regelt die EU-Vermarktungsnorm, nicht die Leitsätze für Gemüseerzeugnisse."
+        },
+        {
+          "text": "Mischungen aus Gemüse und mindestens 40 % Gemüsesaft",
+          "korrekt": false,
+          "erklaerung": "Der Anteil von 40 % betrifft Gemüsenektar."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "70"
+      ]
+    },
+    {
+      "id": "lmp-kat-025",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Haltbarmachungsverfahren nennen die Leitsätze für Gemüseerzeugnisse?",
+      "optionen": [
+        {
+          "text": "Tiefgefrieren",
+          "korrekt": true,
+          "erklaerung": "Tiefgefrorenes Gemüse ist das erste Beispiel der Leitsätze."
+        },
+        {
+          "text": "Saure Vergärung",
+          "korrekt": true,
+          "erklaerung": "Mit oder ohne anschließendes Pasteurisieren unter 100 °C, z. B. Sauerkraut."
+        },
+        {
+          "text": "Sterilisieren über 100 °C",
+          "korrekt": true,
+          "erklaerung": "So entstehen Gemüsekonserven."
+        },
+        {
+          "text": "Räuchern über Buchenholz",
+          "korrekt": false,
+          "erklaerung": "Räuchern nennen die Leitsätze für Gemüseerzeugnisse nicht."
+        },
+        {
+          "text": "Bestrahlen mit UV-Licht",
+          "korrekt": false,
+          "erklaerung": "Bestrahlung gehört nicht zu den genannten Verfahren."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "70"
+      ]
+    },
+    {
+      "id": "lmp-kat-026",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "single",
+      "frage": "Welche Wirkung wird Phytosterinen wie Sitosterol vor allem zugeschrieben?",
+      "optionen": [
+        {
+          "text": "Sie wirken dem Cholesterol entgegen",
+          "korrekt": true,
+          "erklaerung": "Die Vorlesung nennt für Phytosterine den Cholesterol-Antagonismus."
+        },
+        {
+          "text": "Sie hemmen die Aufnahme von Eisen",
+          "korrekt": false,
+          "erklaerung": "Eisen binden z. B. Phytinsäure und Oxalsäure."
+        },
+        {
+          "text": "Sie fördern die Bildung eines Kropfes",
+          "korrekt": false,
+          "erklaerung": "Goitrogen wirken Abbauprodukte der Glucosinolate."
+        },
+        {
+          "text": "Sie hemmen die Verdauung von Eiweiß",
+          "korrekt": false,
+          "erklaerung": "Das tun Proteaseinhibitoren wie Trypsin-Inhibitoren."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "75"
+      ]
+    },
+    {
+      "id": "lmp-kat-027",
+      "einheit": "Gemüse und Gemüseerzeugnisse",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen von sekundärem Pflanzenstoff und möglicher Wirkung sind laut Vorlesung richtig?",
+      "optionen": [
+        {
+          "text": "Carotinoide – antioxidativ",
+          "korrekt": true,
+          "erklaerung": "Daneben antikanzerogen und immunmodulierend."
+        },
+        {
+          "text": "Phytosterine – cholesterinsenkend",
+          "korrekt": true,
+          "erklaerung": "Phytosterine wirken als Cholesterol-Antagonisten."
+        },
+        {
+          "text": "Sulfide wie Allicin – antimikrobiell",
+          "korrekt": true,
+          "erklaerung": "Sulfide aus Zwiebel und Knoblauch wirken u. a. antimikrobiell."
+        },
+        {
+          "text": "Carotinoide – kropffördernd",
+          "korrekt": false,
+          "erklaerung": "Kropffördernd (goitrogen) wirken Abbauprodukte der Glucosinolate."
+        },
+        {
+          "text": "Phytosterine – eisenbindend",
+          "korrekt": false,
+          "erklaerung": "Mineralstoffe binden Phytinsäure und Oxalsäure, nicht Phytosterine."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "katalog": [
+        "75"
+      ]
+    }
+  ]
+}

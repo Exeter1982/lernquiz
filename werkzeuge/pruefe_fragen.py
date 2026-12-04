@@ -2,12 +2,15 @@
 """Prüft alle Fragendateien in fragen/ (oder die angegebenen Dateien).
 
 Aufruf:  python3 werkzeuge/pruefe_fragen.py [datei.json ...]
+         python3 werkzeuge/pruefe_fragen.py --abdeckung   (zeigt, welche Lernkatalog-Nummern Fragen haben)
 
 Fehler (Abbruch, Exit-Code 1):
   - verstößt gegen format/fragenformat.schema.json
   - "single" ohne genau eine richtige Option, "multi" ohne richtige oder ohne falsche Option
   - doppelte IDs, auch dateiübergreifend
   - verbotene Formulierungen ("Alle genannten", "Keine der genannten", ...)
+  - "katalog" nennt eine Nummer, die es im Lernkatalog des Teilbereichs (kataloge/*.json) nicht gibt
+  - Lernkatalog-Datei fehlerhaft (doppelte Nummern, unbekannter Teilbereich)
 Warnungen (kein Abbruch):
   - richtige Option bei "single" deutlich länger als alle falschen
   - "quelle" nennt eine PDF-Seite statt einer Folie
@@ -20,6 +23,7 @@ import sys
 
 WURZEL = pathlib.Path(__file__).resolve().parent.parent
 SCHEMA = WURZEL / "format" / "fragenformat.schema.json"
+KATALOGE = WURZEL / "kataloge"
 VERBOTEN = re.compile(r"\b(alle (oben )?genannten|keine der (oben )?genannten|keine davon|alle davon)\b", re.I)
 # Optionen, die nur auf andere Optionen verweisen ("A und B", "Antworten 1 und 3")
 # Dezimalzahlen wie "4,5" sind kein Verweis: nach dem Komma muss ein Leerzeichen folgen
@@ -37,9 +41,44 @@ def lade_validator():
     return jsonschema.Draft202012Validator(schema)
 
 
+def lade_kataloge(fehler=None):
+    """Lernkataloge aus kataloge/*.json: {teilbereich: katalog}. Probleme landen in fehler."""
+    fehler = [] if fehler is None else fehler
+    schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
+    erlaubt = set(schema["properties"]["teilbereich"]["enum"])
+    kataloge = {}
+    for pfad in sorted(KATALOGE.glob("*.json")) if KATALOGE.is_dir() else []:
+        name = f"kataloge/{pfad.name}"
+        try:
+            k = json.loads(pfad.read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            fehler.append(f"{name}: kein gültiges JSON ({e})")
+            continue
+        tb = k.get("teilbereich")
+        if k.get("format") != "lernquiz-katalog" or tb not in erlaubt:
+            fehler.append(f"{name}: \"format\" muss \"lernquiz-katalog\" sein und \"teilbereich\" ein bekannter Teilbereich")
+            continue
+        if tb in kataloge:
+            fehler.append(f"{name}: für {tb} gibt es schon einen Lernkatalog")
+            continue
+        nummern = set()
+        for e in k.get("eintraege", []):
+            nr = str(e.get("nr", ""))
+            if not nr or not e.get("thema") or nr in nummern:
+                fehler.append(f"{name}: Eintrag {nr or '?'} ohne Thema oder doppelt")
+            nummern.add(nr)
+        if not nummern:
+            fehler.append(f"{name}: keine Einträge")
+            continue
+        kataloge[tb] = k
+    return kataloge
+
+
 def pruefe(dateien):
     validator = lade_validator()
     fehler, warnungen, ids, anzahl = [], [], {}, 0
+    kataloge = lade_kataloge(fehler)
+    eintraege = {tb: {str(e["nr"]): e for e in k["eintraege"]} for tb, k in kataloge.items()}
     for pfad in dateien:
         name = pfad.name
         try:
@@ -79,10 +118,49 @@ def pruefe(dateien):
                 warnungen.append(f"{wo}: \"quelle\" nennt eine Seite, bitte aufgedruckte Foliennummer prüfen")
             if q.get("beleg") == "fachwissen" and not q.get("anmerkung"):
                 warnungen.append(f"{wo}: \"fachwissen\" ohne \"anmerkung\"")
+            if q.get("katalog"):
+                tb = d.get("teilbereich")
+                if tb not in eintraege:
+                    fehler.append(f"{wo}: \"katalog\" gesetzt, aber für {tb} gibt es keinen Lernkatalog in kataloge/")
+                else:
+                    for nr in q["katalog"]:
+                        e = eintraege[tb].get(str(nr))
+                        if e is None:
+                            fehler.append(f"{wo}: Lernkatalog-Nummer {nr} gibt es im Katalog für {tb} nicht")
+                        elif e.get("mc") is False:
+                            warnungen.append(f"{wo}: Lernkatalog-Nummer {nr} ist als nicht abfragbar markiert")
     return anzahl, fehler, warnungen
 
 
+def abdeckung(dateien):
+    """Gibt je Lernkatalog aus, welche Nummern Fragen haben (verworfene zählen nicht)."""
+    kataloge = lade_kataloge()
+    treffer = {tb: {} for tb in kataloge}
+    for pfad in dateien:
+        try:
+            d = json.loads(pfad.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            continue
+        tb = d.get("teilbereich")
+        for q in d.get("fragen", []):
+            if tb in treffer and q.get("status") != "verworfen":
+                for nr in q.get("katalog", []):
+                    treffer[tb].setdefault(str(nr), []).append(q.get("id"))
+    if not kataloge:
+        print("Keine Lernkataloge in kataloge/.")
+    for tb, k in kataloge.items():
+        abfragbar = [e for e in k["eintraege"] if e.get("mc") is not False]
+        fehlt = [e for e in abfragbar if str(e["nr"]) not in treffer[tb]]
+        print(f"{tb}: {len(abfragbar) - len(fehlt)} von {len(abfragbar)} abfragbaren Nummern haben Fragen"
+              f" ({len(k['eintraege']) - len(abfragbar)} nicht abfragbar)")
+        for e in fehlt:
+            print(f"  ohne Frage: {e['nr']} {e.get('thema', '')}")
+
+
 def main(argv):
+    if "--abdeckung" in argv:
+        abdeckung(sorted((WURZEL / "fragen").glob("*.json")))
+        return 0
     dateien = [pathlib.Path(a) for a in argv] or sorted((WURZEL / "fragen").glob("*.json"))
     anzahl, fehler, warnungen = pruefe(dateien)
     for w in warnungen:

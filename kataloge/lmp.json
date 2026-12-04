@@ -1,0 +1,408 @@
+{
+  "format": "lernquiz-katalog",
+  "teilbereich": "Lebensmittellehre (pflanzlich)",
+  "titel": "Fragenkatalog Pflanzliche Lebensmittel (Modul G01/LB01)",
+  "stand": "2026-11-17",
+  "datei": "FH/Lebensmittellehre/pflanzlich/Folien/Fragenkatalog_Pflanzliche Lebensmittel Modul G01_LB01  (bis 01.12.).pdf",
+  "onedrive_id": "9F60B120118A338F!se8ed518eb4904aab8627acd4336bdebe",
+  "hinweis": "Nur Nummern und eigene Kurztitel, nicht der Wortlaut des Katalogs.",
+  "eintraege": [
+    {
+      "nr": "1",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Bedeutung und Nährstoffe pflanzlicher Lebensmittel"
+    },
+    {
+      "nr": "2",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Begriff Nutzpflanzen"
+    },
+    {
+      "nr": "3",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Nutzungsformen der Nutzpflanzen"
+    },
+    {
+      "nr": "4",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Wildpflanzen und Kulturpflanzen im Vergleich"
+    },
+    {
+      "nr": "5",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Begriff Genzentrum"
+    },
+    {
+      "nr": "6",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Begriff Sorte"
+    },
+    {
+      "nr": "7",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Ziele der Pflanzenzüchtung"
+    },
+    {
+      "nr": "8",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Methoden der Pflanzenzüchtung"
+    },
+    {
+      "nr": "9",
+      "abschnitt": "Allgemeine Einführung",
+      "thema": "Agrardatenbanken (BMEL-Statistik, FAOSTAT)",
+      "mc": false,
+      "hinweis": "Fertigkeit im Umgang mit Datenbanken, nicht als Multiple Choice abfragbar"
+    },
+    {
+      "nr": "10",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Charakteristika der Kartoffel"
+    },
+    {
+      "nr": "11",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Speisefrühkartoffeln und übrige Speisekartoffeln"
+    },
+    {
+      "nr": "12",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Vorteile des Dammanbaus"
+    },
+    {
+      "nr": "13",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Qualitätsmerkmale der Kartoffel"
+    },
+    {
+      "nr": "14",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Kartoffelerzeugnisse nach den Leitsätzen"
+    },
+    {
+      "nr": "15",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Zusammensetzung der Kartoffel"
+    },
+    {
+      "nr": "16",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Proteinqualität und Kartoffelprotein"
+    },
+    {
+      "nr": "17",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Glykoalkaloide"
+    },
+    {
+      "nr": "18",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Maillard-Reaktion"
+    },
+    {
+      "nr": "19",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Acrylamid und seine Vermeidung"
+    },
+    {
+      "nr": "20",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Enzymatische Bräunung"
+    },
+    {
+      "nr": "21",
+      "abschnitt": "Kartoffel und Kartoffelerzeugnisse",
+      "thema": "Kochdunkelung"
+    },
+    {
+      "nr": "22",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Getreidegattungen, Arten und Familie"
+    },
+    {
+      "nr": "23",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Selbst- und Fremdbefruchter"
+    },
+    {
+      "nr": "24",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Verwendung von Getreide"
+    },
+    {
+      "nr": "25",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Charakteristika von Weizen, Roggen und Mais"
+    },
+    {
+      "nr": "26",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Parboiling"
+    },
+    {
+      "nr": "27",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Begriff Pseudogetreide"
+    },
+    {
+      "nr": "28",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Pseudogetreidearten und Familien"
+    },
+    {
+      "nr": "29",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Inhaltsstoffe der Pseudogetreide"
+    },
+    {
+      "nr": "30",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Aufbau des Getreidekorns"
+    },
+    {
+      "nr": "31",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Erntezeitpunkt und Wassergehalt"
+    },
+    {
+      "nr": "32",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Reinigung von Getreide"
+    },
+    {
+      "nr": "33",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Mutterkorn"
+    },
+    {
+      "nr": "34",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Getreidemahlprodukte"
+    },
+    {
+      "nr": "35",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Ausmahlungsgrad"
+    },
+    {
+      "nr": "36",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Mehltypen"
+    },
+    {
+      "nr": "37",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Backwaren nach den Leitsätzen"
+    },
+    {
+      "nr": "38",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Natürliche und chemische Backmittel"
+    },
+    {
+      "nr": "39",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Teige und Massen"
+    },
+    {
+      "nr": "40",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Zusammensetzung von Getreide"
+    },
+    {
+      "nr": "41",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Stärkefraktionen"
+    },
+    {
+      "nr": "42",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Ballaststoffe im Getreide"
+    },
+    {
+      "nr": "43",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Limitierende Aminosäure im Getreide"
+    },
+    {
+      "nr": "44",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Osborne-Fraktionen im Getreide"
+    },
+    {
+      "nr": "45",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Speicherprotein des Weizens"
+    },
+    {
+      "nr": "46",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Fettgehalt im Getreidekorn"
+    },
+    {
+      "nr": "47",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Vitamine und Mineralstoffe aus Getreide"
+    },
+    {
+      "nr": "48",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "Phytinsäure"
+    },
+    {
+      "nr": "49",
+      "abschnitt": "Getreide und Getreideerzeugnisse",
+      "thema": "DGE-Empfehlung für Getreide"
+    },
+    {
+      "nr": "50",
+      "abschnitt": "Leguminosen",
+      "thema": "Begriff Leguminosen, Vertreter und Merkmale"
+    },
+    {
+      "nr": "51",
+      "abschnitt": "Leguminosen",
+      "thema": "Protein- und Stickstoffgehalt der Leguminosen"
+    },
+    {
+      "nr": "52",
+      "abschnitt": "Leguminosen",
+      "thema": "Verarbeitungsprodukte der Sojabohne"
+    },
+    {
+      "nr": "53",
+      "abschnitt": "Leguminosen",
+      "thema": "Zusammensetzung fettarmer Leguminosen"
+    },
+    {
+      "nr": "54",
+      "abschnitt": "Leguminosen",
+      "thema": "Limitierende Aminosäure der Leguminosen"
+    },
+    {
+      "nr": "55",
+      "abschnitt": "Leguminosen",
+      "thema": "Osborne-Fraktionen der Leguminosen"
+    },
+    {
+      "nr": "56",
+      "abschnitt": "Leguminosen",
+      "thema": "Leguminosen mit wenig Stärke und viel Saccharose"
+    },
+    {
+      "nr": "57",
+      "abschnitt": "Leguminosen",
+      "thema": "Vitamine und Mineralstoffe aus Leguminosen"
+    },
+    {
+      "nr": "58",
+      "abschnitt": "Leguminosen",
+      "thema": "Bioaktive Substanzen und Antinutritiva"
+    },
+    {
+      "nr": "59",
+      "abschnitt": "Leguminosen",
+      "thema": "Bioaktive Substanzen der Sojabohne"
+    },
+    {
+      "nr": "60",
+      "abschnitt": "Leguminosen",
+      "thema": "Antinutritiva der Leguminosen"
+    },
+    {
+      "nr": "61",
+      "abschnitt": "Leguminosen",
+      "thema": "Inaktivierung der Antinutritiva"
+    },
+    {
+      "nr": "62",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Begriff Gemüse"
+    },
+    {
+      "nr": "63",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Gemüsearten und Pflanzenfamilien"
+    },
+    {
+      "nr": "64",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Klimakterische Gemüsesorten"
+    },
+    {
+      "nr": "65",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Pflückreife und Genussreife"
+    },
+    {
+      "nr": "66",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Lagerung von Gemüse"
+    },
+    {
+      "nr": "67",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Mindesteigenschaften für die Vermarktung"
+    },
+    {
+      "nr": "68",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Blanchieren"
+    },
+    {
+      "nr": "69",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Herstellung von Sauergemüse und Gemüsekonserven"
+    },
+    {
+      "nr": "70",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Gemüseerzeugnisse nach den Leitsätzen"
+    },
+    {
+      "nr": "71",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Gemüsesaft und Gemüsenektar"
+    },
+    {
+      "nr": "72",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Gemüsemark"
+    },
+    {
+      "nr": "73",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Zusammensetzung von Gemüse"
+    },
+    {
+      "nr": "74",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Gruppen sekundärer Pflanzenstoffe"
+    },
+    {
+      "nr": "75",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Gesundheitsfördernde Wirkungen sekundärer Pflanzenstoffe"
+    },
+    {
+      "nr": "76",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Carotinoide und ihre Lebensmittel"
+    },
+    {
+      "nr": "77",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Chlorophyll und Farbveränderung beim Erhitzen"
+    },
+    {
+      "nr": "78",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "Unerwünschte Stoffe in Gemüse"
+    },
+    {
+      "nr": "79",
+      "abschnitt": "Gemüse und Gemüseerzeugnisse",
+      "thema": "DGE-Empfehlung für Obst und Gemüse"
+    }
+  ]
+}

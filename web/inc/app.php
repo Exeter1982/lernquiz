@@ -489,6 +489,19 @@ function lq_fragen_fuer(array $u): array
     return $aus;
 }
 
+// Lernkataloge (nur Nummern und eigene Kurztitel) der Fächer des Nutzers
+function lq_kataloge_fuer(array $u): array
+{
+    $alle = lq_fragen_daten()['kataloge'] ?? [];
+    $aus = [];
+    foreach ($u['faecher'] as $f) {
+        if (isset($alle[$f]) && is_array($alle[$f])) {
+            $aus[$f] = $alle[$f];
+        }
+    }
+    return $aus;
+}
+
 function lq_frage_finden(string $id): ?array
 {
     foreach (lq_fragen_daten()['fragen'] as $q) {
@@ -572,7 +585,7 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
         . '<meta name="robots" content="noindex, nofollow">'
         . (isset($optionen['csrf']) ? '<meta name="csrf" content="' . h($optionen['csrf']) . '">' : '')
         . '<title>' . h($titel) . ' · Lernquiz</title>'
-        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=3"></head><body>';
+        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=4"></head><body>';
     echo '<header class="leiste"><div class="leiste-innen"><a class="marke" href="' . h($b) . '">Lernquiz</a>';
     if ($u) {
         echo '<nav class="nav" aria-label="Hauptmenü">';

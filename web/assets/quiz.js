@@ -9,6 +9,7 @@ const plural = (n, eins, mehr) => n + " " + (n === 1 ? eins : mehr);
 
 let csrf = (document.querySelector("meta[name=csrf]") || {}).content || "";
 let faecher = [];
+let kataloge = {};
 const fragen = new Map();
 let fortschritt = {};
 let sitzung = null;
@@ -85,9 +86,44 @@ const quelleHtml = q => "<p class=\"quelle\">Quelle: " + esc(q.quelle) + (q.mate
 
 function metaHtml(q) {
   let h = "<span class=\"badge\">" + esc(q.einheit) + "</span><span class=\"badge\">" + SCHWIERIG[q.schwierigkeit] + "</span>";
+  if (imKatalog(q)) h += "<span class=\"badge kat\" title=\"" + esc(katalogVon(q.teilbereich).titel) + "\">Lernkatalog Nr. " + esc(q.katalog.join(", ")) + "</span>";
   if (q.beleg === "fachwissen") h += "<span class=\"badge warn\">Antwort nicht direkt aus den Folien</span>";
   if (q.status === "entwurf") h += "<span class=\"badge warn\">Entwurf, ungeprüft</span>";
   return "<div class=\"meta\">" + h + "</div>";
+}
+
+/* ---------- Lernkatalog ---------- */
+const katalogVon = tb => (kataloge[tb] && Array.isArray(kataloge[tb].eintraege) && kataloge[tb].eintraege.length) ? kataloge[tb] : null;
+const imKatalog = q => Array.isArray(q.katalog) && q.katalog.length > 0 && !!katalogVon(q.teilbereich);
+
+function katZeile(tb, qs) {
+  const n = katalogVon(tb) ? qs.filter(imKatalog).length : 0;
+  return n ? "<span class=\"katzeile\">Lernkatalog: " + plural(n, "Frage", "Fragen") + "</span>" : "";
+}
+
+function katalogHtml(tb, qs) {
+  const kat = katalogVon(tb), kq = qs.filter(imKatalog);
+  if (!kat || !kq.length) return "";
+  const abfragbar = kat.eintraege.filter(e => e.mc !== false);
+  const mitFragen = abfragbar.filter(e => kq.some(q => q.katalog.includes(e.nr))).length;
+  const gruppen = [];
+  kat.eintraege.forEach(e => {
+    const g = gruppen[gruppen.length - 1], name = e.abschnitt || "";
+    if (g && g.name === name) g.e.push(e); else gruppen.push({ name, e: [e] });
+  });
+  const zeile = e => {
+    const n = kq.filter(q => q.katalog.includes(e.nr));
+    const r = n.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === true).length;
+    const info = e.mc === false ? "nicht als Multiple Choice"
+      : n.length ? r + " von " + n.length + " richtig · <button type=\"button\" class=\"link\" data-nr=\"" + esc(e.nr) + "\">üben</button>" : "noch keine Frage";
+    return "<li" + (n.length ? "" : " class=\"ohne\"") + "><b>" + esc(e.nr) + "</b><span>" + esc(e.thema) + "</span><span class=\"kz\">" + info + "</span></li>";
+  };
+  return "<fieldset><legend>Lernkatalog</legend>" +
+    "<label class=\"wahl\"><input type=\"checkbox\" name=\"nurKatalog\" value=\"1\"><span>Nur Fragen aus dem Lernkatalog <span class=\"kleintext\">(" + kq.length + ")</span></span></label>" +
+    "<details class=\"katliste\"><summary>" + esc(kat.titel) + ": " + mitFragen + " von " + abfragbar.length + " Nummern mit Fragen</summary>" +
+    "<p class=\"kleintext\" style=\"margin:6px 0 0\">„richtig“ zählt Fragen, die du zuletzt richtig beantwortet hast. Mit „üben“ startest du nur die Fragen zu dieser Nummer.</p>" +
+    gruppen.map(g => (g.name ? "<p class=\"abschnitt\">" + esc(g.name) + "</p>" : "") + "<ol>" + g.e.map(zeile).join("") + "</ol>").join("") +
+    "</details></fieldset>";
 }
 
 /* ---------- Startseite ---------- */
@@ -101,7 +137,7 @@ function zeigeStart() {
     const qs = aktiveFragen(tb), n = qs.length;
     const bearb = qs.filter(q => fortschritt[q.id]).length;
     const sub = n ? plural(n, "Frage", "Fragen") + " · " + bearb + " bearbeitet" : "noch keine Fragen";
-    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong>" + esc(tb) + "</strong><span>" + sub + "</span></button>";
+    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong>" + esc(tb) + "</strong><span>" + sub + "</span>" + katZeile(tb, qs) + "</button>";
   }).join("");
   const entwuerfe = [...fragen.values()].some(q => q.status === "entwurf");
   app.innerHTML =
@@ -136,6 +172,7 @@ function zeigeEinstellungen(tb) {
     "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"alle\" checked><span>Alle</span></label>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"falsch\"" + (nFalsch ? "" : " disabled") + "><span>Zuletzt falsch beantwortet <span class=\"kleintext\">(" + nFalsch + ")</span></span></label>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"neu\"" + (nNeu ? "" : " disabled") + "><span>Noch nie bearbeitet <span class=\"kleintext\">(" + nNeu + ")</span></span></label></fieldset>" +
+    katalogHtml(tb, qs) +
     "<fieldset><legend>Modus</legend>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"lernen\" checked><span><b>Lernmodus</b>: Auflösung und Erklärungen nach jeder Frage</span></label>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"pruefung\"><span><b>Prüfungsmodus</b>: Auswertung erst am Ende</span></label></fieldset>" +
@@ -147,6 +184,10 @@ function zeigeEinstellungen(tb) {
   const setzeAlle = v => app.querySelectorAll("input[name=einheit]").forEach(c => { c.checked = v; });
   document.getElementById("alleE").addEventListener("click", () => setzeAlle(true));
   document.getElementById("keineE").addEventListener("click", () => setzeAlle(false));
+  app.querySelectorAll(".katliste [data-nr]").forEach(b => b.addEventListener("click", () => {
+    const nr = b.dataset.nr, modus = new FormData(document.getElementById("einst")).get("modus");
+    starteSitzung(tb, mischen(qs.filter(q => imKatalog(q) && q.katalog.includes(nr))), modus);
+  }));
   document.getElementById("einst").addEventListener("submit", e => {
     e.preventDefault();
     const fd = new FormData(e.target);
@@ -155,6 +196,7 @@ function zeigeEinstellungen(tb) {
     let pool = qs.filter(q => gewE.has(q.einheit));
     if (auswahl === "falsch") pool = pool.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false);
     if (auswahl === "neu") pool = pool.filter(q => !fortschritt[q.id]);
+    if (fd.get("nurKatalog")) pool = pool.filter(imKatalog);
     if (!pool.length) { document.getElementById("leer").hidden = false; return; }
     pool = mischen(pool);
     if (anzahl) pool = pool.slice(0, anzahl);
@@ -340,6 +382,7 @@ document.addEventListener("keydown", e => {
 api("start").then(d => {
   csrf = d.csrf || csrf;
   faecher = d.faecher || [];
+  kataloge = d.kataloge && typeof d.kataloge === "object" ? d.kataloge : {};
   (d.fragen || []).forEach(q => fragen.set(q.id, q));
   fortschritt = d.fortschritt || {};
   zeigeStart();

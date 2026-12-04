@@ -39,7 +39,10 @@
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "50"
+      ]
     },
     {
       "id": "lmp-leguminosen-002",
@@ -78,7 +81,10 @@
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "51"
+      ]
     },
     {
       "id": "lmp-leguminosen-003",
@@ -112,7 +118,10 @@
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "50"
+      ]
     },
     {
       "id": "lmp-leguminosen-004",
@@ -146,7 +155,10 @@
       "quelle": "Folien 3, 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "50"
+      ]
     },
     {
       "id": "lmp-leguminosen-005",
@@ -180,7 +192,10 @@
       "quelle": "Folien 8–9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "60"
+      ]
     },
     {
       "id": "lmp-leguminosen-006",
@@ -214,7 +229,10 @@
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "61"
+      ]
     },
     {
       "id": "lmp-leguminosen-007",
@@ -248,7 +266,10 @@
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "50"
+      ]
     },
     {
       "id": "lmp-leguminosen-008",
@@ -282,7 +303,10 @@
       "quelle": "Folien 11, 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "50"
+      ]
     },
     {
       "id": "lmp-leguminosen-009",
@@ -321,7 +345,10 @@
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "53"
+      ]
     },
     {
       "id": "lmp-leguminosen-010",
@@ -360,7 +387,10 @@
       "quelle": "Folien 13–15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "52"
+      ]
     },
     {
       "id": "lmp-leguminosen-011",
@@ -394,7 +424,10 @@
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "52"
+      ]
     },
     {
       "id": "lmp-leguminosen-012",
@@ -428,7 +461,10 @@
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "54"
+      ]
     },
     {
       "id": "lmp-leguminosen-013",
@@ -462,7 +498,10 @@
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "54"
+      ]
     },
     {
       "id": "lmp-leguminosen-014",
@@ -496,7 +535,10 @@
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "55"
+      ]
     },
     {
       "id": "lmp-leguminosen-015",
@@ -535,7 +577,10 @@
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "56"
+      ]
     },
     {
       "id": "lmp-leguminosen-016",
@@ -569,7 +614,10 @@
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "53"
+      ]
     },
     {
       "id": "lmp-leguminosen-017",
@@ -608,7 +656,10 @@
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "59"
+      ]
     },
     {
       "id": "lmp-leguminosen-018",
@@ -642,7 +693,10 @@
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "60"
+      ]
     },
     {
       "id": "lmp-leguminosen-019",
@@ -676,7 +730,10 @@
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "60"
+      ]
     },
     {
       "id": "lmp-leguminosen-020",
@@ -715,7 +772,10 @@
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "60"
+      ]
     },
     {
       "id": "lmp-leguminosen-021",
@@ -754,7 +814,10 @@
       "quelle": "Folien 30–33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "61"
+      ]
     },
     {
       "id": "lmp-leguminosen-022",
@@ -788,7 +851,10 @@
       "quelle": "Folie 34",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "60"
+      ]
     },
     {
       "id": "lmp-leguminosen-023",

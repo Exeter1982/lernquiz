@@ -41,7 +41,7 @@ INHALTLICHE REGELN
 5. Frage Wichtiges ab (Definitionen, Zusammenhänge, Rechenwege), keine Nebensächlichkeiten.
 6. Niveau: etwa 40 % "wissen", 35 % "verstehen", 25 % "anwenden" (neue Situationen und Zahlen, nicht die Folienbeispiele wörtlich). Schwierigkeit: etwa 30 % 1, 50 % 2, 20 % 3.
 7. Enthält das Material Formeln oder Rechenwege, stelle auch Rechenaufgaben als "single": das richtige Ergebnis plus falsche Optionen aus typischen Rechenfehlern (Kehrwert, falsche Bezugsgröße, falsche Einheit, vergessener Faktor). Rechne jede Aufgabe zweimal nach.
-8. Der Fragenkatalog legt fest, was prüfungsrelevant ist. Decke möglichst viele Katalogfragen ab und nenne sie in "quelle", z. B. "Fragenkatalog Nr. 27; Folie 14". Die richtigen Antworten müssen aus den Folien bzw. dem Skript stammen. Steht eine Antwort dort nicht, setze "beleg": "fachwissen". Aufzählungsfragen ("Nennen Sie vier …") eignen sich gut für "multi".
+8. Der Fragenkatalog legt fest, was prüfungsrelevant ist. Decke möglichst viele Katalogfragen ab. Trage die Katalognummern im Feld "katalog" ein, z. B. "katalog": ["27", "28"]; in "quelle" steht weiter die Folie. Die richtigen Antworten müssen aus den Folien bzw. dem Skript stammen. Steht eine Antwort dort nicht, setze "beleg": "fachwissen". Aufzählungsfragen ("Nennen Sie vier …") eignen sich gut für "multi".
 
 REGELN FÜR DIE ANTWORTOPTIONEN
 - "single": 3–4 Optionen, genau eine richtig. "multi": 4–5 Optionen, mindestens eine richtig und mindestens eine falsch.

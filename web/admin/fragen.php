@@ -10,6 +10,10 @@ $fach = (string)($_GET['fach'] ?? '');
 $einheit = (string)($_GET['einheit'] ?? '');
 $statusFilter = (string)($_GET['status'] ?? '');
 $nurId = (string)($_GET['id'] ?? '');
+$katFilter = (string)($_GET['katalog'] ?? '');
+if (!in_array($katFilter, ['', 'ja', 'nein'], true)) {
+    $katFilter = '';
+}
 if ($nurId !== '') {
     $q = lq_frage_finden($nurId);
     $fach = $q ? $q['teilbereich'] : $fach;
@@ -20,7 +24,8 @@ if (!in_array($fach, $faecher, true)) {
 if (!in_array($statusFilter, ['', 'entwurf', 'geprueft', 'verworfen', 'gemeldet'], true)) {
     $statusFilter = '';
 }
-$filterQuery = http_build_query(array_filter(['fach' => $fach, 'einheit' => $einheit, 'status' => $statusFilter, 'id' => $nurId], 'strlen'));
+$filterQuery = http_build_query(array_filter(['fach' => $fach, 'einheit' => $einheit, 'status' => $statusFilter, 'katalog' => $katFilter, 'id' => $nurId], 'strlen'));
+$katalog = lq_fragen_daten()['kataloge'][$fach] ?? null;
 
 if (lq_ist_post()) {
     lq_csrf_pruefen();
@@ -73,11 +78,14 @@ foreach ($alle as $q) {
 $imFach = array_values(array_filter($alle, fn($q) => $q['teilbereich'] === $fach));
 $einheiten = array_values(array_unique(array_map(fn($q) => $q['einheit'], $imFach)));
 natcasesort($einheiten);
-$liste = array_values(array_filter($imFach, function ($q) use ($einheit, $statusFilter, $nurId, $freigaben, $meldZahl) {
+$liste = array_values(array_filter($imFach, function ($q) use ($einheit, $statusFilter, $katFilter, $nurId, $freigaben, $meldZahl) {
     if ($nurId !== '') {
         return $q['id'] === $nurId;
     }
     if ($einheit !== '' && $q['einheit'] !== $einheit) {
+        return false;
+    }
+    if ($katFilter !== '' && ($katFilter === 'ja') !== !empty($q['katalog'])) {
         return false;
     }
     if ($statusFilter === 'gemeldet') {
@@ -110,6 +118,14 @@ lq_kopf('Fragen', $admin, 'admin/fragen.php', ['breit' => true]);
         <option value="<?= h($wert) ?>"<?= $wert === $statusFilter ? ' selected' : '' ?>><?= h($text) ?></option>
       <?php endforeach; ?>
     </select></label>
+  <?php if ($katalog): ?>
+  <label>Lernkatalog
+    <select name="katalog">
+      <?php foreach (['' => 'alle', 'ja' => 'nur Fragen aus dem Lernkatalog', 'nein' => 'ohne Lernkatalog-Nummer'] as $wert => $text): ?>
+        <option value="<?= h($wert) ?>"<?= $wert === $katFilter ? ' selected' : '' ?>><?= h($text) ?></option>
+      <?php endforeach; ?>
+    </select></label>
+  <?php endif; ?>
   <button class="btn" type="submit">Anzeigen</button>
 </form>
 
@@ -130,6 +146,7 @@ lq_kopf('Fragen', $admin, 'admin/fragen.php', ['breit' => true]);
         <span class="badge <?= $statusText[$st][1] ?>"><?= $statusText[$st][0] ?></span>
         <span class="badge"><?= h($q['einheit']) ?></span>
         <span class="badge"><?= $q['typ'] === 'multi' ? 'mehrere richtig' : 'eine richtig' ?> · <?= $schwierig[$q['schwierigkeit']] ?? '' ?></span>
+        <?php if (!empty($q['katalog'])): ?><span class="badge kat">Lernkatalog Nr. <?= h(implode(', ', $q['katalog'])) ?></span><?php endif; ?>
         <?php if ($q['beleg'] === 'fachwissen'): ?><span class="badge warn">Fachwissen, nicht aus den Folien</span><?php endif; ?>
         <?php if (isset($meldZahl[$q['id']])): ?><a class="badge bad" href="meldungen.php?frage=<?= urlencode($q['id']) ?>"><?= $meldZahl[$q['id']] ?> Meldung<?= $meldZahl[$q['id']] > 1 ? 'en' : '' ?></a><?php endif; ?>
       </div>

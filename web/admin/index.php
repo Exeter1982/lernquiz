@@ -37,6 +37,26 @@ foreach (lq_abfrage("SELECT nf.fach, COUNT(*) AS n FROM nutzer_faecher nf JOIN n
     $nutzerProFach[$r['fach']] = (int)$r['n'];
 }
 $stand = lq_fragen_daten()['stand'] ?? '';
+// Lernkatalog: wie viele abfragbare Nummern haben mindestens eine nicht verworfene Frage?
+$katAbdeckung = [];
+foreach (lq_fragen_daten()['kataloge'] ?? [] as $fach => $kat) {
+    $abfragbar = [];
+    foreach ($kat['eintraege'] ?? [] as $e) {
+        if (($e['mc'] ?? true) !== false) {
+            $abfragbar[(string)$e['nr']] = false;
+        }
+    }
+    foreach (lq_fragen_daten()['fragen'] as $q) {
+        if ($q['teilbereich'] === $fach && lq_status($q, $freigaben) !== 'verworfen') {
+            foreach ($q['katalog'] ?? [] as $nr) {
+                if (isset($abfragbar[(string)$nr])) {
+                    $abfragbar[(string)$nr] = true;
+                }
+            }
+        }
+    }
+    $katAbdeckung[$fach] = count(array_filter($abfragbar)) . ' von ' . count($abfragbar);
+}
 $installOffen = (string)lq_config()['install_schluessel'] !== '';
 
 lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
@@ -56,7 +76,7 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
 <section class="card">
   <h2>Fragen nach Fach</h2>
   <div class="tabellenrahmen"><table class="tabelle">
-    <thead><tr><th>Fach</th><th class="zahl">Entwurf</th><th class="zahl">Freigegeben</th><th class="zahl">Verworfen</th><th class="zahl">Nutzer</th></tr></thead>
+    <thead><tr><th>Fach</th><th class="zahl">Entwurf</th><th class="zahl">Freigegeben</th><th class="zahl">Verworfen</th><th class="zahl">Lernkatalog</th><th class="zahl">Nutzer</th></tr></thead>
     <tbody>
     <?php foreach ($proFach as $fach => $z): ?>
       <tr>
@@ -64,12 +84,13 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
         <td class="zahl"><?= $z['entwurf'] ? '<a href="fragen.php?fach=' . urlencode($fach) . '&amp;status=entwurf">' . $z['entwurf'] . '</a>' : 0 ?></td>
         <td class="zahl"><?= $z['geprueft'] ?></td>
         <td class="zahl"><?= $z['verworfen'] ?></td>
+        <td class="zahl"><?= isset($katAbdeckung[$fach]) ? '<a href="fragen.php?fach=' . urlencode($fach) . '&amp;katalog=ja" title="Katalognummern mit Fragen">' . h($katAbdeckung[$fach]) . '</a>' : '–' ?></td>
         <td class="zahl"><?= $nutzerProFach[$fach] ?? 0 ?></td>
       </tr>
     <?php endforeach; ?>
     </tbody>
   </table></div>
-  <p class="kleintext">Fragenstand: <?= $stand ? h(lq_datum($stand)) : 'noch keine Fragendatei hochgeladen' ?></p>
+  <p class="kleintext">Fragenstand: <?= $stand ? h(lq_datum($stand)) : 'noch keine Fragendatei hochgeladen' ?>. Lernkatalog: Nummern des Fragenkatalogs, zu denen es Fragen gibt (ohne nicht abfragbare Nummern).</p>
 </section>
 
 <section class="card">

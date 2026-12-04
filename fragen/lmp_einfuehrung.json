@@ -39,7 +39,10 @@
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "2"
+      ]
     },
     {
       "id": "lmp-einf-002",
@@ -73,7 +76,10 @@
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "3"
+      ]
     },
     {
       "id": "lmp-einf-003",
@@ -112,7 +118,10 @@
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "4"
+      ]
     },
     {
       "id": "lmp-einf-004",
@@ -146,7 +155,10 @@
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "1"
+      ]
     },
     {
       "id": "lmp-einf-005",
@@ -180,7 +192,10 @@
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "22"
+      ]
     },
     {
       "id": "lmp-einf-006",
@@ -214,7 +229,10 @@
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "6"
+      ]
     },
     {
       "id": "lmp-einf-007",
@@ -253,7 +271,10 @@
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "7"
+      ]
     },
     {
       "id": "lmp-einf-008",
@@ -287,7 +308,10 @@
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "7"
+      ]
     },
     {
       "id": "lmp-einf-009",
@@ -321,7 +345,10 @@
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "8"
+      ]
     },
     {
       "id": "lmp-einf-010",
@@ -360,7 +387,10 @@
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "8"
+      ]
     },
     {
       "id": "lmp-einf-011",

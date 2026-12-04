@@ -46,7 +46,11 @@
       "beleg": "fachwissen",
       "status": "entwurf",
       "version": 1,
-      "anmerkung": "Familienzuordnung von Quinoa mit dem Skript abgleichen (Amaranthaceae vs. Chenopodiaceae)."
+      "anmerkung": "Familienzuordnung von Quinoa mit dem Skript abgleichen (Amaranthaceae vs. Chenopodiaceae).",
+      "katalog": [
+        "27",
+        "28"
+      ]
     },
     {
       "id": "lmp-getreide-002",
@@ -81,7 +85,10 @@
       "beleg": "fachwissen",
       "status": "entwurf",
       "version": 1,
-      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
+      "katalog": [
+        "43"
+      ]
     },
     {
       "id": "lmp-getreide-003",
@@ -116,7 +123,11 @@
       "beleg": "fachwissen",
       "status": "entwurf",
       "version": 1,
-      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
+      "katalog": [
+        "44",
+        "45"
+      ]
     },
     {
       "id": "lmp-kartoffel-001",
@@ -151,7 +162,10 @@
       "beleg": "fachwissen",
       "status": "entwurf",
       "version": 1,
-      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
+      "katalog": [
+        "20"
+      ]
     },
     {
       "id": "lmp-kartoffel-002",
@@ -191,7 +205,10 @@
       "beleg": "fachwissen",
       "status": "entwurf",
       "version": 1,
-      "anmerkung": "Temperatur- und Lagerwerte mit dem Skript abgleichen."
+      "anmerkung": "Temperatur- und Lagerwerte mit dem Skript abgleichen.",
+      "katalog": [
+        "19"
+      ]
     },
     {
       "id": "lmp-getreide-004",
@@ -226,7 +243,10 @@
       "beleg": "fachwissen",
       "status": "entwurf",
       "version": 1,
-      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen."
+      "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
+      "katalog": [
+        "33"
+      ]
     }
   ]
 }

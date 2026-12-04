@@ -39,7 +39,10 @@
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "62"
+      ]
     },
     {
       "id": "lmp-gemuese-002",
@@ -73,7 +76,10 @@
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "62"
+      ]
     },
     {
       "id": "lmp-gemuese-003",
@@ -117,7 +123,10 @@
       "quelle": "Folien 4–5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "63"
+      ]
     },
     {
       "id": "lmp-gemuese-004",
@@ -151,7 +160,11 @@
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "64",
+        "65"
+      ]
     },
     {
       "id": "lmp-gemuese-005",
@@ -190,7 +203,10 @@
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "66"
+      ]
     },
     {
       "id": "lmp-gemuese-006",
@@ -229,7 +245,10 @@
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "67"
+      ]
     },
     {
       "id": "lmp-gemuese-007",
@@ -263,7 +282,10 @@
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "68"
+      ]
     },
     {
       "id": "lmp-gemuese-008",
@@ -303,7 +325,10 @@
       "beleg": "fachwissen",
       "status": "entwurf",
       "version": 1,
-      "anmerkung": "Im Fragenkatalog (Nr. 68) gefragt. Die Folie nennt nur Dauer und Temperatur; die Effekte sind allgemeines Fachwissen, bitte prüfen."
+      "anmerkung": "Im Fragenkatalog (Nr. 68) gefragt. Die Folie nennt nur Dauer und Temperatur; die Effekte sind allgemeines Fachwissen, bitte prüfen.",
+      "katalog": [
+        "68"
+      ]
     },
     {
       "id": "lmp-gemuese-009",
@@ -337,7 +362,10 @@
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "69"
+      ]
     },
     {
       "id": "lmp-gemuese-010",
@@ -371,7 +399,10 @@
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "71"
+      ]
     },
     {
       "id": "lmp-gemuese-011",
@@ -405,7 +436,10 @@
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "72"
+      ]
     },
     {
       "id": "lmp-gemuese-012",
@@ -444,7 +478,10 @@
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "73"
+      ]
     },
     {
       "id": "lmp-gemuese-013",
@@ -478,7 +515,10 @@
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "73"
+      ]
     },
     {
       "id": "lmp-gemuese-014",
@@ -517,7 +557,10 @@
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "74"
+      ]
     },
     {
       "id": "lmp-gemuese-015",
@@ -551,7 +594,10 @@
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "76"
+      ]
     },
     {
       "id": "lmp-gemuese-016",
@@ -585,7 +631,10 @@
       "quelle": "Folien 27–28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "77"
+      ]
     },
     {
       "id": "lmp-gemuese-017",
@@ -619,7 +668,10 @@
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "74"
+      ]
     },
     {
       "id": "lmp-gemuese-018",
@@ -658,7 +710,10 @@
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "78"
+      ]
     },
     {
       "id": "lmp-gemuese-019",
@@ -692,7 +747,10 @@
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "78"
+      ]
     },
     {
       "id": "lmp-gemuese-020",
@@ -726,7 +784,10 @@
       "quelle": "Folien 32–33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "78"
+      ]
     },
     {
       "id": "lmp-gemuese-021",
@@ -770,7 +831,10 @@
       "quelle": "Folien 34–35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "78"
+      ]
     },
     {
       "id": "lmp-gemuese-022",
@@ -804,7 +868,10 @@
       "quelle": "Folie 38",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "78"
+      ]
     },
     {
       "id": "lmp-gemuese-023",
@@ -838,7 +905,10 @@
       "quelle": "Folie 39",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 1,
+      "katalog": [
+        "79"
+      ]
     }
   ]
 }
