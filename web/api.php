@@ -4,6 +4,8 @@
 // POST api.php?aktion=ergebnis       {id, richtig}  Antwort speichern
 // POST api.php?aktion=melden         {id, text}     Fehler an einer Frage melden
 // POST api.php?aktion=zuruecksetzen                 eigenen Fortschritt löschen
+// GET  api.php?aktion=vorschlaege    eigene Fragenvorschläge mit Status
+// POST api.php?aktion=vorschlagen    {fach, einheit, frage, antwort, quelle, anmerkung}
 // POST braucht den Header X-CSRF.
 require __DIR__ . '/inc/app.php';
 
@@ -24,6 +26,19 @@ $csrf = lq_csrf();
 session_write_close();
 
 $aktion = (string)($_GET['aktion'] ?? '');
+
+if (!lq_ist_post() && $aktion === 'vorschlaege') {
+    $imQuiz = lq_vorschlag_fragen();
+    $liste = [];
+    foreach (lq_abfrage('SELECT id, fach, einheit, frage, antwort, status, begruendung, erstellt FROM vorschlaege WHERE nutzer_id = ? ORDER BY erstellt DESC', [$u['id']]) as $v) {
+        $liste[] = [
+            'nr' => (int)$v['id'], 'fach' => $v['fach'], 'einheit' => $v['einheit'], 'frage' => $v['frage'], 'antwort' => $v['antwort'],
+            'status' => isset($imQuiz[(int)$v['id']]) ? 'im_quiz' : $v['status'],
+            'begruendung' => $v['begruendung'], 'datum' => lq_datum($v['erstellt'], false),
+        ];
+    }
+    lq_antwort(['vorschlaege' => $liste]);
+}
 
 if (!lq_ist_post()) {
     if ($aktion !== 'start') {
@@ -93,6 +108,21 @@ switch ($aktion) {
         lq_abfrage(
             'INSERT INTO meldungen (nutzer_id, frage_id, version, text, erstellt) VALUES (?, ?, ?, ?, ?)',
             [$u['id'], $q['id'], (int)$q['version'], $text, lq_jetzt()]
+        );
+        lq_antwort(['ok' => true]);
+
+    case 'vorschlagen':
+        [$fehler, $d] = lq_vorschlag_pruefen($e, $u['faecher']);
+        if ($fehler !== '') {
+            lq_antwort(['fehler' => $fehler], 400);
+        }
+        $n = (int)lq_abfrage('SELECT COUNT(*) FROM vorschlaege WHERE nutzer_id = ? AND erstellt > ?', [$u['id'], lq_jetzt(-86400)])->fetchColumn();
+        if ($n >= 30) {
+            lq_antwort(['fehler' => 'Heute sind schon viele Vorschläge eingegangen. Bitte morgen weitermachen.'], 429);
+        }
+        lq_abfrage(
+            'INSERT INTO vorschlaege (nutzer_id, fach, einheit, frage, antwort, quelle, anmerkung, erstellt) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+            [$u['id'], $d['fach'], $d['einheit'], $d['frage'], $d['antwort'], $d['quelle'], $d['anmerkung'], lq_jetzt()]
         );
         lq_antwort(['ok' => true]);
 

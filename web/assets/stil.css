@@ -104,7 +104,7 @@ details.melden textarea{margin:8px 0}
 .icon.ok{color:var(--ok)} .icon.bad{color:var(--bad)}
 .fehlerliste{color:var(--bad);font-size:.9rem;margin:8px 0 0;padding-left:20px}
 .erfolg{color:var(--ok);font-weight:600;margin:10px 0 0}
-.fuss{color:var(--muted);font-size:.85rem;margin-top:22px}
+.fusstext{color:var(--muted);font-size:.85rem;margin-top:22px}
 .kleintext{font-size:.88rem;color:var(--muted)}
 .overlay{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px;z-index:10}
 .dialog{background:var(--card);color:var(--text);border-radius:var(--radius);padding:18px;max-width:420px;width:100%}

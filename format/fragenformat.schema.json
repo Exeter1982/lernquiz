@@ -172,6 +172,11 @@
         "anmerkung": {
           "type": "string",
           "description": "Interner Hinweis für die Prüfung, wird Lernenden nicht angezeigt"
+        },
+        "vorschlag": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Nummer des Nutzervorschlags aus dem Admin-Bereich, aus dem die Frage entstanden ist"
         }
       }
     }

@@ -53,6 +53,7 @@ if (lq_ist_post()) {
             $id = (int)$db->lastInsertId();
         }
         lq_einstellung_setzen('entwuerfe_sichtbar', '1');
+        lq_einstellung_setzen('schema_version', (string)LQ_SCHEMA_VERSION);
         lq_anmelden(lq_abfrage('SELECT * FROM nutzer WHERE id = ?', [$id])->fetch());
         lq_meldung("Eingerichtet. Setze jetzt install_schluessel in inc/config.php wieder auf ''.");
         lq_weiter(lq_url('admin/'));

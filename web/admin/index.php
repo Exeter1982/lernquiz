@@ -19,6 +19,7 @@ $nutzer = lq_abfrage("SELECT
     SUM(gesperrt = 1) AS gesperrt
     FROM nutzer WHERE rolle = 'nutzer'")->fetch();
 $offeneMeldungen = (int)lq_abfrage('SELECT COUNT(*) FROM meldungen WHERE erledigt IS NULL')->fetchColumn();
+$offeneVorschlaege = (int)lq_abfrage("SELECT COUNT(*) FROM vorschlaege WHERE status = 'offen'")->fetchColumn();
 
 $freigaben = lq_freigaben();
 $proFach = [];
@@ -49,6 +50,7 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
   <a class="kachel" href="nutzer.php"><b><?= (int)$nutzer['eingeladen'] ?></b><span>eingeladen, noch kein Passwort</span></a>
   <a class="kachel" href="nutzer.php"><b><?= (int)$nutzer['gesperrt'] ?></b><span>gesperrt</span></a>
   <a class="kachel" href="meldungen.php"><b><?= $offeneMeldungen ?></b><span>offene Meldungen</span></a>
+  <a class="kachel" href="vorschlaege.php"><b><?= $offeneVorschlaege ?></b><span>offene Fragenvorschläge</span></a>
 </div>
 
 <section class="card">

@@ -72,6 +72,23 @@ return [
         KEY ix_schluessel (schluessel, zeit)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
 
+    "CREATE TABLE IF NOT EXISTS vorschlaege (
+        id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+        nutzer_id INT UNSIGNED NULL,
+        fach VARCHAR(100) NOT NULL,
+        einheit VARCHAR(150) NOT NULL DEFAULT '',
+        frage TEXT NOT NULL,
+        antwort TEXT NOT NULL,
+        quelle VARCHAR(200) NOT NULL DEFAULT '',
+        anmerkung TEXT NULL,
+        status ENUM('offen','angenommen','abgelehnt') NOT NULL DEFAULT 'offen',
+        begruendung VARCHAR(500) NOT NULL DEFAULT '',
+        erstellt DATETIME NOT NULL,
+        geaendert DATETIME NULL,
+        KEY ix_status (status),
+        CONSTRAINT fk_vorschlaege_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE SET NULL
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
     "CREATE TABLE IF NOT EXISTS einstellungen (
         schluessel VARCHAR(50) NOT NULL PRIMARY KEY,
         wert VARCHAR(255) NOT NULL

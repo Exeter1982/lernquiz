@@ -9,6 +9,7 @@ const LQ_FAECHER_STANDARD = [
 ];
 const LQ_MIN_PASSWORT = 10;
 const LQ_SITZUNG_TAGE = 30;
+const LQ_SCHEMA_VERSION = 2; // bei neuen Tabellen erhöhen, sie werden dann automatisch angelegt
 
 date_default_timezone_set('Europe/Berlin');
 mb_internal_encoding('UTF-8');
@@ -278,6 +279,7 @@ function lq_nutzer(bool $neuLaden = false): ?array
     if ($id > 0) {
         $u = lq_abfrage('SELECT * FROM nutzer WHERE id = ?', [$id])->fetch();
         if ($u && !(int)$u['gesperrt'] && $u['passwort'] !== null && (int)$u['sitzung_version'] === (int)($_SESSION['sv'] ?? -1)) {
+            lq_schema_aktualisieren();
             $u['admin'] = $u['rolle'] === 'admin';
             $u['faecher'] = $u['admin'] ? lq_faecher() : lq_faecher_von((int)$u['id']);
             $cache = $u;
@@ -286,6 +288,18 @@ function lq_nutzer(bool $neuLaden = false): ?array
         }
     }
     return $cache;
+}
+
+// Legt neue Tabellen aus inc/schema.php an, wenn die Datenbank älter ist als der Code
+function lq_schema_aktualisieren(): void
+{
+    if ((int)lq_einstellung('schema_version', '1') >= LQ_SCHEMA_VERSION) {
+        return;
+    }
+    foreach (require __DIR__ . '/schema.php' as $sql) {
+        lq_db()->exec($sql);
+    }
+    lq_einstellung_setzen('schema_version', (string)LQ_SCHEMA_VERSION);
 }
 
 function lq_anmelden(array $u): void
@@ -485,6 +499,48 @@ function lq_frage_finden(string $id): ?array
     return null;
 }
 
+/* ---------- Vorschläge von Nutzern ---------- */
+
+// Fragen, die aus einem Vorschlag entstanden sind: Vorschlagsnummer => [Fragen-IDs]
+function lq_vorschlag_fragen(): array
+{
+    $m = [];
+    foreach (lq_fragen_daten()['fragen'] as $q) {
+        if (!empty($q['vorschlag'])) {
+            $m[(int)$q['vorschlag']][] = $q['id'];
+        }
+    }
+    return $m;
+}
+
+// Prüft Eingaben für einen Vorschlag. Gibt [Fehlertext oder '', bereinigte Daten] zurück.
+function lq_vorschlag_pruefen(array $e, array $erlaubteFaecher): array
+{
+    $d = [
+        'fach' => (string)($e['fach'] ?? ''),
+        'einheit' => mb_substr(trim((string)($e['einheit'] ?? '')), 0, 150),
+        'frage' => trim((string)($e['frage'] ?? '')),
+        'antwort' => trim((string)($e['antwort'] ?? '')),
+        'quelle' => mb_substr(trim((string)($e['quelle'] ?? '')), 0, 200),
+        'anmerkung' => trim((string)($e['anmerkung'] ?? '')),
+    ];
+    if (!in_array($d['fach'], $erlaubteFaecher, true)) {
+        return ['Bitte ein Fach wählen.', $d];
+    }
+    if (mb_strlen($d['frage']) < 10) {
+        return ['Bitte die Frage eingeben (mindestens 10 Zeichen).', $d];
+    }
+    if ($d['antwort'] === '') {
+        return ['Bitte die richtige Antwort eingeben.', $d];
+    }
+    foreach (['frage' => 'Die Frage', 'antwort' => 'Die Antwort', 'anmerkung' => 'Die Anmerkung'] as $k => $name) {
+        if (mb_strlen($d[$k]) > 1500) {
+            return [$name . ' ist zu lang (höchstens 1500 Zeichen).', $d];
+        }
+    }
+    return ['', $d];
+}
+
 /* ---------- Kurzmeldungen (nach Weiterleitung einmal anzeigen) ---------- */
 
 function lq_meldung(string $text, string $art = 'ok'): void
@@ -521,7 +577,7 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
     if ($u) {
         echo '<nav class="nav" aria-label="Hauptmenü">';
         if ($u['admin']) {
-            $punkte = ['' => 'Quiz', 'admin/' => 'Übersicht', 'admin/nutzer.php' => 'Nutzer', 'admin/fragen.php' => 'Fragen', 'admin/meldungen.php' => 'Meldungen'];
+            $punkte = ['' => 'Quiz', 'admin/' => 'Übersicht', 'admin/nutzer.php' => 'Nutzer', 'admin/fragen.php' => 'Fragen', 'admin/meldungen.php' => 'Meldungen', 'admin/vorschlaege.php' => 'Vorschläge'];
             foreach ($punkte as $ziel => $name) {
                 $aktiv = $bereich === $ziel ? ' aria-current="page"' : '';
                 echo '<a href="' . h($b . $ziel) . '"' . $aktiv . '>' . h($name) . '</a>';

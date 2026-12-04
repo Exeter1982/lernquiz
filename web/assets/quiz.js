@@ -108,9 +108,13 @@ function zeigeStart() {
     (hinweis ? "<div class=\"banner bad\" role=\"status\">" + esc(hinweis) + "</div>" : "") +
     (entwuerfe ? "<div class=\"hinweis\">Fragen mit dem Hinweis „Entwurf“ sind noch nicht geprüft. Fehler bitte über „Frage melden“ mitteilen.</div>" : "") +
     "<h1 class=\"seitentitel\">Fach wählen</h1><div class=\"grid\">" + karten + "</div>" +
-    "<p class=\"fuss\">Dein Lernfortschritt wird in deinem Konto gespeichert und gilt auf allen Geräten. <button class=\"link\" id=\"reset\">Fortschritt zurücksetzen</button></p>";
+    "<section class=\"card\"><h2>Frage vorschlagen</h2><p class=\"kleintext\" style=\"margin-top:0\">Dir fehlt eine Frage? Frage und richtige Antwort genügen. Angenommene Vorschläge werden zu Quizfragen.</p>" +
+    "<div class=\"zeile\"><button class=\"btn zweit\" id=\"vorschlagen\">Frage vorschlagen</button><button class=\"link\" id=\"meineV\">Meine Vorschläge</button></div></section>" +
+    "<p class=\"fusstext\">Dein Lernfortschritt wird in deinem Konto gespeichert und gilt auf allen Geräten. <button class=\"link\" id=\"reset\">Fortschritt zurücksetzen</button></p>";
   hinweis = "";
   app.querySelectorAll(".tb").forEach(bt => bt.addEventListener("click", () => { if (bt.getAttribute("aria-disabled") !== "true") zeigeEinstellungen(bt.dataset.tb); }));
+  document.getElementById("vorschlagen").addEventListener("click", () => zeigeVorschlag(""));
+  document.getElementById("meineV").addEventListener("click", () => zeigeVorschlag("", true));
   document.getElementById("reset").addEventListener("click", () => bestaetige("Deinen gesamten Lernfortschritt wirklich löschen?", "Löschen").then(ja => {
     if (!ja) return;
     api("zuruecksetzen", {}).then(() => { fortschritt = {}; zeigeStart(); }, err => { hinweis = err.message; zeigeStart(); });
@@ -124,7 +128,7 @@ function zeigeEinstellungen(tb) {
   const nFalsch = qs.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false).length;
   const nNeu = qs.filter(q => !fortschritt[q.id]).length;
   app.innerHTML =
-    "<p><button class=\"link\" id=\"zurueck\">← Alle Fächer</button></p>" +
+    "<p class=\"zeile\" style=\"justify-content:space-between\"><button class=\"link\" id=\"zurueck\">← Alle Fächer</button><button class=\"link\" id=\"vorschlagFach\">Frage zu diesem Fach vorschlagen</button></p>" +
     "<section class=\"card\"><h2>" + esc(tb) + "</h2><form id=\"einst\">" +
     "<fieldset><legend>Einheiten</legend><p class=\"zeile kleintext\" style=\"margin:0 0 4px\"><button type=\"button\" class=\"link\" id=\"alleE\">alle</button><button type=\"button\" class=\"link\" id=\"keineE\">keine</button></p>" + einheiten.map((e, i) =>
       "<label class=\"wahl\"><input type=\"checkbox\" name=\"einheit\" value=\"" + i + "\" checked><span>" + esc(e) + " <span class=\"kleintext\">(" + qs.filter(q => q.einheit === e).length + ")</span></span></label>").join("") + "</fieldset>" +
@@ -139,6 +143,7 @@ function zeigeEinstellungen(tb) {
     "<p class=\"fehlerliste\" id=\"leer\" hidden style=\"padding:0\">Keine passenden Fragen. Bitte die Auswahl ändern.</p>" +
     "<div class=\"zeile rechts\"><button class=\"btn\" type=\"submit\">Los geht’s</button></div></form></section>";
   document.getElementById("zurueck").addEventListener("click", zeigeStart);
+  document.getElementById("vorschlagFach").addEventListener("click", () => zeigeVorschlag(tb));
   const setzeAlle = v => app.querySelectorAll("input[name=einheit]").forEach(c => { c.checked = v; });
   document.getElementById("alleE").addEventListener("click", () => setzeAlle(true));
   document.getElementById("keineE").addEventListener("click", () => setzeAlle(false));
@@ -155,6 +160,74 @@ function zeigeEinstellungen(tb) {
     if (anzahl) pool = pool.slice(0, anzahl);
     starteSitzung(tb, pool, modus);
   });
+}
+
+/* ---------- Fragen vorschlagen ---------- */
+const V_STATUS = {
+  offen: ["offen", ""],
+  angenommen: ["angenommen, wird zur Quizfrage", "ok"],
+  abgelehnt: ["abgelehnt", "bad"],
+  im_quiz: ["im Quiz", "ok"]
+};
+
+function einheitenVon(tb) {
+  return [...new Set(aktiveFragen(tb).map(q => q.einheit))].sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
+}
+
+function zeigeVorschlag(tb, zurListe) {
+  sitzung = null;
+  const fach = faecher.includes(tb) ? tb : faecher[0];
+  const einheitOptionen = f => "<option value=\"\">weiß nicht</option>" + einheitenVon(f).map(e => "<option>" + esc(e) + "</option>").join("");
+  app.innerHTML =
+    "<p><button class=\"link\" id=\"zurueck\">← Alle Fächer</button></p>" +
+    "<section class=\"card\"><h2>Frage vorschlagen</h2>" +
+    "<p class=\"kleintext\" style=\"margin-top:0\">Schreib die Frage und die richtige Antwort auf. Falsche Antwortmöglichkeiten und Erklärungen werden ergänzt. Vor der Aufnahme ins Quiz wird jeder Vorschlag mit den Folien abgeglichen.</p>" +
+    "<form id=\"vForm\" class=\"formular\">" +
+    "<label>Fach<select name=\"fach\">" + faecher.map(f => "<option" + (f === fach ? " selected" : "") + ">" + esc(f) + "</option>").join("") + "</select></label>" +
+    "<label>Einheit <small>(optional)</small><select name=\"einheit\">" + einheitOptionen(fach) + "</select></label>" +
+    "<label>Frage<textarea name=\"frage\" required minlength=\"10\" maxlength=\"1500\" placeholder=\"z. B. Welche Aufgabe hat das Controlling?\"></textarea></label>" +
+    "<label>Richtige Antwort <small>(sind mehrere Antworten richtig: je Zeile eine)</small><textarea name=\"antwort\" required maxlength=\"1500\"></textarea></label>" +
+    "<label>Quelle <small>(optional, z. B. „Folie 14“ oder „V03, Folie 14“)</small><input type=\"text\" name=\"quelle\" maxlength=\"200\"></label>" +
+    "<label>Anmerkung <small>(optional, z. B. was man leicht verwechselt)</small><textarea name=\"anmerkung\" maxlength=\"1500\" style=\"min-height:64px\"></textarea></label>" +
+    "<p id=\"vMeldung\" role=\"status\" style=\"margin:0\"></p>" +
+    "<button class=\"btn\" type=\"submit\">Vorschlag senden</button></form></section>" +
+    "<section class=\"card\" id=\"vBereich\"><h2>Meine Vorschläge</h2><div id=\"vListe\"><p class=\"kleintext\">Wird geladen …</p></div></section>";
+  document.getElementById("zurueck").addEventListener("click", zeigeStart);
+  const form = document.getElementById("vForm"), meldung = document.getElementById("vMeldung");
+  form.fach.addEventListener("change", () => { form.einheit.innerHTML = einheitOptionen(form.fach.value); });
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const knopf = form.querySelector("button[type=submit]");
+    const daten = {};
+    ["fach", "einheit", "frage", "antwort", "quelle", "anmerkung"].forEach(k => { daten[k] = form[k].value; });
+    knopf.disabled = true;
+    api("vorschlagen", daten).then(() => {
+      ["frage", "antwort", "quelle", "anmerkung"].forEach(k => { form[k].value = ""; });
+      meldung.className = "erfolg";
+      meldung.textContent = "Danke! Dein Vorschlag ist eingegangen.";
+      ladeVorschlaege();
+    }, err => {
+      meldung.className = "fehlerliste";
+      meldung.textContent = err.message;
+    }).finally(() => { knopf.disabled = false; });
+  });
+  ladeVorschlaege();
+  if (zurListe) document.getElementById("vBereich").scrollIntoView();
+  else window.scrollTo(0, 0);
+}
+
+function ladeVorschlaege() {
+  const ziel = document.getElementById("vListe");
+  api("vorschlaege").then(d => {
+    if (!document.body.contains(ziel)) return;
+    const liste = d.vorschlaege || [];
+    ziel.innerHTML = liste.length ? "<ul class=\"liste\">" + liste.map(v => {
+      const st = V_STATUS[v.status] || [v.status, ""];
+      return "<li><div class=\"meta\" style=\"margin-bottom:4px\"><span class=\"badge " + st[1] + "\">" + esc(st[0]) + "</span><span class=\"kleintext\">" + esc(v.fach) + (v.einheit ? " · " + esc(v.einheit) : "") + " · " + esc(v.datum) + "</span></div>" +
+        "<b>" + esc(v.frage) + "</b><p class=\"kleintext\" style=\"margin:2px 0 0;white-space:pre-wrap\">" + esc(v.antwort) + "</p>" +
+        (v.status === "abgelehnt" && v.begruendung ? "<p class=\"kleintext\" style=\"margin:4px 0 0\">Begründung: " + esc(v.begruendung) + "</p>" : "") + "</li>";
+    }).join("") + "</ul>" : "<p class=\"kleintext\">Du hast noch keine Fragen vorgeschlagen.</p>";
+  }, err => { ziel.innerHTML = "<p class=\"fehlerliste\" style=\"padding:0\">" + esc(err.message) + "</p>"; });
 }
 
 /* ---------- Quiz ---------- */

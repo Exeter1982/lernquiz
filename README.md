@@ -19,6 +19,7 @@ Multiple-Choice-Training nach Teilbereichen, erzeugt aus Vorlesungsmaterial. All
 | `.github/workflows/deploy.yml` | Lädt `web/` nach jedem Push automatisch auf den Webspace |
 | `werkzeuge/einstellungen.json` | OneDrive-Ordner, Zuordnung Ordner → Teilbereich, Artefakt, ID-Kürzel |
 | `.claude/skills/neue-fragen/` | Ablauf für Claude Code: `/neue-fragen` |
+| `.claude/skills/vorschlaege/` | Ablauf für Claude Code: `/vorschlaege` (Fragenvorschläge der Nutzer einarbeiten) |
 
 ## Neue Fragen
 
@@ -74,6 +75,20 @@ Ordner `web/`: PHP 8.1 oder neuer, MySQL/MariaDB. Läuft z. B. unter `https://sr
   - Eine Freigabe gilt für genau eine Version einer Frage.
   - Wird eine Frage korrigiert (`version` + 1), ist sie wieder Entwurf.
 - *Meldungen:* Fehlermeldungen der Nutzer, mit Link zur Frage. Als erledigt markieren.
+- *Vorschläge:* Fragen, die Nutzer vorschlagen (siehe unten).
+
+**Fragen vorschlagen**
+
+1. Nutzer schlagen im Quiz eine Frage zu einem ihrer Fächer vor: Frage und richtige Antwort, optional
+   Einheit, Quelle und Anmerkung. Unter „Meine Vorschläge“ sehen sie den Stand.
+2. Du nimmst Vorschläge an oder lehnst sie ab. Eine Begründung sieht die Person. Vor dem Annehmen kannst
+   du den Text bearbeiten.
+3. Angenommene Vorschläge stehen oben unter „Für Claude“. Text kopieren, in Claude Code `/vorschlaege`
+   eingeben, Text einfügen.
+4. Claude gleicht die Antwort mit den Folien ab und ergänzt falsche Antworten und Erklärungen. Dann lädt
+   Claude die Fragen hoch (`fragen/<kürzel>_vorschlaege.json`, Feld `vorschlag` = Nummer). Falsche oder
+   doppelte Vorschläge meldet Claude zurück.
+5. Die Fragen erscheinen als Entwurf unter *Fragen*. Der Vorschlag zeigt dann „im Quiz“.
 
 **Einrichtung (einmalig)**
 
