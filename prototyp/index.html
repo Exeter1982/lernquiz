@@ -502,15 +502,17 @@ function zeigeEinstellungen(tb) {
   const einheiten = [...new Set(qs.map(q => q.einheit))].sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
   const nFalsch = qs.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false).length;
   const nNeu = qs.filter(q => !fortschritt[q.id]).length;
+  const kq = qs.filter(imKatalog);
+  const zahl = (f) => "<span class=\"kleintext\" data-alle=\"" + qs.filter(f).length + "\" data-kat=\"" + kq.filter(f).length + "\">(" + qs.filter(f).length + ")</span>";
   app.innerHTML =
     "<p><button class=\"link\" id=\"zurueck\">← Alle Teilbereiche</button></p>" +
     "<section class=\"card\"><h2>" + esc(tb) + "</h2><form id=\"einst\">" +
     "<fieldset><legend>Einheiten</legend>" + einheiten.map((e, i) =>
-      "<label class=\"wahl\"><input type=\"checkbox\" name=\"einheit\" value=\"" + i + "\" checked><span>" + esc(e) + " <span class=\"kleintext\">(" + qs.filter(q => q.einheit === e).length + ")</span></span></label>").join("") + "</fieldset>" +
+      "<label class=\"wahl\"><input type=\"checkbox\" name=\"einheit\" value=\"" + i + "\" checked><span>" + esc(e) + " " + zahl(q => q.einheit === e) + "</span></label>").join("") + "</fieldset>" +
     "<fieldset><legend>Welche Fragen?</legend>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"alle\" checked><span>Alle</span></label>" +
-    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"falsch\"" + (nFalsch ? "" : " disabled") + "><span>Zuletzt falsch beantwortet <span class=\"kleintext\">(" + nFalsch + ")</span></span></label>" +
-    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"neu\"" + (nNeu ? "" : " disabled") + "><span>Noch nie bearbeitet <span class=\"kleintext\">(" + nNeu + ")</span></span></label></fieldset>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"falsch\"" + (nFalsch ? "" : " disabled") + "><span>Zuletzt falsch beantwortet " + zahl(q => fortschritt[q.id] && fortschritt[q.id].letzte === false) + "</span></label>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"neu\"" + (nNeu ? "" : " disabled") + "><span>Noch nie bearbeitet " + zahl(q => !fortschritt[q.id]) + "</span></label></fieldset>" +
     katalogHtml(tb, qs) +
     "<fieldset><legend>Modus</legend>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"lernen\" checked><span><b>Lernmodus</b>: Auflösung und Erklärungen nach jeder Frage</span></label>" +
@@ -519,6 +521,11 @@ function zeigeEinstellungen(tb) {
     "<p class=\"fehlerliste\" id=\"leer\" hidden style=\"padding:0\">Keine passenden Fragen. Bitte die Auswahl ändern.</p>" +
     "<div class=\"zeile rechts\"><button class=\"btn\" type=\"submit\">Los geht’s</button></div></form></section>";
   document.getElementById("zurueck").addEventListener("click", zeigeStart);
+  const nurKat = app.querySelector("input[name=nurKatalog]");
+  if (nurKat) nurKat.addEventListener("change", () => {
+    app.querySelectorAll("#einst [data-kat]").forEach(z => { z.textContent = "(" + (nurKat.checked ? z.dataset.kat : z.dataset.alle) + ")"; });
+    document.getElementById("leer").hidden = true;
+  });
   app.querySelectorAll(".katliste [data-nr]").forEach(b => b.addEventListener("click", () => {
     const nr = b.dataset.nr, modus = new FormData(document.getElementById("einst")).get("modus");
     starteSitzung(tb, mischen(qs.filter(q => imKatalog(q) && q.katalog.includes(nr))), modus);
@@ -528,11 +535,15 @@ function zeigeEinstellungen(tb) {
     const fd = new FormData(e.target);
     const gewE = new Set(fd.getAll("einheit").map(i => einheiten[+i]));
     const auswahl = fd.get("auswahl"), modus = fd.get("modus"), anzahl = +document.getElementById("anzahl").value;
-    let pool = qs.filter(q => gewE.has(q.einheit));
+    let pool = gewE.size ? qs.filter(q => gewE.has(q.einheit)) : qs;
     if (auswahl === "falsch") pool = pool.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false);
     if (auswahl === "neu") pool = pool.filter(q => !fortschritt[q.id]);
     if (fd.get("nurKatalog")) pool = pool.filter(imKatalog);
-    if (!pool.length) { document.getElementById("leer").hidden = false; return; }
+    if (!pool.length) {
+      const l = document.getElementById("leer");
+      l.textContent = "Keine passenden Fragen für diese Kombination aus Einheiten, „Welche Fragen?“" + (fd.get("nurKatalog") ? " und Lernkatalog" : "") + ". Bitte die Auswahl ändern.";
+      l.hidden = false; return;
+    }
     pool = mischen(pool);
     if (anzahl) pool = pool.slice(0, anzahl);
     starteSitzung(tb, pool, modus);
