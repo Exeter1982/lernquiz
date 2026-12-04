@@ -15,7 +15,7 @@ const LQ_SYMBOLE = [
 ];
 const LQ_MIN_PASSWORT = 10;
 const LQ_SITZUNG_TAGE = 30;
-const LQ_SCHEMA_VERSION = 3; // bei neuen Tabellen erhöhen, sie werden dann automatisch angelegt
+const LQ_SCHEMA_VERSION = 4; // bei neuen Tabellen erhöhen, sie werden dann automatisch angelegt
 
 date_default_timezone_set('Europe/Berlin');
 mb_internal_encoding('UTF-8');
@@ -140,6 +140,10 @@ function lq_https(): bool
 function lq_absolut(string $ziel): string
 {
     $basis = trim((string)lq_config()['basis_url']);
+    if ($basis === '' && PHP_SAPI === 'cli') {
+        // Kommandozeile (cron.php) kennt keine Adresse: die zuletzt im Admin-Bereich gesehene nehmen
+        $basis = lq_einstellung('basis_url_gemerkt');
+    }
     if ($basis === '') {
         $host = preg_replace('/[^A-Za-z0-9.:\-\[\]]/', '', $_SERVER['HTTP_HOST'] ?? 'localhost');
         $basis = (lq_https() ? 'https://' : 'http://') . $host . lq_basis_pfad();
@@ -393,14 +397,24 @@ function lq_link_finden(string $token): ?array
     return ($t && !(int)$t['gesperrt']) ? $t : null;
 }
 
-function lq_mail(string $an, string $betreff, string $text): bool
+function lq_mail_moeglich(): bool
+{
+    $c = lq_config();
+    return !empty($c['mail_aktiv']) && lq_email_gueltig(trim((string)$c['mail_absender']));
+}
+
+// $zusatz: weitere Kopfzeilen, z. B. ['List-Unsubscribe' => '<https://…>']
+function lq_mail(string $an, string $betreff, string $text, array $zusatz = []): bool
 {
     $c = lq_config();
     $absender = trim((string)$c['mail_absender']);
-    if (empty($c['mail_aktiv']) || !lq_email_gueltig($an) || !lq_email_gueltig($absender)) {
+    if (!lq_mail_moeglich() || !lq_email_gueltig($an)) {
         return false;
     }
     $kopf = "From: Lernquiz <$absender>\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit";
+    foreach ($zusatz as $name => $wert) {
+        $kopf .= "\r\n" . preg_replace('/[^A-Za-z-]/', '', (string)$name) . ': ' . str_replace(["\r", "\n"], '', (string)$wert);
+    }
     return @mail($an, mb_encode_mimeheader($betreff, 'UTF-8'), $text, $kopf, '-f' . $absender);
 }
 
@@ -596,7 +610,7 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
         . '<meta name="robots" content="noindex, nofollow">'
         . (isset($optionen['csrf']) ? '<meta name="csrf" content="' . h($optionen['csrf']) . '">' : '')
         . '<title>' . h($titel) . ' · Lernquiz</title>'
-        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=5"></head><body>';
+        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=6"></head><body>';
     echo '<header class="leiste"><div class="leiste-innen"><a class="marke" href="' . h($b) . '">Lernquiz</a>';
     if ($u) {
         echo '<nav class="nav" aria-label="Hauptmenü">';
@@ -639,3 +653,4 @@ function lq_fehlerseite(string $titel, string $text, int $code = 500): void
 }
 
 require __DIR__ . '/spiel.php';
+require __DIR__ . '/lernen.php';

@@ -39,8 +39,12 @@ if (lq_ist_post()) {
     lq_weiter(lq_url('rangliste.php') . ($query !== '' ? '?' . $query : ''));
 }
 
+lq_gruppe_belohnen($u);
 lq_abzeichen_pruefen($u);
 $stand = lq_spielstand($u);
+$gruppe = $stand['gruppe'];
+$gruppeProzent = $gruppe['ziel'] > 0 ? min(100, (int)round(100 * $gruppe['stand'] / $gruppe['ziel'])) : 0;
+$erinnerung = lq_erinnerung($nid);
 $lv = $stand['level'];
 $prozent = $lv['bis'] > $lv['von'] ? (int)round(100 * ($lv['xp'] - $lv['von']) / ($lv['bis'] - $lv['von'])) : 100;
 $heute = $stand['heute'];
@@ -87,7 +91,22 @@ lq_kopf('Rangliste', $u, 'rangliste');
     </select>
     <button class="btn klein zweit" type="submit">Speichern</button>
   </form>
-  <p class="kleintext" style="margin-bottom:0">Die Lernserie zählt Tage in Folge, an denen du dein Tagesziel schaffst. Ein kleines Ziel, das du jeden Tag erreichst, bringt mehr als ein großes, das du oft verpasst.</p>
+  <p class="kleintext" style="margin-bottom:0">Die Lernserie zählt Tage in Folge, an denen du dein Tagesziel schaffst. Ein kleines Ziel, das du jeden Tag erreichst, bringt mehr als ein großes, das du oft verpasst.
+    <?php if (lq_mail_moeglich()): ?><a href="<?= h(lq_url('konto.php')) ?>#erinnerung"><?= $erinnerung['aktiv'] ? 'Erinnerung per Mail: an, um ' . (int)$erinnerung['stunde'] . ' Uhr' : 'Erinnerung per Mail einschalten' ?></a><?php endif; ?></p>
+</section>
+
+<section class="card">
+  <h2>👥 Gruppenziel der Woche</h2>
+  <?php if ($gruppe['ziel'] > 0): ?>
+    <div class="stand-kopf"><b><?= number_format($gruppe['stand'], 0, ',', '.') ?> von <?= number_format($gruppe['ziel'], 0, ',', '.') ?> Fragen</b>
+      <span class="kleintext"><?= $gruppe['geschafft'] ? '✅ geschafft' : 'noch ' . number_format($gruppe['ziel'] - $gruppe['stand'], 0, ',', '.') . ' Fragen' ?></span></div>
+    <div class="fortschritt gruppe-balken" role="progressbar" aria-label="Gruppenziel der Woche" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<?= $gruppeProzent ?>"><i style="width:<?= $gruppeProzent ?>%"></i></div>
+  <?php else: ?>
+    <p>Diese Woche hat noch niemand gelernt. Mit der ersten Antwort entsteht das Ziel.</p>
+  <?php endif; ?>
+  <p class="kleintext" style="margin-bottom:0">Alle lernen zusammen auf ein Ziel hin, Namen werden hier nicht gezeigt. Das Ziel passt sich an: Jede aktive Person bringt ihr Tagesziel an <?= LQ_TEAM_TAGE ?> Tagen ein. Mehr Aktive, größeres Ziel; weniger Aktive, kleineres Ziel.
+    Aktiv ist, wer diese Woche oder in den <?= LQ_AKTIV_TAGE ?> Tagen davor gelernt hat (gerade <?= (int)$gruppe['aktive'] ?>).
+    Geschafft: +<?= LQ_TEAM_BONUS ?> Punkte für alle, die in der Woche mitgelernt haben.</p>
 </section>
 
 <section class="card">
@@ -165,14 +184,17 @@ lq_kopf('Rangliste', $u, 'rangliste');
 </section>
 
 <section class="card">
-  <h2>So gibt es Punkte</h2>
+  <h2>So funktionieren Punkte und Wiederholung</h2>
   <ul class="kleintext regeln">
     <li>Richtige Antwort: 10 Punkte (leicht), 15 (mittel), 20 (schwer).</li>
     <li>Pro Frage und Tag zählt die erste richtige Antwort. Wiederholen an einem anderen Tag zählt wieder: Verteiltes Wiederholen festigt das Wissen am besten.</li>
     <li>Fehler ausgebügelt: War deine letzte Antwort auf eine Frage falsch und ist sie jetzt richtig, gibt es 5 Punkte extra.</li>
     <li>Tagesziel geschafft: einmal am Tag <?= LQ_ZIEL_BONUS ?> Punkte extra.</li>
+    <li>Gruppenziel der Woche geschafft: <?= LQ_TEAM_BONUS ?> Punkte für alle, die mitgelernt haben.</li>
     <li>Level: Level 2 ab 100 Punkten, Level 3 ab 300, Level 4 ab 600, Level 5 ab 1.000 und so weiter.</li>
     <li>Die Wochenwertung beginnt jeden Montag neu. So hat jede Woche jeder eine Chance.</li>
+    <li>Wiederholung: Eine sicher richtig beantwortete Frage kommt nach <?= implode(', ', array_slice(LQ_INTERVALLE, 0, -1)) ?> und <?= LQ_INTERVALLE[count(LQ_INTERVALLE) - 1] ?> Tagen wieder. Falsch oder geraten: am nächsten Tag. Nach drei richtigen Antworten mit Abstand gilt eine Frage als gefestigt.</li>
+    <li>„Sicher“ oder „Geraten“: Ehrlich wählen lohnt sich. Punkte gibt es für beides gleich, aber geratene Fragen kommen früher wieder.</li>
   </ul>
 </section>
 <?php lq_fuss();

@@ -137,4 +137,35 @@ return [
         PRIMARY KEY (nutzer_id, code),
         CONSTRAINT fk_abzeichen_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Verteiltes Wiederholen: Stufe 0–6 und Tag, an dem die Frage wieder fällig ist
+    "CREATE TABLE IF NOT EXISTS wiederholung (
+        nutzer_id INT UNSIGNED NOT NULL,
+        frage_id VARCHAR(80) NOT NULL,
+        stufe TINYINT UNSIGNED NOT NULL DEFAULT 0,
+        faellig DATE NOT NULL,
+        geaendert DATETIME NOT NULL,
+        PRIMARY KEY (nutzer_id, frage_id),
+        KEY ix_faellig (nutzer_id, faellig),
+        CONSTRAINT fk_wiederholung_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Eigene Klausurtermine je Fach (für Countdown und Empfehlung fürs Tagesziel)
+    "CREATE TABLE IF NOT EXISTS klausuren (
+        nutzer_id INT UNSIGNED NOT NULL,
+        fach VARCHAR(100) NOT NULL,
+        datum DATE NOT NULL,
+        PRIMARY KEY (nutzer_id, fach),
+        CONSTRAINT fk_klausuren_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Erinnerung per Mail (freiwillig): Uhrzeit, seit wann eingeschaltet, Tag der letzten Mail
+    "CREATE TABLE IF NOT EXISTS erinnerung (
+        nutzer_id INT UNSIGNED NOT NULL PRIMARY KEY,
+        aktiv TINYINT(1) NOT NULL DEFAULT 0,
+        stunde TINYINT UNSIGNED NOT NULL DEFAULT 19,
+        seit DATE NULL,
+        letzte DATE NULL,
+        CONSTRAINT fk_erinnerung_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
 ];

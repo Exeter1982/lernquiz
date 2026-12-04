@@ -59,6 +59,18 @@ foreach (lq_fragen_daten()['kataloge'] ?? [] as $fach => $kat) {
 }
 $installOffen = (string)lq_config()['install_schluessel'] !== '';
 
+// Erinnerungsmails
+$mailMoeglich = lq_mail_moeglich();
+$basisUrl = trim((string)lq_config()['basis_url']);
+if ($basisUrl === '' && lq_einstellung('basis_url_gemerkt') !== lq_absolut('')) {
+    lq_einstellung_setzen('basis_url_gemerkt', lq_absolut(''));
+}
+$mitErinnerung = (int)lq_abfrage('SELECT COUNT(*) FROM erinnerung e JOIN nutzer n ON n.id = e.nutzer_id WHERE e.aktiv = 1 AND n.gesperrt = 0')->fetchColumn();
+$cronLauf = lq_einstellung('cron_letzter_lauf');
+$cronErgebnis = json_decode(lq_einstellung('cron_letztes_ergebnis', '{}'), true) ?: [];
+$cronUrl = lq_absolut('cron.php?schluessel=' . lq_cron_schluessel());
+$gruppe = lq_gruppenziel();
+
 lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
 ?>
 <h1>Übersicht</h1>
@@ -94,6 +106,38 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
 </section>
 
 <section class="card">
+  <h2>Erinnerungsmails</h2>
+  <div class="kacheln">
+    <div class="kachel"><b><?= $mailMoeglich ? 'an' : 'aus' ?></b><span>Mailversand (<code>mail_aktiv</code>)</span></div>
+    <div class="kachel"><b><?= $mitErinnerung ?></b><span>Nutzer mit Erinnerung</span></div>
+    <div class="kachel"><b><?= $cronLauf ? h(lq_datum($cronLauf)) : 'nie' ?></b><span>letzter stündlicher Lauf<?= $cronErgebnis ? ' · ' . (int)($cronErgebnis['gesendet'] ?? 0) . ' verschickt' : '' ?></span></div>
+  </div>
+  <?php if (!$mailMoeglich): ?>
+    <p class="hinweis" style="margin-top:12px">Der Mailversand ist aus. In <code>inc/config.php</code> auf dem Webspace <code>'mail_aktiv' => true</code> setzen und unter <code>mail_absender</code> eine Adresse deiner Domain eintragen.</p>
+  <?php endif; ?>
+  <?php if ($basisUrl === ''): ?>
+    <p class="kleintext" style="margin-top:12px">Tipp: Trag in <code>inc/config.php</code> <code>basis_url</code> ein. Bis dahin nehmen die Mails die Adresse, unter der du diese Seite gerade siehst.</p>
+  <?php endif; ?>
+  <details style="margin-top:12px">
+    <summary>Stündlichen Lauf einrichten (Netcup)</summary>
+    <ol class="kleintext regeln">
+      <li>Im Netcup-Kundenbereich das Webhosting öffnen, dann „Geplante Aufgaben“ (Cronjobs).</li>
+      <li>Neue Aufgabe: <b>URL abrufen</b>, Zeitplan <b>stündlich</b> (Cron: <code>5 * * * *</code>).</li>
+      <li>Als URL diesen Link eintragen. Er enthält einen geheimen Schlüssel: nicht weitergeben.</li>
+    </ol>
+    <div class="zeile"><input type="text" id="cronUrl" readonly value="<?= h($cronUrl) ?>" aria-label="Link für den stündlichen Lauf" style="flex:1 1 20em">
+      <button type="button" class="btn klein zweit" data-kopieren="cronUrl">Kopieren</button></div>
+    <p class="kleintext">Alternativ „PHP-Skript ausführen“ mit dem Pfad zu <code>cron.php</code>, dann ohne Schlüssel. Wer seine Uhrzeit verpasst (z. B. weil ein Lauf ausfällt), bekommt die Mail bis zu <?= LQ_ERINNERUNG_NACHHOLEN ?> Stunden später.</p>
+  </details>
+</section>
+
+<section class="card">
+  <h2>Gruppenziel dieser Woche</h2>
+  <p><?= number_format($gruppe['stand'], 0, ',', '.') ?> von <?= number_format($gruppe['ziel'], 0, ',', '.') ?> Fragen<?= $gruppe['geschafft'] ? ' · ✅ geschafft' : '' ?> · <?= $gruppe['aktive'] ?> aktive <?= $gruppe['aktive'] === 1 ? 'Person' : 'Personen' ?>, <?= $gruppe['dabei'] ?> diese Woche dabei</p>
+  <p class="kleintext">Jede aktive Person zählt mit ihrem Tagesziel an <?= LQ_TEAM_TAGE ?> Tagen. Aktiv ist, wer diese Woche oder in den <?= LQ_AKTIV_TAGE ?> Tagen davor gelernt hat.</p>
+</section>
+
+<section class="card">
   <h2>Einstellungen</h2>
   <form method="post">
     <?= lq_csrf_feld() ?>
@@ -109,4 +153,4 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
   <p class="kleintext">Lädt alle deine Freigaben als JSON-Datei herunter. Mit <code>werkzeuge/uebernehme_freigaben.py</code> lassen sie sich ins Repository übernehmen.</p>
   <a class="btn zweit" href="export.php">Freigaben herunterladen</a>
 </section>
-<?php lq_fuss();
+<?php lq_fuss(['assets/admin.js?v=1']);

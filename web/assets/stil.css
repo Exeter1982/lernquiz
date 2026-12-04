@@ -227,3 +227,23 @@ a.badge{text-decoration:none}
 .abzeichen li.offen .symbol{filter:grayscale(1);opacity:.45}
 .regeln{margin:0;padding-left:20px}
 .regeln li{margin:3px 0}
+
+/* Lernhilfen: Heute lernen, Wiederholung, Sicherheit, Klausur, Gruppenziel */
+.heute .stand-werte{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.empfehlung{margin:12px 0 0;padding:10px 12px;border-radius:10px;background:var(--accent-soft);font-size:.92rem}
+.tb .zusatz{display:block;color:var(--text);margin-top:2px}
+.gruppe{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.gruppe .fortschritt{margin:6px 0 8px}
+.gruppe .fortschritt i{background:var(--ok)}
+details.klausur{margin:-2px 0 12px;font-size:.92rem}
+details.klausur summary{cursor:pointer;color:var(--muted)}
+input[type=date]{font:inherit;font-size:16px;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.aktionen{flex-wrap:wrap;align-items:center}
+.aktionen .sicherfrage{margin-right:auto;font-size:.88rem;color:var(--muted);font-weight:600}
+.banner .punkte.plan{font-weight:600;color:var(--muted)}
+.banner+.hinweis{margin:-4px 0 12px}
+.kalibrierung{margin:6px 0 0}
+.fachkopf .badge{margin-left:auto;font-weight:400}
+.liste summary .badge{white-space:nowrap}
+@media (max-width:420px){ .aktionen .sicherfrage{flex-basis:100%;text-align:right;margin:0} }
+.gruppe-balken i{background:var(--ok)}

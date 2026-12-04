@@ -113,6 +113,35 @@ Ordner `web/`: PHP 8.1 oder neuer, MySQL/MariaDB. Läuft z. B. unter `https://sr
 - **Datenschutz:** Die Rangliste verarbeitet Spielname, Punkte und Lernaktivität je Tag. Das gehört in die
   Datenschutzerklärung (Abschnitt Lernquiz).
 
+**Lernhilfen: Wiederholung, Sicherheit, Klausur, Gruppenziel, Erinnerung**
+
+- **„Heute lernen“** (oben auf der Startseite): Fragen, die heute zur Wiederholung fällig sind, und der
+  **Tagesmix**. Er nimmt zuerst fällige, dann neue Fragen aus allen eigenen Fächern und mischt sie.
+- **Verteiltes Wiederholen:** Richtig und sicher beantwortet, kommt eine Frage nach 1, 3, 7, 14, 30 und
+  60 Tagen wieder. Falsch oder geraten: am nächsten Tag. Wer eine Frage vor ihrem Termin richtig beantwortet,
+  ändert den Plan nicht. Nach drei richtigen Antworten mit Abstand gilt eine Frage als **gefestigt**.
+  Bisher beantwortete Fragen werden beim ersten Start übernommen (fällig am Tag nach der letzten Antwort).
+- **Sicher oder geraten:** Statt „Antwort prüfen“ gibt es zwei Knöpfe, „🤔 Geraten“ (Taste G) und
+  „✓ Sicher“ (Eingabetaste). Punkte gibt es für beides gleich. Falsch, obwohl sicher: Die App weist auf die
+  Erklärungen hin. Die Auswertung zeigt, wie oft „sicher“ gestimmt hat.
+- **Klausurtermin je Fach** (in den Einstellungen des Fachs): Countdown, gefestigte Fragen und wie viele Fragen
+  pro Tag bis zur Klausur nötig sind. Auf der Startseite gibt es dazu einen Knopf, der das Tagesziel anhebt.
+- **Gruppenziel der Woche:** Alle lernen auf ein gemeinsames Ziel hin, ohne Namen. Jede aktive Person bringt
+  ihr Tagesziel an 4 Tagen ein: mehr Aktive, größeres Ziel; weniger Aktive, kleineres Ziel. Aktiv ist, wer
+  diese Woche oder in den 14 Tagen davor gelernt hat. Geschafft: +25 Punkte für alle, die mitgelernt haben.
+- **Erinnerung per Mail** (Seite „Konto“, freiwillig): zur gewählten Uhrzeit, höchstens eine Mail am Tag und
+  nur, wenn das Tagesziel noch offen ist. Nach 7 Tagen ohne Lernen pausiert sie. Jede Mail hat einen
+  Abmeldelink (ein Klick, ohne Anmeldung), Mailprogramme zeigen zusätzlich „Abbestellen“ an.
+
+  Einrichtung:
+  1. In `inc/config.php` auf dem Webspace `'mail_aktiv' => true` und `mail_absender` (Adresse deiner Domain).
+  2. Im Netcup-Webhosting unter „Geplante Aufgaben“ eine Aufgabe anlegen: **URL abrufen**, **stündlich**.
+     Den Link mit Schlüssel zeigt die Admin-Übersicht unter „Erinnerungsmails“.
+  3. Die Admin-Übersicht zeigt danach den letzten Lauf und wie viele Mails verschickt wurden.
+- **Datenschutz:** Zusätzlich gespeichert werden der Wiederholungsplan je Frage, eigene Klausurtermine und die
+  Einstellung zur Erinnerung. Für die Erinnerung wird die Mailadresse des Kontos genutzt. Das gehört in die
+  Datenschutzerklärung (Abschnitt Lernquiz).
+
 **Fragen vorschlagen**
 
 1. Nutzer schlagen im Quiz eine Frage zu einem ihrer Fächer vor: Frage und richtige Antwort, optional

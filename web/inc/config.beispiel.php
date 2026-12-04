@@ -13,8 +13,8 @@ return [
     // Daraus werden die Einladungslinks gebaut.
     'basis_url'   => 'https://sr-gesundheit.de/lernquiz/',
 
-    // Einladungen und „Passwort vergessen“ per Mail verschicken (PHP mail()).
-    // false: Du kopierst die Links im Admin-Bereich und gibst sie selbst weiter.
+    // Einladungen, „Passwort vergessen“ und Erinnerungen per Mail verschicken (PHP mail()).
+    // false: Du kopierst die Links im Admin-Bereich und gibst sie selbst weiter. Erinnerungen gibt es dann nicht.
     'mail_aktiv'    => false,
     'mail_absender' => 'lernquiz@sr-gesundheit.de',
 

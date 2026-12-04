@@ -7,6 +7,7 @@
 // - Pro Frage und Tag zählt nur die erste richtige Antwort. Wiederholen lohnt sich, Durchklicken nicht.
 // - War die letzte Antwort auf diese Frage falsch: +5 Punkte („Fehler ausgebügelt“).
 // - Tagesziel erreicht: einmal am Tag +50 Punkte.
+// - Gruppenziel der Woche geschafft: +25 Punkte für alle, die mitgelernt haben (siehe lernen.php).
 // - Die Rangliste zeigt nur, wer mitmacht, und nur den selbst gewählten Spielnamen.
 
 const LQ_TAGESZIELE = [5, 10, 20, 30, 50, 100];
@@ -158,6 +159,8 @@ function lq_spielstand(array $u): array
         'spielname' => $teilnahme ? $s['spielname'] : null,
         'rang' => $teilnahme ? lq_eigener_rang($nid) : null,
         'abzeichen' => (int)lq_abfrage('SELECT COUNT(*) FROM abzeichen WHERE nutzer_id = ?', [$nid])->fetchColumn(),
+        'gruppe' => lq_gruppenziel(),
+        'tagesziele' => LQ_TAGESZIELE,
     ];
 }
 
@@ -204,6 +207,7 @@ function lq_spiel_ergebnis(array $u, array $q, bool $richtig, bool $vorherFalsch
         )->rowCount() > 0 ? LQ_ZIEL_BONUS : 0;
     }
 
+    $team = lq_gruppe_belohnen($u);
     $neueAbzeichen = lq_abzeichen_pruefen($u, $q['teilbereich']);
     $stand = lq_spielstand($u);
     return [
@@ -212,6 +216,7 @@ function lq_spiel_ergebnis(array $u, array $q, bool $richtig, bool $vorherFalsch
         'schonGewertet' => $richtig && $punkte === 0,
         'bonus' => $bonus,
         'zielErreicht' => $zielNeu,
+        'team' => $team,
         'folge' => $folge,
         'levelAuf' => $stand['level']['level'] > $levelVorher,
         'neueAbzeichen' => $neueAbzeichen,
@@ -238,6 +243,9 @@ function lq_abzeichen_feste(): array
         'level5' => ['⭐', 'Level 5', 'Level 5 erreicht'],
         'level10' => ['🌠', 'Level 10', 'Level 10 erreicht'],
         'vorschlag' => ['💡', 'Mitgestalter', 'Ein eigener Fragenvorschlag ist im Quiz'],
+        'gefestigt50' => ['🧱', 'Gut gefestigt', '50 Fragen gefestigt (dreimal mit Abstand richtig)'],
+        'gefestigt250' => ['🏛️', 'Solides Fundament', '250 Fragen gefestigt'],
+        'gruppe1' => ['👥', 'Teamgeist', 'Ein Gruppenziel der Woche mit geschafft'],
     ];
 }
 
@@ -296,6 +304,15 @@ function lq_abzeichen_pruefen(array $u, ?string $fach = null): array
         if ($level >= $n) {
             $verdient[] = $c;
         }
+    }
+    $gefestigt = (int)lq_abfrage('SELECT COUNT(*) FROM wiederholung WHERE nutzer_id = ? AND stufe >= ?', [$nid, LQ_GEFESTIGT])->fetchColumn();
+    foreach ([50 => 'gefestigt50', 250 => 'gefestigt250'] as $n => $c) {
+        if ($gefestigt >= $n) {
+            $verdient[] = $c;
+        }
+    }
+    if (lq_abfrage("SELECT 1 FROM punkte WHERE nutzer_id = ? AND frage_id = '#gruppe' LIMIT 1", [$nid])->fetchColumn()) {
+        $verdient[] = 'gruppe1';
     }
     if ($fach !== null && in_array($fach, $u['faecher'], true)) {
         $qs = array_values(array_filter(lq_fragen_fuer($u), fn($q) => $q['teilbereich'] === $fach));

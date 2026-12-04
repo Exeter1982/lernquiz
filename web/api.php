@@ -1,7 +1,10 @@
 <?php
 // JSON-Schnittstelle für das Quiz (assets/quiz.js).
 // GET  api.php?aktion=start          Fragen und Lernkataloge der eigenen Fächer, eigener Fortschritt
-// POST api.php?aktion=ergebnis       {id, gewaehlt: [Index …]}  Antwort auswerten, speichern, Punkte verbuchen
+// POST api.php?aktion=ergebnis       {id, gewaehlt: [Index …], sicher: true|false}  Antwort auswerten, speichern,
+//                                    Punkte verbuchen, nächste Wiederholung planen
+// POST api.php?aktion=klausur        {fach, datum: "JJJJ-MM-TT" oder ""}  eigenen Klausurtermin setzen oder löschen
+// POST api.php?aktion=tagesziel      {ziel}         Tagesziel ändern
 // POST api.php?aktion=melden         {id, text}     Fehler an einer Frage melden
 // POST api.php?aktion=zuruecksetzen                 eigenen Fortschritt löschen
 // GET  api.php?aktion=vorschlaege    eigene Fragenvorschläge mit Status
@@ -44,6 +47,9 @@ if (!lq_ist_post()) {
     if ($aktion !== 'start') {
         lq_antwort(['fehler' => 'Unbekannte Aktion.'], 400);
     }
+    lq_wiederholung_uebernehmen((int)$u['id']);
+    $teamBonus = lq_gruppe_belohnen($u);
+    $neueAbzeichen = lq_abzeichen_pruefen($u);
     $fortschritt = [];
     foreach (lq_abfrage('SELECT frage_id, richtig, falsch, letzte, version FROM fortschritt WHERE nutzer_id = ?', [$u['id']]) as $r) {
         $fortschritt[$r['frage_id']] = ['r' => (int)$r['richtig'], 'f' => (int)$r['falsch'], 'letzte' => (bool)$r['letzte'], 'v' => (int)$r['version']];
@@ -55,8 +61,14 @@ if (!lq_ist_post()) {
         'kataloge' => (object)lq_kataloge_fuer($u),
         'symbole' => (object)array_intersect_key(LQ_SYMBOLE, array_flip($u['faecher'])),
         'spiel' => lq_spielstand($u),
-        'neueAbzeichen' => lq_abzeichen_pruefen($u),
+        'neueAbzeichen' => $neueAbzeichen,
+        'teamBonus' => $teamBonus,
         'fortschritt' => (object)$fortschritt,
+        'wiederholung' => (object)lq_wiederholung_von((int)$u['id']),
+        'intervalle' => LQ_INTERVALLE,
+        'gefestigt' => LQ_GEFESTIGT,
+        'klausuren' => (object)lq_klausuren_von($u),
+        'heute' => lq_heute(),
         'csrf' => $csrf,
     ]);
 }
@@ -120,8 +132,35 @@ switch ($aktion) {
              letzte = VALUES(letzte), version = VALUES(version), geaendert = VALUES(geaendert)',
             [$u['id'], $q['id'], $richtig ? 1 : 0, $richtig ? 0 : 1, $richtig ? 1 : 0, (int)$q['version'], lq_jetzt()]
         );
+        $sicher = isset($e['sicher']) && is_bool($e['sicher']) ? $e['sicher'] : null;
+        $plan = lq_wiederholung_planen((int)$u['id'], $q['id'], $richtig, $sicher);
         $spiel = $gewertet ? lq_spiel_ergebnis($u, $q, $richtig, $vorher !== false && (int)$vorher === 0) : null;
-        lq_antwort(['ok' => true, 'richtig' => $richtig, 'spiel' => $spiel]);
+        lq_antwort(['ok' => true, 'richtig' => $richtig, 'spiel' => $spiel, 'wiederholung' => $plan]);
+
+    case 'klausur':
+        $fach = (string)($e['fach'] ?? '');
+        $datum = lq_klausur_datum((string)($e['datum'] ?? ''));
+        if (!in_array($fach, $u['faecher'], true)) {
+            lq_antwort(['fehler' => 'Fach nicht gefunden.'], 404);
+        }
+        if ($datum === null) {
+            lq_antwort(['fehler' => 'Bitte ein Datum zwischen heute und in zwei Jahren wählen.'], 400);
+        }
+        if ($datum === '') {
+            lq_abfrage('DELETE FROM klausuren WHERE nutzer_id = ? AND fach = ?', [$u['id'], $fach]);
+        } else {
+            lq_abfrage('INSERT INTO klausuren (nutzer_id, fach, datum) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE datum = VALUES(datum)', [$u['id'], $fach, $datum]);
+        }
+        lq_antwort(['ok' => true, 'klausuren' => (object)lq_klausuren_von($u)]);
+
+    case 'tagesziel':
+        $ziel = $e['ziel'] ?? null;
+        if (!is_int($ziel) || !in_array($ziel, LQ_TAGESZIELE, true)) {
+            lq_antwort(['fehler' => 'Ungültiges Tagesziel.'], 400);
+        }
+        lq_spieler((int)$u['id']);
+        lq_abfrage('UPDATE spieler SET tagesziel = ? WHERE nutzer_id = ?', [$ziel, $u['id']]);
+        lq_antwort(['ok' => true, 'spiel' => lq_spielstand($u)]);
 
     case 'melden':
         $q = lq_sichtbare_frage($u, $e['id'] ?? null);
@@ -159,6 +198,7 @@ switch ($aktion) {
 
     case 'zuruecksetzen':
         lq_abfrage('DELETE FROM fortschritt WHERE nutzer_id = ?', [$u['id']]);
+        lq_abfrage('DELETE FROM wiederholung WHERE nutzer_id = ?', [$u['id']]);
         lq_antwort(['ok' => true]);
 
     default:
