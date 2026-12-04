@@ -1,0 +1,547 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-17"
+  },
+  "fragen": [
+    {
+      "id": "hw-v06-001",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "multi",
+      "frage": "Welche Merkmale unterscheiden eine Dienstleistung von einer Sachleistung?",
+      "optionen": [
+        {
+          "text": "Sie ist immateriell und nicht lagerfähig",
+          "korrekt": true,
+          "erklaerung": "Sachleistungen sind gegenständlich, lager- und transportierbar."
+        },
+        {
+          "text": "Kund:innen sind an der Leistungserstellung beteiligt",
+          "korrekt": true,
+          "erklaerung": "Integration des externen Faktors."
+        },
+        {
+          "text": "Produktion und Konsum erfolgen gleichzeitig",
+          "korrekt": true,
+          "erklaerung": "Uno-actu-Prinzip."
+        },
+        {
+          "text": "Es findet ein Eigentumswechsel statt",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Sachleistungen."
+        },
+        {
+          "text": "Ihre Qualität lässt sich vorab leicht messen",
+          "korrekt": false,
+          "erklaerung": "Gerade die Qualität ist bei Dienstleistungen schwer erfassbar."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-002",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Was besagt das Uno-actu-Prinzip?",
+      "optionen": [
+        {
+          "text": "Leistungserstellung und Leistungsabgabe fallen zusammen",
+          "korrekt": true,
+          "erklaerung": "Produktion und Konsum geschehen gleichzeitig."
+        },
+        {
+          "text": "Der Kunde stellt mindestens das Objekt der Leistung zur Verfügung",
+          "korrekt": false,
+          "erklaerung": "Das ist die Integration des externen Faktors."
+        },
+        {
+          "text": "Die Leistung ist nicht greifbar und vor dem Kauf schwer zu bewerten",
+          "korrekt": false,
+          "erklaerung": "Das ist die Immaterialität."
+        },
+        {
+          "text": "Eine Leistung wird nur einmal erbracht und nie wiederholt",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die Gleichzeitigkeit von Produktion und Konsum."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-003",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Eine Kundin bringt ihre Wäsche zum Wäscheservice. Welches Kerncharakteristikum von Dienstleistungen zeigt sich daran?",
+      "optionen": [
+        {
+          "text": "Integration des externen Faktors",
+          "korrekt": true,
+          "erklaerung": "Der Kunde ist beteiligt, mindestens indem er das Objekt zur Verfügung stellt."
+        },
+        {
+          "text": "Gleichzeitigkeit (Uno-actu-Prinzip)",
+          "korrekt": false,
+          "erklaerung": "Es meint das Zusammenfallen von Produktion und Konsum."
+        },
+        {
+          "text": "Immaterialität der Leistung",
+          "korrekt": false,
+          "erklaerung": "Sie meint, dass die Leistung nicht greifbar ist."
+        },
+        {
+          "text": "Eigentumswechsel an der Wäsche",
+          "korrekt": false,
+          "erklaerung": "Den gibt es bei Dienstleistungen nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 19",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-004",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Was unterscheidet eine personenbezogene von einer sachbezogenen Dienstleistung?",
+      "optionen": [
+        {
+          "text": "Sie bezieht sich auf die Person der Kunden, nicht auf ein Objekt",
+          "korrekt": true,
+          "erklaerung": "Sachbezogene Leistungen beziehen sich auf ein Objekt der Kunden."
+        },
+        {
+          "text": "Sie wird von einer Person statt von einer Maschine erbracht",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist, worauf sich die Leistung bezieht."
+        },
+        {
+          "text": "Sie wird nur in privaten Haushalten erbracht",
+          "korrekt": false,
+          "erklaerung": "Beide Arten gibt es in vielen Settings."
+        },
+        {
+          "text": "Sie ist lagerfähig und transportierbar",
+          "korrekt": false,
+          "erklaerung": "Dienstleistungen sind nicht lagerfähig."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-005",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "multi",
+      "frage": "Was kennzeichnet hauswirtschaftliche Dienstleistungen der Alltagsversorgung?",
+      "optionen": [
+        {
+          "text": "Sie sind meist personen- und sachbezogen zugleich",
+          "korrekt": true,
+          "erklaerung": "Z. B. Verpflegung, Wäscheversorgung, Raumpflege."
+        },
+        {
+          "text": "Sie umfassen alle Lebensphasen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie umfassen wiederkehrendes Kümmern und Versorgen einschließlich Mental Load",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie ersetzen die Versorgung im Privathaushalt immer vollständig",
+          "korrekt": false,
+          "erklaerung": "Sie sollen sie unterstützen, ergänzen oder ersetzen."
+        },
+        {
+          "text": "Die Mitwirkung der Nutzer:innen spielt keine Rolle",
+          "korrekt": false,
+          "erklaerung": "Ihre Mitwirkung beeinflusst das Ergebnis."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-006",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "In welcher Einrichtung ist Verpflegung laut Vorlesung eine Nebenleistung?",
+      "optionen": [
+        {
+          "text": "In der Schule",
+          "korrekt": true,
+          "erklaerung": "Hier ist Bildung die Hauptleistung."
+        },
+        {
+          "text": "Im Altenpflegeheim",
+          "korrekt": false,
+          "erklaerung": "Dort sind hauswirtschaftliche Leistungen Hauptleistungen."
+        },
+        {
+          "text": "In der stationären Behindertenhilfe",
+          "korrekt": false,
+          "erklaerung": "Dort wird ein Bündel an Leistungen erbracht."
+        },
+        {
+          "text": "In einem Hotel",
+          "korrekt": false,
+          "erklaerung": "Unterkunft und Verpflegung sind dort die Hauptleistung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-007",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "multi",
+      "frage": "Welche Handlungsfelder gehören zu den hauswirtschaftlichen Leistungen in Dienstleistungsbetrieben personaler Versorgung?",
+      "optionen": [
+        {
+          "text": "Wohnen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Verpflegung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Reinigung und Wäscheversorgung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Medizinische Therapie",
+          "korrekt": false,
+          "erklaerung": "Therapie ist ein eigener Leistungsbereich, keine Hauswirtschaft."
+        },
+        {
+          "text": "Verwaltung",
+          "korrekt": false,
+          "erklaerung": "Verwaltung ist ein eigener Leistungsbereich."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-008",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Wie wurden Dienstleistungsbetriebe personaler Versorgung traditionell bezeichnet?",
+      "optionen": [
+        {
+          "text": "Als Großhaushalte",
+          "korrekt": true,
+          "erklaerung": "Oder als hauswirtschaftliche Betriebe, aufgrund der historischen Entwicklung."
+        },
+        {
+          "text": "Als Dienstleistungshaushalte",
+          "korrekt": false,
+          "erklaerung": "So heißen heutige Privathaushalte, die viel vom Markt beziehen."
+        },
+        {
+          "text": "Als Oikos bzw. „ganzes Haus“",
+          "korrekt": false,
+          "erklaerung": "Das ist der antike Haushalt."
+        },
+        {
+          "text": "Als Versorgungsfelder",
+          "korrekt": false,
+          "erklaerung": "Ein Versorgungsfeld ist eine regionale Versorgungsstruktur."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-009",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Welche Art von Dienstleistungsbetrieb personaler Versorgung gibt es laut Statistik in Deutschland am häufigsten?",
+      "optionen": [
+        {
+          "text": "Kindertagesbetreuung (rund 60.700 Einrichtungen)",
+          "korrekt": true,
+          "erklaerung": "Laut Destatis 2024: 60.662."
+        },
+        {
+          "text": "Pflegeheime (rund 16.500 Einrichtungen)",
+          "korrekt": false,
+          "erklaerung": "Deutlich weniger als Kitas."
+        },
+        {
+          "text": "Krankenhäuser (rund 1.900 Einrichtungen)",
+          "korrekt": false,
+          "erklaerung": "Deutlich weniger als Kitas."
+        },
+        {
+          "text": "Einrichtungen der Behindertenhilfe (rund 7.300)",
+          "korrekt": false,
+          "erklaerung": "Deutlich weniger als Kitas."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-010",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Wie hat sich die Zahl der Krankenhäuser seit 2001 entwickelt?",
+      "optionen": [
+        {
+          "text": "Sie ist gesunken, von 2.240 auf 1.874",
+          "korrekt": true,
+          "erklaerung": "Pflegeheime, ambulante Pflegedienste und Kitas haben dagegen zugenommen."
+        },
+        {
+          "text": "Sie ist gestiegen, von 1.874 auf 2.240",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Die Zahl ist gesunken."
+        },
+        {
+          "text": "Sie ist etwa gleich geblieben",
+          "korrekt": false,
+          "erklaerung": "Sie ist um fast 400 gesunken."
+        },
+        {
+          "text": "Sie hat sich verdoppelt",
+          "korrekt": false,
+          "erklaerung": "Sie ist gesunken."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 35",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-011",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "multi",
+      "frage": "Warum sind Dienstleistungsbetriebe personaler Versorgung gesellschaftlich relevant?",
+      "optionen": [
+        {
+          "text": "Sie entlasten Nutzer:innen und deren An- und Zugehörige",
+          "korrekt": true,
+          "erklaerung": "Lebensqualität im Alltag."
+        },
+        {
+          "text": "Sie sind ein Wirtschaftsfaktor mit steigendem Bedarf",
+          "korrekt": true,
+          "erklaerung": "Z. B. Kinderbetreuung, Pflege im Alter."
+        },
+        {
+          "text": "Sie sind Teil der Daseinsvorsorge und des Netzes sozialer Sicherheit",
+          "korrekt": true,
+          "erklaerung": "Sie sichern eine lebensnotwendige Grundversorgung."
+        },
+        {
+          "text": "Sie arbeiten ohne öffentliche Mittel",
+          "korrekt": false,
+          "erklaerung": "Der Einsatz öffentlicher Mittel nimmt zu."
+        },
+        {
+          "text": "Sie stehen unter keinem Kostendruck",
+          "korrekt": false,
+          "erklaerung": "Kosten müssen sachlich, politisch und gegenüber Nutzer:innen gerechtfertigt werden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-012",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Welche Ziele haben Dienstleistungsbetriebe personaler Versorgung (Bottler 1982, dgh 2007)?",
+      "optionen": [
+        {
+          "text": "Zufriedenheit und Lebensqualität",
+          "korrekt": true,
+          "erklaerung": "Für das gleiche Anliegen wie bei Privathaushalten."
+        },
+        {
+          "text": "Lebenserhaltung, Persönlichkeitsentfaltung, Kultur des Zusammenlebens",
+          "korrekt": false,
+          "erklaerung": "Das sind die Ziele privater Haushalte nach v. Schweitzer."
+        },
+        {
+          "text": "Gewinnmaximierung und Marktanteil",
+          "korrekt": false,
+          "erklaerung": "Diese Ziele stehen nicht auf der Folie."
+        },
+        {
+          "text": "Kostensenkung und Standardisierung",
+          "korrekt": false,
+          "erklaerung": "Diese Ziele stehen nicht auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 46",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-013",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Wodurch entstehen Dienstleistungsbetriebe personaler Versorgung, im Unterschied zu Privathaushalten?",
+      "optionen": [
+        {
+          "text": "Durch Bedarf, Nachfrage und Finanzierung",
+          "korrekt": true,
+          "erklaerung": "Durch Bedürfnisse und Bedarfe (potenzieller) Nutzer:innen; Privathaushalte entstehen durch Beziehungen."
+        },
+        {
+          "text": "Durch Sympathie und Verwandtschaftsverhältnisse",
+          "korrekt": false,
+          "erklaerung": "So entstehen Privathaushalte."
+        },
+        {
+          "text": "Durch gemeinsames Wohnen und Wirtschaften",
+          "korrekt": false,
+          "erklaerung": "So definiert die amtliche Statistik den Privathaushalt."
+        },
+        {
+          "text": "Durch staatliche Anordnung in jeder Gemeinde",
+          "korrekt": false,
+          "erklaerung": "Sie entstehen durch Bedarf, Nachfrage und Finanzierung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 48",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v06-014",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "single",
+      "frage": "Welcher Artikel des Grundgesetzes schützt die „Unverletzlichkeit der Wohnung“?",
+      "optionen": [
+        {
+          "text": "Artikel 13",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Artikel 1",
+          "korrekt": false,
+          "erklaerung": "Er schützt die Würde des Menschen."
+        },
+        {
+          "text": "Artikel 3",
+          "korrekt": false,
+          "erklaerung": "Er regelt die Gleichheit vor dem Gesetz."
+        },
+        {
+          "text": "Artikel 6",
+          "korrekt": false,
+          "erklaerung": "Er schützt Ehe und Familie."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 50",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Artikel 1, 3 und 6 GG als Distraktoren aus allgemeinem Wissen."
+    },
+    {
+      "id": "hw-v06-015",
+      "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+      "typ": "multi",
+      "frage": "Welche Ansatzpunkte nennt die Vorlesung, um gesellschaftliche und ökologische Herausforderungen in Haushalten und Betrieben anzugehen?",
+      "optionen": [
+        {
+          "text": "Verhaltensbezogene Aspekte, z. B. Nudging",
+          "korrekt": true,
+          "erklaerung": "Ebenso Verzicht und soziale Innovationen."
+        },
+        {
+          "text": "Technische Innovationen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Bildung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Abschaffung der Privathaushalte",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Verzicht auf jede Wertorientierung",
+          "korrekt": false,
+          "erklaerung": "Wertorientierung gilt als unabdingbar."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 51",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

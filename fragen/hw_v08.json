@@ -1,0 +1,648 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-30"
+  },
+  "fragen": [
+    {
+      "id": "hw-v08-001",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Was ist der Zweck bedarfswirtschaftlicher (Non-Profit) Dienstleistungsbetriebe personaler Versorgung?",
+      "optionen": [
+        {
+          "text": "Daseinsvorsorge",
+          "korrekt": true,
+          "erklaerung": "Oberziel: unmittelbare Bedarfsdeckung durch Leistungen."
+        },
+        {
+          "text": "Einkommenserwerb",
+          "korrekt": false,
+          "erklaerung": "Das ist der Zweck erwerbswirtschaftlicher Betriebe."
+        },
+        {
+          "text": "Gewinnmaximierung",
+          "korrekt": false,
+          "erklaerung": "Das ist ein mögliches Oberziel erwerbswirtschaftlicher Betriebe."
+        },
+        {
+          "text": "Steuervermeidung",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-002",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Ein Betrieb sorgt dafür, dass Reinigungsmittel in der richtigen Menge, zur richtigen Zeit und möglichst günstig vor Ort sind. Welcher Funktionalbereich ist das?",
+      "optionen": [
+        {
+          "text": "Materialwirtschaft",
+          "korrekt": true,
+          "erklaerung": "Bereitstellung von Verbrauchsgütern bei möglichst minimalen Kosten."
+        },
+        {
+          "text": "Personalwirtschaft",
+          "korrekt": false,
+          "erklaerung": "Sie stellt Arbeitsleistungen bereit."
+        },
+        {
+          "text": "Leistungserstellungswirtschaft",
+          "korrekt": false,
+          "erklaerung": "Sie stellt sicher, dass die geplanten Leistungen erbracht werden."
+        },
+        {
+          "text": "Controlling",
+          "korrekt": false,
+          "erklaerung": "Es informiert die Entscheidungsträger:innen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-003",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Was ist das Kernanliegen des Controllings in Dienstleistungsbetrieben personaler Versorgung?",
+      "optionen": [
+        {
+          "text": "Entscheidungsträger:innen informieren, als Grundlage ihres Handelns",
+          "korrekt": true,
+          "erklaerung": "Für zweck- und zielgerichtetes Gestalten und Lenken."
+        },
+        {
+          "text": "Finanzielle Mittel beschaffen, verwenden und ausgleichen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Finanzwirtschaft."
+        },
+        {
+          "text": "Beziehungen zu Stakeholdern und Märkten gestalten",
+          "korrekt": false,
+          "erklaerung": "Das ist Marketing."
+        },
+        {
+          "text": "Betriebsweite Themen wie Nachhaltigkeit gestalten",
+          "korrekt": false,
+          "erklaerung": "Das ist Querschnittsmanagement."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-004",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Was unterscheidet Dienstleistungsbetriebe personaler Versorgung bei der Finanzierung von anderen Betrieben?",
+      "optionen": [
+        {
+          "text": "Verschiedene Akteure nehmen Einfluss, da es um Daseinsvorsorge geht",
+          "korrekt": true,
+          "erklaerung": "Versorgungsaufgaben sind vielfach Teil der staatlichen Daseinsvorsorge."
+        },
+        {
+          "text": "Sie finanzieren sich ausschließlich über Entgelte der Nutzer:innen",
+          "korrekt": false,
+          "erklaerung": "Es gibt verschiedene Finanzierungsquellen."
+        },
+        {
+          "text": "Sie erhalten nie öffentliche Mittel",
+          "korrekt": false,
+          "erklaerung": "Öffentliche Mittel spielen eine große Rolle."
+        },
+        {
+          "text": "Sie werden immer vollständig vom Bund finanziert",
+          "korrekt": false,
+          "erklaerung": "Es gibt eine Mischung aus Quellen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-005",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "multi",
+      "frage": "Wie werden Pflegeheime finanziert?",
+      "optionen": [
+        {
+          "text": "Die Pflegeversicherung zahlt den pflegebedingten Aufwand je nach Pflegegrad",
+          "korrekt": true,
+          "erklaerung": "Nach SGB XI."
+        },
+        {
+          "text": "Bewohner:innen zahlen einen Eigenanteil",
+          "korrekt": true,
+          "erklaerung": "Ggf. ergänzt oder übernommen vom Sozialhilfeträger."
+        },
+        {
+          "text": "Länder und Kommunen geben ggf. Investitionsmittel",
+          "korrekt": true,
+          "erklaerung": "Öffentliche Mittel; dazu Eigenmittel der Träger."
+        },
+        {
+          "text": "Die Pflegeversicherung übernimmt immer alle Kosten",
+          "korrekt": false,
+          "erklaerung": "Es gibt einen Eigenanteil."
+        },
+        {
+          "text": "Studierende zahlen über Semesterbeiträge mit",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Studierendenwerke."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-006",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Woher stammt der größte Anteil der Finanzierung von Kitas?",
+      "optionen": [
+        {
+          "text": "Aus öffentlichen Mitteln",
+          "korrekt": true,
+          "erklaerung": "Von Ländern, Kommunen und Bund. Dazu kommen Trägermittel und Elternbeiträge."
+        },
+        {
+          "text": "Aus Elternbeiträgen",
+          "korrekt": false,
+          "erklaerung": "Sie decken nur einen Teil der laufenden Kosten."
+        },
+        {
+          "text": "Aus der Pflegeversicherung",
+          "korrekt": false,
+          "erklaerung": "Sie finanziert Pflegeheime, keine Kitas."
+        },
+        {
+          "text": "Aus Eigenmitteln der Träger",
+          "korrekt": false,
+          "erklaerung": "Sie sind nur ein Teil der Mischfinanzierung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-007",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Woher stammt die bekannte Definition: „Entwicklung, die den Bedürfnissen der heutigen Generation entspricht, ohne die Möglichkeiten künftiger Generationen zu gefährden …“?",
+      "optionen": [
+        {
+          "text": "Brundtland-Bericht (1987)",
+          "korrekt": true,
+          "erklaerung": "„Our Common Future“, Von der Weltkommission für Umwelt und Entwicklung."
+        },
+        {
+          "text": "Bericht des Club of Rome (1972)",
+          "korrekt": false,
+          "erklaerung": "Er warnte vor den Grenzen des Wachstums."
+        },
+        {
+          "text": "Agenda 2030 der UN (2015)",
+          "korrekt": false,
+          "erklaerung": "Sie enthält die 17 Nachhaltigkeitsziele."
+        },
+        {
+          "text": "Global Footprint Network",
+          "korrekt": false,
+          "erklaerung": "Es berechnet den Earth Overshoot Day."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-008",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Was markiert der Earth Overshoot Day?",
+      "optionen": [
+        {
+          "text": "Den Tag, an dem die jährlich regenerierbaren Ressourcen verbraucht sind",
+          "korrekt": true,
+          "erklaerung": "2026 war es der 30. Juli."
+        },
+        {
+          "text": "Den Tag, an dem die Erde am meisten CO2 ausstößt",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist das Ressourcenbudget eines Jahres."
+        },
+        {
+          "text": "Den Tag, an dem die UN die Nachhaltigkeitsziele beschlossen haben",
+          "korrekt": false,
+          "erklaerung": "Das war 2015."
+        },
+        {
+          "text": "Den Tag, an dem alle Rohstoffe der Erde erschöpft sind",
+          "korrekt": false,
+          "erklaerung": "Es geht um das jährlich regenerierbare Budget."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-009",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "multi",
+      "frage": "Welche Grundsätze gehören zu einer „nachhaltigen Entwicklung“?",
+      "optionen": [
+        {
+          "text": "Intergenerationelle Gerechtigkeit",
+          "korrekt": true,
+          "erklaerung": "Gerechtigkeit zwischen den Generationen."
+        },
+        {
+          "text": "Intragenerationelle Gerechtigkeit",
+          "korrekt": true,
+          "erklaerung": "Gerechtigkeit innerhalb einer Generation."
+        },
+        {
+          "text": "Intrinsischer Eigenwert von Ökosystemen",
+          "korrekt": true,
+          "erklaerung": "Auch als kultureller Wert indigener Völker."
+        },
+        {
+          "text": "Grenzenloses Wirtschaftswachstum",
+          "korrekt": false,
+          "erklaerung": "Laut Club of Rome ist es auf einer begrenzten Erde nicht möglich."
+        },
+        {
+          "text": "Vorrang der heutigen vor künftigen Generationen",
+          "korrekt": false,
+          "erklaerung": "Künftige Generationen sollen nicht gefährdet werden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-010",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "multi",
+      "frage": "Was soll mit SDG 12 (nachhaltiger Konsum und Produktion) erreicht werden?",
+      "optionen": [
+        {
+          "text": "Nahrungsmittelverschwendung verringern",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Abfälle vermeiden oder recyceln",
+          "korrekt": true,
+          "erklaerung": "Gefährliche Abfälle sicher entsorgen."
+        },
+        {
+          "text": "Verbraucher:innen besser über nachhaltigen Konsum informieren",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Den Konsum in Industrieländern verdoppeln",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Behörden sollen beim Einkauf vor allem auf den Preis achten",
+          "korrekt": false,
+          "erklaerung": "Sie sollen nachhaltige Produkte bevorzugen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-011",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "multi",
+      "frage": "Welche Potenziale haben Dienstleistungsbetriebe personaler Versorgung für eine nachhaltige Entwicklung?",
+      "optionen": [
+        {
+          "text": "Sie können ressourcenschonender produzieren als Privathaushalte",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie erreichen eine große Zahl von Konsument:innen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie bieten Strukturen der Verhältnisprävention",
+          "korrekt": true,
+          "erklaerung": "Im Unterschied zur Verhaltensprävention."
+        },
+        {
+          "text": "Ihre Bedeutung nimmt durch den demografischen Wandel ab",
+          "korrekt": false,
+          "erklaerung": "Sie nimmt perspektivisch zu."
+        },
+        {
+          "text": "Sie wirken nicht auf Privathaushalte",
+          "korrekt": false,
+          "erklaerung": "Sie geben Impulse und haben Ausstrahlungskraft."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-012",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Mit welchem Schritt beginnt der Konsumprozess?",
+      "optionen": [
+        {
+          "text": "Bedürfnisreflexion",
+          "korrekt": true,
+          "erklaerung": "Bzw. Bedarfsfeststellung. Danach: Kriterien wählen, Informationen suchen, Kauf/Nichtkauf, Nutzung, Entsorgung."
+        },
+        {
+          "text": "Informationssuche",
+          "korrekt": false,
+          "erklaerung": "Sie folgt nach Bedürfnisreflexion und Kriterienwahl."
+        },
+        {
+          "text": "Kauf oder Nichtkauf",
+          "korrekt": false,
+          "erklaerung": "Er schließt die Entscheidungsphase ab."
+        },
+        {
+          "text": "Entsorgung und Resteverwertung",
+          "korrekt": false,
+          "erklaerung": "Das ist der letzte Schritt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 41",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-013",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Jemand kauft jede Woche dieselbe Milchsorte, ohne nachzudenken. Welche Art der Kaufentscheidung ist das?",
+      "optionen": [
+        {
+          "text": "Habitualisierte Kaufentscheidung",
+          "korrekt": true,
+          "erklaerung": "Sie beruht auf bisherigen Kauferfahrungen, z. B. bei Lebensmitteln."
+        },
+        {
+          "text": "Extensive Kaufentscheidung",
+          "korrekt": false,
+          "erklaerung": "Typisch für hochwertige, langlebige Güter wie Autos."
+        },
+        {
+          "text": "Limitierte Kaufentscheidung",
+          "korrekt": false,
+          "erklaerung": "Z. B. durch Kaufempfehlungen oder eine bekannte Marke."
+        },
+        {
+          "text": "Impulsive Kaufentscheidung",
+          "korrekt": false,
+          "erklaerung": "Z. B. günstige Produkte in der Kassenzone."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 48",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-014",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "multi",
+      "frage": "Welche Rechte gehören zu den fünf Grundrechten der Verbraucher:innen in der EU-Verbraucherpolitik?",
+      "optionen": [
+        {
+          "text": "Recht auf Gesundheit und Schutz",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Recht auf Wiedergutmachung erlittenen Schadens",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Recht auf Information und Bildung",
+          "korrekt": true,
+          "erklaerung": "Ebenso: Schutz der wirtschaftlichen Interessen, Recht gehört zu werden."
+        },
+        {
+          "text": "Recht auf kostenlose Grundversorgung",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Recht auf Rückgabe jeder Ware ohne Grund",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 49",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-015",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Eine Familie kauft Kleidung second hand und wäscht seltener, lüftet stattdessen. Welche Nachhaltigkeitsstrategie ist das?",
+      "optionen": [
+        {
+          "text": "Suffizienz",
+          "korrekt": true,
+          "erklaerung": "Weniger verbrauchen durch verändertes Verhalten."
+        },
+        {
+          "text": "Effizienz",
+          "korrekt": false,
+          "erklaerung": "Weniger Ressourcen bei gleicher Leistung, z. B. sparsamere Geräte."
+        },
+        {
+          "text": "Konsistenz",
+          "korrekt": false,
+          "erklaerung": "Anpassung an natürliche Kreisläufe, z. B. nachwachsende Rohstoffe."
+        },
+        {
+          "text": "Partizipation",
+          "korrekt": false,
+          "erklaerung": "Demokratisierung von Entscheidungsprozessen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 61",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-016",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Was meint die Konsistenzstrategie?",
+      "optionen": [
+        {
+          "text": "Anpassung an natürliche Kreisläufe, z. B. nachwachsende Rohstoffe",
+          "korrekt": true,
+          "erklaerung": "In geschlossenen Kreisläufen wirtschaften."
+        },
+        {
+          "text": "Gleiche Leistung mit weniger Ressourceneinsatz",
+          "korrekt": false,
+          "erklaerung": "Das ist Effizienz."
+        },
+        {
+          "text": "Weniger verbrauchen durch einen anderen Lebensstil",
+          "korrekt": false,
+          "erklaerung": "Das ist Suffizienz."
+        },
+        {
+          "text": "Mehr Menschen an Entscheidungen beteiligen",
+          "korrekt": false,
+          "erklaerung": "Das ist Partizipation."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 61",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-017",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Welches Schlagwort steht nach Bilharz (2009) für das Dilemma der Suffizienz?",
+      "optionen": [
+        {
+          "text": "„Weniger ist schwer“",
+          "korrekt": true,
+          "erklaerung": "Verzicht fällt schwer."
+        },
+        {
+          "text": "„Weniger wird mehr“",
+          "korrekt": false,
+          "erklaerung": "Das Dilemma der Effizienz: Einsparungen werden durch Mehrverbrauch aufgezehrt."
+        },
+        {
+          "text": "„Halbe und zu viele Sachen“",
+          "korrekt": false,
+          "erklaerung": "Das Dilemma der Konsistenz."
+        },
+        {
+          "text": "„Mehr Geld – mehr Konsum“",
+          "korrekt": false,
+          "erklaerung": "Das Dilemma steigender Einkommen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 62",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v08-018",
+      "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+      "typ": "single",
+      "frage": "Wie viel Strom pro Jahr braucht der „Energiefresser-Haushalt“ beim Waschen, verglichen mit dem „Energiesparhaushalt“ (Öko-Institut 2005)?",
+      "optionen": [
+        {
+          "text": "Rund 228 kWh statt rund 35 kWh",
+          "korrekt": true,
+          "erklaerung": "Der Durchschnittshaushalt liegt bei rund 121 kWh."
+        },
+        {
+          "text": "Rund 121 kWh statt rund 35 kWh",
+          "korrekt": false,
+          "erklaerung": "121 kWh ist der Durchschnittshaushalt."
+        },
+        {
+          "text": "Rund 228 kWh statt rund 121 kWh",
+          "korrekt": false,
+          "erklaerung": "121 kWh ist der Durchschnitts-, nicht der Energiesparhaushalt."
+        },
+        {
+          "text": "Rund 140 kWh statt rund 22 kWh",
+          "korrekt": false,
+          "erklaerung": "Das sind die CO2-Emissionen in kg."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 57",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

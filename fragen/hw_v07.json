@@ -1,0 +1,542 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-24"
+  },
+  "fragen": [
+    {
+      "id": "hw-v07-001",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Wie unterscheiden sich Privathaushalte und Dienstleistungsbetriebe personaler Versorgung in ihrer Wirtschaftsform?",
+      "optionen": [
+        {
+          "text": "Privathaushalte sind Non-Profit, Betriebe Non-Profit oder Profit",
+          "korrekt": true,
+          "erklaerung": "Betriebe haben ein bedarfs- und erwerbswirtschaftliches Oberziel."
+        },
+        {
+          "text": "Privathaushalte sind Profit, Betriebe immer Non-Profit",
+          "korrekt": false,
+          "erklaerung": "Privathaushalte sind bedarfswirtschaftlich, also Non-Profit."
+        },
+        {
+          "text": "Beide sind immer auf Gewinn ausgerichtet",
+          "korrekt": false,
+          "erklaerung": "Privathaushalte dienen der Bedarfsdeckung."
+        },
+        {
+          "text": "Beide sind immer Non-Profit",
+          "korrekt": false,
+          "erklaerung": "Betriebe können auch erwerbswirtschaftlich arbeiten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 4",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-002",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "multi",
+      "frage": "Welche Ebenen hat das Management im privaten Haushalt?",
+      "optionen": [
+        {
+          "text": "Verantwortlichkeiten und Arbeitsteilung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Abstimmung der Ressourcen wie Zeit und Geld",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Abstimmung der unterschiedlichen Bedürfnisse",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Gewinnplanung und Preispolitik",
+          "korrekt": false,
+          "erklaerung": "Das sind Aufgaben von Unternehmen, Ziel im Haushalt ist Wohlbefinden."
+        },
+        {
+          "text": "Personalauswahl nach Qualifikation",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 6",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-003",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "multi",
+      "frage": "Was gehört zur strategischen Haushaltsführung (Kettschau, Methfessel 2003)?",
+      "optionen": [
+        {
+          "text": "Ziele klären, Alternativen gewichten, Ressourceneinsatz festlegen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Zielkonflikte transparent machen und lösen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Offen kommunizieren und faire Kompromisse vorbereiten",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Entscheidungen möglichst allein und schnell treffen",
+          "korrekt": false,
+          "erklaerung": "Gefordert sind offene Kommunikation und faire Kompromisse."
+        },
+        {
+          "text": "Folgewirkungen von Entscheidungen ausblenden",
+          "korrekt": false,
+          "erklaerung": "Sie sollen bewusst gemacht werden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-004",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Welche drei Aufgaben hat das Finanzmanagement im privaten Haushalt?",
+      "optionen": [
+        {
+          "text": "Einkommen beschaffen, Versorgung sichern, Einkommen verwenden",
+          "korrekt": true,
+          "erklaerung": "Geldeinkommensbeschaffung, Sicherung der Versorgung, Verwendung des Geldeinkommens."
+        },
+        {
+          "text": "Einkommen beschaffen, Gewinn steigern, Steuern senken",
+          "korrekt": false,
+          "erklaerung": "Gewinn ist kein Ziel des Privathaushalts."
+        },
+        {
+          "text": "Sparen, Investieren, Spekulieren",
+          "korrekt": false,
+          "erklaerung": "Das sind keine der drei Aufgaben auf der Folie."
+        },
+        {
+          "text": "Haushaltsbilanz, Haushaltsbuch, Aufwandsrechnung",
+          "korrekt": false,
+          "erklaerung": "Das sind Instrumente, keine Aufgaben."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-005",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Ein Haushalt bezieht Kindergeld. Zu welcher Einkommensart gehört das?",
+      "optionen": [
+        {
+          "text": "Sozialeinkommen",
+          "korrekt": true,
+          "erklaerung": "Staatliche Transferzahlung."
+        },
+        {
+          "text": "Arbeitseinkommen",
+          "korrekt": false,
+          "erklaerung": "Es stammt aus Erwerbstätigkeit."
+        },
+        {
+          "text": "Besitzeinkommen",
+          "korrekt": false,
+          "erklaerung": "Es stammt aus Vermögen, z. B. Zinsen oder Mieten."
+        },
+        {
+          "text": "Vermögensbildung",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Form der Einkommensverwendung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 15",
+      "beleg": "fachwissen",
+      "status": "entwurf",
+      "version": 1,
+      "anmerkung": "Zuordnung Kindergeld → Sozialeinkommen ist allgemeines Wissen; die Folie nennt nur die Einkommensarten."
+    },
+    {
+      "id": "hw-v07-006",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Welche Formen der Einkommensverwendung unterscheidet die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Verbrauch, Investition, Vermögensbildung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Arbeits-, Besitz- und Sozialeinkommen",
+          "korrekt": false,
+          "erklaerung": "Das sind Arten der Einkommenserzielung."
+        },
+        {
+          "text": "Feste und veränderliche Einnahmen",
+          "korrekt": false,
+          "erklaerung": "Feste und veränderliche gibt es bei den Ausgaben."
+        },
+        {
+          "text": "Kurz-, mittel- und langfristige Ziele",
+          "korrekt": false,
+          "erklaerung": "Das sind Ziele der strategischen Haushaltsführung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-007",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "multi",
+      "frage": "Welche Aufgabenfelder des Finanzmanagements nennt Steinmüller (1990)?",
+      "optionen": [
+        {
+          "text": "Schuldenmanagement",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Risikomanagement",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Alterssicherung und Erbschaftsplanung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Personalmanagement",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Marketing",
+          "korrekt": false,
+          "erklaerung": "Steht nicht auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-008",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Was ist eine Haushaltsbilanz?",
+      "optionen": [
+        {
+          "text": "Eine Gegenüberstellung von Vermögen und Schulden zu einem Stichtag",
+          "korrekt": true,
+          "erklaerung": "Ein Instrument des Finanzmanagements."
+        },
+        {
+          "text": "Die laufende Dokumentation aller Geldflüsse",
+          "korrekt": false,
+          "erklaerung": "Das ist die Einnahmen-Ausgaben-Rechnung, das Haushaltsbuch."
+        },
+        {
+          "text": "Eine Rechnung mit künftigen Belastungen wie Ersatzbeschaffungen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Einkommens-Aufwands-Rechnung."
+        },
+        {
+          "text": "Ein Vergleich mit den Kosten ähnlicher Haushalte",
+          "korrekt": false,
+          "erklaerung": "Das leisten Referenzbudgets."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-009",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Ein Paar möchte berücksichtigen, dass die Waschmaschine in drei Jahren ersetzt werden muss. Welches Instrument passt?",
+      "optionen": [
+        {
+          "text": "Einkommens-Aufwands-Rechnung",
+          "korrekt": true,
+          "erklaerung": "Sie bezieht künftige Belastungen wie Ersatzbeschaffungen ein."
+        },
+        {
+          "text": "Haushaltsbilanz",
+          "korrekt": false,
+          "erklaerung": "Sie stellt Vermögen und Schulden zu einem Stichtag gegenüber."
+        },
+        {
+          "text": "Einnahmen-Ausgaben-Rechnung",
+          "korrekt": false,
+          "erklaerung": "Sie dokumentiert die laufenden Geldflüsse."
+        },
+        {
+          "text": "Referenzbudget",
+          "korrekt": false,
+          "erklaerung": "Es liefert Vergleichsgrößen für Lebenshaltungskosten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-010",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Wofür dienen Referenzbudgets?",
+      "optionen": [
+        {
+          "text": "Als Vergleichsgrößen für Lebenshaltungskosten",
+          "korrekt": true,
+          "erklaerung": "Wissenschaftlich fundiert. Grundlage: Einkommens- und Verbrauchsstichprobe (EVS) 2013."
+        },
+        {
+          "text": "Als gesetzliche Grenze für das Existenzminimum",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts auf der Folie."
+        },
+        {
+          "text": "Als Pflichtvorlage für die Steuererklärung",
+          "korrekt": false,
+          "erklaerung": "Sie sind eine freiwillige Orientierungshilfe."
+        },
+        {
+          "text": "Als Kreditrahmen, den eine Bank gewährt",
+          "korrekt": false,
+          "erklaerung": "Sie zeigen typische Lebenshaltungskosten."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-011",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Wann ist ein Haushalt überschuldet und nicht nur verschuldet?",
+      "optionen": [
+        {
+          "text": "Wenn Einkommen und Vermögen dauerhaft nicht reichen",
+          "korrekt": true,
+          "erklaerung": "Für die laufenden Verpflichtungen. Dann kann z. B. der Grundbedarf wie Miete oder Strom nicht gedeckt werden."
+        },
+        {
+          "text": "Sobald überhaupt offene Verbindlichkeiten bestehen",
+          "korrekt": false,
+          "erklaerung": "Das ist Verschuldung; die Rückzahlung ist dann grundsätzlich möglich."
+        },
+        {
+          "text": "Wenn er einen Kredit für ein Eigenheim aufgenommen hat",
+          "korrekt": false,
+          "erklaerung": "Das ist Investitionsverschuldung, nicht automatisch Überschuldung."
+        },
+        {
+          "text": "Wenn das Konto einmal kurz überzogen ist",
+          "korrekt": false,
+          "erklaerung": "Das ist kurzfristige Verschuldung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-012",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Ein Student kauft ein Smartphone mit „Buy now, pay later“. Welche Art der Verschuldung ist das laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Kurzfristige Verschuldung",
+          "korrekt": true,
+          "erklaerung": "Wie Kontoüberziehungen."
+        },
+        {
+          "text": "Investitionsverschuldung",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind z. B. Eigenheim oder Renovierung."
+        },
+        {
+          "text": "Konsumverschuldung",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind z. B. Kredite für Reisen oder Möbel; BNPL steht auf der Folie bei kurzfristiger Verschuldung."
+        },
+        {
+          "text": "Überschuldung",
+          "korrekt": false,
+          "erklaerung": "Sie liegt erst vor, wenn Einkommen und Vermögen dauerhaft nicht reichen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-013",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Wie viele Menschen sind in Deutschland laut Vorlesung überschuldet (Destatis 2025)?",
+      "optionen": [
+        {
+          "text": "Rund 5,5 Millionen",
+          "korrekt": true,
+          "erklaerung": "Etwa 50 % leben in Singlehaushalten."
+        },
+        {
+          "text": "Rund 2,9 Millionen",
+          "korrekt": false,
+          "erklaerung": "So viele Haushalte waren 2022 überschuldet (V04)."
+        },
+        {
+          "text": "Rund 34.650",
+          "korrekt": false,
+          "erklaerung": "Das ist die durchschnittliche Verschuldung in Euro."
+        },
+        {
+          "text": "Rund 15 Millionen",
+          "korrekt": false,
+          "erklaerung": "Laut Folie sind es rund 5,5 Millionen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-014",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "multi",
+      "frage": "Was zählt laut Preuße et al. (2024) zu den Schutzfaktoren finanzieller Resilienz?",
+      "optionen": [
+        {
+          "text": "Vorausschauende Budgetplanung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Diversifizierung von Einkommensquellen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Ein gutes soziales Netzwerk",
+          "korrekt": true,
+          "erklaerung": "Ebenso die Fähigkeit, Ausgaben flexibel anzupassen."
+        },
+        {
+          "text": "Hohe Konsumkredite für Notfälle",
+          "korrekt": false,
+          "erklaerung": "Kredite sind kein Schutzfaktor."
+        },
+        {
+          "text": "Feste Ausgaben möglichst nie verändern",
+          "korrekt": false,
+          "erklaerung": "Schutzfaktor ist gerade die flexible Anpassung von Ausgaben."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 30",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v07-015",
+      "einheit": "V07 Management der Alltagsversorgung",
+      "typ": "single",
+      "frage": "Zwischen welchen Möglichkeiten entscheidet ein Haushalt laut Vorlesung bei bewusstem Handeln?",
+      "optionen": [
+        {
+          "text": "Eigenarbeit, Vergabe oder Verzicht",
+          "korrekt": true,
+          "erklaerung": "Vergabe auch teilweise. Steht auf der Folie „Klug entscheiden und handeln“."
+        },
+        {
+          "text": "Bar, mit Karte oder auf Raten zahlen",
+          "korrekt": false,
+          "erklaerung": "Das steht nicht auf der Folie."
+        },
+        {
+          "text": "Sparen, Investieren oder Spenden",
+          "korrekt": false,
+          "erklaerung": "Das sind Formen der Einkommensverwendung, nicht die Entscheidung auf der Folie."
+        },
+        {
+          "text": "Vollzeit, Teilzeit oder Minijob",
+          "korrekt": false,
+          "erklaerung": "Das betrifft die Erwerbsarbeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 35",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

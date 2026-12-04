@@ -1,0 +1,677 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-26"
+  },
+  "fragen": [
+    {
+      "id": "hw-v03-001",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Von wem stammt die älteste selbstständige Schrift über die Wirtschaftsführung eines Oikos?",
+      "optionen": [
+        {
+          "text": "Xenophon",
+          "korrekt": true,
+          "erklaerung": "Ca. 430–355 v. Chr."
+        },
+        {
+          "text": "Aristoteles",
+          "korrekt": false,
+          "erklaerung": "Er definierte Oikos, Oikonomia und Chrematistik, die älteste Schrift stammt aber von Xenophon."
+        },
+        {
+          "text": "Rosemarie von Schweitzer",
+          "korrekt": false,
+          "erklaerung": "Sie schrieb 1991 eine Einführung in die Wirtschaftslehre des privaten Haushalts."
+        },
+        {
+          "text": "Platon",
+          "korrekt": false,
+          "erklaerung": "Er wird auf den Folien nicht als Verfasser genannt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 9",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-002",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "multi",
+      "frage": "Welche Einsichten werden Xenophon zugeschrieben?",
+      "optionen": [
+        {
+          "text": "Der Wert des Besitzes ist relativ",
+          "korrekt": true,
+          "erklaerung": "„Besitz hat nur für denjenigen einen Wert, der mit ihm vermag umzugehen.“"
+        },
+        {
+          "text": "Es gibt eine sittliche Verantwortung für die Haushaltsführung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Der Konsum soll maßvoll und den Mitteln angepasst sein",
+          "korrekt": true,
+          "erklaerung": "„Mäßigkeit einer den Mitteln angepassten Konsumtion“."
+        },
+        {
+          "text": "Besitz soll ohne Schranken vermehrt werden",
+          "korrekt": false,
+          "erklaerung": "Das ist die Chrematistik, die Aristoteles kritisch beschreibt."
+        },
+        {
+          "text": "Die Haushaltsführung ist allein Sache des Marktes",
+          "korrekt": false,
+          "erklaerung": "Davon ist bei Xenophon keine Rede."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 10",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-003",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Was verstand Aristoteles unter „Chrematistik“?",
+      "optionen": [
+        {
+          "text": "Die Kunst des Gelderwerbs, also Bereicherung ohne Schranken",
+          "korrekt": true,
+          "erklaerung": "Im Gegensatz zur Oikonomia."
+        },
+        {
+          "text": "Die Haushaltungskunst einschließlich naturgemäßer Erwerbskunst",
+          "korrekt": false,
+          "erklaerung": "Das ist die Oikonomia."
+        },
+        {
+          "text": "Die alteuropäischen Lehren von der Haushaltungskunst",
+          "korrekt": false,
+          "erklaerung": "Das sind die Oikonomika."
+        },
+        {
+          "text": "Das ganze Haus als selbstständig wirtschaftende Einheit",
+          "korrekt": false,
+          "erklaerung": "Das ist der Oikos."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-004",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Wie beschreibt Aristoteles den Oikos?",
+      "optionen": [
+        {
+          "text": "Selbstständig wirtschaftende Einheit unter Leitung eines Hausvaters",
+          "korrekt": true,
+          "erklaerung": "Sie sollte die Daseinsvorsorge einer Menschengruppe sichern."
+        },
+        {
+          "text": "Gemeinsam wohnende und wirtschaftende Personen ohne Hierarchie",
+          "korrekt": false,
+          "erklaerung": "Der Oikos war patriarchal organisiert."
+        },
+        {
+          "text": "Ein Marktplatz, auf dem Haushalte ihre Güter tauschten",
+          "korrekt": false,
+          "erklaerung": "Der Oikos war das „ganze Haus“, kein Markt."
+        },
+        {
+          "text": "Ein staatlicher Betrieb zur Versorgung der Bevölkerung",
+          "korrekt": false,
+          "erklaerung": "Der Oikos war eine private Wirtschaftseinheit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-005",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "multi",
+      "frage": "Was kennzeichnet die Haushaltslehren bis zum 18. Jahrhundert?",
+      "optionen": [
+        {
+          "text": "Der Haushalt galt als grundlegende Einheit menschlichen Daseins",
+          "korrekt": true,
+          "erklaerung": "„Oikozentrische“ Weltsicht."
+        },
+        {
+          "text": "Wirtschaften war Teil des täglichen Lebens, Ziel war die Versorgung",
+          "korrekt": true,
+          "erklaerung": "Vor allem mit Lebensmitteln und Kleidung."
+        },
+        {
+          "text": "Sie gaben vor allem praktische Anleitungen und ethische Vorschriften",
+          "korrekt": true,
+          "erklaerung": "Zur Haushaltsführung."
+        },
+        {
+          "text": "Macht und Ressourcen waren im Haushalt gleich verteilt",
+          "korrekt": false,
+          "erklaerung": "Sie waren sehr ungleich verteilt, die Rolle des Hausherrn war männlich."
+        },
+        {
+          "text": "Haushalte bestanden meist aus nur zwei Personen",
+          "korrekt": false,
+          "erklaerung": "Sie umfassten meist einen großen Personenverbund."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-006",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Was veränderte die Industrielle Revolution für die Haushalte?",
+      "optionen": [
+        {
+          "text": "Arbeitsort und Wohnort wurden getrennt",
+          "korrekt": true,
+          "erklaerung": "Damit auch bezahlte Erwerbsarbeit und unbezahlte Haushaltsarbeit."
+        },
+        {
+          "text": "Erwerbsarbeit und Hausarbeit wurden enger verzahnt",
+          "korrekt": false,
+          "erklaerung": "Eng verzahnt waren sie bis ins Mittelalter, danach wurden sie getrennt."
+        },
+        {
+          "text": "Haushalte produzierten wieder alle Güter selbst",
+          "korrekt": false,
+          "erklaerung": "Immer mehr Funktionen wurden ausgelagert."
+        },
+        {
+          "text": "Die Hausarbeit wurde erstmals bezahlt",
+          "korrekt": false,
+          "erklaerung": "Die Haushaltsarbeit blieb unbezahlt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-007",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Welches Leitbild entstand mit der bürgerlichen Gesellschaft?",
+      "optionen": [
+        {
+          "text": "Die Hausfrauenehe mit dem Mann als Ernährer",
+          "korrekt": true,
+          "erklaerung": "Mit geschlechtsspezifischer Arbeitsteilung und unterschiedlicher Bewertung."
+        },
+        {
+          "text": "Die partnerschaftliche Aufteilung aller Arbeit",
+          "korrekt": false,
+          "erklaerung": "Das ist ein heutiges Modell, kein bürgerliches Ideal."
+        },
+        {
+          "text": "Das „ganze Haus“ unter Leitung des Hausvaters",
+          "korrekt": false,
+          "erklaerung": "Das ist der antike Oikos."
+        },
+        {
+          "text": "Der moderne Dienstleistungshaushalt",
+          "korrekt": false,
+          "erklaerung": "Er beschreibt heutige Haushalte."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-008",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Was gilt im marktorientierten Produktivitätsverständnis als „produktiv“?",
+      "optionen": [
+        {
+          "text": "Nur das, was auf dem Markt Geld einbringt",
+          "korrekt": true,
+          "erklaerung": "Haushaltsarbeit gilt damit als reproduktiv und wird nicht bezahlt."
+        },
+        {
+          "text": "Jede Tätigkeit, die Bedürfnisse befriedigt",
+          "korrekt": false,
+          "erklaerung": "Gerade die Haushaltsarbeit gilt dabei nicht als produktiv."
+        },
+        {
+          "text": "Vor allem die Arbeit in Haushalt und Familie",
+          "korrekt": false,
+          "erklaerung": "Sie gilt als reproduktiv, nicht als produktiv."
+        },
+        {
+          "text": "Nur die Arbeit in staatlichen Einrichtungen",
+          "korrekt": false,
+          "erklaerung": "Maßstab ist der Markt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-009",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Wann und wo entstand der erste Studiengang „Haushalts- und Ernährungswissenschaften (Oecotrophologie)“?",
+      "optionen": [
+        {
+          "text": "1962 an der Justus-Liebig-Universität Gießen",
+          "korrekt": true,
+          "erklaerung": "An der landwirtschaftlichen Fakultät."
+        },
+        {
+          "text": "1971 an der FH Münster",
+          "korrekt": false,
+          "erklaerung": "1971 wurde die FH Münster mit dem Studiengang gegründet, der erste war das nicht."
+        },
+        {
+          "text": "1928 am Institut für Hauswirtschaftswissenschaft in Berlin",
+          "korrekt": false,
+          "erklaerung": "1928 wurde das Institut gegründet, kein Studiengang."
+        },
+        {
+          "text": "1950 an der Universität Helsinki",
+          "korrekt": false,
+          "erklaerung": "1950 entstand dort der erste Lehrstuhl für Haushaltsökonomik."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-010",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "multi",
+      "frage": "Welche Aufgaben sind beim modernen Familienhaushalt geblieben, im Vergleich zum „ganzen Haus“?",
+      "optionen": [
+        {
+          "text": "Versorgung: Wohnen, Essen, Kleiden",
+          "korrekt": true,
+          "erklaerung": "Sie bleibt Kernaufgabe des Haushalts."
+        },
+        {
+          "text": "Intimität und Primärerziehung",
+          "korrekt": true,
+          "erklaerung": "Bleiben im Haushalt."
+        },
+        {
+          "text": "Rechtsprechung und Verwaltung",
+          "korrekt": false,
+          "erklaerung": "Sie liegen heute beim Staat."
+        },
+        {
+          "text": "Berufsausbildung",
+          "korrekt": false,
+          "erklaerung": "Sie liegt heute beim Bildungssystem."
+        },
+        {
+          "text": "Soziale Sicherung",
+          "korrekt": false,
+          "erklaerung": "Sie liegt heute beim Staat."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-011",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Was kennzeichnet den „modernen Dienstleistungshaushalt“ (v. Schweitzer 1991)?",
+      "optionen": [
+        {
+          "text": "Er bezieht einen Großteil seiner Leistungen vom Markt",
+          "korrekt": true,
+          "erklaerung": "Er ist in einen Versorgungsverbund eingebettet."
+        },
+        {
+          "text": "Er erzeugt fast alle Güter des täglichen Bedarfs selbst",
+          "korrekt": false,
+          "erklaerung": "Das trifft eher auf das „ganze Haus“ zu."
+        },
+        {
+          "text": "Er bietet Dienstleistungen für andere Haushalte an",
+          "korrekt": false,
+          "erklaerung": "Er nimmt Dienstleistungen in Anspruch."
+        },
+        {
+          "text": "Er ist ein Betrieb mit angestelltem Hauspersonal",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist der normale Privathaushalt von heute."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-012",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Was beschreibt ein „Versorgungsfeld“?",
+      "optionen": [
+        {
+          "text": "Eine regionale Struktur aus Haushalten, Netzwerken und Betrieben",
+          "korrekt": true,
+          "erklaerung": "Gemeinsam ermöglichen sie eine bedarfsgerechte personale Versorgung."
+        },
+        {
+          "text": "Die Gesamtheit aller Märkte, auf denen Haushalte einkaufen",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die lokale Versorgungsstruktur, nicht der Markt."
+        },
+        {
+          "text": "Die Fläche der Landwirtschaft, die eine Region ernährt",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind Haushalte, Netzwerke und Dienstleistungsbetriebe."
+        },
+        {
+          "text": "Die Aufgaben, die ein einzelner Privathaushalt selbst erledigt",
+          "korrekt": false,
+          "erklaerung": "Es umfasst auch Netzwerke und Dienstleistungsbetriebe."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-013",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Vier Studierende wohnen in einer WG. Jede kauft und kocht für sich allein. Wie viele Haushalte sind das nach amtlicher Statistik?",
+      "optionen": [
+        {
+          "text": "Vier",
+          "korrekt": true,
+          "erklaerung": "Wer allein wirtschaftet, bildet einen eigenen Haushalt."
+        },
+        {
+          "text": "Einer",
+          "korrekt": false,
+          "erklaerung": "Dafür müssten alle gemeinsam wohnen und gemeinsam wirtschaften."
+        },
+        {
+          "text": "Zwei",
+          "korrekt": false,
+          "erklaerung": "Es zählt, wer gemeinsam wirtschaftet. Hier wirtschaftet jede allein."
+        },
+        {
+          "text": "Keiner",
+          "korrekt": false,
+          "erklaerung": "Auch wer allein wirtschaftet, bildet einen Haushalt."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "anwenden",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-014",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Welche Haushaltsgröße ist in Deutschland 2023 am häufigsten?",
+      "optionen": [
+        {
+          "text": "Einpersonenhaushalte",
+          "korrekt": true,
+          "erklaerung": "41,1 % aller Privathaushalte."
+        },
+        {
+          "text": "Zweipersonenhaushalte",
+          "korrekt": false,
+          "erklaerung": "33,5 %, also seltener als Einpersonenhaushalte."
+        },
+        {
+          "text": "Dreipersonenhaushalte",
+          "korrekt": false,
+          "erklaerung": "11,9 %."
+        },
+        {
+          "text": "Vierpersonenhaushalte",
+          "korrekt": false,
+          "erklaerung": "9,5 %."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-015",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Wie unterscheiden sich Familie und Haushalt (Peuckert 2008)?",
+      "optionen": [
+        {
+          "text": "Familie: sozio-biologische Einheit; Haushalt: sozio-ökonomische Einheit",
+          "korrekt": true,
+          "erklaerung": "Im Haushalt wohnen und wirtschaften Personen zusammen."
+        },
+        {
+          "text": "Familie: sozio-ökonomische Einheit; Haushalt: sozio-biologische Einheit",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt."
+        },
+        {
+          "text": "Familie und Haushalt sind dasselbe",
+          "korrekt": false,
+          "erklaerung": "Ein Haushalt muss keine Familie sein, z. B. eine WG."
+        },
+        {
+          "text": "Familie: Wohngemeinschaft; Haushalt: Verwandtschaft",
+          "korrekt": false,
+          "erklaerung": "Verwandtschaft kennzeichnet die Familie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 45",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-016",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "An wen richtet sich die Familienpolitik in Deutschland?",
+      "optionen": [
+        {
+          "text": "An Eltern(teil)-Kind-Gemeinschaften",
+          "korrekt": true,
+          "erklaerung": "Es gibt keine einheitliche Definition von Familie."
+        },
+        {
+          "text": "Nur an verheiratete Paare mit Kindern",
+          "korrekt": false,
+          "erklaerung": "Auch Alleinerziehende zählen dazu."
+        },
+        {
+          "text": "An alle gemeinsam wirtschaftenden Personen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Definition eines Haushalts."
+        },
+        {
+          "text": "Nur an Mehrgenerationenhaushalte",
+          "korrekt": false,
+          "erklaerung": "Familienpolitik richtet sich an Eltern-Kind-Gemeinschaften."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-017",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Was bedeutet das „Zuverdiener-Modell“?",
+      "optionen": [
+        {
+          "text": "Ein Elternteil arbeitet Vollzeit, der andere Teilzeit",
+          "korrekt": true,
+          "erklaerung": "Laut Folie 15–27 Stunden."
+        },
+        {
+          "text": "Nur ein Elternteil ist erwerbstätig",
+          "korrekt": false,
+          "erklaerung": "Das ist das Alleinverdiener-Modell."
+        },
+        {
+          "text": "Beide teilen Erwerbs- und Sorgearbeit gleich auf",
+          "korrekt": false,
+          "erklaerung": "Das ist die partnerschaftliche Aufteilung."
+        },
+        {
+          "text": "Beide arbeiten Vollzeit, die Kinder sind fremdbetreut",
+          "korrekt": false,
+          "erklaerung": "Das Modell beschreibt Vollzeit plus Teilzeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 50",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-018",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "multi",
+      "frage": "Was gehört im Haushaltssystem nach R. v. Schweitzer zu den haushaltsinternen Ressourcen?",
+      "optionen": [
+        {
+          "text": "Finanzielle Ressourcen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Zeit",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Kenntnisse und Fähigkeiten",
+          "korrekt": true,
+          "erklaerung": "Ebenso die Ausstattung."
+        },
+        {
+          "text": "Marktangebot",
+          "korrekt": false,
+          "erklaerung": "Gehört zum Handlungsspielraum im Markt."
+        },
+        {
+          "text": "Infrastruktur",
+          "korrekt": false,
+          "erklaerung": "Gehört zum Handlungsspielraum im Markt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 54",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v03-019",
+      "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+      "typ": "single",
+      "frage": "Wie beschreibt R. v. Schweitzer „haushälterisches Handeln“?",
+      "optionen": [
+        {
+          "text": "Als problemlösende, gestalterische Aufgabe, immer auch Vorsorge",
+          "korrekt": true,
+          "erklaerung": "Vorsorge, Versorgung und Fürsorge gegen mögliche Notlagen."
+        },
+        {
+          "text": "Als reine Ausführung von Routinearbeiten im Haushalt",
+          "korrekt": false,
+          "erklaerung": "Es ist eine gestalterische, problemlösende Aufgabe."
+        },
+        {
+          "text": "Als Streben nach möglichst hohem Gewinn",
+          "korrekt": false,
+          "erklaerung": "Das wäre Chrematistik."
+        },
+        {
+          "text": "Als Aufgabe, die einmal gelöst ist und dann ruht",
+          "korrekt": false,
+          "erklaerung": "Das Maß der Bedürfnisbefriedigung ist ein Leben lang zu finden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 55",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

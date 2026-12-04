@@ -1,0 +1,415 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-12"
+  },
+  "fragen": [
+    {
+      "id": "hw-v01-001",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "single",
+      "frage": "Was bedeutet der Wortbestandteil „Oeco-“ (griech. Oikos) in „Oecotrophologie“?",
+      "optionen": [
+        {
+          "text": "Haus",
+          "korrekt": true,
+          "erklaerung": "Oikos = Haus, Trophein = Ernährung, Logos = Lehre/Wissenschaft."
+        },
+        {
+          "text": "Ernährung",
+          "korrekt": false,
+          "erklaerung": "Ernährung steckt in „tropho-“ (Trophein)."
+        },
+        {
+          "text": "Lehre",
+          "korrekt": false,
+          "erklaerung": "Lehre bzw. Wissenschaft steckt in „-logie“ (Logos)."
+        },
+        {
+          "text": "Umwelt",
+          "korrekt": false,
+          "erklaerung": "Oikos bedeutet Haus."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-002",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "single",
+      "frage": "Welche zwei Arten von Haushalten sind Gegenstand der Haushaltswissenschaft?",
+      "optionen": [
+        {
+          "text": "Private Haushalte und Dienstleistungsbetriebe personaler Versorgung",
+          "korrekt": true,
+          "erklaerung": "DLBPV werden auch Großhaushalte genannt."
+        },
+        {
+          "text": "Private Haushalte und öffentliche Haushalte von Bund und Ländern",
+          "korrekt": false,
+          "erklaerung": "Öffentliche Haushalte (Staatshaushalte) sind nicht gemeint."
+        },
+        {
+          "text": "Einpersonenhaushalte und Mehrpersonenhaushalte in Deutschland",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Einteilung privater Haushalte, nicht die beiden Gegenstände."
+        },
+        {
+          "text": "Landwirtschaftliche Haushalte und städtische Haushalte",
+          "korrekt": false,
+          "erklaerung": "Diese Einteilung nennt das Modell nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-003",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "single",
+      "frage": "Welches Ziel hat die Alltagsversorgung laut Modell nach Leicht-Eckardt und Preuße (2019)?",
+      "optionen": [
+        {
+          "text": "Bedürfnisbefriedigung und Lebensqualität",
+          "korrekt": true,
+          "erklaerung": "Die Aufgabe ist Alltagsversorgung und Betreuung."
+        },
+        {
+          "text": "Gewinnmaximierung des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Haushalte zielen auf Bedürfnisbefriedigung, nicht auf Gewinn."
+        },
+        {
+          "text": "Möglichst niedrige Haushaltskosten",
+          "korrekt": false,
+          "erklaerung": "Kosten spielen eine Rolle, das Ziel ist aber Lebensqualität."
+        },
+        {
+          "text": "Einhaltung gesellschaftlicher Normen",
+          "korrekt": false,
+          "erklaerung": "Gesellschaft und Kultur sind eine Umfeldebene, nicht das Ziel."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-004",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "multi",
+      "frage": "Welche Handlungsfelder der Alltagsversorgung nennt das Modell?",
+      "optionen": [
+        {
+          "text": "Verpflegung",
+          "korrekt": true,
+          "erklaerung": "Steht im Modell."
+        },
+        {
+          "text": "Wäschepflege",
+          "korrekt": true,
+          "erklaerung": "Steht im Modell."
+        },
+        {
+          "text": "Haushaltstechnik",
+          "korrekt": true,
+          "erklaerung": "Steht im Modell."
+        },
+        {
+          "text": "Reinigung und Hygiene",
+          "korrekt": true,
+          "erklaerung": "Steht im Modell, ebenso Wohnen und Konsum."
+        },
+        {
+          "text": "Medizinische Behandlung",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den Handlungsfeldern des Modells."
+        },
+        {
+          "text": "Steuerberatung",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den Handlungsfeldern des Modells."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-005",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "multi",
+      "frage": "Welche Umfeldebenen beeinflussen die Alltagsversorgung laut Modell?",
+      "optionen": [
+        {
+          "text": "Politik",
+          "korrekt": true,
+          "erklaerung": "Steht im Modell."
+        },
+        {
+          "text": "Gesellschaft und Kultur",
+          "korrekt": true,
+          "erklaerung": "Steht im Modell."
+        },
+        {
+          "text": "Natur",
+          "korrekt": true,
+          "erklaerung": "Steht im Modell, ebenso Wirtschaft sowie Infrastruktur und Technologie."
+        },
+        {
+          "text": "Bedürfnisbefriedigung",
+          "korrekt": false,
+          "erklaerung": "Das ist das Ziel, keine Umfeldebene."
+        },
+        {
+          "text": "Verpflegung",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Handlungsfeld, keine Umfeldebene."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-006",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "multi",
+      "frage": "Was zählt laut Vorlesung (Klünder, Küster 2024) zur Haushaltswissenschaft?",
+      "optionen": [
+        {
+          "text": "Haushaltsökonomik bzw. Wirtschaftslehre des Haushalts",
+          "korrekt": true,
+          "erklaerung": "Auch Sozio-Ökonomie genannt."
+        },
+        {
+          "text": "Wohnökologie",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Haushaltstechnik",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Lebensmittelchemie",
+          "korrekt": false,
+          "erklaerung": "Wird nicht als Teil der Haushaltswissenschaft genannt."
+        },
+        {
+          "text": "Agrarökonomie",
+          "korrekt": false,
+          "erklaerung": "Wird nicht als Teil der Haushaltswissenschaft genannt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-007",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "single",
+      "frage": "Wie beschreibt die Vorlesung die Haushaltswissenschaft?",
+      "optionen": [
+        {
+          "text": "Inter- und transdisziplinär, mit Blick auf die Alltagsversorgung",
+          "korrekt": true,
+          "erklaerung": "In Privathaushalten und Dienstleistungsbetrieben personaler Versorgung."
+        },
+        {
+          "text": "Rein naturwissenschaftlich, mit Blick auf Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Sie verbindet soziale, ökonomische, ökologische und naturwissenschaftliche Aspekte."
+        },
+        {
+          "text": "Teilgebiet der BWL, mit Blick auf Unternehmensgewinne",
+          "korrekt": false,
+          "erklaerung": "Gegenstand ist die Alltagsversorgung von Menschen, nicht der Unternehmensgewinn."
+        },
+        {
+          "text": "Rein historisch, mit Blick auf die Küche früherer Zeiten",
+          "korrekt": false,
+          "erklaerung": "Die Geschichte ist nur ein Teilaspekt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-008",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "single",
+      "frage": "Wie viele private Haushalte gibt es laut Vorlesung in Deutschland?",
+      "optionen": [
+        {
+          "text": "ca. 41,3 Millionen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie (Destatis)."
+        },
+        {
+          "text": "ca. 221,3 Millionen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Zahl für Europa."
+        },
+        {
+          "text": "ca. 1,63 Milliarden",
+          "korrekt": false,
+          "erklaerung": "Das sind Haushalte weltweit (mit TV-Empfang)."
+        },
+        {
+          "text": "ca. 4,1 Millionen",
+          "korrekt": false,
+          "erklaerung": "Zu wenig; laut Folie ca. 41,3 Millionen."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-009",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "multi",
+      "frage": "Welche Entwicklungen erhöhen laut Vorlesung den Bedarf an hauswirtschaftlichen Betrieben?",
+      "optionen": [
+        {
+          "text": "Mehr hilfs- und pflegebedürftige alte Menschen",
+          "korrekt": true,
+          "erklaerung": "Demographischer Wandel."
+        },
+        {
+          "text": "Mehr Betreuung von Kindern in Kitas",
+          "korrekt": true,
+          "erklaerung": "Sozialer Wandel; ca. 50.000 Kitas."
+        },
+        {
+          "text": "Mehr Ganztagsschulen",
+          "korrekt": true,
+          "erklaerung": "Sozialer Wandel."
+        },
+        {
+          "text": "Mehr Nachfrage nach haushaltsnahen Dienstleistungen",
+          "korrekt": true,
+          "erklaerung": "Sozialer Wandel."
+        },
+        {
+          "text": "Weniger Nachfrage nach haushaltsnahen Dienstleistungen",
+          "korrekt": false,
+          "erklaerung": "Laut Folie nimmt die Nachfrage zu."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 21",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-010",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "multi",
+      "frage": "Welche Ergebnisse der 22. Sozialerhebung (2021) nennt die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Studierende haben im Schnitt 1.136 € im Monat zur Verfügung",
+          "korrekt": true,
+          "erklaerung": "Der Median liegt bei 965 €."
+        },
+        {
+          "text": "83 % werden von Eltern oder Verwandten finanziell unterstützt",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "59 % der Studierenden jobben zusätzlich",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Vollzeit-Bachelor-Studierende haben im Schnitt eine 50-Stunden-Woche ohne Job",
+          "korrekt": false,
+          "erklaerung": "Laut Folie sind es 35 Stunden."
+        },
+        {
+          "text": "Der Median des Monatsbudgets liegt bei 1.136 €",
+          "korrekt": false,
+          "erklaerung": "1.136 € ist der Durchschnitt, der Median liegt bei 965 €."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 14",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v01-011",
+      "einheit": "V01 Einführung in die Haushaltswissenschaft",
+      "typ": "single",
+      "frage": "Was war im 15. Jahrhundert der Mittelpunkt des Hauses?",
+      "optionen": [
+        {
+          "text": "Die offene Feuerstelle",
+          "korrekt": true,
+          "erklaerung": "Um 1820 kam der gusseiserne geschlossene Herd."
+        },
+        {
+          "text": "Der gusseiserne geschlossene Herd",
+          "korrekt": false,
+          "erklaerung": "Ihn gab es erst ab etwa 1820."
+        },
+        {
+          "text": "Der Gasherd",
+          "korrekt": false,
+          "erklaerung": "Er kam viel später."
+        },
+        {
+          "text": "Der Kachelofen im Wohnraum",
+          "korrekt": false,
+          "erklaerung": "Laut Folie war es die offene Feuerstelle."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folien 35–36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

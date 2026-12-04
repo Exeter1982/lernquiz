@@ -1,0 +1,692 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-10-19"
+  },
+  "fragen": [
+    {
+      "id": "hw-v02-001",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Wie wird „Alltagsversorgung“ laut Vorlesung verstanden?",
+      "optionen": [
+        {
+          "text": "Als Aufgabe und Handlungsfeld mit dem Ziel der Lebenserhaltung und Lebensqualität",
+          "korrekt": true,
+          "erklaerung": "Sie fördert Lebensqualität und Wohlbefinden und findet in Privathaushalten und DLBPV statt."
+        },
+        {
+          "text": "Als bezahlte Dienstleistung, die nur in Großhaushalten erbracht wird",
+          "korrekt": false,
+          "erklaerung": "Sie findet auch in privaten Haushalten statt, bezahlt oder unbezahlt."
+        },
+        {
+          "text": "Als öffentliche Infrastruktur wie Energie- und Wasserversorgung",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Daseinsvorsorge."
+        },
+        {
+          "text": "Als reine Ausführung von Tätigkeiten ohne Planungsaufgaben",
+          "korrekt": false,
+          "erklaerung": "Sie umfasst Ausführung und Management."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-002",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Alltagsversorgung treffen laut Vorlesung zu?",
+      "optionen": [
+        {
+          "text": "Sie findet in privaten Haushalten und in DLBPV statt",
+          "korrekt": true,
+          "erklaerung": "DLBPV = Dienstleistungsbetriebe personaler Versorgung."
+        },
+        {
+          "text": "Dazu gehören wiederkehrende Aufgaben wie Ernährung, Wohnen und Betreuung",
+          "korrekt": true,
+          "erklaerung": "Das ist die Ausführung."
+        },
+        {
+          "text": "Dazu gehören Managementaufgaben wie Budgetplanung",
+          "korrekt": true,
+          "erklaerung": "Ebenso die Gestaltung des Zusammenlebens."
+        },
+        {
+          "text": "Sie findet ausschließlich in privaten Haushalten statt",
+          "korrekt": false,
+          "erklaerung": "Auch in Dienstleistungsbetrieben personaler Versorgung."
+        },
+        {
+          "text": "Sie umfasst nur die Ausführung, kein Management",
+          "korrekt": false,
+          "erklaerung": "Laut Folie werden Management und Ausführung benötigt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 15",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-003",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Welche drei Ziele hat die hauswirtschaftliche Alltagsversorgung und -betreuung?",
+      "optionen": [
+        {
+          "text": "Lebenserhaltung, Persönlichkeitsentfaltung, Kultur des Zusammenlebens",
+          "korrekt": true,
+          "erklaerung": "Zusammen ergeben sie Lebensqualität."
+        },
+        {
+          "text": "Gewinnerzielung, Effizienz und wirtschaftliches Wachstum",
+          "korrekt": false,
+          "erklaerung": "Haushalte zielen nicht auf Gewinn."
+        },
+        {
+          "text": "Sauberkeit, Ordnung und Hygiene in allen Räumen",
+          "korrekt": false,
+          "erklaerung": "Das sind Teilaufgaben, nicht die drei Ziele."
+        },
+        {
+          "text": "Sparsamkeit, Fleiß und Pflichterfüllung im Haushalt",
+          "korrekt": false,
+          "erklaerung": "Das sind Tugenden, nicht die Ziele auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 16",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-004",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Was umfasst „Care-Arbeit“ im hauswirtschaftlichen Verständnis?",
+      "optionen": [
+        {
+          "text": "Alle Tätigkeiten der Alltagsversorgung, bezahlt oder unbezahlt",
+          "korrekt": true,
+          "erklaerung": "In privaten Haushalten oder Dienstleistungsbetrieben personaler Versorgung."
+        },
+        {
+          "text": "Nur die unbezahlte Arbeit von Frauen im privaten Haushalt",
+          "korrekt": false,
+          "erklaerung": "Care-Arbeit umfasst bezahlte und unbezahlte Tätigkeiten."
+        },
+        {
+          "text": "Nur die bezahlte Pflege in Krankenhäusern und Heimen",
+          "korrekt": false,
+          "erklaerung": "Auch die unbezahlte Arbeit im Privathaushalt gehört dazu."
+        },
+        {
+          "text": "Öffentliche Güter wie Wasser- und Energieversorgung",
+          "korrekt": false,
+          "erklaerung": "Das ist Daseinsvorsorge."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-005",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Wie wird die unbezahlte Care-Arbeit im privaten Haushalt auch bezeichnet?",
+      "optionen": [
+        {
+          "text": "Haushalts- und Familienarbeit bzw. Reproduktionsarbeit",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Personenbezogene bzw. haushaltsbezogene Dienstleistungen",
+          "korrekt": false,
+          "erklaerung": "So heißt sie im professionellen Zusammenhang der Dienstleistungsbetriebe."
+        },
+        {
+          "text": "Öffentliche bzw. private Daseinsvorsorge",
+          "korrekt": false,
+          "erklaerung": "Daseinsvorsorge meint öffentliche Güter und Infrastruktur."
+        },
+        {
+          "text": "Erwerbsarbeit bzw. sozialversicherte Beschäftigung",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist gerade die unbezahlte Arbeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 17",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-006",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zur Daseinsvorsorge treffen zu?",
+      "optionen": [
+        {
+          "text": "Sie ist ein rechtlich und politisch geprägter, übergeordneter Begriff",
+          "korrekt": true,
+          "erklaerung": "Sie beschreibt öffentliche Güter und Infrastruktur."
+        },
+        {
+          "text": "Dazu gehören z. B. Energie- und Wasserversorgung sowie Verkehrsinfrastruktur",
+          "korrekt": true,
+          "erklaerung": "Aufgaben im allgemeinen Interesse, die strukturell geplant werden können."
+        },
+        {
+          "text": "Dienstleistungsbetriebe personaler Versorgung sind selbst Teil der Daseinsvorsorge",
+          "korrekt": true,
+          "erklaerung": "Je nach Trägerstruktur spricht man von öffentlicher oder privater Daseinsvorsorge."
+        },
+        {
+          "text": "Sie umfasst nur die unbezahlte Arbeit in privaten Haushalten",
+          "korrekt": false,
+          "erklaerung": "Das ist Haushalts- und Familienarbeit."
+        },
+        {
+          "text": "Private Haushalte sind auf öffentliche Infrastruktur nicht angewiesen",
+          "korrekt": false,
+          "erklaerung": "Laut Folie sind private Haushalte und DLBPV darauf angewiesen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-007",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Was ist ein „Bedürfnis“?",
+      "optionen": [
+        {
+          "text": "Das Gefühl eines Mangels mit dem Impuls, ihn zu beseitigen",
+          "korrekt": true,
+          "erklaerung": "Der Wunsch nach Befriedigung ist ein Handlungsmotiv."
+        },
+        {
+          "text": "Ein Wunsch, der sich auf bestimmte Sach- oder Dienstleistungen richtet",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Bedarf."
+        },
+        {
+          "text": "Eine objektiv messbare Menge an Energie und Nährstoffen",
+          "korrekt": false,
+          "erklaerung": "Bedürfnisse lassen sich nicht objektiv messen."
+        },
+        {
+          "text": "Eine gesellschaftliche Norm, an der sich Haushalte orientieren",
+          "korrekt": false,
+          "erklaerung": "Normen sind Orientierungen, keine Bedürfnisse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-008",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Was kennzeichnet Wachstumsbedürfnisse?",
+      "optionen": [
+        {
+          "text": "Sie können niemals vollständig gestillt werden",
+          "korrekt": true,
+          "erklaerung": "Im Gegensatz zu den Defizitbedürfnissen."
+        },
+        {
+          "text": "Sie sind gestillt, sobald man genug von einem Gut bekommt",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Defizitbedürfnisse."
+        },
+        {
+          "text": "Sie sind die grundlegenden körperlichen Bedürfnisse",
+          "korrekt": false,
+          "erklaerung": "Das sind die Defizitbedürfnisse, z. B. Hunger und Durst."
+        },
+        {
+          "text": "Sie entstehen nur durch Marketing und Werbung",
+          "korrekt": false,
+          "erklaerung": "Marketing kann Bedürfnisse wecken, definiert aber keine Wachstumsbedürfnisse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-009",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Eine Person bekommt viel Lob für ihre Kochkünste. Welche Stufe der Bedürfnispyramide nach Maslow wird damit befriedigt?",
+      "optionen": [
+        {
+          "text": "Wertschätzung und Anerkennung",
+          "korrekt": true,
+          "erklaerung": "Laut Folie: Anerkennung für Kochkünste und Ernährungsweise."
+        },
+        {
+          "text": "Soziale Bedürfnisse",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Kommunikation und Zusammengehörigkeit."
+        },
+        {
+          "text": "Selbstverwirklichung",
+          "korrekt": false,
+          "erklaerung": "Dazu gehört Individualität durch Ernährungsstil und individuelles Kochen."
+        },
+        {
+          "text": "Sicherheitsbedürfnisse",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören gewohnte, sichere Lebensmittel und eine Tagesstruktur."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-010",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "multi",
+      "frage": "Welche Zuordnungen zur Bedürfnispyramide nach Maslow (Beispiel Essen und Trinken) sind richtig?",
+      "optionen": [
+        {
+          "text": "Hunger und Durst – physiologische Bedürfnisse",
+          "korrekt": true,
+          "erklaerung": "Unterste Stufe, Defizitbedürfnis."
+        },
+        {
+          "text": "Gemeinsam essen und sich austauschen – soziale Bedürfnisse",
+          "korrekt": true,
+          "erklaerung": "Kommunikation, Zusammengehörigkeit, Kulturgut."
+        },
+        {
+          "text": "Individualität durch den eigenen Ernährungsstil – Selbstverwirklichung",
+          "korrekt": true,
+          "erklaerung": "Oberste Stufe, Wachstumsbedürfnis."
+        },
+        {
+          "text": "Gewohnte, sichere Lebensmittel – Wertschätzung und Anerkennung",
+          "korrekt": false,
+          "erklaerung": "Das sind Sicherheitsbedürfnisse."
+        },
+        {
+          "text": "Hunger und Durst – Sicherheitsbedürfnisse",
+          "korrekt": false,
+          "erklaerung": "Hunger und Durst sind physiologische Bedürfnisse."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-011",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "multi",
+      "frage": "Welche Aussagen gehören zur Bedürfnistheorie nach Manfred Max-Neef?",
+      "optionen": [
+        {
+          "text": "Die Bedürfnisse sind begrenzt, wenige und klassifizierbar",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Zwischen den Bedürfnissen gibt es keine Hierarchie",
+          "korrekt": true,
+          "erklaerung": "Anders als bei Maslow."
+        },
+        {
+          "text": "Die Bedürfnisse sind für alle Kulturen und Zeiten gleich",
+          "korrekt": true,
+          "erklaerung": "Unterschiedlich ist nur die Art der Befriedigung."
+        },
+        {
+          "text": "Auch die Art der Bedürfnisbefriedigung ist überall gleich",
+          "korrekt": false,
+          "erklaerung": "Die Art und Weise der Befriedigung ist unterschiedlich."
+        },
+        {
+          "text": "Bedürfnisse bauen wie eine Pyramide aufeinander auf",
+          "korrekt": false,
+          "erklaerung": "Das ist Maslows Modell; Max-Neef kennt keine Hierarchie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 27",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-012",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Gemeinsames Kochen mit Freunden stillt Hunger, Zuneigung, Kreativität und Teilhabe zugleich. Welcher Befriedigertyp ist das nach Max-Neef?",
+      "optionen": [
+        {
+          "text": "Synergetischer Befriediger",
+          "korrekt": true,
+          "erklaerung": "Er befriedigt mehrere Bedürfnisse zugleich; je mehr, desto besser."
+        },
+        {
+          "text": "Singulärer Befriediger",
+          "korrekt": false,
+          "erklaerung": "Er befriedigt nur ein Bedürfnis."
+        },
+        {
+          "text": "Schein-Befriediger",
+          "korrekt": false,
+          "erklaerung": "Er täuscht Befriedigung nur vor."
+        },
+        {
+          "text": "Einschränkender Befriediger",
+          "korrekt": false,
+          "erklaerung": "Er befriedigt ein Bedürfnis, schränkt dabei aber andere ein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-013",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Was sind „Bedarfe“ (Schweitzer 1983)?",
+      "optionen": [
+        {
+          "text": "Bedürfnisse, die auf bestimmte Sach- und Dienstleistungen ausgerichtet sind",
+          "korrekt": true,
+          "erklaerung": "Bedarfe konkretisieren Bedürfnisse an Objekten oder Dienstleistungen."
+        },
+        {
+          "text": "Gefühle eines Mangels, die sich nicht objektiv messen lassen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Bedürfnisse."
+        },
+        {
+          "text": "Gesellschaftliche Werte wie Freiheit, Gleichheit und Toleranz",
+          "korrekt": false,
+          "erklaerung": "Das sind Werte."
+        },
+        {
+          "text": "Die subjektive Wahrnehmung der eigenen Stellung im Leben",
+          "korrekt": false,
+          "erklaerung": "Das ist Lebensqualität nach WHO."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 34",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-014",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "multi",
+      "frage": "Welche Eigenschaften haben Bedürfnisse laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Sie verändern sich im Lebensverlauf, im Tagesverlauf und je nach Situation",
+          "korrekt": true,
+          "erklaerung": "Diese Flexibilität heißt Plastizität."
+        },
+        {
+          "text": "Sie können geweckt oder verstärkt werden, z. B. durch Marketing",
+          "korrekt": true,
+          "erklaerung": "Ebenso durch technologische und gesellschaftliche Entwicklungen."
+        },
+        {
+          "text": "Sie können im Widerspruch zueinander stehen",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sie lassen sich objektiv messen",
+          "korrekt": false,
+          "erklaerung": "Wegen des undifferenzierten Gefühls und ihrer Veränderbarkeit nicht."
+        },
+        {
+          "text": "Sie sind unabhängig von Sozialisation und Gewohnheiten",
+          "korrekt": false,
+          "erklaerung": "Sie hängen von Sozialisation, Gewohnheiten und Normen ab."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 35",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-015",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu Bedarfen treffen zu?",
+      "optionen": [
+        {
+          "text": "Grundbedarfe sind lebensnotwendige Ansprüche an die Alltagsversorgung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Wahlbedarfe erhöhen Lebensqualität und soziales Ansehen",
+          "korrekt": true,
+          "erklaerung": "Sie sind nicht lebensnotwendig."
+        },
+        {
+          "text": "DGE-Empfehlungen sind fachlich begründete Bedarfe",
+          "korrekt": true,
+          "erklaerung": "Individuelle Vorlieben sind dagegen individuelle Bedarfe."
+        },
+        {
+          "text": "Bedarfe lassen sich nicht objektiv messen",
+          "korrekt": false,
+          "erklaerung": "Bedarfe sind objektiv messbar; nicht messbar sind Bedürfnisse."
+        },
+        {
+          "text": "Individuelle Ernährungsvorlieben sind fachlich begründete Bedarfe",
+          "korrekt": false,
+          "erklaerung": "Das sind individuelle Bedarfe."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 39",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-016",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Was bedeutet „Versorgungsfeld“?",
+      "optionen": [
+        {
+          "text": "Bedarfe werden von Haushalten und Betrieben gemeinsam gedeckt",
+          "korrekt": true,
+          "erklaerung": "Z. B. Kinderbetreuung und Verpflegung in der Familie und in der Kita."
+        },
+        {
+          "text": "Bedarfe werden ausschließlich im eigenen Privathaushalt gedeckt",
+          "korrekt": false,
+          "erklaerung": "Ein Teil wird von Dienstleistungsbetrieben gedeckt."
+        },
+        {
+          "text": "Die Wohnfläche, die ein Haushalt für seine Versorgung benötigt",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die Arbeitsteilung bei der Bedarfsdeckung."
+        },
+        {
+          "text": "Das Sortiment, das ein Supermarkt für Haushalte anbietet",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die gemeinsame Bedarfsdeckung von Haushalten und Betrieben."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 38",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-017",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Wie definiert die WHO Lebensqualität?",
+      "optionen": [
+        {
+          "text": "Subjektive Wahrnehmung der eigenen Stellung im Leben im Kontext von Kultur und Werten",
+          "korrekt": true,
+          "erklaerung": "Bezogen auf Ziele, Erwartungen, Standards und Anliegen; multidimensional."
+        },
+        {
+          "text": "Objektiv messbarer Lebensstandard, z. B. Einkommen und Wohnfläche",
+          "korrekt": false,
+          "erklaerung": "Die WHO betont die subjektive Wahrnehmung."
+        },
+        {
+          "text": "Die Abwesenheit von Krankheit und körperlichen Beschwerden",
+          "korrekt": false,
+          "erklaerung": "Lebensqualität umfasst physische, psychische und soziale Aspekte."
+        },
+        {
+          "text": "Die Menge an Gütern, die ein Haushalt konsumieren kann",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die subjektive Wahrnehmung, nicht der Konsum."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 43",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-018",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "multi",
+      "frage": "Welche Kriterien gehören zum „prädikativen Lebensstandard“ (v. Schweitzer 1991)?",
+      "optionen": [
+        {
+          "text": "Wissenschaftlich begründet",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Ökonomisch machbar",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Sozial akzeptiert und kulturell erwünscht",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie, ebenso: Folgewirkungen abschätzbar."
+        },
+        {
+          "text": "Gewinnmaximierend",
+          "korrekt": false,
+          "erklaerung": "Kein Kriterium des prädikativen Lebensstandards."
+        },
+        {
+          "text": "Unabhängig von Folgewirkungen",
+          "korrekt": false,
+          "erklaerung": "Folgewirkungen müssen abschätzbar sein."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 47",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v02-019",
+      "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+      "typ": "single",
+      "frage": "Was ist laut den Leitsätzen der dgh (2017) Ausgangspunkt allen hauswirtschaftlichen Handelns?",
+      "optionen": [
+        {
+          "text": "Die Würde des Menschen",
+          "korrekt": true,
+          "erklaerung": "Leitsatz 1."
+        },
+        {
+          "text": "Die Wirtschaftlichkeit des Betriebs",
+          "korrekt": false,
+          "erklaerung": "Kein Leitsatz; die Würde des Menschen steht am Anfang."
+        },
+        {
+          "text": "Die Einhaltung der Hygieneregeln",
+          "korrekt": false,
+          "erklaerung": "Sicherheit und Gesundheit sind Leitsatz 5, nicht der Ausgangspunkt."
+        },
+        {
+          "text": "Die Nachhaltigkeit",
+          "korrekt": false,
+          "erklaerung": "Nachhaltigkeit ist Leitsatz 6, nicht der Ausgangspunkt."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 49",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,570 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-10"
+  },
+  "fragen": [
+    {
+      "id": "hw-v05-001",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Brand, Diebstahl und technisches Versagen gefährden das Vermögen eines Haushalts. Wie werden diese Ursachen eingeordnet?",
+      "optionen": [
+        {
+          "text": "Sachbezogene Ursachen",
+          "korrekt": true,
+          "erklaerung": "Ebenso Naturgewalt und Entwertung von Vermögen."
+        },
+        {
+          "text": "Rechtsbezogene Ursachen",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Haftung und Veränderung von Rechtsgrundlagen."
+        },
+        {
+          "text": "Personenbezogene Ursachen",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Krankheit, Unfall und Scheidung."
+        },
+        {
+          "text": "Managementbezogene Ursachen",
+          "korrekt": false,
+          "erklaerung": "Diese Gruppe gibt es auf der Folie nicht."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 5",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-002",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Eine Pflegekraft bleibt freundlich und ruhig, obwohl sie sich über einen Bewohner ärgert. Welche Form der Interaktionsarbeit ist das?",
+      "optionen": [
+        {
+          "text": "Emotionsarbeit",
+          "korrekt": true,
+          "erklaerung": "Umgang mit den eigenen Emotionen."
+        },
+        {
+          "text": "Gefühlsarbeit",
+          "korrekt": false,
+          "erklaerung": "Sie zielt auf die Gefühle des Kunden oder Klienten."
+        },
+        {
+          "text": "Kooperation",
+          "korrekt": false,
+          "erklaerung": "Sie meint den Abgleich unterschiedlicher Interessen."
+        },
+        {
+          "text": "Subjektiviertes Arbeitshandeln",
+          "korrekt": false,
+          "erklaerung": "Es meint den Umgang mit Unwägbarkeiten und Grenzen der Planung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-003",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Was ist mit „Gefühlsarbeit“ als Teil der Interaktionsarbeit gemeint?",
+      "optionen": [
+        {
+          "text": "Einfluss auf die Gefühle des Kunden oder Klienten",
+          "korrekt": true,
+          "erklaerung": "Z. B. jemanden beruhigen oder ermutigen."
+        },
+        {
+          "text": "Umgang mit den eigenen Emotionen",
+          "korrekt": false,
+          "erklaerung": "Das ist Emotionsarbeit."
+        },
+        {
+          "text": "Abgleich unterschiedlicher Interessen",
+          "korrekt": false,
+          "erklaerung": "Das ist Kooperation."
+        },
+        {
+          "text": "Berücksichtigung von Grenzen der Planung",
+          "korrekt": false,
+          "erklaerung": "Das ist subjektiviertes Arbeitshandeln."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-004",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "multi",
+      "frage": "Was zählt nach Thiele-Wittig zur „neuen Hausarbeit“?",
+      "optionen": [
+        {
+          "text": "Finanzmanagement",
+          "korrekt": true,
+          "erklaerung": "Neue Hausarbeit."
+        },
+        {
+          "text": "Schnittstellenmanagement zum Versorgungsverbund",
+          "korrekt": true,
+          "erklaerung": "Neue Hausarbeit."
+        },
+        {
+          "text": "Informationsrecherche und Umgang mit neuen Medien",
+          "korrekt": true,
+          "erklaerung": "Neue Hausarbeit."
+        },
+        {
+          "text": "Waschen, Putzen, Kochen, Einkaufen",
+          "korrekt": false,
+          "erklaerung": "Das ist traditionelle Hausarbeit."
+        },
+        {
+          "text": "Haushaltsführung und Wirtschaften",
+          "korrekt": false,
+          "erklaerung": "Auf der Folie bei der traditionellen Hausarbeit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 13",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-005",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Was meint Adolf Portmann (1956) mit dem Menschen als „physiologischer Frühgeburt“?",
+      "optionen": [
+        {
+          "text": "Der Mensch ist ohne Fürsorge anderer nicht überlebensfähig",
+          "korrekt": true,
+          "erklaerung": "Zugleich ist er weltoffen und fast unendlich lernfähig."
+        },
+        {
+          "text": "Der Mensch wird mit fertigen Verhaltensmustern geboren",
+          "korrekt": false,
+          "erklaerung": "Er ist weltoffen und muss fast alles lernen."
+        },
+        {
+          "text": "Die meisten Kinder werden vor dem Termin geboren",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die Unfertigkeit des Neugeborenen, nicht der Geburtstermin."
+        },
+        {
+          "text": "Die Sozialisation endet mit dem Ende der Kindheit",
+          "korrekt": false,
+          "erklaerung": "Sozialisation dauert ein Leben lang."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 20",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-006",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Wie beschreibt Hurrelmann (2006) Sozialisation?",
+      "optionen": [
+        {
+          "text": "Lebenslange Auseinandersetzung mit innerer und äußerer Realität",
+          "korrekt": true,
+          "erklaerung": "Innere Realität: Anlagen; äußere Realität: soziale und physikalische Umwelt."
+        },
+        {
+          "text": "Einmaliger Lernprozess, der mit der Volljährigkeit endet",
+          "korrekt": false,
+          "erklaerung": "Sozialisation ist lebenslang."
+        },
+        {
+          "text": "Reine Prägung durch die Erziehung der Eltern",
+          "korrekt": false,
+          "erklaerung": "Der Mensch setzt sich aktiv mit Anlage und Umwelt auseinander."
+        },
+        {
+          "text": "Allein genetisch bestimmte Entwicklung der Persönlichkeit",
+          "korrekt": false,
+          "erklaerung": "Auch die Umwelt wirkt; es ist ein Zusammenspiel."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-007",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Was bildet nach Hurrelmann die „innere Realität“ eines Menschen?",
+      "optionen": [
+        {
+          "text": "Die natürlichen Anlagen wie Körper und Psyche",
+          "korrekt": true,
+          "erklaerung": "Genauer: die körperlichen und psychischen Grundmerkmale."
+        },
+        {
+          "text": "Die soziale Umwelt, z. B. Familie und Freundeskreis",
+          "korrekt": false,
+          "erklaerung": "Das ist die äußere Realität."
+        },
+        {
+          "text": "Die physikalische Umwelt, z. B. Wohnung und Klima",
+          "korrekt": false,
+          "erklaerung": "Das ist die äußere Realität."
+        },
+        {
+          "text": "Die Werte und Normen der Gesellschaft",
+          "korrekt": false,
+          "erklaerung": "Sie gehören zur äußeren Realität."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 22",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-008",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Was kennzeichnet die primäre Sozialisation?",
+      "optionen": [
+        {
+          "text": "Sie reicht von früher Kindheit bis zur Handlungsfähigkeit als autonomes Subjekt",
+          "korrekt": true,
+          "erklaerung": "Danach folgt die sekundäre Sozialisation."
+        },
+        {
+          "text": "Sie umfasst Pubertät und die Ausbildung einer Geschlechtsidentität",
+          "korrekt": false,
+          "erklaerung": "Das gehört zur sekundären Sozialisation."
+        },
+        {
+          "text": "Sie findet vor allem außerhalb der engen Bezugspersonen statt",
+          "korrekt": false,
+          "erklaerung": "Das kennzeichnet die sekundäre Sozialisation."
+        },
+        {
+          "text": "Sie beginnt erst mit dem Eintritt in die Schule",
+          "korrekt": false,
+          "erklaerung": "Sie beginnt in der frühesten Kindheit."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 23",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-009",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "multi",
+      "frage": "Was leistet Sozialisation laut Vorlesung?",
+      "optionen": [
+        {
+          "text": "Aufbau von Identität und sozialer Rolle",
+          "korrekt": true,
+          "erklaerung": "Für das Individuum."
+        },
+        {
+          "text": "Aufbau von Handlungskompetenz und Basis-Persönlichkeit",
+          "korrekt": true,
+          "erklaerung": "Für das Individuum."
+        },
+        {
+          "text": "Vermittlung gemeinsamer Werte, Normen und Handlungsmuster",
+          "korrekt": true,
+          "erklaerung": "Für die Gesellschaft."
+        },
+        {
+          "text": "Festlegung der Persönlichkeit durch die Gene",
+          "korrekt": false,
+          "erklaerung": "Sozialisation ist ein Zusammenspiel von Anlage und Umwelt."
+        },
+        {
+          "text": "Abschluss der Persönlichkeitsentwicklung in der Kindheit",
+          "korrekt": false,
+          "erklaerung": "Sozialisation dauert ein Leben lang."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 25",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-010",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Was bedeutet „Doing Gender“?",
+      "optionen": [
+        {
+          "text": "Geschlecht wird im Alltag immer wieder aktiv hergestellt",
+          "korrekt": true,
+          "erklaerung": "Ein konstruktivistischer Ansatz; dabei werden oft traditionelle Rollenbilder reproduziert."
+        },
+        {
+          "text": "Geschlechterrollen sind biologisch festgelegt",
+          "korrekt": false,
+          "erklaerung": "Der Ansatz betont die soziale Herstellung."
+        },
+        {
+          "text": "Familien müssen immer wieder aktiv hergestellt werden",
+          "korrekt": false,
+          "erklaerung": "Das ist Doing Family."
+        },
+        {
+          "text": "Hausarbeit wird gleich zwischen den Geschlechtern verteilt",
+          "korrekt": false,
+          "erklaerung": "Doing Gender beschreibt einen Prozess, keine Verteilung."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 28",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-011",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Wie definiert Oltersdorf (1993) Ernährungsverhalten?",
+      "optionen": [
+        {
+          "text": "Alle Handlungen, mit denen Nahrung beschafft, zubereitet und verzehrt wird",
+          "korrekt": true,
+          "erklaerung": "So steht es auf der Folie."
+        },
+        {
+          "text": "Nur die Auswahl der Lebensmittel beim Einkauf",
+          "korrekt": false,
+          "erklaerung": "Auch Zubereitung und Verzehr gehören dazu."
+        },
+        {
+          "text": "Die Menge an Energie, die ein Mensch täglich aufnimmt",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind Handlungen, nicht Mengen."
+        },
+        {
+          "text": "Die Essgewohnheiten, die ein Kind von seinen Eltern übernimmt",
+          "korrekt": false,
+          "erklaerung": "Das ist Teil der Ernährungssozialisation."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 31",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-012",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Was ist nach Barlösius (2011) „sozial“ am Essen?",
+      "optionen": [
+        {
+          "text": "Essen ist stark sozial geregelt und institutionalisiert",
+          "korrekt": true,
+          "erklaerung": "Und zugleich erstaunlich dehn- und gestaltbar."
+        },
+        {
+          "text": "Die Biologie zwingt den Menschen zum Essen und Trinken",
+          "korrekt": false,
+          "erklaerung": "Das ist das Natürliche am Essen."
+        },
+        {
+          "text": "Gefühle motivieren zum Essen und werden davon ausgelöst",
+          "korrekt": false,
+          "erklaerung": "Das ist das Psychische am Essen."
+        },
+        {
+          "text": "Jeder Mensch isst nur, was ihm persönlich schmeckt",
+          "korrekt": false,
+          "erklaerung": "Gerade die soziale Regelung spricht dagegen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-013",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "multi",
+      "frage": "Was lernen Heranwachsende über das Essen (Prahl, Setzwein 1999)?",
+      "optionen": [
+        {
+          "text": "Was essbar ist und was nicht, einschließlich Ess-Tabus",
+          "korrekt": true,
+          "erklaerung": "Was zum Nahrungssystem der Kultur gehört."
+        },
+        {
+          "text": "Kontrolle des Esstriebs",
+          "korrekt": true,
+          "erklaerung": "„Mäßigung, Kontrolle und vernunftgeleitetes Verhalten“."
+        },
+        {
+          "text": "Tischsitten und die soziale Bedeutung bestimmter Lebensmittel",
+          "korrekt": true,
+          "erklaerung": "Ebenso was, wann, wie und wo gegessen wird."
+        },
+        {
+          "text": "Die Nährstoffzusammensetzung aller Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Das steht nicht auf der Folie."
+        },
+        {
+          "text": "Die Herstellung von Lebensmitteln in der Industrie",
+          "korrekt": false,
+          "erklaerung": "Das steht nicht auf der Folie."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 39",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-014",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Wie werden Ess-Tabus an Kinder vermittelt?",
+      "optionen": [
+        {
+          "text": "Durch „Magisierung“ und scharfe Sanktionen, oft durch eigenen Ekel",
+          "korrekt": true,
+          "erklaerung": "Den Erwachsene un- oder halbbewusst weitergeben."
+        },
+        {
+          "text": "Mit viel pädagogischem Geschick, aber emotional wenig besetzt",
+          "korrekt": false,
+          "erklaerung": "Das gilt für Tischsitten."
+        },
+        {
+          "text": "Erst im Erwachsenenalter, durch eigene Erfahrung",
+          "korrekt": false,
+          "erklaerung": "Laut Folie können Tischsitten noch später gelernt werden, nicht Ess-Tabus."
+        },
+        {
+          "text": "Vor allem durch Ernährungsunterricht in der Schule",
+          "korrekt": false,
+          "erklaerung": "Laut Folie geben Erwachsene ihren Ekel weiter."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 41",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-015",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Wie lange verbringen Nutzende weltweit durchschnittlich pro Tag auf Social Media (2021)?",
+      "optionen": [
+        {
+          "text": "Etwa 147 Minuten",
+          "korrekt": true,
+          "erklaerung": "In Deutschland 89, in Nigeria 247 Minuten."
+        },
+        {
+          "text": "Etwa 89 Minuten",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wert für Deutschland."
+        },
+        {
+          "text": "Etwa 247 Minuten",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wert für Nigeria."
+        },
+        {
+          "text": "Etwa 51 Minuten",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wert für Japan."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 45",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v05-016",
+      "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+      "typ": "single",
+      "frage": "Was besagt die Objektifizierungstheorie (Fredrickson & Roberts 1997)?",
+      "optionen": [
+        {
+          "text": "Frauen lernen, sich selbst aus einer externen Perspektive zu bewerten",
+          "korrekt": true,
+          "erklaerung": "Weil sie vom Umfeld objektifiziert werden."
+        },
+        {
+          "text": "Männer verbringen mehr Zeit in sozialen Medien als Frauen",
+          "korrekt": false,
+          "erklaerung": "Laut Folie verbringen Frauen oft mehr Zeit in sozialen Medien."
+        },
+        {
+          "text": "Schönheitsideale haben keinen Einfluss auf das Selbstbild",
+          "korrekt": false,
+          "erklaerung": "Sie beeinflussen das Selbstbild stark."
+        },
+        {
+          "text": "Je seltener wir Ideale sehen, desto mehr gefallen sie uns",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Je öfter wir sie sehen, desto mehr gefallen sie uns."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 55",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

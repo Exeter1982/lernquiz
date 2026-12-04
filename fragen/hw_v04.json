@@ -1,0 +1,551 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Haushaltswissenschaften",
+  "material": {
+    "titel": "Grundlagen der Haushaltswissenschaften – Vorlesungsfolien WS 26/27",
+    "stand": "2026-11-02"
+  },
+  "fragen": [
+    {
+      "id": "hw-v04-001",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Aus welchen drei Elementen besteht das „haushälterische Dreieck“ nach R. v. Schweitzer?",
+      "optionen": [
+        {
+          "text": "Sinnsetzung, Ressourcen, Handlungsalternativen",
+          "korrekt": true,
+          "erklaerung": "In diese Elemente lässt sich jede haushälterische Handlung zerlegen."
+        },
+        {
+          "text": "Vorsorge, Versorgung, Fürsorge",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt, was haushälterisches Handeln immer ist, nicht die drei Elemente."
+        },
+        {
+          "text": "Lebenserhaltung, Persönlichkeitsentfaltung, Kultur des Zusammenlebens",
+          "korrekt": false,
+          "erklaerung": "Das sind die Ziele des haushälterischen Handelns."
+        },
+        {
+          "text": "Einkommen, Zeit, Ausstattung",
+          "korrekt": false,
+          "erklaerung": "Das sind Ressourcen, also nur ein Element des Dreiecks."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 12",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-002",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "multi",
+      "frage": "Was gehört im Haushaltssystem nach R. v. Schweitzer zum Handlungsspielraum im Markt?",
+      "optionen": [
+        {
+          "text": "Arbeitsplätze und Einkommenserzielung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Marktangebot",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Infrastruktur",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Zeit",
+          "korrekt": false,
+          "erklaerung": "Sie ist eine haushaltsinterne Ressource."
+        },
+        {
+          "text": "Einstellungen und Werte",
+          "korrekt": false,
+          "erklaerung": "Sie gehören zum gewählten Lebensstil."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 11",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-003",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "multi",
+      "frage": "Welche Ausgaben eines Haushalts zählen zu den festen Ausgaben?",
+      "optionen": [
+        {
+          "text": "Miete einschließlich Nebenkosten",
+          "korrekt": true,
+          "erklaerung": "Feste Ausgabe."
+        },
+        {
+          "text": "Kfz-Versicherung und Kfz-Steuer",
+          "korrekt": true,
+          "erklaerung": "Feste Ausgabe."
+        },
+        {
+          "text": "Monatliche Sparverträge",
+          "korrekt": true,
+          "erklaerung": "Feste Ausgabe."
+        },
+        {
+          "text": "Ernährung und Getränke",
+          "korrekt": false,
+          "erklaerung": "Veränderliche Ausgabe."
+        },
+        {
+          "text": "Bildung, Freizeit, Unterhaltung",
+          "korrekt": false,
+          "erklaerung": "Veränderliche Ausgabe."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 18",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-004",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Wie viel Zeit verwenden Frauen laut Zeitverwendungserhebung 2022 pro Woche für Mahlzeiten und Küchenarbeit?",
+      "optionen": [
+        {
+          "text": "Etwa 6 Stunden 44 Minuten",
+          "korrekt": true,
+          "erklaerung": "Männer: 3:39 h, im Durchschnitt 5:13 h."
+        },
+        {
+          "text": "Etwa 3 Stunden 39 Minuten",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wert der Männer."
+        },
+        {
+          "text": "Etwa 5 Stunden 13 Minuten",
+          "korrekt": false,
+          "erklaerung": "Das ist der Durchschnitt aller Personen."
+        },
+        {
+          "text": "Etwa 10 Stunden 30 Minuten",
+          "korrekt": false,
+          "erklaerung": "Der Wert der Frauen liegt bei 6:44 h."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 24",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-005",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "multi",
+      "frage": "Welche Fähigkeiten gehören zu den Haushaltsführungskompetenzen?",
+      "optionen": [
+        {
+          "text": "Bedürfnisse wahrnehmen und reflektieren",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Geld, Zeit und Sachgüter überlegt verwenden",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Weitsichtiges Verbraucherverhalten",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Möglichst alle Leistungen selbst erbringen statt kaufen",
+          "korrekt": false,
+          "erklaerung": "Das ist keine der genannten Kompetenzen."
+        },
+        {
+          "text": "Einnahmen durch Kredite dauerhaft erhöhen",
+          "korrekt": false,
+          "erklaerung": "Kreditaufnahmen sind ein Weg in prekäre Lebenslagen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 26",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-006",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Wie viele Haushalte in Deutschland waren 2022 laut Schuldner Atlas überschuldet?",
+      "optionen": [
+        {
+          "text": "2,94 Millionen",
+          "korrekt": true,
+          "erklaerung": "Schuldner Atlas Deutschland 2022."
+        },
+        {
+          "text": "1,57 Millionen",
+          "korrekt": false,
+          "erklaerung": "So viele Alleinerziehende mit Kindern unter 18 gab es."
+        },
+        {
+          "text": "1,02 Millionen",
+          "korrekt": false,
+          "erklaerung": "So viele erzieherische Hilfen gab es 2019."
+        },
+        {
+          "text": "0,24 Millionen",
+          "korrekt": false,
+          "erklaerung": "So viele Opfer häuslicher Gewalt gab es 2022."
+        }
+      ],
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Folie 32",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-007",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Was bedeutet „absolute Armut“?",
+      "optionen": [
+        {
+          "text": "Die physische Existenz ist nicht abgesichert",
+          "korrekt": true,
+          "erklaerung": "Im Unterschied zur relativen Armut."
+        },
+        {
+          "text": "Das Einkommen liegt unter 50 % des Durchschnitts",
+          "korrekt": false,
+          "erklaerung": "Das ist relative Einkommensarmut."
+        },
+        {
+          "text": "Der Haushalt bezieht Sozialhilfe",
+          "korrekt": false,
+          "erklaerung": "Das ist Armut als Sozialhilfebezug, eine Form relativer Armut."
+        },
+        {
+          "text": "In mehreren Lebensbereichen besteht Unterversorgung",
+          "korrekt": false,
+          "erklaerung": "Das ist der Lebenslagenansatz."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-008",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Wie wird Armut im Lebenslagenansatz verstanden?",
+      "optionen": [
+        {
+          "text": "Als Kumulation von Unterversorgung in mehreren Lebensbereichen",
+          "korrekt": true,
+          "erklaerung": "Z. B. Einkommen, Arbeit, Bildung, Wohnen, Gesundheit."
+        },
+        {
+          "text": "Als relative Einkommensarmut",
+          "korrekt": false,
+          "erklaerung": "Das ist der Ressourcenansatz."
+        },
+        {
+          "text": "Als fehlende Absicherung der physischen Existenz",
+          "korrekt": false,
+          "erklaerung": "Das ist absolute Armut."
+        },
+        {
+          "text": "Als einmaliges Ereignis im Lebenslauf",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Dauer der Armut, nicht den Ansatz."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 33",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-009",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "multi",
+      "frage": "Welche Unterversorgungsschwellen nennt der Lebenslagenansatz?",
+      "optionen": [
+        {
+          "text": "Einkommen unter 50 % des durchschnittlichen gewichteten Haushaltsnettoeinkommens",
+          "korrekt": true,
+          "erklaerung": "Dimension Einkommen."
+        },
+        {
+          "text": "Weniger als ein Wohnraum pro Person",
+          "korrekt": true,
+          "erklaerung": "Dimension Wohnen."
+        },
+        {
+          "text": "Keine schulische und/oder berufliche Bildung",
+          "korrekt": true,
+          "erklaerung": "Dimension Bildung."
+        },
+        {
+          "text": "Weniger als zwei Wohnräume pro Person",
+          "korrekt": false,
+          "erklaerung": "Die Schwelle liegt bei einem Wohnraum pro Person."
+        },
+        {
+          "text": "Einkommen unter 80 % des durchschnittlichen Haushaltsnettoeinkommens",
+          "korrekt": false,
+          "erklaerung": "Die Schwelle liegt bei 50 %."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 36",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-010",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "multi",
+      "frage": "Welche Wege in prekäre Lebenslagen nennen Preuße et al. (2003)?",
+      "optionen": [
+        {
+          "text": "Scheidung oder Trennung",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Arbeitsplatzverlust",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Kreditaufnahme(n)",
+          "korrekt": true,
+          "erklaerung": "Steht auf der Folie."
+        },
+        {
+          "text": "Eintritt ins Berufsleben",
+          "korrekt": false,
+          "erklaerung": "Kein Weg in eine prekäre Lebenslage."
+        },
+        {
+          "text": "Ausschöpfen zustehender Transferleistungen",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Weg aus prekären Lebenslagen."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 39",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-011",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Was ist eine gesellschaftliche Ursache dysfunktionaler Haushaltsführung?",
+      "optionen": [
+        {
+          "text": "Soziale Ungleichheit",
+          "korrekt": true,
+          "erklaerung": "D. h. schlechte Zugangschancen zu Bildung, Arbeit, Wohnen. Die anderen Ursachen sind individuell."
+        },
+        {
+          "text": "Fehlende Haushaltsführungskompetenzen",
+          "korrekt": false,
+          "erklaerung": "Individuelle Ursache."
+        },
+        {
+          "text": "Krankheit oder Suchterkrankung",
+          "korrekt": false,
+          "erklaerung": "Individuelle Ursache."
+        },
+        {
+          "text": "Zu geringes Einkommen des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Individuelle Ursache."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 44",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-012",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "In einer Familie gibt es keine feste Tagesstruktur, die Wohnung ist chaotisch. Welchem Merkmal dysfunktionaler Haushaltsführung entspricht das?",
+      "optionen": [
+        {
+          "text": "Organisatorische Schwierigkeiten",
+          "korrekt": true,
+          "erklaerung": "Fehlende Tagesstruktur und Chaos in der Wohnung."
+        },
+        {
+          "text": "Mangelsituation",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. unzureichende Ernährung und unpassende Kleidung."
+        },
+        {
+          "text": "Finanzielle Probleme",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Überschuldung und Geldmangel zum Monatsende."
+        },
+        {
+          "text": "Gesellschaftliche Ursachen",
+          "korrekt": false,
+          "erklaerung": "Ursachen sind etwas anderes als Merkmale."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 44",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-013",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "multi",
+      "frage": "Welche Wege aus prekären Lebenslagen nennen Preuße et al. (2003)?",
+      "optionen": [
+        {
+          "text": "Eigenleistung statt Marktbezug",
+          "korrekt": true,
+          "erklaerung": "Zur Senkung der Konsumausgaben."
+        },
+        {
+          "text": "Hilfe aus Familien- und Freundeskreis annehmen",
+          "korrekt": true,
+          "erklaerung": "Mobilisierung sozialer Netzwerke."
+        },
+        {
+          "text": "Berufliche Qualifikation und Alltagskompetenzen erweitern",
+          "korrekt": true,
+          "erklaerung": "Erweiterung des Humanvermögens."
+        },
+        {
+          "text": "Konsum über zusätzliche Kredite finanzieren",
+          "korrekt": false,
+          "erklaerung": "Kreditaufnahmen führen eher in prekäre Lebenslagen."
+        },
+        {
+          "text": "Auf zustehende Transferleistungen verzichten",
+          "korrekt": false,
+          "erklaerung": "Diese sollen ausgeschöpft werden."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Folie 46",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-014",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Eine Familie ist bereits überschuldet. Welches Angebot von Oecotropholog*innen unterstützt hier, statt nur vorzubeugen?",
+      "optionen": [
+        {
+          "text": "Schuldnerberatung",
+          "korrekt": true,
+          "erklaerung": "Unterstützung in prekären Situationen, ebenso Haushaltsorganisationstraining."
+        },
+        {
+          "text": "Ernährungs- und Verbraucherbildung",
+          "korrekt": false,
+          "erklaerung": "Gehört zur Prävention."
+        },
+        {
+          "text": "Verbandsarbeit im Verbraucherverband",
+          "korrekt": false,
+          "erklaerung": "Gehört zur Prävention."
+        },
+        {
+          "text": "Budget-Beratung",
+          "korrekt": false,
+          "erklaerung": "Gehört laut Folie zur Prävention."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Folie 48",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "hw-v04-015",
+      "einheit": "V04 Haushalte in prekären Lebenslagen",
+      "typ": "single",
+      "frage": "Welche Formen der Dauer von Armut unterscheidet die Vorlesung?",
+      "optionen": [
+        {
+          "text": "Dauerhaft, wiederkehrend oder einmalig",
+          "korrekt": true,
+          "erklaerung": "Armut als dauerhafte Lebenslage, als wiederkehrende soziale Erfahrung oder als einmaliges Ereignis."
+        },
+        {
+          "text": "Absolute, relative oder gefühlte Armut",
+          "korrekt": false,
+          "erklaerung": "Absolute und relative Armut sind Armutsbegriffe, keine Dauer."
+        },
+        {
+          "text": "Kinderarmut, Altersarmut oder Erwerbsarmut",
+          "korrekt": false,
+          "erklaerung": "Das sind Gruppen, keine Formen der Dauer."
+        },
+        {
+          "text": "Kurzzeit-, Mittelzeit- oder Langzeitarmut",
+          "korrekt": false,
+          "erklaerung": "So werden die Formen auf der Folie nicht benannt."
+        }
+      ],
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Folie 34",
+      "beleg": "material",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

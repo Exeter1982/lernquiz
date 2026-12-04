@@ -699,6 +699,126 @@
       "einheiten": [],
       "hinweis": "Folien sind fast nur Bilder (Buchscans), kein lesbarer Text; keine Fragen erzeugt. Transkript (.srt) kann der Connector nicht lesen.",
       "verarbeitet_am": "2026-12-03"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/1. Vorl._HaWi_Einfuehrung_2026_ILIAS.pdf",
+      "onedrive_id": "9F60B120118A338F!s998b9362fadd451390aafe9448698cab",
+      "geaendert": "2026-10-12T11:55:38Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V01 Einführung in die Haushaltswissenschaft",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v01.json",
+          "id_praefix": "hw-v01"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/2. Vorl._HaWi_2026 _ILIAS.pdf",
+      "onedrive_id": "9F60B120118A338F!s3142519ec37e412aa9e8dbddcd20ef85",
+      "geaendert": "2026-10-19T11:20:41Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V02 Alltagsversorgung zwischen Bedürfnissen und Normen",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v02.json",
+          "id_praefix": "hw-v02"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/3. Vorl._HaWi_2026_ILIAS.pdf",
+      "onedrive_id": "9F60B120118A338F!sb4136ccb904f4622b9da4dbb0b2d61a4",
+      "geaendert": "2026-10-26T13:05:16Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V03 Vom Oikos zum modernen Dienstleistungshaushalt",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v03.json",
+          "id_praefix": "hw-v03"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/4. Vorl._HaWi_2026_Vorlesung_2_ILIAS.pdf",
+      "onedrive_id": "9F60B120118A338F!s86eb1be0d67144f593c9cfc69c9765ec",
+      "geaendert": "2026-11-02T12:28:24Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V04 Haushalte in prekären Lebenslagen",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v04.json",
+          "id_praefix": "hw-v04"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/5. Vorl._HaWi_2026_Bildung_Sozialisation_ILIAS.pdf",
+      "onedrive_id": "9F60B120118A338F!se5f70eb64af3497682e89bffec6690b5",
+      "geaendert": "2026-11-10T10:32:56Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V05 Alltagskompetenzen: Sozialisation und Bildung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v05.json",
+          "id_praefix": "hw-v05"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/6. DLBPV als Institutionen der Alltagsversorgung_ILIAS.pdf",
+      "onedrive_id": "9F60B120118A338F!sd11f2f0e3c244cb98eb6a2af97cb02ef",
+      "geaendert": "2026-11-17T10:45:42Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V06 Dienstleistungsbetriebe personaler Versorgung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v06.json",
+          "id_praefix": "hw-v06"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/7. Management der Alltagsversorgung_ILIAS_neu.pdf",
+      "onedrive_id": "9F60B120118A338F!sc46391e12eaf4c31b818531fccad8ad4",
+      "geaendert": "2026-11-24T11:09:05Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V07 Management der Alltagsversorgung",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v07.json",
+          "id_praefix": "hw-v07"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Psychologie und Grundlagen Haushaltswissenschaft/Haushaltswissenschaft/Vorlesung/8. Vorl._HaWi_2026_Nachhaltiger Konsum_2_ILIAS.pdf",
+      "onedrive_id": "9F60B120118A338F!s325d8330d45040a38604ac3e7458a283",
+      "geaendert": "2026-11-30T12:55:04Z",
+      "teilbereich": "Haushaltswissenschaften",
+      "einheiten": [
+        {
+          "einheit": "V08 Nachhaltiges Haushalten und nachhaltiger Konsum",
+          "folien": "ganzer Foliensatz",
+          "fragendatei": "fragen/hw_v08.json",
+          "id_praefix": "hw-v08"
+        }
+      ],
+      "verarbeitet_am": "2026-12-04"
     }
   ]
 }
