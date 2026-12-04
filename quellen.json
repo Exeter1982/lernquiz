@@ -894,6 +894,60 @@
         }
       ],
       "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Kommunizieren und Beraten/Vorlesung/01_Vorlesung ohne PW.pdf",
+      "onedrive_id": "9F60B120118A338F!s05196fa6a76b40eaa52d4a4ca749c4a2",
+      "geaendert": "2026-10-26T14:33:13Z",
+      "teilbereich": "Kommunizieren und Beraten",
+      "einheiten": [],
+      "hinweis": "Keine Textebene (nur Bilder), der Connector liest keinen Text; keine Fragen erzeugt. Eine Fassung mit Textebene ablegen.",
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Kommunizieren und Beraten/Vorlesung/02_Vorlesung ohne PW.pdf",
+      "onedrive_id": "9F60B120118A338F!s8b6e9940d03e40bc90d64228e5676de0",
+      "geaendert": "2026-10-26T14:33:48Z",
+      "teilbereich": "Kommunizieren und Beraten",
+      "einheiten": [],
+      "hinweis": "Keine Textebene (nur Bilder), der Connector liest keinen Text; keine Fragen erzeugt. Eine Fassung mit Textebene ablegen.",
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Kommunizieren und Beraten/Vorlesung/03_Vorlesung ohne PW.pdf",
+      "onedrive_id": "9F60B120118A338F!s712a0908c41940b1a2a1561e68d9429b",
+      "geaendert": "2026-11-06T07:17:11Z",
+      "teilbereich": "Kommunizieren und Beraten",
+      "einheiten": [],
+      "hinweis": "Keine Textebene (nur Bilder), der Connector liest keinen Text; keine Fragen erzeugt. Eine Fassung mit Textebene ablegen.",
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Kommunizieren und Beraten/Vorlesung/04_Vorlesung.pdf",
+      "onedrive_id": "9F60B120118A338F!s1eb08e1ca8944d9eb48d5cbfd407de18",
+      "geaendert": "2026-11-09T15:49:18Z",
+      "teilbereich": "Kommunizieren und Beraten",
+      "einheiten": [],
+      "hinweis": "Passwortgeschützt bzw. Text nicht extrahierbar; keine Fragen erzeugt. Eine Fassung ohne Passwort mit Textebene ablegen.",
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Kommunizieren und Beraten/Vorlesung/05_Vorlesung_aktualisiert_261114.pdf",
+      "onedrive_id": "9F60B120118A338F!s80a46f11953844b79873eae74e32acf1",
+      "geaendert": "2026-11-15T19:05:46Z",
+      "teilbereich": "Kommunizieren und Beraten",
+      "einheiten": [],
+      "hinweis": "Passwortgeschützt bzw. Text nicht extrahierbar; keine Fragen erzeugt. Eine Fassung ohne Passwort mit Textebene ablegen.",
+      "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "FH/Kommunizieren und Beraten/Vorlesung/06_Vorlesung.pdf",
+      "onedrive_id": "9F60B120118A338F!s7e70c5552ea24599b3b5f5ec10225069",
+      "geaendert": "2026-11-22T13:53:04Z",
+      "teilbereich": "Kommunizieren und Beraten",
+      "einheiten": [],
+      "hinweis": "Passwortgeschützt bzw. Text nicht extrahierbar; keine Fragen erzeugt. Eine Fassung ohne Passwort mit Textebene ablegen.",
+      "verarbeitet_am": "2026-12-04"
     }
   ]
 }
