@@ -10,6 +10,13 @@ const plural = (n, eins, mehr) => n + " " + (n === 1 ? eins : mehr);
 let csrf = (document.querySelector("meta[name=csrf]") || {}).content || "";
 let faecher = [];
 let kataloge = {};
+let symbole = {};
+let spiel = null;
+const symbol = tb => symbole[tb] || "📘";
+const speicher = {
+  get(k, d) { try { const v = localStorage.getItem("lernquiz.web." + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem("lernquiz.web." + k, JSON.stringify(v)); } catch (e) {} }
+};
 const fragen = new Map();
 let fortschritt = {};
 let sitzung = null;
@@ -51,14 +58,18 @@ function bestaetige(text, ja) {
 const aktiveFragen = tb => [...fragen.values()].filter(q => q.teilbereich === tb);
 const istRichtig = (q, gew) => q.optionen.every((o, k) => o.korrekt === gew.has(k));
 
-function speichereErgebnis(q, richtig) {
+function speichereErgebnis(q, gew, richtig) {
   const e = fortschritt[q.id] || { r: 0, f: 0 };
   if (richtig) e.r++; else e.f++;
   e.letzte = richtig; e.v = q.version;
   fortschritt[q.id] = e;
-  api("ergebnis", { id: q.id, richtig }).catch(err => {
+  const s = sitzung;
+  const p = api("ergebnis", { id: q.id, gewaehlt: [...gew].sort((a, b) => a - b) }).then(r => {
+    if (r && r.spiel) verarbeiteSpiel(s, q, r.spiel);
+  }, err => {
     hinweis = "Fortschritt konnte nicht gespeichert werden (" + err.message + ").";
   });
+  if (s) s.ausstehend.push(p);
 }
 
 function feedbackHtml(q, reihenfolge, gew) {
@@ -126,6 +137,82 @@ function katalogHtml(tb, qs) {
     "</details></fieldset>";
 }
 
+/* ---------- Spielstand: Punkte, Level, Tagesziel, Abzeichen ---------- */
+const zahl = n => Number(n).toLocaleString("de-DE");
+
+function standHtml() {
+  if (!spiel) return "";
+  const lv = spiel.level, h = spiel.heute;
+  const proz = lv.bis > lv.von ? Math.round(100 * (lv.xp - lv.von) / (lv.bis - lv.von)) : 100;
+  const rest = Math.max(0, h.ziel - h.beantwortet);
+  return "<section class=\"card stand\"><div class=\"stand-kopf\"><span class=\"level\">Level " + lv.level + "</span>" +
+    "<span class=\"kleintext\">" + zahl(lv.xp) + " Punkte · noch " + zahl(lv.bis - lv.xp) + " bis Level " + (lv.level + 1) + "</span></div>" +
+    "<div class=\"fortschritt\" role=\"progressbar\" aria-label=\"Fortschritt zum nächsten Level\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"" + proz + "\"><i style=\"width:" + proz + "%\"></i></div>" +
+    "<div class=\"stand-werte\">" +
+    "<div><b>🔥 " + spiel.serie + "</b><span>" + (spiel.serie === 1 ? "Tag" : "Tage") + " Lernserie</span></div>" +
+    "<div><b>" + (h.geschafft ? "✅ " : "") + h.beantwortet + " / " + h.ziel + "</b><span>" + (h.geschafft ? "Tagesziel geschafft" : "Tagesziel: noch " + plural(rest, "Frage", "Fragen")) + "</span></div>" +
+    "<div><b>" + zahl(spiel.woche) + "</b><span>Punkte diese Woche</span></div>" +
+    "<div><b>" + (spiel.rang ? "Platz " + spiel.rang.platz : "–") + "</b><span>" + (spiel.rang ? "von " + spiel.rang.von + " diese Woche" : spiel.rangliste ? "Rangliste: diese Woche noch ohne Punkte" : "Rangliste: nicht dabei") + "</span></div>" +
+    "</div><p class=\"kleintext\" style=\"margin:10px 0 0\"><a href=\"rangliste.php\">Rangliste, Abzeichen und Tagesziel</a></p></section>";
+}
+
+function toast(html) {
+  let box = document.getElementById("toasts");
+  if (!box) {
+    box = document.createElement("div");
+    box.id = "toasts"; box.className = "toasts";
+    box.setAttribute("role", "status"); box.setAttribute("aria-live", "polite");
+    document.body.appendChild(box);
+  }
+  const t = document.createElement("div");
+  t.className = "toast"; t.innerHTML = html;
+  box.appendChild(t);
+  setTimeout(() => { t.classList.add("weg"); setTimeout(() => t.remove(), 400); }, 4500);
+}
+
+function spielHinweise(sp) {
+  if (sp.zielErreicht) toast("✅ <b>Tagesziel geschafft!</b> +" + sp.bonus + " Punkte");
+  if (sp.levelAuf) toast("⭐ <b>Level " + sp.stand.level.level + "</b> erreicht!");
+  (sp.neueAbzeichen || []).forEach(a => toast(esc(a.icon) + " Neues Abzeichen: <b>" + esc(a.name) + "</b>"));
+}
+
+function punkteHtml(sp) {
+  const folge = sp.folge >= 3 ? "<span class=\"punkte folge\">🔥 " + sp.folge + " in Folge</span>" : "";
+  if (sp.punkte > 0) return "<span class=\"punkte\">+" + sp.punkte + " Punkte" + (sp.korrektur ? ", Fehler ausgebügelt" : "") + "</span>" + folge;
+  if (sp.schonGewertet) return "<span class=\"punkte leer\">heute schon gewertet</span>" + folge;
+  return "";
+}
+
+// Antwort des Servers verbuchen. Im Prüfungsmodus wird nichts angezeigt, was die Lösung verrät.
+function verarbeiteSpiel(s, q, sp) {
+  spiel = sp.stand;
+  if (!s) return;
+  const r = s.runde;
+  r.punkte += sp.punkte + sp.bonus; r.bonus += sp.bonus;
+  if (sp.levelAuf) r.level = sp.stand.level.level;
+  r.abzeichen.push(...(sp.neueAbzeichen || []));
+  if (s.modus !== "lernen") return;
+  if (sitzung === s && s.liste[s.i] === q && s.phase === "fertig") {
+    const b = document.querySelector("#auswertung .banner");
+    if (b) b.insertAdjacentHTML("beforeend", punkteHtml(sp));
+  }
+  spielHinweise(sp);
+}
+
+function rundeHtml(s) {
+  const r = s.runde;
+  if (!spiel) return "";
+  const lv = spiel.level, h = spiel.heute;
+  const proz = lv.bis > lv.von ? Math.round(100 * (lv.xp - lv.von) / (lv.bis - lv.von)) : 100;
+  return "<h2>Diese Runde: +" + zahl(r.punkte) + " Punkte</h2>" +
+    (r.bonus ? "<p class=\"kleintext\" style=\"margin-top:-6px\">davon " + r.bonus + " Punkte Bonus fürs Tagesziel</p>" : "") +
+    (r.level ? "<p><b>⭐ Level " + r.level + " erreicht!</b></p>" : "") +
+    (r.abzeichen.length ? "<ul class=\"abzeichen\">" + r.abzeichen.map(a => "<li class=\"hat\"><span class=\"symbol\" aria-hidden=\"true\">" + esc(a.icon) + "</span><span><b>" + esc(a.name) + "</b><small>" + esc(a.text) + "</small></span></li>").join("") + "</ul>" : "") +
+    "<div class=\"stand-kopf\" style=\"margin-top:10px\"><span class=\"level\">Level " + lv.level + "</span><span class=\"kleintext\">noch " + zahl(lv.bis - lv.xp) + " Punkte bis Level " + (lv.level + 1) + "</span></div>" +
+    "<div class=\"fortschritt\"><i style=\"width:" + proz + "%\"></i></div>" +
+    "<p class=\"kleintext\" style=\"margin:0\">" + (h.geschafft ? "✅ Tagesziel für heute geschafft" : "Tagesziel: " + h.beantwortet + " von " + h.ziel + " Fragen") + " · 🔥 " + spiel.serie + " " + (spiel.serie === 1 ? "Tag" : "Tage") + " Lernserie · <a href=\"rangliste.php\">Rangliste</a></p>";
+}
+
 /* ---------- Startseite ---------- */
 function zeigeStart() {
   sitzung = null;
@@ -137,12 +224,13 @@ function zeigeStart() {
     const qs = aktiveFragen(tb), n = qs.length;
     const bearb = qs.filter(q => fortschritt[q.id]).length;
     const sub = n ? plural(n, "Frage", "Fragen") + " · " + bearb + " bearbeitet" : "noch keine Fragen";
-    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong>" + esc(tb) + "</strong><span>" + sub + "</span>" + katZeile(tb, qs) + "</button>";
+    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong><span class=\"symbol\" aria-hidden=\"true\">" + symbol(tb) + "</span>" + esc(tb) + "</strong><span>" + sub + "</span>" + katZeile(tb, qs) + "</button>";
   }).join("");
   const entwuerfe = [...fragen.values()].some(q => q.status === "entwurf");
   app.innerHTML =
     (hinweis ? "<div class=\"banner bad\" role=\"status\">" + esc(hinweis) + "</div>" : "") +
     (entwuerfe ? "<div class=\"hinweis\">Fragen mit dem Hinweis „Entwurf“ sind noch nicht geprüft. Fehler bitte über „Frage melden“ mitteilen.</div>" : "") +
+    standHtml() +
     "<h1 class=\"seitentitel\">Fach wählen</h1><div class=\"grid\">" + karten + "</div>" +
     "<section class=\"card\"><h2>Frage vorschlagen</h2><p class=\"kleintext\" style=\"margin-top:0\">Dir fehlt eine Frage? Frage und richtige Antwort genügen. Angenommene Vorschläge werden zu Quizfragen.</p>" +
     "<div class=\"zeile\"><button class=\"btn zweit\" id=\"vorschlagen\">Frage vorschlagen</button><button class=\"link\" id=\"meineV\">Meine Vorschläge</button></div></section>" +
@@ -151,10 +239,37 @@ function zeigeStart() {
   app.querySelectorAll(".tb").forEach(bt => bt.addEventListener("click", () => { if (bt.getAttribute("aria-disabled") !== "true") zeigeEinstellungen(bt.dataset.tb); }));
   document.getElementById("vorschlagen").addEventListener("click", () => zeigeVorschlag(""));
   document.getElementById("meineV").addEventListener("click", () => zeigeVorschlag("", true));
-  document.getElementById("reset").addEventListener("click", () => bestaetige("Deinen gesamten Lernfortschritt wirklich löschen?", "Löschen").then(ja => {
+  document.getElementById("reset").addEventListener("click", () => bestaetige("Deinen gesamten Lernfortschritt wirklich löschen? Punkte, Lernserie und Abzeichen bleiben erhalten.", "Löschen").then(ja => {
     if (!ja) return;
     api("zuruecksetzen", {}).then(() => { fortschritt = {}; zeigeStart(); }, err => { hinweis = err.message; zeigeStart(); });
   }));
+}
+
+/* ---------- Anzahl Fragen ---------- */
+const ANZAHLEN = [5, 10, 20, 50, 100];
+
+function anzahlHtml() {
+  const g = String(speicher.get("anzahl", "10"));
+  const eigen = /^\d+$/.test(g) && !ANZAHLEN.includes(+g) && g !== "0";
+  const opts = ANZAHLEN.map(n => "<option value=\"" + n + "\"" + (g === String(n) ? " selected" : "") + ">" + n + "</option>").join("") +
+    "<option value=\"0\"" + (g === "0" ? " selected" : "") + ">Alle</option><option value=\"eigen\"" + (eigen ? " selected" : "") + ">Eigene Zahl …</option>";
+  return "<fieldset><legend><label for=\"anzahl\">Anzahl Fragen</label></legend><div class=\"zeile\"><select id=\"anzahl\" style=\"width:auto\">" + opts + "</select>" +
+    "<input type=\"number\" id=\"anzahlEigen\" min=\"1\" max=\"9999\" step=\"1\" inputmode=\"numeric\" placeholder=\"z. B. 35\" aria-label=\"Eigene Anzahl Fragen\" style=\"width:8em\" value=\"" + (eigen ? esc(g) : "") + "\"" + (eigen ? "" : " hidden") + "></div></fieldset>";
+}
+
+function verdrahteAnzahl() {
+  const sel = document.getElementById("anzahl"), ein = document.getElementById("anzahlEigen");
+  sel.addEventListener("change", () => { ein.hidden = sel.value !== "eigen"; if (!ein.hidden) ein.focus(); });
+}
+
+// Gewählte Anzahl (0 = alle) oder null, wenn die eigene Zahl ungültig ist. Die Wahl wird gemerkt.
+function liesAnzahl() {
+  const sel = document.getElementById("anzahl");
+  if (sel.value !== "eigen") { speicher.set("anzahl", sel.value); return +sel.value; }
+  const n = Math.floor(+document.getElementById("anzahlEigen").value);
+  if (!(n >= 1)) return null;
+  speicher.set("anzahl", String(n));
+  return n;
 }
 
 /* ---------- Einstellungen ---------- */
@@ -167,7 +282,7 @@ function zeigeEinstellungen(tb) {
   const zahl = (f) => "<span class=\"kleintext\" data-alle=\"" + qs.filter(f).length + "\" data-kat=\"" + kq.filter(f).length + "\">(" + qs.filter(f).length + ")</span>";
   app.innerHTML =
     "<p class=\"zeile\" style=\"justify-content:space-between\"><button class=\"link\" id=\"zurueck\">← Alle Fächer</button><button class=\"link\" id=\"vorschlagFach\">Frage zu diesem Fach vorschlagen</button></p>" +
-    "<section class=\"card\"><h2>" + esc(tb) + "</h2><form id=\"einst\">" +
+    "<section class=\"card\"><h2><span class=\"symbol\" aria-hidden=\"true\">" + symbol(tb) + "</span> " + esc(tb) + "</h2><form id=\"einst\">" +
     "<fieldset><legend>Einheiten</legend><p class=\"zeile kleintext\" style=\"margin:0 0 4px\"><button type=\"button\" class=\"link\" id=\"alleE\">alle</button><button type=\"button\" class=\"link\" id=\"keineE\">keine</button><span>Nichts angekreuzt = alle Einheiten</span></p>" + einheiten.map((e, i) =>
       "<label class=\"wahl\"><input type=\"checkbox\" name=\"einheit\" value=\"" + i + "\" checked><span>" + esc(e) + " " + zahl(q => q.einheit === e) + "</span></label>").join("") + "</fieldset>" +
     "<fieldset><legend>Welche Fragen?</legend>" +
@@ -178,7 +293,7 @@ function zeigeEinstellungen(tb) {
     "<fieldset><legend>Modus</legend>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"lernen\" checked><span><b>Lernmodus</b>: Auflösung und Erklärungen nach jeder Frage</span></label>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"pruefung\"><span><b>Prüfungsmodus</b>: Auswertung erst am Ende</span></label></fieldset>" +
-    "<fieldset><legend><label for=\"anzahl\">Anzahl Fragen</label></legend><select id=\"anzahl\" style=\"width:auto\"><option value=\"5\">5</option><option value=\"10\" selected>10</option><option value=\"20\">20</option><option value=\"0\">Alle</option></select></fieldset>" +
+    anzahlHtml() +
     "<p class=\"fehlerliste\" id=\"leer\" hidden style=\"padding:0\">Keine passenden Fragen. Bitte die Auswahl ändern.</p>" +
     "<div class=\"zeile rechts\"><button class=\"btn\" type=\"submit\">Los geht’s</button></div></form></section>";
   document.getElementById("zurueck").addEventListener("click", zeigeStart);
@@ -195,11 +310,17 @@ function zeigeEinstellungen(tb) {
     const nr = b.dataset.nr, modus = new FormData(document.getElementById("einst")).get("modus");
     starteSitzung(tb, mischen(qs.filter(q => imKatalog(q) && q.katalog.includes(nr))), modus);
   }));
+  verdrahteAnzahl();
   document.getElementById("einst").addEventListener("submit", e => {
     e.preventDefault();
     const fd = new FormData(e.target);
     const gewE = new Set(fd.getAll("einheit").map(i => einheiten[+i]));
-    const auswahl = fd.get("auswahl"), modus = fd.get("modus"), anzahl = +document.getElementById("anzahl").value;
+    const auswahl = fd.get("auswahl"), modus = fd.get("modus"), anzahl = liesAnzahl();
+    if (anzahl === null) {
+      const l = document.getElementById("leer");
+      l.textContent = "Bitte eine Anzahl ab 1 eingeben.";
+      l.hidden = false; document.getElementById("anzahlEigen").focus(); return;
+    }
     let pool = gewE.size ? qs.filter(q => gewE.has(q.einheit)) : qs;
     if (auswahl === "falsch") pool = pool.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false);
     if (auswahl === "neu") pool = pool.filter(q => !fortschritt[q.id]);
@@ -285,7 +406,7 @@ function ladeVorschlaege() {
 
 /* ---------- Quiz ---------- */
 function starteSitzung(tb, liste, modus) {
-  sitzung = { tb, modus, liste, i: 0, antworten: [], reihenfolge: new Map() };
+  sitzung = { tb, modus, liste, i: 0, antworten: [], reihenfolge: new Map(), ausstehend: [], runde: { punkte: 0, bonus: 0, level: 0, abzeichen: [] } };
   liste.forEach(q => sitzung.reihenfolge.set(q.id, mischen(q.optionen.map((_, k) => k))));
   zeigeFrage();
 }
@@ -297,7 +418,7 @@ function zeigeFrage() {
   app.innerHTML =
     "<div class=\"zeile\" style=\"justify-content:space-between\"><button class=\"link\" id=\"abbruch\">← Abbrechen</button><span class=\"kleintext\">Frage " + (s.i + 1) + " von " + s.liste.length + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</span></div>" +
     "<div class=\"fortschritt\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"" + s.liste.length + "\" aria-valuenow=\"" + s.i + "\"><i style=\"width:" + (100 * s.i / s.liste.length) + "%\"></i></div>" +
-    "<section class=\"card\">" + metaHtml(q) +
+    "<section class=\"card\"><p class=\"fachkopf\"><span class=\"symbol\" aria-hidden=\"true\">" + symbol(s.tb) + "</span>" + esc(s.tb) + "</p>" + metaHtml(q) +
     "<p class=\"frage\" id=\"fragetext\">" + esc(q.frage) + "</p><div id=\"auswertung\"></div>" +
     "<p class=\"typhinweis\">" + (q.typ === "multi" ? "Mehrere Antworten können richtig sein." : "Genau eine Antwort ist richtig.") + "</p>" +
     "<div id=\"optionen\"><ul class=\"opts " + q.typ + "\" role=\"" + (q.typ === "multi" ? "group" : "radiogroup") + "\" aria-labelledby=\"fragetext\">" +
@@ -345,7 +466,7 @@ function hauptAktion() {
   if (s.phase === "fertig") { weiter(); return; }
   const richtig = istRichtig(q, s.gew);
   s.antworten.push({ q, gew: new Set(s.gew), richtig });
-  speichereErgebnis(q, richtig);
+  speichereErgebnis(q, s.gew, richtig);
   if (s.modus !== "lernen") { weiter(); return; }
   const a = auswertung(q, s.gew);
   document.getElementById("optionen").innerHTML = feedbackHtml(q, s.reihenfolge.get(q.id), s.gew);
@@ -362,9 +483,10 @@ function zeigeErgebnis() {
   const proz = Math.round(100 * r / n);
   const falsche = s.antworten.filter(a => !a.richtig).map(a => a.q);
   app.innerHTML =
-    "<section class=\"card\"><p class=\"kleintext\">" + esc(s.tb) + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</p>" +
+    "<section class=\"card\"><p class=\"kleintext\">" + symbol(s.tb) + " " + esc(s.tb) + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</p>" +
     "<p class=\"score\">" + r + " / " + n + "</p><p class=\"sub\">" + proz + " % richtig" + (proz >= 80 ? ". Sehr gut!" : proz >= 50 ? ". Weiter so!" : ". Die falsch beantworteten Fragen lohnen eine Wiederholung.") + "</p>" +
     "<div class=\"zeile\" style=\"margin-top:14px\">" + (falsche.length ? "<button class=\"btn\" id=\"wdh\">Falsche wiederholen (" + falsche.length + ")</button>" : "") + "<button class=\"btn zweit\" id=\"start\">Zur Übersicht</button></div></section>" +
+    "<section class=\"card runde\" id=\"runde\" aria-live=\"polite\"><p class=\"kleintext\" style=\"margin:0\">Punkte werden berechnet …</p></section>" +
     "<section class=\"card\"><h2>Alle Fragen dieser Runde</h2><ul class=\"liste\">" +
     s.antworten.map(a => "<li><details><summary><span class=\"icon " + (a.richtig ? "ok\" aria-label=\"richtig\">✓" : "bad\" aria-label=\"falsch\">✗") + "</span><span>" + esc(a.q.frage) + "</span></summary>" +
       feedbackHtml(a.q, s.reihenfolge.get(a.q.id), a.gew) + quelleHtml(a.q) + "</details></li>").join("") +
@@ -372,6 +494,12 @@ function zeigeErgebnis() {
   document.getElementById("start").addEventListener("click", zeigeStart);
   const w = document.getElementById("wdh");
   if (w) w.addEventListener("click", () => starteSitzung(s.tb, mischen(falsche), "lernen"));
+  Promise.allSettled(s.ausstehend).then(() => {
+    const el = document.getElementById("runde");
+    if (!el || sitzung !== s) return;
+    const html = rundeHtml(s);
+    if (html) el.innerHTML = html; else el.remove();
+  });
   window.scrollTo(0, 0);
 }
 
@@ -394,9 +522,12 @@ api("start").then(d => {
   csrf = d.csrf || csrf;
   faecher = d.faecher || [];
   kataloge = d.kataloge && typeof d.kataloge === "object" ? d.kataloge : {};
+  symbole = d.symbole && typeof d.symbole === "object" ? d.symbole : {};
+  spiel = d.spiel || null;
   (d.fragen || []).forEach(q => fragen.set(q.id, q));
   fortschritt = d.fortschritt || {};
   zeigeStart();
+  (d.neueAbzeichen || []).forEach(a => toast(esc(a.icon) + " Neues Abzeichen: <b>" + esc(a.name) + "</b>"));
 }, err => {
   app.innerHTML = "<div class=\"banner bad\" role=\"alert\">Fragen konnten nicht geladen werden: " + esc(err.message) + "</div>";
 });

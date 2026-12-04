@@ -7,9 +7,15 @@ const LQ_FAECHER_STANDARD = [
     'Chemie', 'Lebensmittellehre (pflanzlich)', 'Lebensmittellehre (tierisch)', 'Lebensmitteltechnik',
     'Haushaltswissenschaften', 'BWL', 'Psychologie', 'Kommunizieren und Beraten',
 ];
+// Symbol je Fach: auf den Fachkarten, in jeder Frage und in der Rangliste
+const LQ_SYMBOLE = [
+    'Chemie' => '🧪', 'Lebensmittellehre (pflanzlich)' => '🥕', 'Lebensmittellehre (tierisch)' => '🐄',
+    'Lebensmitteltechnik' => '⚙️', 'Haushaltswissenschaften' => '🏠', 'BWL' => '📈', 'Psychologie' => '🧠',
+    'Kommunizieren und Beraten' => '💬',
+];
 const LQ_MIN_PASSWORT = 10;
 const LQ_SITZUNG_TAGE = 30;
-const LQ_SCHEMA_VERSION = 2; // bei neuen Tabellen erhöhen, sie werden dann automatisch angelegt
+const LQ_SCHEMA_VERSION = 3; // bei neuen Tabellen erhöhen, sie werden dann automatisch angelegt
 
 date_default_timezone_set('Europe/Berlin');
 mb_internal_encoding('UTF-8');
@@ -256,6 +262,11 @@ function lq_faecher(): array
 {
     $tb = lq_fragen_daten()['teilbereiche'] ?? null;
     return is_array($tb) && $tb ? array_values($tb) : LQ_FAECHER_STANDARD;
+}
+
+function lq_symbol(string $fach): string
+{
+    return LQ_SYMBOLE[$fach] ?? '📘';
 }
 
 function lq_faecher_von(int $nutzerId): array
@@ -585,7 +596,7 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
         . '<meta name="robots" content="noindex, nofollow">'
         . (isset($optionen['csrf']) ? '<meta name="csrf" content="' . h($optionen['csrf']) . '">' : '')
         . '<title>' . h($titel) . ' · Lernquiz</title>'
-        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=4"></head><body>';
+        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=5"></head><body>';
     echo '<header class="leiste"><div class="leiste-innen"><a class="marke" href="' . h($b) . '">Lernquiz</a>';
     if ($u) {
         echo '<nav class="nav" aria-label="Hauptmenü">';
@@ -596,6 +607,7 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
                 echo '<a href="' . h($b . $ziel) . '"' . $aktiv . '>' . h($name) . '</a>';
             }
         }
+        echo '<a href="' . h($b) . 'rangliste.php"' . ($bereich === 'rangliste' ? ' aria-current="page"' : '') . '>Rangliste</a>';
         echo '<a href="' . h($b) . 'konto.php"' . ($bereich === 'konto' ? ' aria-current="page"' : '') . '>Konto</a>';
         echo '<form method="post" action="' . h($b) . 'logout.php" class="inline">' . lq_csrf_feld() . '<button class="link" type="submit">Abmelden</button></form>';
         echo '</nav>';
@@ -625,3 +637,5 @@ function lq_fehlerseite(string $titel, string $text, int $code = 500): void
     lq_fuss();
     exit;
 }
+
+require __DIR__ . '/spiel.php';

@@ -96,6 +96,23 @@ Ordner `web/`: PHP 8.1 oder neuer, MySQL/MariaDB. Läuft z. B. unter `https://sr
 - *Meldungen:* Fehlermeldungen der Nutzer, mit Link zur Frage. Als erledigt markieren.
 - *Vorschläge:* Fragen, die Nutzer vorschlagen (siehe unten).
 
+**Punkte, Level und Rangliste**
+
+- **Punkte:** Der Server wertet jede Antwort selbst aus (die App schickt nur die gewählten Optionen).
+  Richtig: 10 / 15 / 20 Punkte je nach Schwierigkeit. Pro Frage und Tag zählt die erste richtige Antwort.
+  War die letzte Antwort auf eine Frage falsch und ist sie jetzt richtig: +5. Tagesziel geschafft: +50.
+- **Level** aus allen Punkten (Level 2 ab 100, 3 ab 300, 4 ab 600, 5 ab 1.000 …).
+- **Tagesziel** (5–100 Fragen, Standard 10) und **Lernserie** (Tage in Folge mit geschafftem Tagesziel).
+- **Abzeichen** für Ausdauer, richtige Antworten in Folge, Lernserie, Level, gemeisterte Fächer und Lernkataloge
+  und angenommene Fragenvorschläge.
+- **Rangliste** (Seite „Rangliste“): freiwillig, mit selbst gewähltem Spielnamen. Andere sehen nur Spielname,
+  Level und Punkte. Wertung für diese Woche (ab Montag neu), diesen Monat oder gesamt, für alle Fächer oder ein Fach.
+- **Prüfungsmodus:** Punkte erscheinen erst in der Auswertung, damit nichts die Lösung verrät.
+- **Admin:** Unter *Nutzer* stehen Punkte und Spielname. Dort lässt sich jemand aus der Rangliste nehmen
+  (z. B. bei unpassendem Spielnamen) oder Punkte zurücksetzen.
+- **Datenschutz:** Die Rangliste verarbeitet Spielname, Punkte und Lernaktivität je Tag. Das gehört in die
+  Datenschutzerklärung (Abschnitt Lernquiz).
+
 **Fragen vorschlagen**
 
 1. Nutzer schlagen im Quiz eine Frage zu einem ihrer Fächer vor: Frage und richtige Antwort, optional

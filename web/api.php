@@ -1,7 +1,7 @@
 <?php
 // JSON-Schnittstelle für das Quiz (assets/quiz.js).
 // GET  api.php?aktion=start          Fragen und Lernkataloge der eigenen Fächer, eigener Fortschritt
-// POST api.php?aktion=ergebnis       {id, richtig}  Antwort speichern
+// POST api.php?aktion=ergebnis       {id, gewaehlt: [Index …]}  Antwort auswerten, speichern, Punkte verbuchen
 // POST api.php?aktion=melden         {id, text}     Fehler an einer Frage melden
 // POST api.php?aktion=zuruecksetzen                 eigenen Fortschritt löschen
 // GET  api.php?aktion=vorschlaege    eigene Fragenvorschläge mit Status
@@ -53,6 +53,9 @@ if (!lq_ist_post()) {
         'faecher' => $u['faecher'],
         'fragen' => lq_fragen_fuer($u),
         'kataloge' => (object)lq_kataloge_fuer($u),
+        'symbole' => (object)array_intersect_key(LQ_SYMBOLE, array_flip($u['faecher'])),
+        'spiel' => lq_spielstand($u),
+        'neueAbzeichen' => lq_abzeichen_pruefen($u),
         'fortschritt' => (object)$fortschritt,
         'csrf' => $csrf,
     ]);
@@ -84,14 +87,41 @@ switch ($aktion) {
         if (!$q) {
             lq_antwort(['fehler' => 'Frage nicht gefunden.'], 404);
         }
-        $richtig = !empty($e['richtig']);
+        // Der Server wertet selbst aus: gewählte Optionen (Indizes in der Reihenfolge der Fragendatei)
+        $gew = $e['gewaehlt'] ?? null;
+        $gewertet = is_array($gew);
+        if ($gewertet) {
+            $n = count($q['optionen']);
+            $wahl = [];
+            foreach ($gew as $k) {
+                if (!is_int($k) || $k < 0 || $k >= $n) {
+                    lq_antwort(['fehler' => 'Ungültige Auswahl.'], 400);
+                }
+                $wahl[$k] = true;
+            }
+            if (!$wahl || ($q['typ'] === 'single' && count($wahl) !== 1)) {
+                lq_antwort(['fehler' => 'Ungültige Auswahl.'], 400);
+            }
+            $richtig = true;
+            foreach ($q['optionen'] as $k => $o) {
+                if ((bool)$o['korrekt'] !== isset($wahl[$k])) {
+                    $richtig = false;
+                    break;
+                }
+            }
+        } else {
+            // Alte, noch offene Seite: Fortschritt speichern, aber keine Punkte
+            $richtig = !empty($e['richtig']);
+        }
+        $vorher = lq_abfrage('SELECT letzte FROM fortschritt WHERE nutzer_id = ? AND frage_id = ?', [$u['id'], $q['id']])->fetchColumn();
         lq_abfrage(
             'INSERT INTO fortschritt (nutzer_id, frage_id, richtig, falsch, letzte, version, geaendert) VALUES (?, ?, ?, ?, ?, ?, ?)
              ON DUPLICATE KEY UPDATE richtig = richtig + VALUES(richtig), falsch = falsch + VALUES(falsch),
              letzte = VALUES(letzte), version = VALUES(version), geaendert = VALUES(geaendert)',
             [$u['id'], $q['id'], $richtig ? 1 : 0, $richtig ? 0 : 1, $richtig ? 1 : 0, (int)$q['version'], lq_jetzt()]
         );
-        lq_antwort(['ok' => true]);
+        $spiel = $gewertet ? lq_spiel_ergebnis($u, $q, $richtig, $vorher !== false && (int)$vorher === 0) : null;
+        lq_antwort(['ok' => true, 'richtig' => $richtig, 'spiel' => $spiel]);
 
     case 'melden':
         $q = lq_sichtbare_frage($u, $e['id'] ?? null);

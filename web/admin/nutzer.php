@@ -77,6 +77,17 @@ if (lq_ist_post()) {
             lq_abfrage('UPDATE nutzer SET gesperrt = 0 WHERE id = ?', [$id]);
             lq_meldung($n['email'] . ' ist wieder freigeschaltet.');
             break;
+        case 'rangliste_raus':
+            lq_abfrage('UPDATE spieler SET rangliste = 0, spielname = NULL WHERE nutzer_id = ?', [$id]);
+            lq_meldung($n['email'] . ' ist nicht mehr in der Rangliste. Der Spielname ist gelöscht.');
+            break;
+        case 'punkte_null':
+            lq_abfrage('DELETE FROM punkte WHERE nutzer_id = ?', [$id]);
+            lq_abfrage('DELETE FROM aktivitaet WHERE nutzer_id = ?', [$id]);
+            lq_abfrage('DELETE FROM abzeichen WHERE nutzer_id = ?', [$id]);
+            lq_abfrage('UPDATE spieler SET folge = 0, folge_best = 0 WHERE nutzer_id = ?', [$id]);
+            lq_meldung('Punkte, Lernserie und Abzeichen von ' . $n['email'] . ' sind zurückgesetzt.');
+            break;
         case 'entfernen':
             lq_abfrage('DELETE FROM nutzer WHERE id = ?', [$id]);
             lq_meldung($n['email'] . ' ist entfernt. Der Zugang ist beendet.');
@@ -89,7 +100,9 @@ if (lq_ist_post()) {
 $neuerLink = $_SESSION['neuer_link'] ?? null;
 unset($_SESSION['neuer_link']);
 
-$liste = lq_abfrage("SELECT n.*, t.zweck, t.ablauf FROM nutzer n LEFT JOIN tokens t ON t.nutzer_id = n.id
+$liste = lq_abfrage("SELECT n.*, t.zweck, t.ablauf, s.spielname, s.rangliste,
+    (SELECT COALESCE(SUM(p.punkte), 0) FROM punkte p WHERE p.nutzer_id = n.id) AS xp
+    FROM nutzer n LEFT JOIN tokens t ON t.nutzer_id = n.id LEFT JOIN spieler s ON s.nutzer_id = n.id
     WHERE n.rolle = 'nutzer' ORDER BY n.gesperrt, n.email")->fetchAll();
 $zuordnung = [];
 foreach (lq_abfrage('SELECT nutzer_id, fach FROM nutzer_faecher')->fetchAll() as $r) {
@@ -169,6 +182,7 @@ lq_kopf('Nutzer', $admin, 'admin/nutzer.php', ['breit' => true]);
       <p class="kleintext" style="margin:2px 0 0">
         Fächer: <?= $gew ? h(implode(', ', array_values(array_intersect($faecher, $gew)))) : '<b>keine</b>' ?>
         · zuletzt angemeldet: <?= h(lq_datum($n['letzter_login'])) ?>
+        · <?= (int)$n['xp'] ?> Punkte<?= $n['spielname'] !== null && (int)$n['rangliste'] ? ' · Rangliste als „' . h($n['spielname']) . '“' : '' ?>
       </p>
       <details>
         <summary class="kleintext">Fächer ändern</summary>
@@ -187,6 +201,8 @@ lq_kopf('Nutzer', $admin, 'admin/nutzer.php', ['breit' => true]);
         <?php else: ?>
           <?= lq_knopf($id, 'entsperren', 'Entsperren') ?>
         <?php endif; ?>
+        <?php if ($n['spielname'] !== null && (int)$n['rangliste']): ?><?= lq_knopf($id, 'rangliste_raus', 'Aus Rangliste nehmen', 'zweit', $n['email'] . ' aus der Rangliste nehmen? Der Spielname wird gelöscht, die Punkte bleiben.') ?><?php endif; ?>
+        <?php if ((int)$n['xp'] > 0): ?><?= lq_knopf($id, 'punkte_null', 'Punkte zurücksetzen', 'gefahr', 'Punkte, Lernserie und Abzeichen von ' . $n['email'] . ' löschen? Der Lernfortschritt bleibt.') ?><?php endif; ?>
         <?= lq_knopf($id, 'entfernen', 'Entfernen', 'gefahr', $n['email'] . ' endgültig entfernen? Lernfortschritt wird gelöscht, Meldungen bleiben erhalten.') ?>
       </div>
     </div>

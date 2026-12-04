@@ -93,4 +93,48 @@ return [
         schluessel VARCHAR(50) NOT NULL PRIMARY KEY,
         wert VARCHAR(255) NOT NULL
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Spielstand: Spielname für die Rangliste (freiwillig), Tagesziel, richtige Antworten in Folge
+    "CREATE TABLE IF NOT EXISTS spieler (
+        nutzer_id INT UNSIGNED NOT NULL PRIMARY KEY,
+        spielname VARCHAR(30) NULL,
+        rangliste TINYINT(1) NOT NULL DEFAULT 0,
+        tagesziel SMALLINT UNSIGNED NOT NULL DEFAULT 10,
+        folge INT UNSIGNED NOT NULL DEFAULT 0,
+        folge_best INT UNSIGNED NOT NULL DEFAULT 0,
+        UNIQUE KEY uq_spielname (spielname),
+        CONSTRAINT fk_spieler_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Punkte: pro Frage und Tag höchstens ein Eintrag (erste richtige Antwort). Bonus: frage_id beginnt mit #
+    "CREATE TABLE IF NOT EXISTS punkte (
+        nutzer_id INT UNSIGNED NOT NULL,
+        frage_id VARCHAR(80) NOT NULL,
+        tag DATE NOT NULL,
+        fach VARCHAR(100) NOT NULL DEFAULT '',
+        punkte SMALLINT UNSIGNED NOT NULL,
+        zeit DATETIME NOT NULL,
+        PRIMARY KEY (nutzer_id, frage_id, tag),
+        KEY ix_tag (tag),
+        CONSTRAINT fk_punkte_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Aktivität je Tag: Grundlage für Tagesziel und Lernserie
+    "CREATE TABLE IF NOT EXISTS aktivitaet (
+        nutzer_id INT UNSIGNED NOT NULL,
+        tag DATE NOT NULL,
+        beantwortet INT UNSIGNED NOT NULL DEFAULT 0,
+        richtig INT UNSIGNED NOT NULL DEFAULT 0,
+        ziel TINYINT(1) NOT NULL DEFAULT 0,
+        PRIMARY KEY (nutzer_id, tag),
+        CONSTRAINT fk_aktivitaet_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    "CREATE TABLE IF NOT EXISTS abzeichen (
+        nutzer_id INT UNSIGNED NOT NULL,
+        code VARCHAR(140) NOT NULL,
+        erhalten DATETIME NOT NULL,
+        PRIMARY KEY (nutzer_id, code),
+        CONSTRAINT fk_abzeichen_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
 ];

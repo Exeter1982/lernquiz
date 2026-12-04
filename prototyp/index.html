@@ -51,6 +51,10 @@ h3{font-size:1rem;margin:18px 0 6px}
 .tb[aria-disabled=true]:hover{border-color:var(--line)}
 .tb strong{display:block;font-weight:600}
 .tb span{font-size:.84rem;color:var(--muted)}
+.tb strong .symbol{font-size:1.25rem;margin-right:6px;vertical-align:-2px;color:inherit}
+.symbol{font-style:normal}
+.fachkopf{margin:0 0 8px;font-size:.88rem;font-weight:600;color:var(--muted);display:flex;align-items:center;gap:6px}
+.fachkopf .symbol{font-size:1.25rem}
 .btn{font:inherit;font-weight:600;cursor:pointer;border-radius:10px;padding:10px 18px;min-height:44px;border:1.5px solid var(--accent);background:var(--accent);color:var(--accent-ink);display:inline-flex;align-items:center;gap:8px}
 .btn.zweit{background:transparent;color:var(--accent)}
 .btn:disabled{opacity:.45;cursor:default}
@@ -165,6 +169,8 @@ let baukasten = speicher.get("baukasten2", {});
 let importHinweis = null;
 let sitzung = null;
 let kataloge = {};
+const SYMBOLE = {"Chemie":"🧪","Lebensmittellehre (pflanzlich)":"🥕","Lebensmittellehre (tierisch)":"🐄","Lebensmitteltechnik":"⚙️","Haushaltswissenschaften":"🏠","BWL":"📈","Psychologie":"🧠","Kommunizieren und Beraten":"💬"};
+const symbol = tb => SYMBOLE[tb] || "📘";
 
 /* ---------- eigener Dialog (confirm() ist im Artefakt gesperrt) ---------- */
 function bestaetige(text, ja) {
@@ -390,7 +396,7 @@ function zeigeStart() {
     const qs = aktiveFragen(tb), n = qs.length;
     const bearb = qs.filter(q => fortschritt[q.id]).length;
     const sub = n ? plural(n, "Frage", "Fragen") + " · " + bearb + " bearbeitet" : "noch keine Fragen";
-    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong>" + esc(tb) + "</strong><span>" + sub + "</span>" + katZeile(tb, qs) + "</button>";
+    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong><span class=\"symbol\" aria-hidden=\"true\">" + symbol(tb) + "</span>" + esc(tb) + "</strong><span>" + sub + "</span>" + katZeile(tb, qs) + "</button>";
   }).join("");
   let imp = "";
   if (importHinweis) {
@@ -496,6 +502,33 @@ function importiereText(text, name) {
   zeigeStart();
 }
 
+/* ---------- Anzahl Fragen ---------- */
+const ANZAHLEN = [5, 10, 20, 50, 100];
+
+function anzahlHtml() {
+  const g = String(speicher.get("anzahl", "10"));
+  const eigen = /^\d+$/.test(g) && !ANZAHLEN.includes(+g) && g !== "0";
+  const opts = ANZAHLEN.map(n => "<option value=\"" + n + "\"" + (g === String(n) ? " selected" : "") + ">" + n + "</option>").join("") +
+    "<option value=\"0\"" + (g === "0" ? " selected" : "") + ">Alle</option><option value=\"eigen\"" + (eigen ? " selected" : "") + ">Eigene Zahl …</option>";
+  return "<fieldset><legend><label for=\"anzahl\">Anzahl Fragen</label></legend><div class=\"zeile\"><select id=\"anzahl\" style=\"width:auto\">" + opts + "</select>" +
+    "<input type=\"number\" id=\"anzahlEigen\" min=\"1\" max=\"9999\" step=\"1\" inputmode=\"numeric\" placeholder=\"z. B. 35\" aria-label=\"Eigene Anzahl Fragen\" style=\"width:8em\" value=\"" + (eigen ? esc(g) : "") + "\"" + (eigen ? "" : " hidden") + "></div></fieldset>";
+}
+
+function verdrahteAnzahl() {
+  const sel = document.getElementById("anzahl"), ein = document.getElementById("anzahlEigen");
+  sel.addEventListener("change", () => { ein.hidden = sel.value !== "eigen"; if (!ein.hidden) ein.focus(); });
+}
+
+// Gewählte Anzahl (0 = alle) oder null, wenn die eigene Zahl ungültig ist. Die Wahl wird gemerkt.
+function liesAnzahl() {
+  const sel = document.getElementById("anzahl");
+  if (sel.value !== "eigen") { speicher.set("anzahl", sel.value); return +sel.value; }
+  const n = Math.floor(+document.getElementById("anzahlEigen").value);
+  if (!(n >= 1)) return null;
+  speicher.set("anzahl", String(n));
+  return n;
+}
+
 /* ---------- Einstellungen ---------- */
 function zeigeEinstellungen(tb) {
   const qs = aktiveFragen(tb);
@@ -506,7 +539,7 @@ function zeigeEinstellungen(tb) {
   const zahl = (f) => "<span class=\"kleintext\" data-alle=\"" + qs.filter(f).length + "\" data-kat=\"" + kq.filter(f).length + "\">(" + qs.filter(f).length + ")</span>";
   app.innerHTML =
     "<p><button class=\"link\" id=\"zurueck\">← Alle Teilbereiche</button></p>" +
-    "<section class=\"card\"><h2>" + esc(tb) + "</h2><form id=\"einst\">" +
+    "<section class=\"card\"><h2><span class=\"symbol\" aria-hidden=\"true\">" + symbol(tb) + "</span> " + esc(tb) + "</h2><form id=\"einst\">" +
     "<fieldset><legend>Einheiten</legend>" + einheiten.map((e, i) =>
       "<label class=\"wahl\"><input type=\"checkbox\" name=\"einheit\" value=\"" + i + "\" checked><span>" + esc(e) + " " + zahl(q => q.einheit === e) + "</span></label>").join("") + "</fieldset>" +
     "<fieldset><legend>Welche Fragen?</legend>" +
@@ -517,7 +550,7 @@ function zeigeEinstellungen(tb) {
     "<fieldset><legend>Modus</legend>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"lernen\" checked><span><b>Lernmodus</b>: Auflösung und Erklärungen nach jeder Frage</span></label>" +
     "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"pruefung\"><span><b>Prüfungsmodus</b>: Auswertung erst am Ende</span></label></fieldset>" +
-    "<fieldset><legend><label for=\"anzahl\">Anzahl Fragen</label></legend><select id=\"anzahl\" style=\"width:auto\"><option value=\"5\">5</option><option value=\"10\" selected>10</option><option value=\"20\">20</option><option value=\"0\">Alle</option></select></fieldset>" +
+    anzahlHtml() +
     "<p class=\"fehlerliste\" id=\"leer\" hidden style=\"padding:0\">Keine passenden Fragen. Bitte die Auswahl ändern.</p>" +
     "<div class=\"zeile rechts\"><button class=\"btn\" type=\"submit\">Los geht’s</button></div></form></section>";
   document.getElementById("zurueck").addEventListener("click", zeigeStart);
@@ -530,11 +563,17 @@ function zeigeEinstellungen(tb) {
     const nr = b.dataset.nr, modus = new FormData(document.getElementById("einst")).get("modus");
     starteSitzung(tb, mischen(qs.filter(q => imKatalog(q) && q.katalog.includes(nr))), modus);
   }));
+  verdrahteAnzahl();
   document.getElementById("einst").addEventListener("submit", e => {
     e.preventDefault();
     const fd = new FormData(e.target);
     const gewE = new Set(fd.getAll("einheit").map(i => einheiten[+i]));
-    const auswahl = fd.get("auswahl"), modus = fd.get("modus"), anzahl = +document.getElementById("anzahl").value;
+    const auswahl = fd.get("auswahl"), modus = fd.get("modus"), anzahl = liesAnzahl();
+    if (anzahl === null) {
+      const l = document.getElementById("leer");
+      l.textContent = "Bitte eine Anzahl ab 1 eingeben.";
+      l.hidden = false; document.getElementById("anzahlEigen").focus(); return;
+    }
     let pool = gewE.size ? qs.filter(q => gewE.has(q.einheit)) : qs;
     if (auswahl === "falsch") pool = pool.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false);
     if (auswahl === "neu") pool = pool.filter(q => !fortschritt[q.id]);
@@ -564,7 +603,7 @@ function zeigeFrage() {
   app.innerHTML =
     "<div class=\"zeile\" style=\"justify-content:space-between\"><button class=\"link\" id=\"abbruch\">← Abbrechen</button><span class=\"kleintext\">Frage " + (s.i + 1) + " von " + s.liste.length + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</span></div>" +
     "<div class=\"fortschritt\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"" + s.liste.length + "\" aria-valuenow=\"" + s.i + "\"><i style=\"width:" + (100 * s.i / s.liste.length) + "%\"></i></div>" +
-    "<section class=\"card\">" + metaHtml(q) +
+    "<section class=\"card\"><p class=\"fachkopf\"><span class=\"symbol\" aria-hidden=\"true\">" + symbol(s.tb) + "</span>" + esc(s.tb) + "</p>" + metaHtml(q) +
     "<p class=\"frage\" id=\"fragetext\">" + esc(q.frage) + "</p><div id=\"auswertung\"></div>" +
     "<p class=\"typhinweis\">" + (q.typ === "multi" ? "Mehrere Antworten können richtig sein." : "Genau eine Antwort ist richtig.") + "</p>" +
     "<div id=\"optionen\"><ul class=\"opts " + q.typ + "\" role=\"" + (q.typ === "multi" ? "group" : "radiogroup") + "\" aria-labelledby=\"fragetext\">" +
@@ -627,7 +666,7 @@ function zeigeErgebnis() {
   const proz = Math.round(100 * r / n);
   const falsche = s.antworten.filter(a => !a.richtig).map(a => a.q);
   app.innerHTML =
-    "<section class=\"card\"><p class=\"kleintext\">" + esc(s.tb) + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</p>" +
+    "<section class=\"card\"><p class=\"kleintext\">" + symbol(s.tb) + " " + esc(s.tb) + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</p>" +
     "<p class=\"score\">" + r + " / " + n + "</p><p class=\"sub\">" + proz + " % richtig" + (proz >= 80 ? ". Sehr gut!" : proz >= 50 ? ". Weiter so!" : ". Die falsch beantworteten Fragen lohnen eine Wiederholung.") + "</p>" +
     "<div class=\"zeile\" style=\"margin-top:14px\">" + (falsche.length ? "<button class=\"btn\" id=\"wdh\">Falsche wiederholen (" + falsche.length + ")</button>" : "") + "<button class=\"btn zweit\" id=\"start\">Zur Übersicht</button></div></section>" +
     "<section class=\"card\"><h2>Alle Fragen dieser Runde</h2><ul class=\"liste\">" +
