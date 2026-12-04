@@ -6,8 +6,11 @@ Aufruf:  python3 werkzeuge/baue_app.py
 1. Prüft fragen/*.json (wie werkzeuge/pruefe_fragen.py). Bei Fehlern: Abbruch, nichts wird verändert.
 2. Ersetzt den Inhalt von <script type="application/json" id="daten"> in prototyp/index.html.
    Fragen mit "status": "verworfen" werden nicht eingebettet.
-3. Erzeugt prompt/PROMPT-VORLAGE.md neu (node werkzeuge/baue_prompt.js), falls node vorhanden ist.
+3. Schreibt web/daten/fragen.json.php für die Webversion (Benutzerbereich auf dem Webspace).
+   Die Datei beginnt mit "<?php exit; ?>", damit sie im Browser nicht abrufbar ist.
+4. Erzeugt prompt/PROMPT-VORLAGE.md neu (node werkzeuge/baue_prompt.js), falls node vorhanden ist.
 """
+import datetime
 import json
 import pathlib
 import re
@@ -19,6 +22,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from pruefe_fragen import WURZEL, pruefe  # noqa: E402
 
 APP = WURZEL / "prototyp" / "index.html"
+WEB = WURZEL / "web" / "daten" / "fragen.json.php"
+WEB_KOPF = "<?php exit; ?>\n"
 MARKE = re.compile(r'(<script type="application/json" id="daten">)(.*?)(</script>)', re.S)
 
 
@@ -50,11 +55,37 @@ def main():
     eingebettet = sum(len(d["fragen"]) for d in inhalt)
     print(f"App gebaut: {eingebettet} Fragen aus {len(inhalt)} Dateien → {APP.relative_to(WURZEL)}")
 
+    schreibe_web(inhalt)
+
     if shutil.which("node"):
         subprocess.run(["node", str(WURZEL / "werkzeuge" / "baue_prompt.js")], check=True)
     else:
         print("Hinweis: node fehlt, prompt/PROMPT-VORLAGE.md wurde nicht neu erzeugt.")
     return 0
+
+
+def schreibe_web(inhalt):
+    """Fragen für die Webversion: eine flache Liste, jede Frage mit Teilbereich und Materialtitel."""
+    schema = json.loads((WURZEL / "format" / "fragenformat.schema.json").read_text(encoding="utf-8"))
+    teilbereiche = schema["properties"]["teilbereich"]["enum"]
+    fragen = []
+    for d in inhalt:
+        for q in d["fragen"]:
+            fragen.append(dict(q, teilbereich=d["teilbereich"], materialTitel=d["material"]["titel"]))
+    alt = None
+    if WEB.exists():
+        try:
+            alt = json.loads(WEB.read_text(encoding="utf-8").split("\n", 1)[1])
+        except (IndexError, ValueError):
+            alt = None
+    if alt and alt.get("fragen") == fragen and alt.get("teilbereiche") == teilbereiche:
+        print(f"Webversion unverändert: {WEB.relative_to(WURZEL)}")
+        return
+    stand = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
+    daten = {"format": "lernquiz-web", "stand": stand, "teilbereiche": teilbereiche, "fragen": fragen}
+    WEB.parent.mkdir(parents=True, exist_ok=True)
+    WEB.write_text(WEB_KOPF + json.dumps(daten, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    print(f"Webversion gebaut: {len(fragen)} Fragen → {WEB.relative_to(WURZEL)}")
 
 
 if __name__ == "__main__":

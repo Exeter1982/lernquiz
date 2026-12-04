@@ -1,0 +1,89 @@
+<?php
+require __DIR__ . '/../inc/app.php';
+
+$u = lq_admin_noetig();
+
+if (lq_ist_post()) {
+    lq_csrf_pruefen();
+    if (($_POST['aktion'] ?? '') === 'einstellungen') {
+        lq_einstellung_setzen('entwuerfe_sichtbar', !empty($_POST['entwuerfe']) ? '1' : '0');
+        lq_meldung('Einstellung gespeichert.');
+    }
+    lq_weiter(lq_url('admin/'));
+}
+
+// Kennzahlen
+$nutzer = lq_abfrage("SELECT
+    SUM(passwort IS NOT NULL AND gesperrt = 0) AS aktiv,
+    SUM(passwort IS NULL AND gesperrt = 0) AS eingeladen,
+    SUM(gesperrt = 1) AS gesperrt
+    FROM nutzer WHERE rolle = 'nutzer'")->fetch();
+$offeneMeldungen = (int)lq_abfrage('SELECT COUNT(*) FROM meldungen WHERE erledigt IS NULL')->fetchColumn();
+
+$freigaben = lq_freigaben();
+$proFach = [];
+foreach (lq_faecher() as $f) {
+    $proFach[$f] = ['entwurf' => 0, 'geprueft' => 0, 'verworfen' => 0];
+}
+foreach (lq_fragen_daten()['fragen'] as $q) {
+    $s = lq_status($q, $freigaben);
+    if (isset($proFach[$q['teilbereich']][$s])) {
+        $proFach[$q['teilbereich']][$s]++;
+    }
+}
+$nutzerProFach = [];
+foreach (lq_abfrage("SELECT nf.fach, COUNT(*) AS n FROM nutzer_faecher nf JOIN nutzer n ON n.id = nf.nutzer_id WHERE n.gesperrt = 0 GROUP BY nf.fach")->fetchAll() as $r) {
+    $nutzerProFach[$r['fach']] = (int)$r['n'];
+}
+$stand = lq_fragen_daten()['stand'] ?? '';
+$installOffen = (string)lq_config()['install_schluessel'] !== '';
+
+lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
+?>
+<h1>Übersicht</h1>
+<?php if ($installOffen): ?>
+  <div class="hinweis">Die Einrichtung ist noch offen: Setze <code>install_schluessel</code> in <code>inc/config.php</code> auf <code>''</code>.</div>
+<?php endif; ?>
+<div class="kacheln">
+  <a class="kachel" href="nutzer.php"><b><?= (int)$nutzer['aktiv'] ?></b><span>aktive Nutzer</span></a>
+  <a class="kachel" href="nutzer.php"><b><?= (int)$nutzer['eingeladen'] ?></b><span>eingeladen, noch kein Passwort</span></a>
+  <a class="kachel" href="nutzer.php"><b><?= (int)$nutzer['gesperrt'] ?></b><span>gesperrt</span></a>
+  <a class="kachel" href="meldungen.php"><b><?= $offeneMeldungen ?></b><span>offene Meldungen</span></a>
+</div>
+
+<section class="card">
+  <h2>Fragen nach Fach</h2>
+  <div class="tabellenrahmen"><table class="tabelle">
+    <thead><tr><th>Fach</th><th class="zahl">Entwurf</th><th class="zahl">Freigegeben</th><th class="zahl">Verworfen</th><th class="zahl">Nutzer</th></tr></thead>
+    <tbody>
+    <?php foreach ($proFach as $fach => $z): ?>
+      <tr>
+        <td><a href="fragen.php?fach=<?= urlencode($fach) ?>"><?= h($fach) ?></a></td>
+        <td class="zahl"><?= $z['entwurf'] ? '<a href="fragen.php?fach=' . urlencode($fach) . '&amp;status=entwurf">' . $z['entwurf'] . '</a>' : 0 ?></td>
+        <td class="zahl"><?= $z['geprueft'] ?></td>
+        <td class="zahl"><?= $z['verworfen'] ?></td>
+        <td class="zahl"><?= $nutzerProFach[$fach] ?? 0 ?></td>
+      </tr>
+    <?php endforeach; ?>
+    </tbody>
+  </table></div>
+  <p class="kleintext">Fragenstand: <?= $stand ? h(lq_datum($stand)) : 'noch keine Fragendatei hochgeladen' ?></p>
+</section>
+
+<section class="card">
+  <h2>Einstellungen</h2>
+  <form method="post">
+    <?= lq_csrf_feld() ?>
+    <input type="hidden" name="aktion" value="einstellungen">
+    <label class="wahl"><input type="checkbox" name="entwuerfe" value="1"<?= lq_entwuerfe_sichtbar() ? ' checked' : '' ?>>
+      <span><b>Entwürfe für Nutzer sichtbar</b><br><span class="kleintext">An: Nutzer sehen auch ungeprüfte Fragen (mit Hinweis „Entwurf“). Aus: nur von dir freigegebene Fragen.</span></span></label>
+    <button class="btn" type="submit">Speichern</button>
+  </form>
+</section>
+
+<section class="card">
+  <h2>Freigaben sichern</h2>
+  <p class="kleintext">Lädt alle deine Freigaben als JSON-Datei herunter. Mit <code>werkzeuge/uebernehme_freigaben.py</code> lassen sie sich ins Repository übernehmen.</p>
+  <a class="btn zweit" href="export.php">Freigaben herunterladen</a>
+</section>
+<?php lq_fuss();

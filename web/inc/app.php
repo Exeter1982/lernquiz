@@ -1,0 +1,556 @@
+<?php
+// Lernquiz: gemeinsamer Kern für alle Seiten.
+// Enthält Konfiguration, Datenbank, Sitzung, Anmeldung, CSRF-Schutz, Links, Mail, Fragen und Layout.
+declare(strict_types=1);
+
+const LQ_FAECHER_STANDARD = [
+    'Chemie', 'Lebensmittellehre (pflanzlich)', 'Lebensmittellehre (tierisch)', 'Lebensmitteltechnik',
+    'Haushaltswissenschaften', 'BWL', 'Psychologie', 'Kommunizieren und Beraten',
+];
+const LQ_MIN_PASSWORT = 10;
+const LQ_SITZUNG_TAGE = 30;
+
+date_default_timezone_set('Europe/Berlin');
+mb_internal_encoding('UTF-8');
+ini_set('display_errors', '0');
+
+lq_sicherheitsheader();
+
+/* ---------- Konfiguration und Datenbank ---------- */
+
+function lq_config(): array
+{
+    static $c = null;
+    if ($c === null) {
+        $datei = __DIR__ . '/config.php';
+        if (!is_file($datei)) {
+            lq_fehlerseite('Noch nicht eingerichtet', 'Die Datei inc/config.php fehlt. Kopiere inc/config.beispiel.php nach inc/config.php und trage die Datenbankdaten ein.');
+        }
+        $geladen = require $datei;
+        $c = (is_array($geladen) ? $geladen : []) + [
+            'db_host' => 'localhost', 'db_name' => '', 'db_benutzer' => '', 'db_passwort' => '',
+            'basis_url' => '', 'mail_aktiv' => false, 'mail_absender' => '', 'install_schluessel' => '',
+            'einladung_stunden' => 24 * 14, 'reset_stunden' => 24,
+        ];
+    }
+    return $c;
+}
+
+function lq_db(): PDO
+{
+    static $pdo = null;
+    if ($pdo === null) {
+        $c = lq_config();
+        try {
+            $pdo = new PDO(
+                'mysql:host=' . $c['db_host'] . ';dbname=' . $c['db_name'] . ';charset=utf8mb4',
+                (string)$c['db_benutzer'],
+                (string)$c['db_passwort'],
+                [
+                    PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+                    PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+                    PDO::ATTR_EMULATE_PREPARES => false,
+                ]
+            );
+        } catch (PDOException $e) {
+            error_log('Lernquiz: Datenbank nicht erreichbar: ' . $e->getMessage());
+            lq_fehlerseite('Datenbank nicht erreichbar', 'Bitte die Datenbankdaten in inc/config.php prüfen.');
+        }
+    }
+    return $pdo;
+}
+
+function lq_abfrage(string $sql, array $werte = []): PDOStatement
+{
+    $st = lq_db()->prepare($sql);
+    $st->execute($werte);
+    return $st;
+}
+
+function lq_jetzt(int $plusSekunden = 0): string
+{
+    return date('Y-m-d H:i:s', time() + $plusSekunden);
+}
+
+function lq_datum(?string $wert, bool $mitZeit = true): string
+{
+    if (!$wert) {
+        return '–';
+    }
+    $t = strtotime($wert);
+    return $t ? date($mitZeit ? 'd.m.Y, H:i' : 'd.m.Y', $t) : '–';
+}
+
+function h($s): string
+{
+    return htmlspecialchars((string)$s, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+
+function lq_email_normal(string $email): string
+{
+    return mb_strtolower(trim($email));
+}
+
+function lq_email_gueltig(string $email): bool
+{
+    return strlen($email) <= 190 && filter_var($email, FILTER_VALIDATE_EMAIL) !== false;
+}
+
+/* ---------- Pfade und Links ---------- */
+
+// Pfad der App auf dem Server, z. B. "/lernquiz/". Funktioniert auch aus admin/ heraus.
+function lq_basis_pfad(): string
+{
+    static $p = null;
+    if ($p === null) {
+        $skript = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? '/index.php');
+        $datei = realpath($_SERVER['SCRIPT_FILENAME'] ?? '') ?: '';
+        $wurzel = realpath(__DIR__ . '/..') ?: '';
+        $rel = ($wurzel !== '' && strpos($datei, $wurzel) === 0) ? str_replace('\\', '/', substr($datei, strlen($wurzel))) : '';
+        if ($rel !== '' && substr($skript, -strlen($rel)) === $rel) {
+            $p = substr($skript, 0, strlen($skript) - strlen($rel)) . '/';
+        } else {
+            $p = rtrim(dirname($skript), '/') . '/';
+            $p = preg_replace('~admin/$~', '', $p);
+        }
+    }
+    return $p;
+}
+
+function lq_url(string $ziel = ''): string
+{
+    return lq_basis_pfad() . $ziel;
+}
+
+function lq_https(): bool
+{
+    return (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
+        || (($_SERVER['SERVER_PORT'] ?? '') === '443')
+        || (strtolower($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
+}
+
+// Vollständiger Link für Einladungen und Mails
+function lq_absolut(string $ziel): string
+{
+    $basis = trim((string)lq_config()['basis_url']);
+    if ($basis === '') {
+        $host = preg_replace('/[^A-Za-z0-9.:\-\[\]]/', '', $_SERVER['HTTP_HOST'] ?? 'localhost');
+        $basis = (lq_https() ? 'https://' : 'http://') . $host . lq_basis_pfad();
+    }
+    return rtrim($basis, '/') . '/' . $ziel;
+}
+
+function lq_weiter(string $ziel): void
+{
+    header('Location: ' . $ziel, true, 303);
+    exit;
+}
+
+/* ---------- Sicherheit ---------- */
+
+function lq_sicherheitsheader(): void
+{
+    if (headers_sent()) {
+        return;
+    }
+    header('X-Content-Type-Options: nosniff');
+    header('X-Frame-Options: DENY');
+    header('Referrer-Policy: no-referrer');
+    header("Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'; object-src 'none'");
+    header('Cache-Control: no-store, private');
+}
+
+function lq_sitzung_starten(): void
+{
+    if (session_status() === PHP_SESSION_ACTIVE) {
+        return;
+    }
+    // Eigener Ordner für Sitzungsdateien, damit der Server sie nicht nach 24 Minuten aufräumt
+    $ordner = __DIR__ . '/../daten/sitzungen';
+    if (is_dir($ordner) || @mkdir($ordner, 0700, true)) {
+        if (is_writable($ordner)) {
+            session_save_path($ordner);
+            ini_set('session.gc_probability', '1');
+            ini_set('session.gc_divisor', '100');
+        }
+    }
+    $sicher = lq_https() || stripos((string)lq_config()['basis_url'], 'https://') === 0;
+    ini_set('session.use_strict_mode', '1');
+    ini_set('session.use_only_cookies', '1');
+    ini_set('session.gc_maxlifetime', (string)(LQ_SITZUNG_TAGE * 86400));
+    session_name($sicher ? '__Host-lernquiz' : 'lernquiz');
+    session_set_cookie_params([
+        'lifetime' => LQ_SITZUNG_TAGE * 86400,
+        'path' => $sicher ? '/' : lq_basis_pfad(),
+        'secure' => $sicher,
+        'httponly' => true,
+        'samesite' => 'Lax',
+    ]);
+    session_start();
+}
+
+function lq_csrf(): string
+{
+    lq_sitzung_starten();
+    if (empty($_SESSION['csrf'])) {
+        $_SESSION['csrf'] = bin2hex(random_bytes(32));
+    }
+    return $_SESSION['csrf'];
+}
+
+function lq_csrf_feld(): string
+{
+    return '<input type="hidden" name="csrf" value="' . h(lq_csrf()) . '">';
+}
+
+function lq_csrf_ok(): bool
+{
+    $t = $_POST['csrf'] ?? ($_SERVER['HTTP_X_CSRF'] ?? '');
+    return is_string($t) && $t !== '' && hash_equals(lq_csrf(), $t);
+}
+
+function lq_csrf_pruefen(): void
+{
+    if (!lq_csrf_ok()) {
+        lq_fehlerseite('Sitzung abgelaufen', 'Bitte die Seite neu laden und es noch einmal versuchen.', 400);
+    }
+}
+
+function lq_ist_post(): bool
+{
+    return ($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST';
+}
+
+// Bremse gegen Passwort-Raten: zählt Fehlversuche je Schlüssel (IP oder Adresse)
+function lq_bremse_aktiv(string $art, string $wert, int $max, int $minuten): bool
+{
+    $n = (int)lq_abfrage(
+        'SELECT COUNT(*) FROM login_versuche WHERE schluessel = ? AND zeit > ?',
+        [hash('sha256', $art . '|' . $wert), lq_jetzt(-60 * $minuten)]
+    )->fetchColumn();
+    return $n >= $max;
+}
+
+function lq_bremse_merken(string $art, string $wert): void
+{
+    lq_abfrage('INSERT INTO login_versuche (schluessel, zeit) VALUES (?, ?)', [hash('sha256', $art . '|' . $wert), lq_jetzt()]);
+    if (random_int(1, 50) === 1) {
+        lq_abfrage('DELETE FROM login_versuche WHERE zeit < ?', [lq_jetzt(-2 * 86400)]);
+    }
+}
+
+function lq_bremse_loeschen(string $art, string $wert): void
+{
+    lq_abfrage('DELETE FROM login_versuche WHERE schluessel = ?', [hash('sha256', $art . '|' . $wert)]);
+}
+
+function lq_ip(): string
+{
+    return (string)($_SERVER['REMOTE_ADDR'] ?? '');
+}
+
+/* ---------- Nutzer und Anmeldung ---------- */
+
+function lq_faecher(): array
+{
+    $tb = lq_fragen_daten()['teilbereiche'] ?? null;
+    return is_array($tb) && $tb ? array_values($tb) : LQ_FAECHER_STANDARD;
+}
+
+function lq_faecher_von(int $nutzerId): array
+{
+    $alle = lq_faecher();
+    $hat = lq_abfrage('SELECT fach FROM nutzer_faecher WHERE nutzer_id = ?', [$nutzerId])->fetchAll(PDO::FETCH_COLUMN);
+    return array_values(array_filter($alle, fn($f) => in_array($f, $hat, true)));
+}
+
+// Der angemeldete Nutzer oder null. Prüft bei jedem Aufruf die Datenbank:
+// gesperrte oder entfernte Nutzer sind sofort abgemeldet.
+function lq_nutzer(bool $neuLaden = false): ?array
+{
+    static $cache = false;
+    if ($cache !== false && !$neuLaden) {
+        return $cache;
+    }
+    lq_sitzung_starten();
+    $cache = null;
+    $id = (int)($_SESSION['nid'] ?? 0);
+    if ($id > 0) {
+        $u = lq_abfrage('SELECT * FROM nutzer WHERE id = ?', [$id])->fetch();
+        if ($u && !(int)$u['gesperrt'] && $u['passwort'] !== null && (int)$u['sitzung_version'] === (int)($_SESSION['sv'] ?? -1)) {
+            $u['admin'] = $u['rolle'] === 'admin';
+            $u['faecher'] = $u['admin'] ? lq_faecher() : lq_faecher_von((int)$u['id']);
+            $cache = $u;
+        } else {
+            lq_abmelden();
+        }
+    }
+    return $cache;
+}
+
+function lq_anmelden(array $u): void
+{
+    lq_sitzung_starten();
+    session_regenerate_id(true);
+    $_SESSION['nid'] = (int)$u['id'];
+    $_SESSION['sv'] = (int)$u['sitzung_version'];
+    $_SESSION['csrf'] = bin2hex(random_bytes(32));
+    lq_abfrage('UPDATE nutzer SET letzter_login = ? WHERE id = ?', [lq_jetzt(), $u['id']]);
+    lq_nutzer(true);
+}
+
+function lq_abmelden(): void
+{
+    lq_sitzung_starten();
+    $flash = $_SESSION['flash'] ?? [];
+    $_SESSION = ['flash' => $flash];
+    session_regenerate_id(true);
+}
+
+function lq_login_noetig(): array
+{
+    $u = lq_nutzer();
+    if (!$u) {
+        lq_weiter(lq_url('login.php'));
+    }
+    return $u;
+}
+
+function lq_admin_noetig(): array
+{
+    $u = lq_login_noetig();
+    if (!$u['admin']) {
+        lq_fehlerseite('Kein Zugriff', 'Dieser Bereich ist nur für den Admin.', 403);
+    }
+    return $u;
+}
+
+function lq_passwort_pruefen(string $pw, string $wdh): ?string
+{
+    if (mb_strlen($pw) < LQ_MIN_PASSWORT) {
+        return 'Das Passwort muss mindestens ' . LQ_MIN_PASSWORT . ' Zeichen lang sein.';
+    }
+    if (strlen($pw) > 200) {
+        return 'Das Passwort ist zu lang (höchstens 200 Zeichen).';
+    }
+    if ($pw !== $wdh) {
+        return 'Die beiden Passwörter stimmen nicht überein.';
+    }
+    return null;
+}
+
+/* ---------- Einladungs- und Reset-Links ---------- */
+
+// Erzeugt einen neuen Link. Alte Links des Nutzers werden ungültig.
+// In der Datenbank liegt nur der Hash, der Link selbst ist nur dieses eine Mal bekannt.
+function lq_link_erzeugen(int $nutzerId, string $zweck): string
+{
+    $c = lq_config();
+    $token = rtrim(strtr(base64_encode(random_bytes(32)), '+/', '-_'), '=');
+    $stunden = (int)($zweck === 'einladung' ? $c['einladung_stunden'] : $c['reset_stunden']);
+    lq_abfrage('DELETE FROM tokens WHERE nutzer_id = ?', [$nutzerId]);
+    lq_abfrage(
+        'INSERT INTO tokens (nutzer_id, hash, zweck, ablauf, erstellt) VALUES (?, ?, ?, ?, ?)',
+        [$nutzerId, hash('sha256', $token), $zweck, lq_jetzt(max(1, $stunden) * 3600), lq_jetzt()]
+    );
+    return lq_absolut('passwort.php?t=' . $token);
+}
+
+function lq_link_finden(string $token): ?array
+{
+    if (!preg_match('/^[A-Za-z0-9_-]{40,60}$/', $token)) {
+        return null;
+    }
+    $t = lq_abfrage(
+        'SELECT t.zweck, t.ablauf, n.* FROM tokens t JOIN nutzer n ON n.id = t.nutzer_id WHERE t.hash = ? AND t.ablauf > ?',
+        [hash('sha256', $token), lq_jetzt()]
+    )->fetch();
+    return ($t && !(int)$t['gesperrt']) ? $t : null;
+}
+
+function lq_mail(string $an, string $betreff, string $text): bool
+{
+    $c = lq_config();
+    $absender = trim((string)$c['mail_absender']);
+    if (empty($c['mail_aktiv']) || !lq_email_gueltig($an) || !lq_email_gueltig($absender)) {
+        return false;
+    }
+    $kopf = "From: Lernquiz <$absender>\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit";
+    return @mail($an, mb_encode_mimeheader($betreff, 'UTF-8'), $text, $kopf, '-f' . $absender);
+}
+
+function lq_link_mailen(array $nutzer, string $link, string $zweck): bool
+{
+    $hallo = trim((string)$nutzer['name']) !== '' ? 'Hallo ' . trim((string)$nutzer['name']) . ',' : 'Hallo,';
+    if ($zweck === 'einladung') {
+        $betreff = 'Einladung zum Lernquiz';
+        $text = "$hallo\n\ndu wurdest zum Lernquiz eingeladen. Über diesen Link legst du dein Passwort fest:\n\n$link\n\n"
+            . 'Der Link ist ' . lq_dauer((int)lq_config()['einladung_stunden']) . " gültig und funktioniert nur einmal.\n";
+    } else {
+        $betreff = 'Neues Passwort für das Lernquiz';
+        $text = "$hallo\n\nüber diesen Link legst du ein neues Passwort fest:\n\n$link\n\n"
+            . 'Der Link ist ' . lq_dauer((int)lq_config()['reset_stunden']) . " gültig und funktioniert nur einmal.\n"
+            . "Hast du das nicht angefordert, kannst du diese Mail ignorieren.\n";
+    }
+    return lq_mail((string)$nutzer['email'], $betreff, $text);
+}
+
+function lq_dauer(int $stunden): string
+{
+    if ($stunden >= 48 && $stunden % 24 === 0) {
+        return ($stunden / 24) . ' Tage';
+    }
+    return $stunden === 1 ? '1 Stunde' : $stunden . ' Stunden';
+}
+
+/* ---------- Einstellungen ---------- */
+
+function lq_einstellung(string $schluessel, string $standard = ''): string
+{
+    $w = lq_abfrage('SELECT wert FROM einstellungen WHERE schluessel = ?', [$schluessel])->fetchColumn();
+    return $w === false ? $standard : (string)$w;
+}
+
+function lq_einstellung_setzen(string $schluessel, string $wert): void
+{
+    lq_abfrage('INSERT INTO einstellungen (schluessel, wert) VALUES (?, ?) ON DUPLICATE KEY UPDATE wert = VALUES(wert)', [$schluessel, $wert]);
+}
+
+function lq_entwuerfe_sichtbar(): bool
+{
+    return lq_einstellung('entwuerfe_sichtbar', '1') === '1';
+}
+
+/* ---------- Fragen ---------- */
+
+// Fragen aus daten/fragen.json.php (erzeugt von werkzeuge/baue_app.py).
+// Die Datei beginnt mit einer PHP-Zeile, die sofort beendet: Im Browser aufgerufen, kommt nichts zurück.
+function lq_fragen_daten(): array
+{
+    static $d = null;
+    if ($d === null) {
+        $datei = __DIR__ . '/../daten/fragen.json.php';
+        $roh = is_file($datei) ? (string)file_get_contents($datei) : '';
+        $p = strpos($roh, "\n");
+        $j = $p === false ? null : json_decode(substr($roh, $p + 1), true);
+        $d = is_array($j) && isset($j['fragen']) && is_array($j['fragen']) ? $j : ['stand' => '', 'fragen' => []];
+    }
+    return $d;
+}
+
+// Freigaben des Admins: "id|version" => entwurf/geprueft/verworfen
+function lq_freigaben(): array
+{
+    $m = [];
+    foreach (lq_abfrage('SELECT frage_id, version, status FROM freigaben')->fetchAll() as $r) {
+        $m[$r['frage_id'] . '|' . $r['version']] = $r['status'];
+    }
+    return $m;
+}
+
+// Geltender Status: Entscheidung des Admins für genau diese Version, sonst der Status aus dem Repository.
+// Neue Version einer Frage → wieder Entwurf, bis der Admin sie erneut freigibt.
+function lq_status(array $q, array $freigaben): string
+{
+    return $freigaben[$q['id'] . '|' . $q['version']] ?? (string)$q['status'];
+}
+
+function lq_fragen_fuer(array $u): array
+{
+    $freigaben = lq_freigaben();
+    $entwuerfe = $u['admin'] || lq_entwuerfe_sichtbar();
+    $erlaubt = array_flip($u['faecher']);
+    $aus = [];
+    foreach (lq_fragen_daten()['fragen'] as $q) {
+        if (!isset($erlaubt[$q['teilbereich']])) {
+            continue;
+        }
+        $s = lq_status($q, $freigaben);
+        if ($s === 'verworfen' || ($s === 'entwurf' && !$entwuerfe)) {
+            continue;
+        }
+        $q['status'] = $s;
+        $aus[] = $q;
+    }
+    return $aus;
+}
+
+function lq_frage_finden(string $id): ?array
+{
+    foreach (lq_fragen_daten()['fragen'] as $q) {
+        if ($q['id'] === $id) {
+            return $q;
+        }
+    }
+    return null;
+}
+
+/* ---------- Kurzmeldungen (nach Weiterleitung einmal anzeigen) ---------- */
+
+function lq_meldung(string $text, string $art = 'ok'): void
+{
+    lq_sitzung_starten();
+    $_SESSION['flash'][] = [$art, $text];
+}
+
+function lq_meldungen_html(): string
+{
+    if (session_status() !== PHP_SESSION_ACTIVE || empty($_SESSION['flash'])) {
+        return '';
+    }
+    $html = '';
+    foreach ($_SESSION['flash'] as [$art, $text]) {
+        $html .= '<div class="banner ' . ($art === 'fehler' ? 'bad' : 'ok') . '" role="status">' . h($text) . '</div>';
+    }
+    $_SESSION['flash'] = [];
+    return $html;
+}
+
+/* ---------- Layout ---------- */
+
+function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $optionen = []): void
+{
+    $b = lq_basis_pfad();
+    echo '<!DOCTYPE html><html lang="de"><head><meta charset="utf-8">'
+        . '<meta name="viewport" content="width=device-width, initial-scale=1">'
+        . '<meta name="robots" content="noindex, nofollow">'
+        . (isset($optionen['csrf']) ? '<meta name="csrf" content="' . h($optionen['csrf']) . '">' : '')
+        . '<title>' . h($titel) . ' · Lernquiz</title>'
+        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=2"></head><body>';
+    echo '<header class="leiste"><div class="leiste-innen"><a class="marke" href="' . h($b) . '">Lernquiz</a>';
+    if ($u) {
+        echo '<nav class="nav" aria-label="Hauptmenü">';
+        if ($u['admin']) {
+            $punkte = ['' => 'Quiz', 'admin/' => 'Übersicht', 'admin/nutzer.php' => 'Nutzer', 'admin/fragen.php' => 'Fragen', 'admin/meldungen.php' => 'Meldungen'];
+            foreach ($punkte as $ziel => $name) {
+                $aktiv = $bereich === $ziel ? ' aria-current="page"' : '';
+                echo '<a href="' . h($b . $ziel) . '"' . $aktiv . '>' . h($name) . '</a>';
+            }
+        }
+        echo '<a href="' . h($b) . 'konto.php"' . ($bereich === 'konto' ? ' aria-current="page"' : '') . '>Konto</a>';
+        echo '<form method="post" action="' . h($b) . 'logout.php" class="inline">' . lq_csrf_feld() . '<button class="link" type="submit">Abmelden</button></form>';
+        echo '</nav>';
+    }
+    echo '</div></header><main' . (!empty($optionen['breit']) ? ' class="breit"' : '') . '>';
+    echo lq_meldungen_html();
+}
+
+function lq_fuss(array $skripte = []): void
+{
+    echo '</main>';
+    foreach ($skripte as $s) {
+        echo '<script src="' . h(lq_basis_pfad() . $s) . '"></script>';
+    }
+    echo '</body></html>';
+}
+
+function lq_fehlerseite(string $titel, string $text, int $code = 500): void
+{
+    if (!headers_sent()) {
+        http_response_code($code);
+    }
+    lq_kopf($titel);
+    echo '<section class="card"><h1>' . h($titel) . '</h1><p>' . h($text) . '</p><p><a href="' . h(lq_basis_pfad()) . '">Zur Startseite</a></p></section>';
+    lq_fuss();
+    exit;
+}

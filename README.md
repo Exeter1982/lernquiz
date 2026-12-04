@@ -7,13 +7,16 @@ Multiple-Choice-Training nach Teilbereichen, erzeugt aus Vorlesungsmaterial. All
 
 | Pfad | Inhalt |
 |---|---|
-| `prototyp/index.html` | Die App: eine einzige Datei, läuft im Browser ohne Internet. Fragen sind eingebettet. |
+| `prototyp/index.html` | Prototyp: eine einzige Datei, läuft im Browser ohne Internet. Fragen sind eingebettet. |
+| `web/` | Webversion mit Benutzerbereich für sr-gesundheit.de (PHP + MySQL) |
 | `fragen/*.json` | Die Fragen, eine Datei pro Vorlesung bzw. Material |
 | `format/fragenformat.schema.json` | Technische Beschreibung des Fragenformats (Version 1) |
 | `prompt/PROMPT-VORLAGE.md` | Regeln für die Fragen und Prüf-Prompt (automatisch erzeugt) |
 | `quellen.json` | Welche Materialien schon verarbeitet wurden |
 | `werkzeuge/pruefe_fragen.py` | Prüft alle Fragendateien |
-| `werkzeuge/baue_app.py` | Prüft und bettet die Fragen in die App ein, erneuert die Prompt-Vorlage |
+| `werkzeuge/baue_app.py` | Prüft die Fragen, baut Prototyp und Webversion, erneuert die Prompt-Vorlage |
+| `werkzeuge/uebernehme_freigaben.py` | Übernimmt die Freigaben aus dem Admin-Bereich ins Repository |
+| `.github/workflows/deploy.yml` | Lädt `web/` nach jedem Push automatisch auf den Webspace |
 | `werkzeuge/einstellungen.json` | OneDrive-Ordner, Zuordnung Ordner → Teilbereich, Artefakt, ID-Kürzel |
 | `.claude/skills/neue-fragen/` | Ablauf für Claude Code: `/neue-fragen` |
 
@@ -43,18 +46,65 @@ prüft sie, baut die App neu und veröffentlicht sie.
 
 ```bash
 python3 werkzeuge/pruefe_fragen.py   # nur prüfen
-python3 werkzeuge/baue_app.py        # prüfen, App bauen, Prompt-Vorlage erneuern
+python3 werkzeuge/baue_app.py        # prüfen, Prototyp und Webversion bauen, Prompt-Vorlage erneuern
+python3 werkzeuge/uebernehme_freigaben.py lernquiz-freigaben-JJJJ-MM-TT.json   # Freigaben ins Repository
 ```
 
-## Ausbaustufe auf sr-gesundheit.de (geplant)
+## Webversion auf sr-gesundheit.de
 
-- **Lerngruppe = Fach** (Teilbereich).
-- Zugang nur auf Einladung: Du hinterlegst im Admin-Bereich die erlaubten Mailadressen (beliebige
-  Adressen, keine Bindung an die offizielle FH-Adresse). Andere Adressen können sich nicht anmelden.
-- Eingeladene bekommen einen Einladungslink und setzen damit ihr eigenes Passwort. Den Link kannst du
-  auch selbst kopieren und weitergeben.
-- Du weist jeder Adresse beliebig viele Fächer zu. Sichtbar sind nur die zugewiesenen Fächer.
-- Adresse entfernen oder sperren beendet den Zugang sofort.
-- Freigabe von Fragen nur durch dich (Admin).
-- Meldungen der Nutzer landen in einer Liste im Admin-Bereich.
-- Veröffentlichung später automatisch per GitHub Actions auf den Webspace.
+Ordner `web/`: PHP 8.1 oder neuer, MySQL/MariaDB. Läuft z. B. unter `https://sr-gesundheit.de/lernquiz/`.
+
+**So funktioniert der Zugang**
+
+- **Nur auf Einladung.** Du trägst im Admin-Bereich Mailadressen ein (beliebige Adressen). Andere können sich
+  nicht anmelden, es gibt keine Registrierung.
+- **Einladungslink.** Zu jeder Adresse entsteht ein Link, mit dem die Person ihr Passwort festlegt.
+  - Du kopierst ihn und gibst ihn weiter, oder die App mailt ihn (wenn `mail_aktiv` an ist).
+  - Gültig 14 Tage, nur einmal benutzbar.
+  - Passwort vergessen: Im Admin-Bereich einen neuen Link erzeugen.
+- **Lerngruppe = Fach.** Du weist jeder Adresse beliebig viele Fächer zu. Jede Person sieht nur ihre Fächer.
+- **Sperren oder Entfernen** wirkt sofort, auch bei gerade angemeldeten Personen.
+- **Lernfortschritt** liegt im Konto und gilt auf allen Geräten.
+
+**Admin-Bereich** (oben im Menü, nur für dich)
+
+- *Übersicht:* Zahlen, Einstellung „Entwürfe für Nutzer sichtbar“, Freigaben herunterladen.
+- *Nutzer:* einladen, Fächer zuweisen, Links erzeugen, sperren, entfernen.
+- *Fragen:* je Fach und Einheit prüfen, freigeben oder verwerfen.
+  - Eine Freigabe gilt für genau eine Version einer Frage.
+  - Wird eine Frage korrigiert (`version` + 1), ist sie wieder Entwurf.
+- *Meldungen:* Fehlermeldungen der Nutzer, mit Link zur Frage. Als erledigt markieren.
+
+**Einrichtung (einmalig)**
+
+1. **Netcup-Panel (Plesk):**
+   - Für die Domain PHP 8.1 oder neuer wählen.
+   - SSL-Zertifikat (Let's Encrypt) und die Weiterleitung von HTTP auf HTTPS einschalten.
+   - Eine MySQL-Datenbank anlegen. Name, Benutzer und Passwort notieren.
+2. **Dateien hochladen.** Entweder automatisch:
+   - In GitHub unter *Settings → Secrets and variables → Actions* selbst eintragen:
+     `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`, `FTP_ZIELORDNER` (z. B. `/httpdocs/lernquiz/`, mit `/` am Ende).
+   - Dann unter *Actions → Webversion hochladen → Run workflow* starten.
+
+   Oder von Hand: den Inhalt von `web/` per FTP in den Zielordner laden.
+3. **Konfiguration.** Im Zielordner `inc/config.beispiel.php` als `inc/config.php` kopieren und ausfüllen:
+   - Datenbankdaten und `basis_url`
+   - `install_schluessel`: ein langer, beliebiger Text
+4. **Einrichten.** `https://sr-gesundheit.de/lernquiz/install.php` aufrufen. Den Schlüssel eingeben und dein
+   Admin-Konto anlegen.
+5. **Abschließen.** In `inc/config.php` `install_schluessel` wieder auf `''` setzen.
+6. **Prüfen.** Diese Adressen dürfen nichts anzeigen (leere Seite oder „Forbidden“):
+   - `…/lernquiz/inc/config.php`
+   - `…/lernquiz/daten/fragen.json.php`
+
+**Danach läuft alles automatisch.** Neue Fragen (`/neue-fragen`) landen mit dem nächsten Push auf `main` im
+Webspace. Sie sind Entwürfe, bis du sie unter *Fragen* freigibst. `inc/config.php` und die Datenbank bleiben
+beim Hochladen unberührt.
+
+**Sicherheit**
+
+- Passwörter werden nur als Hash gespeichert, Einladungslinks ebenso.
+- Die Anmeldung wird nach mehreren Fehlversuchen gebremst. Alle Formulare sind gegen CSRF geschützt.
+- Fragen gibt es nur für angemeldete Nutzer, und nur aus ihren Fächern.
+- `inc/` und `daten/` sind per `.htaccess` gesperrt. Die Fragendatei beginnt zusätzlich mit `<?php exit; ?>`.
+- Zugangsdaten stehen nur in `inc/config.php` auf dem Webspace, nie im Repository.

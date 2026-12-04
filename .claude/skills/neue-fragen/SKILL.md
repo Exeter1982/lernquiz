@@ -87,13 +87,15 @@ Ein Argument wie `/neue-fragen BWL` schränkt auf diesen Teilbereich ein.
 
 ## 6. App bauen und veröffentlichen
 
-- `python3 werkzeuge/baue_app.py`. Das bettet alle Fragen in `prototyp/index.html` ein und erneuert die
-  Prompt-Vorlage.
+- `python3 werkzeuge/baue_app.py`. Das bettet alle Fragen in `prototyp/index.html` ein, schreibt
+  `web/daten/fragen.json.php` für die Webversion und erneuert die Prompt-Vorlage.
 - `quellen.json` ergänzen: Datei (Pfad ab `FH/`), `onedrive_id`, `geaendert`, Teilbereich, verarbeitete
   `einheiten` (mit Folienbereich, Fragendatei, ID-Präfix), Datum.
 - Commit mit einer Nachricht wie `Neue Fragen: BWL V03, V04 (24 Fragen)`. Push auf den aktuellen Branch.
   - Ist das nicht `main`: einen Pull Request nach `main` anlegen.
   - Hat der Nutzer zugestimmt, ihn direkt zusammenführen.
+  - Der Push auf `main` lädt die Webversion automatisch auf den Webspace (GitHub Actions, falls die
+    FTP-Zugangsdaten als Secrets hinterlegt sind).
 - Artefakt aktualisieren:
   1. `get_artifact` mit `artefakt_slug` aufrufen, um die aktuelle Version zu holen.
   2. `publish_files` mit `slug`, `base_version` und `prototyp/index.html` als `index.html`.
@@ -108,7 +110,7 @@ Kurz auf Deutsch:
 - übersprungene Grafik-Folien, falls wichtig
 - der Link zur App
 
-Alle neuen Fragen sind Entwürfe, bis der Nutzer sie freigibt.
+Alle neuen Fragen sind Entwürfe, bis der Nutzer sie im Admin-Bereich der Webversion (Fragen prüfen) freigibt.
 
 ## Grenzen
 

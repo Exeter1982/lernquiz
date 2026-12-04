@@ -1,0 +1,105 @@
+<?php
+// JSON-Schnittstelle für das Quiz (assets/quiz.js).
+// GET  api.php?aktion=start          Fragen der eigenen Fächer und eigener Fortschritt
+// POST api.php?aktion=ergebnis       {id, richtig}  Antwort speichern
+// POST api.php?aktion=melden         {id, text}     Fehler an einer Frage melden
+// POST api.php?aktion=zuruecksetzen                 eigenen Fortschritt löschen
+// POST braucht den Header X-CSRF.
+require __DIR__ . '/inc/app.php';
+
+header('Content-Type: application/json; charset=utf-8');
+
+function lq_antwort($daten, int $code = 200): void
+{
+    http_response_code($code);
+    echo json_encode($daten, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
+
+$u = lq_nutzer();
+if (!$u) {
+    lq_antwort(['fehler' => 'Bitte neu anmelden.'], 401);
+}
+$csrf = lq_csrf();
+session_write_close();
+
+$aktion = (string)($_GET['aktion'] ?? '');
+
+if (!lq_ist_post()) {
+    if ($aktion !== 'start') {
+        lq_antwort(['fehler' => 'Unbekannte Aktion.'], 400);
+    }
+    $fortschritt = [];
+    foreach (lq_abfrage('SELECT frage_id, richtig, falsch, letzte, version FROM fortschritt WHERE nutzer_id = ?', [$u['id']]) as $r) {
+        $fortschritt[$r['frage_id']] = ['r' => (int)$r['richtig'], 'f' => (int)$r['falsch'], 'letzte' => (bool)$r['letzte'], 'v' => (int)$r['version']];
+    }
+    lq_antwort([
+        'nutzer' => ['email' => $u['email'], 'name' => $u['name'], 'admin' => $u['admin']],
+        'faecher' => $u['faecher'],
+        'fragen' => lq_fragen_fuer($u),
+        'fortschritt' => (object)$fortschritt,
+        'csrf' => $csrf,
+    ]);
+}
+
+if (!hash_equals($csrf, (string)($_SERVER['HTTP_X_CSRF'] ?? ''))) {
+    lq_antwort(['fehler' => 'Sitzung abgelaufen. Bitte die Seite neu laden.'], 400);
+}
+$e = json_decode((string)file_get_contents('php://input'), true);
+$e = is_array($e) ? $e : [];
+
+// Nur Fragen, die der Nutzer auch sehen darf
+function lq_sichtbare_frage(array $u, $id): ?array
+{
+    if (!is_string($id) || strlen($id) > 80) {
+        return null;
+    }
+    foreach (lq_fragen_fuer($u) as $q) {
+        if ($q['id'] === $id) {
+            return $q;
+        }
+    }
+    return null;
+}
+
+switch ($aktion) {
+    case 'ergebnis':
+        $q = lq_sichtbare_frage($u, $e['id'] ?? null);
+        if (!$q) {
+            lq_antwort(['fehler' => 'Frage nicht gefunden.'], 404);
+        }
+        $richtig = !empty($e['richtig']);
+        lq_abfrage(
+            'INSERT INTO fortschritt (nutzer_id, frage_id, richtig, falsch, letzte, version, geaendert) VALUES (?, ?, ?, ?, ?, ?, ?)
+             ON DUPLICATE KEY UPDATE richtig = richtig + VALUES(richtig), falsch = falsch + VALUES(falsch),
+             letzte = VALUES(letzte), version = VALUES(version), geaendert = VALUES(geaendert)',
+            [$u['id'], $q['id'], $richtig ? 1 : 0, $richtig ? 0 : 1, $richtig ? 1 : 0, (int)$q['version'], lq_jetzt()]
+        );
+        lq_antwort(['ok' => true]);
+
+    case 'melden':
+        $q = lq_sichtbare_frage($u, $e['id'] ?? null);
+        $text = trim((string)($e['text'] ?? ''));
+        if (!$q) {
+            lq_antwort(['fehler' => 'Frage nicht gefunden.'], 404);
+        }
+        if ($text === '' || mb_strlen($text) > 2000) {
+            lq_antwort(['fehler' => 'Bitte einen Text mit höchstens 2000 Zeichen eingeben.'], 400);
+        }
+        $n = (int)lq_abfrage('SELECT COUNT(*) FROM meldungen WHERE nutzer_id = ? AND erstellt > ?', [$u['id'], lq_jetzt(-3600)])->fetchColumn();
+        if ($n >= 30) {
+            lq_antwort(['fehler' => 'Zu viele Meldungen in kurzer Zeit. Bitte später weitermachen.'], 429);
+        }
+        lq_abfrage(
+            'INSERT INTO meldungen (nutzer_id, frage_id, version, text, erstellt) VALUES (?, ?, ?, ?, ?)',
+            [$u['id'], $q['id'], (int)$q['version'], $text, lq_jetzt()]
+        );
+        lq_antwort(['ok' => true]);
+
+    case 'zuruecksetzen':
+        lq_abfrage('DELETE FROM fortschritt WHERE nutzer_id = ?', [$u['id']]);
+        lq_antwort(['ok' => true]);
+
+    default:
+        lq_antwort(['fehler' => 'Unbekannte Aktion.'], 400);
+}

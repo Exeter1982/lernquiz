@@ -4,3 +4,7 @@
 
 __pycache__/
 .DS_Store
+
+# Webversion: Zugangsdaten und Laufzeitdaten nie einchecken
+web/inc/config.php
+web/daten/sitzungen/

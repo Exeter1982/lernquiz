@@ -1,0 +1,20 @@
+# Lernquiz: Webserver-Einstellungen (Apache)
+DirectoryIndex index.php
+Options -Indexes
+
+# Versteckte Dateien (.git, .ftp-deploy-sync-state.json …) nicht ausliefern
+<FilesMatch "^\.">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# HTTPS-Weiterleitung bitte im Netcup-Panel einschalten (Plesk: „Permanente SEO-sichere 301-Weiterleitung von HTTP zu HTTPS“)
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+</IfModule>

@@ -1,0 +1,276 @@
+/* Lernquiz: Quiz-Oberfläche. Lädt die Fragen der eigenen Fächer über api.php. */
+(() => {
+"use strict";
+const SCHWIERIG = {1: "leicht", 2: "mittel", 3: "schwer"};
+const app = document.getElementById("app");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const mischen = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const plural = (n, eins, mehr) => n + " " + (n === 1 ? eins : mehr);
+
+let csrf = (document.querySelector("meta[name=csrf]") || {}).content || "";
+let faecher = [];
+const fragen = new Map();
+let fortschritt = {};
+let sitzung = null;
+let hinweis = "";
+
+/* ---------- Server ---------- */
+async function api(aktion, daten) {
+  const opt = { credentials: "same-origin", headers: { "Accept": "application/json" } };
+  if (daten !== undefined) {
+    opt.method = "POST";
+    opt.headers["Content-Type"] = "application/json";
+    opt.headers["X-CSRF"] = csrf;
+    opt.body = JSON.stringify(daten);
+  }
+  const r = await fetch("api.php?aktion=" + encodeURIComponent(aktion), opt);
+  if (r.status === 401) { location.href = "login.php"; throw new Error("abgemeldet"); }
+  let j = {};
+  try { j = await r.json(); } catch (e) { /* leer */ }
+  if (!r.ok) throw new Error(j.fehler || ("Fehler " + r.status));
+  return j;
+}
+
+/* ---------- eigener Bestätigungsdialog ---------- */
+function bestaetige(text, ja) {
+  return new Promise(res => {
+    const d = document.createElement("div");
+    d.className = "overlay";
+    d.innerHTML = "<div class=\"dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"dlgText\"><p id=\"dlgText\">" + esc(text) + "</p><div class=\"zeile rechts\"><button class=\"btn zweit\" data-a=\"0\">Abbrechen</button><button class=\"btn\" data-a=\"1\">" + esc(ja) + "</button></div></div>";
+    document.body.appendChild(d);
+    const taste = e => { if (e.key === "Escape") fertig(false); };
+    const fertig = v => { d.remove(); document.removeEventListener("keydown", taste); res(v); };
+    document.addEventListener("keydown", taste);
+    d.addEventListener("click", e => { const b = e.target.closest("button[data-a]"); if (b) fertig(b.dataset.a === "1"); else if (e.target === d) fertig(false); });
+    d.querySelector("[data-a=\"1\"]").focus();
+  });
+}
+
+/* ---------- Hilfsfunktionen ---------- */
+const aktiveFragen = tb => [...fragen.values()].filter(q => q.teilbereich === tb);
+const istRichtig = (q, gew) => q.optionen.every((o, k) => o.korrekt === gew.has(k));
+
+function speichereErgebnis(q, richtig) {
+  const e = fortschritt[q.id] || { r: 0, f: 0 };
+  if (richtig) e.r++; else e.f++;
+  e.letzte = richtig; e.v = q.version;
+  fortschritt[q.id] = e;
+  api("ergebnis", { id: q.id, richtig }).catch(err => {
+    hinweis = "Fortschritt konnte nicht gespeichert werden (" + err.message + ").";
+  });
+}
+
+function feedbackHtml(q, reihenfolge, gew) {
+  return "<ul class=\"opts " + q.typ + "\">" + reihenfolge.map(k => {
+    const o = q.optionen[k], g = gew.has(k);
+    let cls = "neutral", icon = "", label = "Falsche Option, nicht gewählt";
+    if (o.korrekt && g) { cls = "richtig"; icon = "✓"; label = "Richtig gewählt"; }
+    else if (!o.korrekt && g) { cls = "falsch"; icon = "✗"; label = "Falsch gewählt"; }
+    else if (o.korrekt && !g) { cls = "verpasst"; icon = "✓"; label = "Richtig, aber nicht gewählt"; }
+    return "<li><div class=\"opt gesperrt " + cls + "\" data-icon=\"" + icon + "\"><span class=\"mark\" aria-hidden=\"true\">" + icon + "</span><span>" + esc(o.text) + "</span></div>" +
+      "<p class=\"erkl\"><b>" + label + ".</b> " + esc(o.erklaerung) + "</p></li>";
+  }).join("") + "</ul>";
+}
+
+function auswertung(q, gew) {
+  if (istRichtig(q, gew)) return { cls: "ok", text: "Richtig!" };
+  if (q.typ === "single") return { cls: "bad", text: "Leider falsch." };
+  const r = q.optionen.filter((o, k) => o.korrekt && gew.has(k)).length;
+  const alle = q.optionen.filter(o => o.korrekt).length;
+  const f = q.optionen.filter((o, k) => !o.korrekt && gew.has(k)).length;
+  return { cls: "bad", text: "Nicht ganz: " + r + " von " + alle + " richtigen Optionen gewählt" + (f ? ", " + f + " falsche dazu." : ".") };
+}
+
+const quelleHtml = q => "<p class=\"quelle\">Quelle: " + esc(q.quelle) + (q.materialTitel ? " · " + esc(q.materialTitel) : "") + "</p>";
+
+function metaHtml(q) {
+  let h = "<span class=\"badge\">" + esc(q.einheit) + "</span><span class=\"badge\">" + SCHWIERIG[q.schwierigkeit] + "</span>";
+  if (q.beleg === "fachwissen") h += "<span class=\"badge warn\">Antwort nicht direkt aus den Folien</span>";
+  if (q.status === "entwurf") h += "<span class=\"badge warn\">Entwurf, ungeprüft</span>";
+  return "<div class=\"meta\">" + h + "</div>";
+}
+
+/* ---------- Startseite ---------- */
+function zeigeStart() {
+  sitzung = null;
+  if (!faecher.length) {
+    app.innerHTML = "<section class=\"card\"><h1>Willkommen</h1><p>Dir sind noch keine Fächer zugeordnet. Der Admin schaltet sie für dich frei.</p></section>";
+    return;
+  }
+  const karten = faecher.map(tb => {
+    const qs = aktiveFragen(tb), n = qs.length;
+    const bearb = qs.filter(q => fortschritt[q.id]).length;
+    const sub = n ? plural(n, "Frage", "Fragen") + " · " + bearb + " bearbeitet" : "noch keine Fragen";
+    return "<button class=\"tb\" data-tb=\"" + esc(tb) + "\"" + (n ? "" : " aria-disabled=\"true\"") + "><strong>" + esc(tb) + "</strong><span>" + sub + "</span></button>";
+  }).join("");
+  const entwuerfe = [...fragen.values()].some(q => q.status === "entwurf");
+  app.innerHTML =
+    (hinweis ? "<div class=\"banner bad\" role=\"status\">" + esc(hinweis) + "</div>" : "") +
+    (entwuerfe ? "<div class=\"hinweis\">Fragen mit dem Hinweis „Entwurf“ sind noch nicht geprüft. Fehler bitte über „Frage melden“ mitteilen.</div>" : "") +
+    "<h1 class=\"seitentitel\">Fach wählen</h1><div class=\"grid\">" + karten + "</div>" +
+    "<p class=\"fuss\">Dein Lernfortschritt wird in deinem Konto gespeichert und gilt auf allen Geräten. <button class=\"link\" id=\"reset\">Fortschritt zurücksetzen</button></p>";
+  hinweis = "";
+  app.querySelectorAll(".tb").forEach(bt => bt.addEventListener("click", () => { if (bt.getAttribute("aria-disabled") !== "true") zeigeEinstellungen(bt.dataset.tb); }));
+  document.getElementById("reset").addEventListener("click", () => bestaetige("Deinen gesamten Lernfortschritt wirklich löschen?", "Löschen").then(ja => {
+    if (!ja) return;
+    api("zuruecksetzen", {}).then(() => { fortschritt = {}; zeigeStart(); }, err => { hinweis = err.message; zeigeStart(); });
+  }));
+}
+
+/* ---------- Einstellungen ---------- */
+function zeigeEinstellungen(tb) {
+  const qs = aktiveFragen(tb);
+  const einheiten = [...new Set(qs.map(q => q.einheit))].sort((a, b) => a.localeCompare(b, "de", { numeric: true }));
+  const nFalsch = qs.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false).length;
+  const nNeu = qs.filter(q => !fortschritt[q.id]).length;
+  app.innerHTML =
+    "<p><button class=\"link\" id=\"zurueck\">← Alle Fächer</button></p>" +
+    "<section class=\"card\"><h2>" + esc(tb) + "</h2><form id=\"einst\">" +
+    "<fieldset><legend>Einheiten</legend><p class=\"zeile kleintext\" style=\"margin:0 0 4px\"><button type=\"button\" class=\"link\" id=\"alleE\">alle</button><button type=\"button\" class=\"link\" id=\"keineE\">keine</button></p>" + einheiten.map((e, i) =>
+      "<label class=\"wahl\"><input type=\"checkbox\" name=\"einheit\" value=\"" + i + "\" checked><span>" + esc(e) + " <span class=\"kleintext\">(" + qs.filter(q => q.einheit === e).length + ")</span></span></label>").join("") + "</fieldset>" +
+    "<fieldset><legend>Welche Fragen?</legend>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"alle\" checked><span>Alle</span></label>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"falsch\"" + (nFalsch ? "" : " disabled") + "><span>Zuletzt falsch beantwortet <span class=\"kleintext\">(" + nFalsch + ")</span></span></label>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"auswahl\" value=\"neu\"" + (nNeu ? "" : " disabled") + "><span>Noch nie bearbeitet <span class=\"kleintext\">(" + nNeu + ")</span></span></label></fieldset>" +
+    "<fieldset><legend>Modus</legend>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"lernen\" checked><span><b>Lernmodus</b>: Auflösung und Erklärungen nach jeder Frage</span></label>" +
+    "<label class=\"wahl\"><input type=\"radio\" name=\"modus\" value=\"pruefung\"><span><b>Prüfungsmodus</b>: Auswertung erst am Ende</span></label></fieldset>" +
+    "<fieldset><legend><label for=\"anzahl\">Anzahl Fragen</label></legend><select id=\"anzahl\" style=\"width:auto\"><option value=\"5\">5</option><option value=\"10\" selected>10</option><option value=\"20\">20</option><option value=\"0\">Alle</option></select></fieldset>" +
+    "<p class=\"fehlerliste\" id=\"leer\" hidden style=\"padding:0\">Keine passenden Fragen. Bitte die Auswahl ändern.</p>" +
+    "<div class=\"zeile rechts\"><button class=\"btn\" type=\"submit\">Los geht’s</button></div></form></section>";
+  document.getElementById("zurueck").addEventListener("click", zeigeStart);
+  const setzeAlle = v => app.querySelectorAll("input[name=einheit]").forEach(c => { c.checked = v; });
+  document.getElementById("alleE").addEventListener("click", () => setzeAlle(true));
+  document.getElementById("keineE").addEventListener("click", () => setzeAlle(false));
+  document.getElementById("einst").addEventListener("submit", e => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const gewE = new Set(fd.getAll("einheit").map(i => einheiten[+i]));
+    const auswahl = fd.get("auswahl"), modus = fd.get("modus"), anzahl = +document.getElementById("anzahl").value;
+    let pool = qs.filter(q => gewE.has(q.einheit));
+    if (auswahl === "falsch") pool = pool.filter(q => fortschritt[q.id] && fortschritt[q.id].letzte === false);
+    if (auswahl === "neu") pool = pool.filter(q => !fortschritt[q.id]);
+    if (!pool.length) { document.getElementById("leer").hidden = false; return; }
+    pool = mischen(pool);
+    if (anzahl) pool = pool.slice(0, anzahl);
+    starteSitzung(tb, pool, modus);
+  });
+}
+
+/* ---------- Quiz ---------- */
+function starteSitzung(tb, liste, modus) {
+  sitzung = { tb, modus, liste, i: 0, antworten: [], reihenfolge: new Map() };
+  liste.forEach(q => sitzung.reihenfolge.set(q.id, mischen(q.optionen.map((_, k) => k))));
+  zeigeFrage();
+}
+
+function zeigeFrage() {
+  const s = sitzung, q = s.liste[s.i];
+  s.gew = new Set(); s.phase = "antworten";
+  const letzte = s.i === s.liste.length - 1;
+  app.innerHTML =
+    "<div class=\"zeile\" style=\"justify-content:space-between\"><button class=\"link\" id=\"abbruch\">← Abbrechen</button><span class=\"kleintext\">Frage " + (s.i + 1) + " von " + s.liste.length + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</span></div>" +
+    "<div class=\"fortschritt\" role=\"progressbar\" aria-valuemin=\"0\" aria-valuemax=\"" + s.liste.length + "\" aria-valuenow=\"" + s.i + "\"><i style=\"width:" + (100 * s.i / s.liste.length) + "%\"></i></div>" +
+    "<section class=\"card\">" + metaHtml(q) +
+    "<p class=\"frage\" id=\"fragetext\">" + esc(q.frage) + "</p><div id=\"auswertung\"></div>" +
+    "<p class=\"typhinweis\">" + (q.typ === "multi" ? "Mehrere Antworten können richtig sein." : "Genau eine Antwort ist richtig.") + "</p>" +
+    "<div id=\"optionen\"><ul class=\"opts " + q.typ + "\" role=\"" + (q.typ === "multi" ? "group" : "radiogroup") + "\" aria-labelledby=\"fragetext\">" +
+    s.reihenfolge.get(q.id).map(k => "<li><button class=\"opt\" role=\"" + (q.typ === "multi" ? "checkbox" : "radio") + "\" aria-checked=\"false\" data-k=\"" + k + "\"><span class=\"mark\" aria-hidden=\"true\"></span><span>" + esc(q.optionen[k].text) + "</span></button></li>").join("") + "</ul></div>" +
+    "<div id=\"quelle\"></div>" +
+    "<details class=\"melden\"><summary>Frage melden (Fehler, unklar, veraltet)</summary><textarea id=\"meldText\" maxlength=\"2000\" placeholder=\"Was stimmt nicht? Z. B. „Option 2 ist laut Skript auch richtig“\"></textarea><button class=\"btn zweit\" id=\"meldSenden\">Meldung senden</button> <span id=\"meldOk\" class=\"kleintext\" role=\"status\"></span></details>" +
+    "</section>" +
+    "<div class=\"aktionen\"><button class=\"btn\" id=\"haupt\" disabled>" + (s.modus === "lernen" ? "Antwort prüfen" : (letzte ? "Abgeben" : "Weiter")) + "</button></div>";
+
+  document.getElementById("abbruch").addEventListener("click", () => {
+    if (!s.antworten.length) { zeigeStart(); return; }
+    bestaetige("Sitzung abbrechen? Bereits beantwortete Fragen bleiben im Fortschritt gespeichert.", "Abbrechen").then(ja => { if (ja) zeigeStart(); });
+  });
+  app.querySelectorAll("button.opt").forEach(b => b.addEventListener("click", () => waehle(+b.dataset.k)));
+  document.getElementById("haupt").addEventListener("click", hauptAktion);
+  const senden = document.getElementById("meldSenden"), ok = document.getElementById("meldOk");
+  senden.addEventListener("click", () => {
+    const feld = document.getElementById("meldText"), t = feld.value.trim();
+    if (!t) { ok.textContent = "Bitte kurz beschreiben, was nicht stimmt."; return; }
+    senden.disabled = true;
+    api("melden", { id: q.id, text: t }).then(() => {
+      feld.value = "";
+      ok.textContent = "Danke! Die Meldung ist beim Admin angekommen.";
+    }, err => { ok.textContent = "Nicht gesendet: " + err.message; }).finally(() => { senden.disabled = false; });
+  });
+}
+
+function waehle(k) {
+  const s = sitzung, q = s.liste[s.i];
+  if (s.phase !== "antworten") return;
+  if (q.typ === "single") s.gew = new Set([k]);
+  else if (s.gew.has(k)) s.gew.delete(k); else s.gew.add(k);
+  app.querySelectorAll("button.opt").forEach(b => b.setAttribute("aria-checked", String(s.gew.has(+b.dataset.k))));
+  document.getElementById("haupt").disabled = s.gew.size === 0;
+}
+
+function weiter() {
+  const s = sitzung;
+  if (s.i === s.liste.length - 1) zeigeErgebnis();
+  else { s.i++; zeigeFrage(); window.scrollTo(0, 0); }
+}
+
+function hauptAktion() {
+  const s = sitzung, q = s.liste[s.i], h = document.getElementById("haupt");
+  if (s.phase === "fertig") { weiter(); return; }
+  const richtig = istRichtig(q, s.gew);
+  s.antworten.push({ q, gew: new Set(s.gew), richtig });
+  speichereErgebnis(q, richtig);
+  if (s.modus !== "lernen") { weiter(); return; }
+  const a = auswertung(q, s.gew);
+  document.getElementById("optionen").innerHTML = feedbackHtml(q, s.reihenfolge.get(q.id), s.gew);
+  document.getElementById("auswertung").innerHTML = "<div class=\"banner " + a.cls + "\" role=\"status\">" + esc(a.text) + "</div>";
+  document.getElementById("quelle").innerHTML = quelleHtml(q);
+  s.phase = "fertig";
+  h.textContent = s.i === s.liste.length - 1 ? "Zum Ergebnis" : "Nächste Frage";
+  h.focus();
+}
+
+/* ---------- Ergebnis ---------- */
+function zeigeErgebnis() {
+  const s = sitzung, n = s.antworten.length, r = s.antworten.filter(a => a.richtig).length;
+  const proz = Math.round(100 * r / n);
+  const falsche = s.antworten.filter(a => !a.richtig).map(a => a.q);
+  app.innerHTML =
+    "<section class=\"card\"><p class=\"kleintext\">" + esc(s.tb) + " · " + (s.modus === "lernen" ? "Lernmodus" : "Prüfungsmodus") + "</p>" +
+    "<p class=\"score\">" + r + " / " + n + "</p><p class=\"sub\">" + proz + " % richtig" + (proz >= 80 ? ". Sehr gut!" : proz >= 50 ? ". Weiter so!" : ". Die falsch beantworteten Fragen lohnen eine Wiederholung.") + "</p>" +
+    "<div class=\"zeile\" style=\"margin-top:14px\">" + (falsche.length ? "<button class=\"btn\" id=\"wdh\">Falsche wiederholen (" + falsche.length + ")</button>" : "") + "<button class=\"btn zweit\" id=\"start\">Zur Übersicht</button></div></section>" +
+    "<section class=\"card\"><h2>Alle Fragen dieser Runde</h2><ul class=\"liste\">" +
+    s.antworten.map(a => "<li><details><summary><span class=\"icon " + (a.richtig ? "ok\" aria-label=\"richtig\">✓" : "bad\" aria-label=\"falsch\">✗") + "</span><span>" + esc(a.q.frage) + "</span></summary>" +
+      feedbackHtml(a.q, s.reihenfolge.get(a.q.id), a.gew) + quelleHtml(a.q) + "</details></li>").join("") +
+    "</ul></section>";
+  document.getElementById("start").addEventListener("click", zeigeStart);
+  const w = document.getElementById("wdh");
+  if (w) w.addEventListener("click", () => starteSitzung(s.tb, mischen(falsche), "lernen"));
+  window.scrollTo(0, 0);
+}
+
+/* ---------- Tastatur ---------- */
+document.addEventListener("keydown", e => {
+  if (!sitzung || !document.getElementById("haupt") || document.querySelector(".overlay")) return;
+  const tag = (e.target.tagName || "").toLowerCase();
+  if (tag === "textarea" || tag === "input" || tag === "select") return;
+  if (/^[1-6]$/.test(e.key)) {
+    const b = app.querySelectorAll("button.opt")[+e.key - 1];
+    if (b) waehle(+b.dataset.k);
+  } else if (e.key === "Enter" && tag !== "button" && tag !== "summary") {
+    const h = document.getElementById("haupt");
+    if (h && !h.disabled) h.click();
+  }
+});
+
+/* ---------- Start ---------- */
+api("start").then(d => {
+  csrf = d.csrf || csrf;
+  faecher = d.faecher || [];
+  (d.fragen || []).forEach(q => fragen.set(q.id, q));
+  fortschritt = d.fortschritt || {};
+  zeigeStart();
+}, err => {
+  app.innerHTML = "<div class=\"banner bad\" role=\"alert\">Fragen konnten nicht geladen werden: " + esc(err.message) + "</div>";
+});
+})();

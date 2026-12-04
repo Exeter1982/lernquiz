@@ -1,0 +1,47 @@
+# Lädt den Ordner web/ per FTPS auf den Webspace, sobald sich darin etwas ändert.
+# Zugangsdaten trägst du selbst unter GitHub → Settings → Secrets and variables → Actions ein:
+#   FTP_SERVER      z. B. der FTP-Server aus dem Netcup-Panel
+#   FTP_USERNAME    FTP-Benutzer
+#   FTP_PASSWORD    FTP-Passwort
+#   FTP_ZIELORDNER  Zielordner mit / am Ende, z. B. /httpdocs/lernquiz/
+# Ohne diese Angaben wird nichts hochgeladen.
+name: Webversion hochladen
+
+on:
+  push:
+    branches: [main]
+    paths: ["web/**", ".github/workflows/deploy.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  hochladen:
+    runs-on: ubuntu-latest
+    env:
+      BEREIT: ${{ secrets.FTP_SERVER != '' && secrets.FTP_ZIELORDNER != '' }}
+    steps:
+      - name: Zugangsdaten prüfen
+        if: env.BEREIT != 'true'
+        run: echo "::notice::FTP-Zugangsdaten fehlen (Settings → Secrets and variables → Actions). Es wurde nichts hochgeladen."
+
+      - uses: actions/checkout@v4
+        if: env.BEREIT == 'true'
+
+      - name: Per FTPS hochladen
+        if: env.BEREIT == 'true'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./web/
+          server-dir: ${{ secrets.FTP_ZIELORDNER }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            inc/config.php
+            daten/sitzungen/**
