@@ -516,7 +516,7 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
         . '<meta name="robots" content="noindex, nofollow">'
         . (isset($optionen['csrf']) ? '<meta name="csrf" content="' . h($optionen['csrf']) . '">' : '')
         . '<title>' . h($titel) . ' · Lernquiz</title>'
-        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=2"></head><body>';
+        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=3"></head><body>';
     echo '<header class="leiste"><div class="leiste-innen"><a class="marke" href="' . h($b) . '">Lernquiz</a>';
     if ($u) {
         echo '<nav class="nav" aria-label="Hauptmenü">';
@@ -538,6 +538,8 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
 function lq_fuss(array $skripte = []): void
 {
     echo '</main>';
+    echo '<footer class="fuss"><a href="https://sr-gesundheit.de/impressum/">Impressum</a>'
+        . '<a href="https://sr-gesundheit.de/datenschutz/#lernquiz">Datenschutz</a></footer>';
     foreach ($skripte as $s) {
         echo '<script src="' . h(lq_basis_pfad() . $s) . '"></script>';
     }
