@@ -32,14 +32,30 @@
           "text": "Steuervermeidung",
           "korrekt": false,
           "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Marktführerschaft",
+          "korrekt": false,
+          "erklaerung": "Bedarfswirtschaftliche Betriebe dienen der Daseinsvorsorge."
+        },
+        {
+          "text": "Kapitalrendite",
+          "korrekt": false,
+          "erklaerung": "Non-Profit-Betriebe dienen der Daseinsvorsorge, nicht der Rendite."
+        },
+        {
+          "text": "Börsengang",
+          "korrekt": false,
+          "erklaerung": "Zweck ist die Daseinsvorsorge."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-002",
@@ -66,14 +82,25 @@
           "text": "Controlling",
           "korrekt": false,
           "erklaerung": "Es informiert die Entscheidungsträger:innen."
+        },
+        {
+          "text": "Finanzwirtschaft",
+          "korrekt": false,
+          "erklaerung": "Finanzwirtschaft beschafft und verwendet Geld; Mengen, Zeit und Ort der Mittel regelt die Materialwirtschaft."
+        },
+        {
+          "text": "Marketing",
+          "korrekt": false,
+          "erklaerung": "Marketing gestaltet Beziehungen zu Märkten und Stakeholdern."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-003",
@@ -100,14 +127,30 @@
           "text": "Betriebsweite Themen wie Nachhaltigkeit gestalten",
           "korrekt": false,
           "erklaerung": "Das ist Querschnittsmanagement."
+        },
+        {
+          "text": "Die Leistungen für die Nutzer:innen selbst erbringen",
+          "korrekt": false,
+          "erklaerung": "Das ist Leistungserstellung; Controlling informiert die Entscheidungsträger:innen."
+        },
+        {
+          "text": "Das Personal einstellen, einarbeiten und regelmäßig weiterbilden",
+          "korrekt": false,
+          "erklaerung": "Das ist Personalwirtschaft, nicht Controlling."
+        },
+        {
+          "text": "Reinigungsmittel und Lebensmittel günstig und rechtzeitig einkaufen",
+          "korrekt": false,
+          "erklaerung": "Das ist Materialwirtschaft, nicht Controlling."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-004",
@@ -134,14 +177,30 @@
           "text": "Sie werden immer vollständig vom Bund finanziert",
           "korrekt": false,
           "erklaerung": "Es gibt eine Mischung aus Quellen."
+        },
+        {
+          "text": "Sie dürfen keine Kredite aufnehmen und keine Rücklagen bilden",
+          "korrekt": false,
+          "erklaerung": "Besonders ist, dass wegen der Daseinsvorsorge verschiedene Akteure Einfluss nehmen."
+        },
+        {
+          "text": "Sie finanzieren sich vor allem über Spenden aus dem Ausland",
+          "korrekt": false,
+          "erklaerung": "Besonders ist, dass verschiedene Akteure Einfluss auf die Finanzierung nehmen."
+        },
+        {
+          "text": "Sie werden allein von den Krankenkassen bezahlt",
+          "korrekt": false,
+          "erklaerung": "Es gibt mehrere Geldgeber; deshalb nehmen verschiedene Akteure Einfluss."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-005",
@@ -173,14 +232,25 @@
           "text": "Studierende zahlen über Semesterbeiträge mit",
           "korrekt": false,
           "erklaerung": "Das gilt für Studierendenwerke."
+        },
+        {
+          "text": "Der Bund zahlt jedem Heim einen festen Gewinnzuschlag",
+          "korrekt": false,
+          "erklaerung": "Pflegeheime werden über Pflegeversicherung, Eigenanteil und ggf. Investitionsmittel finanziert."
+        },
+        {
+          "text": "Pflegeheime finanzieren sich ausschließlich über Spenden",
+          "korrekt": false,
+          "erklaerung": "Die Hauptquellen sind Pflegeversicherung und Eigenanteile der Bewohner:innen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-006",
@@ -207,14 +277,25 @@
           "text": "Aus Eigenmitteln der Träger",
           "korrekt": false,
           "erklaerung": "Sie sind nur ein Teil der Mischfinanzierung."
+        },
+        {
+          "text": "Aus der Krankenversicherung",
+          "korrekt": false,
+          "erklaerung": "Kitas werden überwiegend aus öffentlichen Mitteln finanziert."
+        },
+        {
+          "text": "Aus Spenden von Unternehmen",
+          "korrekt": false,
+          "erklaerung": "Kitas werden überwiegend aus öffentlichen Mitteln finanziert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-007",
@@ -241,14 +322,25 @@
           "text": "Global Footprint Network",
           "korrekt": false,
           "erklaerung": "Es berechnet den Earth Overshoot Day."
+        },
+        {
+          "text": "Kyoto-Protokoll (1997)",
+          "korrekt": false,
+          "erklaerung": "Das Kyoto-Protokoll regelt Treibhausgase; die Definition stammt aus dem Brundtland-Bericht."
+        },
+        {
+          "text": "Pariser Klimaabkommen (2015)",
+          "korrekt": false,
+          "erklaerung": "Die bekannte Definition stammt aus dem Brundtland-Bericht von 1987."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-008",
@@ -275,14 +367,30 @@
           "text": "Den Tag, an dem alle Rohstoffe der Erde erschöpft sind",
           "korrekt": false,
           "erklaerung": "Es geht um das jährlich regenerierbare Budget."
+        },
+        {
+          "text": "Den Tag, an dem weltweit am meisten Strom verbraucht wird",
+          "korrekt": false,
+          "erklaerung": "Er markiert den Tag, an dem die jährlich regenerierbaren Ressourcen verbraucht sind."
+        },
+        {
+          "text": "Den Tag, an dem die Erde der Sonne am nächsten steht",
+          "korrekt": false,
+          "erklaerung": "Das ist ein astronomisches Datum, kein Maß für Ressourcenverbrauch."
+        },
+        {
+          "text": "Den Tag, an dem die Weltbevölkerung um eine Milliarde gewachsen ist",
+          "korrekt": false,
+          "erklaerung": "Er markiert den Tag, an dem die jährlich regenerierbaren Ressourcen verbraucht sind."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-009",
@@ -314,14 +422,25 @@
           "text": "Vorrang der heutigen vor künftigen Generationen",
           "korrekt": false,
           "erklaerung": "Künftige Generationen sollen nicht gefährdet werden."
+        },
+        {
+          "text": "Ausbeutung von Ressourcen ohne Rücksicht auf Ökosysteme",
+          "korrekt": false,
+          "erklaerung": "Nachhaltige Entwicklung erkennt den Eigenwert von Ökosystemen an."
+        },
+        {
+          "text": "Natur hat nur einen Wert, wenn sie Gewinn bringt",
+          "korrekt": false,
+          "erklaerung": "Zu den Grundsätzen gehört der intrinsische Eigenwert von Ökosystemen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-010",
@@ -353,14 +472,25 @@
           "text": "Behörden sollen beim Einkauf vor allem auf den Preis achten",
           "korrekt": false,
           "erklaerung": "Sie sollen nachhaltige Produkte bevorzugen."
+        },
+        {
+          "text": "Mehr Einwegverpackungen einsetzen",
+          "korrekt": false,
+          "erklaerung": "SDG 12 will Abfälle vermeiden, nicht vermehren."
+        },
+        {
+          "text": "Lebensmittelabfälle verdoppeln",
+          "korrekt": false,
+          "erklaerung": "SDG 12 will Nahrungsmittelverschwendung verringern."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-011",
@@ -392,14 +522,25 @@
           "text": "Sie wirken nicht auf Privathaushalte",
           "korrekt": false,
           "erklaerung": "Sie geben Impulse und haben Ausstrahlungskraft."
+        },
+        {
+          "text": "Sie verbrauchen grundsätzlich mehr Ressourcen als Privathaushalte",
+          "korrekt": false,
+          "erklaerung": "Genannt wird das Gegenteil: Sie können ressourcenschonender produzieren."
+        },
+        {
+          "text": "Sie erreichen nur sehr wenige Menschen",
+          "korrekt": false,
+          "erklaerung": "Sie erreichen eine große Zahl von Konsument:innen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-012",
@@ -426,14 +567,25 @@
           "text": "Entsorgung und Resteverwertung",
           "korrekt": false,
           "erklaerung": "Das ist der letzte Schritt."
+        },
+        {
+          "text": "Nutzung des Produkts",
+          "korrekt": false,
+          "erklaerung": "Die Nutzung kommt nach dem Kauf; am Anfang steht die Bedürfnisreflexion."
+        },
+        {
+          "text": "Preisvergleich im Geschäft",
+          "korrekt": false,
+          "erklaerung": "Der Preisvergleich gehört zur Informationssuche; zuerst kommt die Bedürfnisreflexion."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 41",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-013",
@@ -499,14 +651,25 @@
           "text": "Recht auf Rückgabe jeder Ware ohne Grund",
           "korrekt": false,
           "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Recht auf jährliche Preissenkungen",
+          "korrekt": false,
+          "erklaerung": "Das gehört nicht zu den fünf Grundrechten der Verbraucher:innen."
+        },
+        {
+          "text": "Recht auf einen festen Rabatt bei jedem Einkauf",
+          "korrekt": false,
+          "erklaerung": "Das gehört nicht zu den fünf Grundrechten der Verbraucher:innen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 49",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-015",
@@ -533,14 +696,20 @@
           "text": "Partizipation",
           "korrekt": false,
           "erklaerung": "Demokratisierung von Entscheidungsprozessen."
+        },
+        {
+          "text": "Kompensation",
+          "korrekt": false,
+          "erklaerung": "Kompensation gleicht Folgen nur aus; weniger konsumieren ist Suffizienz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 61",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-016",
@@ -567,14 +736,30 @@
           "text": "Mehr Menschen an Entscheidungen beteiligen",
           "korrekt": false,
           "erklaerung": "Das ist Partizipation."
+        },
+        {
+          "text": "Ausgleich von Emissionen durch Zahlungen an Klimaprojekte",
+          "korrekt": false,
+          "erklaerung": "Das ist Kompensation; Konsistenz heißt Anpassung an natürliche Kreisläufe."
+        },
+        {
+          "text": "Verzicht auf jede Form von Technik im Haushalt",
+          "korrekt": false,
+          "erklaerung": "Konsistenz meint naturverträgliche Stoffkreisläufe, keinen Verzicht auf Technik."
+        },
+        {
+          "text": "Gleiche Preise für alle Produkte in allen Ländern der Welt",
+          "korrekt": false,
+          "erklaerung": "Konsistenz meint die Anpassung an natürliche Kreisläufe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 61",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-017",
@@ -601,14 +786,25 @@
           "text": "„Mehr Geld – mehr Konsum“",
           "korrekt": false,
           "erklaerung": "Das Dilemma steigender Einkommen."
+        },
+        {
+          "text": "„Verzicht macht glücklich“",
+          "korrekt": false,
+          "erklaerung": "Bilharz beschreibt das Dilemma mit „Weniger ist schwer“."
+        },
+        {
+          "text": "„Teilen statt besitzen“",
+          "korrekt": false,
+          "erklaerung": "Bilharz beschreibt das Dilemma mit „Weniger ist schwer“."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 62",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v08-018",
@@ -635,14 +831,25 @@
           "text": "Rund 140 kWh statt rund 22 kWh",
           "korrekt": false,
           "erklaerung": "Das sind die CO2-Emissionen in kg."
+        },
+        {
+          "text": "Rund 35 kWh statt rund 228 kWh",
+          "korrekt": false,
+          "erklaerung": "Vertauscht: Der Energiefresser-Haushalt braucht rund 228 kWh, der Sparhaushalt rund 35 kWh."
+        },
+        {
+          "text": "Rund 500 kWh statt rund 35 kWh",
+          "korrekt": false,
+          "erklaerung": "Der Energiefresser-Haushalt braucht rund 228 kWh."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 57",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

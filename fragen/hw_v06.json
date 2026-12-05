@@ -37,14 +37,25 @@
           "text": "Ihre Qualität lässt sich vorab leicht messen",
           "korrekt": false,
           "erklaerung": "Gerade die Qualität ist bei Dienstleistungen schwer erfassbar."
+        },
+        {
+          "text": "Sie lässt sich auf Vorrat produzieren",
+          "korrekt": false,
+          "erklaerung": "Dienstleistungen sind nicht lagerfähig."
+        },
+        {
+          "text": "Sie wird ohne Beteiligung der Kund:innen erstellt",
+          "korrekt": false,
+          "erklaerung": "Kund:innen sind an der Erstellung beteiligt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-002",
@@ -71,14 +82,30 @@
           "text": "Eine Leistung wird nur einmal erbracht und nie wiederholt",
           "korrekt": false,
           "erklaerung": "Gemeint ist die Gleichzeitigkeit von Produktion und Konsum."
+        },
+        {
+          "text": "Eine Leistung wird an einem Ort erstellt und woanders verbraucht",
+          "korrekt": false,
+          "erklaerung": "Uno actu heißt: Erstellung und Abgabe fallen zeitlich zusammen."
+        },
+        {
+          "text": "Die Leistung wird vorab produziert und später verkauft",
+          "korrekt": false,
+          "erklaerung": "Beim Uno-actu-Prinzip fallen Erstellung und Abgabe zusammen."
+        },
+        {
+          "text": "Jede Kundin erhält genau eine Leistung pro Auftrag",
+          "korrekt": false,
+          "erklaerung": "Uno actu bezieht sich auf das Zusammenfallen von Erstellung und Abgabe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-003",
@@ -105,14 +132,30 @@
           "text": "Eigentumswechsel an der Wäsche",
           "korrekt": false,
           "erklaerung": "Den gibt es bei Dienstleistungen nicht."
+        },
+        {
+          "text": "Lagerfähigkeit der Dienstleistung",
+          "korrekt": false,
+          "erklaerung": "Dienstleistungen sind nicht lagerfähig; hier bringt die Kundin ein Objekt ein."
+        },
+        {
+          "text": "Standardisierung der Leistung",
+          "korrekt": false,
+          "erklaerung": "Dass die Kundin ihre Wäsche einbringt, zeigt die Integration des externen Faktors."
+        },
+        {
+          "text": "Transportfähigkeit der Leistung",
+          "korrekt": false,
+          "erklaerung": "Die Wäsche ist der externe Faktor, den die Kundin einbringt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-004",
@@ -139,14 +182,30 @@
           "text": "Sie ist lagerfähig und transportierbar",
           "korrekt": false,
           "erklaerung": "Dienstleistungen sind nicht lagerfähig."
+        },
+        {
+          "text": "Sie wird ausschließlich gegen Bezahlung erbracht",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist, worauf sich die Leistung bezieht: auf die Person, nicht auf ein Objekt."
+        },
+        {
+          "text": "Sie bezieht sich auf Gebäude, Wäsche oder Geräte",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt sachbezogene Dienstleistungen."
+        },
+        {
+          "text": "Sie ist immer günstiger als eine sachbezogene Dienstleistung",
+          "korrekt": false,
+          "erklaerung": "Der Unterschied liegt im Bezug auf Person oder Objekt, nicht im Preis."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-005",
@@ -178,14 +237,25 @@
           "text": "Die Mitwirkung der Nutzer:innen spielt keine Rolle",
           "korrekt": false,
           "erklaerung": "Ihre Mitwirkung beeinflusst das Ergebnis."
+        },
+        {
+          "text": "Sie richten sich nur an Kinder und Jugendliche",
+          "korrekt": false,
+          "erklaerung": "Sie umfassen alle Lebensphasen."
+        },
+        {
+          "text": "Sie umfassen nur einmalige Leistungen ohne Wiederholung",
+          "korrekt": false,
+          "erklaerung": "Sie umfassen gerade wiederkehrendes Kümmern und Versorgen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-006",
@@ -212,14 +282,25 @@
           "text": "In einem Hotel",
           "korrekt": false,
           "erklaerung": "Unterkunft und Verpflegung sind dort die Hauptleistung."
+        },
+        {
+          "text": "In einem Restaurant",
+          "korrekt": false,
+          "erklaerung": "Im Restaurant ist die Verpflegung die Hauptleistung."
+        },
+        {
+          "text": "In einer Betriebskantine",
+          "korrekt": false,
+          "erklaerung": "In der Kantine ist die Verpflegung die Hauptleistung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-007",
@@ -251,14 +332,25 @@
           "text": "Verwaltung",
           "korrekt": false,
           "erklaerung": "Verwaltung ist ein eigener Leistungsbereich."
+        },
+        {
+          "text": "Rechtsberatung",
+          "korrekt": false,
+          "erklaerung": "Rechtsberatung ist keine hauswirtschaftliche Leistung."
+        },
+        {
+          "text": "Schulunterricht",
+          "korrekt": false,
+          "erklaerung": "Unterricht ist keine hauswirtschaftliche Leistung."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-008",
@@ -285,14 +377,25 @@
           "text": "Als Versorgungsfelder",
           "korrekt": false,
           "erklaerung": "Ein Versorgungsfeld ist eine regionale Versorgungsstruktur."
+        },
+        {
+          "text": "Als Privathaushalte",
+          "korrekt": false,
+          "erklaerung": "Privathaushalte sind die andere Art von Haushalt; Betriebe hießen traditionell Großhaushalte."
+        },
+        {
+          "text": "Als Mehrpersonenhaushalte",
+          "korrekt": false,
+          "erklaerung": "Mehrpersonenhaushalt ist ein Begriff der Haushaltsstatistik, keine Bezeichnung für Betriebe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-009",
@@ -319,14 +422,25 @@
           "text": "Einrichtungen der Behindertenhilfe (rund 7.300)",
           "korrekt": false,
           "erklaerung": "Deutlich weniger als Kitas."
+        },
+        {
+          "text": "Jugendherbergen (rund 450 Einrichtungen)",
+          "korrekt": false,
+          "erklaerung": "Mit rund 60.700 Einrichtungen ist die Kindertagesbetreuung am häufigsten."
+        },
+        {
+          "text": "Stationäre Hospize (rund 260 Einrichtungen)",
+          "korrekt": false,
+          "erklaerung": "Mit rund 60.700 Einrichtungen ist die Kindertagesbetreuung am häufigsten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-010",
@@ -353,14 +467,25 @@
           "text": "Sie hat sich verdoppelt",
           "korrekt": false,
           "erklaerung": "Sie ist gesunken."
+        },
+        {
+          "text": "Sie hat sich halbiert",
+          "korrekt": false,
+          "erklaerung": "Sie ist von 2.240 auf 1.874 gesunken, also um etwa ein Sechstel."
+        },
+        {
+          "text": "Sie ist auf unter 1.000 gesunken",
+          "korrekt": false,
+          "erklaerung": "Sie ist von 2.240 auf 1.874 gesunken."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-011",
@@ -392,14 +517,25 @@
           "text": "Sie stehen unter keinem Kostendruck",
           "korrekt": false,
           "erklaerung": "Kosten müssen sachlich, politisch und gegenüber Nutzer:innen gerechtfertigt werden."
+        },
+        {
+          "text": "Sie sind nur für wohlhabende Menschen zugänglich",
+          "korrekt": false,
+          "erklaerung": "Als Teil der Daseinsvorsorge sind sie für alle da."
+        },
+        {
+          "text": "Sie haben keinen Einfluss auf den Arbeitsmarkt",
+          "korrekt": false,
+          "erklaerung": "Sie sind ein Wirtschaftsfaktor mit steigendem Bedarf."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-012",
@@ -426,14 +562,30 @@
           "text": "Kostensenkung und Standardisierung",
           "korrekt": false,
           "erklaerung": "Diese Ziele stehen nicht auf der Folie."
+        },
+        {
+          "text": "Repräsentation und Prestige",
+          "korrekt": false,
+          "erklaerung": "Ziele sind Zufriedenheit und Lebensqualität der Menschen."
+        },
+        {
+          "text": "Vollauslastung und Wachstum",
+          "korrekt": false,
+          "erklaerung": "Ziele sind Zufriedenheit und Lebensqualität der Menschen."
+        },
+        {
+          "text": "Selbstversorgung und Autarkie",
+          "korrekt": false,
+          "erklaerung": "Ziele sind Zufriedenheit und Lebensqualität der Menschen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 46",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-013",
@@ -460,14 +612,30 @@
           "text": "Durch staatliche Anordnung in jeder Gemeinde",
           "korrekt": false,
           "erklaerung": "Sie entstehen durch Bedarf, Nachfrage und Finanzierung."
+        },
+        {
+          "text": "Durch Heirat und Gründung einer Familie",
+          "korrekt": false,
+          "erklaerung": "So entstehen Privathaushalte; Betriebe entstehen durch Bedarf, Nachfrage und Finanzierung."
+        },
+        {
+          "text": "Durch Zufall, ohne Bedarf und ohne Finanzierung",
+          "korrekt": false,
+          "erklaerung": "Betriebe entstehen gerade durch Bedarf, Nachfrage und Finanzierung."
+        },
+        {
+          "text": "Durch Erbschaft eines Hauses mit großem Garten",
+          "korrekt": false,
+          "erklaerung": "Betriebe entstehen durch Bedarf, Nachfrage und Finanzierung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 48",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v06-014",
@@ -494,14 +662,30 @@
           "text": "Artikel 6",
           "korrekt": false,
           "erklaerung": "Er schützt Ehe und Familie."
+        },
+        {
+          "text": "Artikel 2",
+          "korrekt": false,
+          "erklaerung": "Artikel 2 schützt die freie Entfaltung der Persönlichkeit."
+        },
+        {
+          "text": "Artikel 5",
+          "korrekt": false,
+          "erklaerung": "Artikel 5 schützt die Meinungsfreiheit."
+        },
+        {
+          "text": "Artikel 14",
+          "korrekt": false,
+          "erklaerung": "Artikel 14 schützt das Eigentum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 50",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Artikel 1, 3 und 6 GG als Distraktoren aus allgemeinem Wissen."
     },
     {
@@ -534,14 +718,25 @@
           "text": "Verzicht auf jede Wertorientierung",
           "korrekt": false,
           "erklaerung": "Wertorientierung gilt als unabdingbar."
+        },
+        {
+          "text": "Mehr Einwegverpackungen",
+          "korrekt": false,
+          "erklaerung": "Mehr Einweg verstärkt ökologische Probleme, statt sie zu lösen."
+        },
+        {
+          "text": "Werbung für mehr Konsum",
+          "korrekt": false,
+          "erklaerung": "Mehr Konsum ist kein Ansatzpunkt gegen ökologische Herausforderungen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 51",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

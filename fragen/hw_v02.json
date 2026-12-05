@@ -32,14 +32,30 @@
           "text": "Als reine Ausführung von Tätigkeiten ohne Planungsaufgaben",
           "korrekt": false,
           "erklaerung": "Sie umfasst Ausführung und Management."
+        },
+        {
+          "text": "Als Aufgabe des Staates, die Bevölkerung mit Lebensmitteln zu beliefern",
+          "korrekt": false,
+          "erklaerung": "Alltagsversorgung ist ein Handlungsfeld mit dem Ziel der Lebenserhaltung und Lebensqualität, keine staatliche Belieferung."
+        },
+        {
+          "text": "Als Freizeitbeschäftigung ohne Ziel, die nur dem eigenen Vergnügen dient",
+          "korrekt": false,
+          "erklaerung": "Alltagsversorgung hat ein Ziel: Lebenserhaltung und Lebensqualität."
+        },
+        {
+          "text": "Als Tätigkeit, die ausschließlich in Betrieben der Gemeinschaftsverpflegung stattfindet",
+          "korrekt": false,
+          "erklaerung": "Alltagsversorgung findet in privaten Haushalten und in Betrieben statt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-002",
@@ -71,14 +87,25 @@
           "text": "Sie umfasst nur die Ausführung, kein Management",
           "korrekt": false,
           "erklaerung": "Laut Folie werden Management und Ausführung benötigt."
+        },
+        {
+          "text": "Sie richtet sich nur auf die Verpflegung, nicht auf Wohnen oder Betreuung",
+          "korrekt": false,
+          "erklaerung": "Zur Alltagsversorgung gehören auch Wohnen und Betreuung."
+        },
+        {
+          "text": "Sie wird ausschließlich von bezahlten Fachkräften erbracht",
+          "korrekt": false,
+          "erklaerung": "Sie findet auch unbezahlt in privaten Haushalten statt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-003",
@@ -105,14 +132,30 @@
           "text": "Sparsamkeit, Fleiß und Pflichterfüllung im Haushalt",
           "korrekt": false,
           "erklaerung": "Das sind Tugenden, nicht die Ziele auf der Folie."
+        },
+        {
+          "text": "Kostensenkung, Zeitersparnis und Technisierung des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Die Ziele sind Lebenserhaltung, Persönlichkeitsentfaltung und Kultur des Zusammenlebens."
+        },
+        {
+          "text": "Selbstversorgung, Unabhängigkeit vom Markt und Vorratshaltung",
+          "korrekt": false,
+          "erklaerung": "Die Ziele sind Lebenserhaltung, Persönlichkeitsentfaltung und Kultur des Zusammenlebens."
+        },
+        {
+          "text": "Repräsentation, sozialer Aufstieg und Vermögensbildung der Familie",
+          "korrekt": false,
+          "erklaerung": "Die Ziele sind Lebenserhaltung, Persönlichkeitsentfaltung und Kultur des Zusammenlebens."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-004",
@@ -139,14 +182,30 @@
           "text": "Öffentliche Güter wie Wasser- und Energieversorgung",
           "korrekt": false,
           "erklaerung": "Das ist Daseinsvorsorge."
+        },
+        {
+          "text": "Nur ehrenamtliche Tätigkeiten in Vereinen und Kirchengemeinden",
+          "korrekt": false,
+          "erklaerung": "Care-Arbeit umfasst alle Tätigkeiten der Alltagsversorgung, bezahlt oder unbezahlt."
+        },
+        {
+          "text": "Nur die Betreuung von Kindern in Kitas und Ganztagsschulen",
+          "korrekt": false,
+          "erklaerung": "Kinderbetreuung ist nur ein Teil; Care-Arbeit umfasst die gesamte Alltagsversorgung."
+        },
+        {
+          "text": "Nur technische Tätigkeiten wie Reparaturen an Haushaltsgeräten",
+          "korrekt": false,
+          "erklaerung": "Care-Arbeit umfasst alle Tätigkeiten der Alltagsversorgung, bezahlt oder unbezahlt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-005",
@@ -173,14 +232,30 @@
           "text": "Erwerbsarbeit bzw. sozialversicherte Beschäftigung",
           "korrekt": false,
           "erklaerung": "Gemeint ist gerade die unbezahlte Arbeit."
+        },
+        {
+          "text": "Freiwilligenarbeit bzw. bürgerschaftliches Engagement",
+          "korrekt": false,
+          "erklaerung": "Das ist Engagement außerhalb des Haushalts; im Haushalt heißt es Haushalts- und Familienarbeit."
+        },
+        {
+          "text": "Lohnarbeit bzw. marktvermittelte Produktionsarbeit",
+          "korrekt": false,
+          "erklaerung": "Lohnarbeit ist bezahlt; gefragt ist die unbezahlte Arbeit im Haushalt."
+        },
+        {
+          "text": "Schattenwirtschaft bzw. Schwarzarbeit im Haushalt",
+          "korrekt": false,
+          "erklaerung": "Schwarzarbeit ist bezahlte, nicht angemeldete Arbeit, keine unbezahlte Familienarbeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-006",
@@ -212,14 +287,25 @@
           "text": "Private Haushalte sind auf öffentliche Infrastruktur nicht angewiesen",
           "korrekt": false,
           "erklaerung": "Laut Folie sind private Haushalte und DLBPV darauf angewiesen."
+        },
+        {
+          "text": "Daseinsvorsorge ist ein rein privatwirtschaftlicher Begriff ohne politischen Bezug",
+          "korrekt": false,
+          "erklaerung": "Daseinsvorsorge ist rechtlich und politisch geprägt."
+        },
+        {
+          "text": "Zur Daseinsvorsorge gehören vor allem Freizeitangebote wie Kinos und Freizeitparks",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist grundlegende Infrastruktur wie Energie, Wasser und Verkehr."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-007",
@@ -246,14 +332,30 @@
           "text": "Eine gesellschaftliche Norm, an der sich Haushalte orientieren",
           "korrekt": false,
           "erklaerung": "Normen sind Orientierungen, keine Bedürfnisse."
+        },
+        {
+          "text": "Eine Kaufentscheidung, die nach einem Preisvergleich fällt",
+          "korrekt": false,
+          "erklaerung": "Ein Bedürfnis ist das Gefühl eines Mangels, keine Kaufentscheidung."
+        },
+        {
+          "text": "Ein Gut, das auf dem Markt knapp und deshalb teuer ist",
+          "korrekt": false,
+          "erklaerung": "Ein Bedürfnis ist ein Mangelgefühl, kein knappes Gut."
+        },
+        {
+          "text": "Die Zufriedenheit, die nach dem Konsum eines Gutes eintritt",
+          "korrekt": false,
+          "erklaerung": "Das ist die Befriedigung, nicht das Bedürfnis selbst."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-008",
@@ -280,14 +382,30 @@
           "text": "Sie entstehen nur durch Marketing und Werbung",
           "korrekt": false,
           "erklaerung": "Marketing kann Bedürfnisse wecken, definiert aber keine Wachstumsbedürfnisse."
+        },
+        {
+          "text": "Sie betreffen nur Hunger, Durst und Schlaf",
+          "korrekt": false,
+          "erklaerung": "Hunger, Durst und Schlaf sind Grund- bzw. Defizitbedürfnisse."
+        },
+        {
+          "text": "Sie verschwinden mit zunehmendem Alter vollständig",
+          "korrekt": false,
+          "erklaerung": "Wachstumsbedürfnisse können nie vollständig gestillt werden, auch nicht im Alter."
+        },
+        {
+          "text": "Sie lassen sich durch Geld vollständig erfüllen",
+          "korrekt": false,
+          "erklaerung": "Wachstumsbedürfnisse können niemals vollständig gestillt werden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-009",
@@ -314,14 +432,20 @@
           "text": "Sicherheitsbedürfnisse",
           "korrekt": false,
           "erklaerung": "Dazu gehören gewohnte, sichere Lebensmittel und eine Tagesstruktur."
+        },
+        {
+          "text": "Physiologische Bedürfnisse",
+          "korrekt": false,
+          "erklaerung": "Lob stillt keine körperlichen Bedürfnisse wie Hunger oder Durst."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-010",
@@ -353,14 +477,25 @@
           "text": "Hunger und Durst – Sicherheitsbedürfnisse",
           "korrekt": false,
           "erklaerung": "Hunger und Durst sind physiologische Bedürfnisse."
+        },
+        {
+          "text": "Anerkennung für gutes Kochen – physiologische Bedürfnisse",
+          "korrekt": false,
+          "erklaerung": "Anerkennung gehört zur Stufe Wertschätzung, nicht zu den physiologischen Bedürfnissen."
+        },
+        {
+          "text": "Hunger und Durst – Selbstverwirklichung",
+          "korrekt": false,
+          "erklaerung": "Hunger und Durst sind physiologische Bedürfnisse."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-011",
@@ -392,14 +527,25 @@
           "text": "Bedürfnisse bauen wie eine Pyramide aufeinander auf",
           "korrekt": false,
           "erklaerung": "Das ist Maslows Modell; Max-Neef kennt keine Hierarchie."
+        },
+        {
+          "text": "Die Bedürfnisse sind unbegrenzt und wachsen ständig",
+          "korrekt": false,
+          "erklaerung": "Max-Neef sieht die Bedürfnisse als begrenzt, wenige und klassifizierbar."
+        },
+        {
+          "text": "Die Bedürfnisse unterscheiden sich von Kultur zu Kultur grundlegend",
+          "korrekt": false,
+          "erklaerung": "Nach Max-Neef sind die Bedürfnisse für alle Kulturen gleich, nur die Befriedigung unterscheidet sich."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-012",
@@ -426,14 +572,25 @@
           "text": "Einschränkender Befriediger",
           "korrekt": false,
           "erklaerung": "Er befriedigt ein Bedürfnis, schränkt dabei aber andere ein."
+        },
+        {
+          "text": "Zerstörerischer Befriediger",
+          "korrekt": false,
+          "erklaerung": "Zerstörerische Befriediger verhindern auf Dauer die Befriedigung von Bedürfnissen; gemeinsames Kochen stillt mehrere zugleich."
+        },
+        {
+          "text": "Neutraler Befriediger",
+          "korrekt": false,
+          "erklaerung": "Wer mehrere Bedürfnisse zugleich stillt, ist ein synergetischer Befriediger."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-013",
@@ -460,14 +617,30 @@
           "text": "Die subjektive Wahrnehmung der eigenen Stellung im Leben",
           "korrekt": false,
           "erklaerung": "Das ist Lebensqualität nach WHO."
+        },
+        {
+          "text": "Die Güter, die ein Haushalt tatsächlich auf dem Markt gekauft hat",
+          "korrekt": false,
+          "erklaerung": "Bedarfe sind auf Güter ausgerichtete Bedürfnisse, nicht die schon gekauften Güter."
+        },
+        {
+          "text": "Unbewusste Wünsche, die erst durch Werbung entstanden sind",
+          "korrekt": false,
+          "erklaerung": "Bedarfe sind Bedürfnisse, die sich auf bestimmte Sach- und Dienstleistungen richten."
+        },
+        {
+          "text": "Die Ausgaben eines Haushalts für Miete, Energie und Versicherungen",
+          "korrekt": false,
+          "erklaerung": "Ausgaben sind keine Bedarfe; Bedarfe sind auf Güter gerichtete Bedürfnisse."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 34",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-014",
@@ -499,14 +672,25 @@
           "text": "Sie sind unabhängig von Sozialisation und Gewohnheiten",
           "korrekt": false,
           "erklaerung": "Sie hängen von Sozialisation, Gewohnheiten und Normen ab."
+        },
+        {
+          "text": "Sie sind bei allen Menschen in jeder Lage gleich stark",
+          "korrekt": false,
+          "erklaerung": "Bedürfnisse verändern sich im Lebens- und Tagesverlauf und je nach Situation."
+        },
+        {
+          "text": "Sie stehen nie im Widerspruch zueinander",
+          "korrekt": false,
+          "erklaerung": "Bedürfnisse können im Widerspruch zueinander stehen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-015",
@@ -538,14 +722,25 @@
           "text": "Individuelle Ernährungsvorlieben sind fachlich begründete Bedarfe",
           "korrekt": false,
           "erklaerung": "Das sind individuelle Bedarfe."
+        },
+        {
+          "text": "Wahlbedarfe sind lebensnotwendig",
+          "korrekt": false,
+          "erklaerung": "Lebensnotwendig sind Grundbedarfe; Wahlbedarfe erhöhen Lebensqualität und Ansehen."
+        },
+        {
+          "text": "Grundbedarfe dienen vor allem dem sozialen Ansehen",
+          "korrekt": false,
+          "erklaerung": "Grundbedarfe sind lebensnotwendig; das Ansehen betrifft Wahlbedarfe."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 39",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-016",
@@ -572,14 +767,30 @@
           "text": "Das Sortiment, das ein Supermarkt für Haushalte anbietet",
           "korrekt": false,
           "erklaerung": "Gemeint ist die gemeinsame Bedarfsdeckung von Haushalten und Betrieben."
+        },
+        {
+          "text": "Die Gartenfläche, auf der ein Haushalt eigenes Gemüse anbaut",
+          "korrekt": false,
+          "erklaerung": "Versorgungsfeld heißt, dass Haushalte und Betriebe Bedarfe gemeinsam decken."
+        },
+        {
+          "text": "Der Bereich der Wohnung, in dem gekocht und gegessen wird",
+          "korrekt": false,
+          "erklaerung": "Ein Versorgungsfeld ist kein Raum der Wohnung."
+        },
+        {
+          "text": "Bedarfe werden ausschließlich von staatlichen Stellen gedeckt",
+          "korrekt": false,
+          "erklaerung": "Bedarfe werden von Haushalten und Betrieben gemeinsam gedeckt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 38",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-017",
@@ -606,14 +817,30 @@
           "text": "Die Menge an Gütern, die ein Haushalt konsumieren kann",
           "korrekt": false,
           "erklaerung": "Gemeint ist die subjektive Wahrnehmung, nicht der Konsum."
+        },
+        {
+          "text": "Zufriedenheit mit dem Einkommen, gemessen am Durchschnitt der Bevölkerung",
+          "korrekt": false,
+          "erklaerung": "Die WHO definiert Lebensqualität als subjektive Wahrnehmung der eigenen Stellung im Leben."
+        },
+        {
+          "text": "Ein Index aus Lebenserwartung, Bildungsstand und Wirtschaftsleistung",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt den Index der menschlichen Entwicklung, nicht die WHO-Definition."
+        },
+        {
+          "text": "Die Zahl der Jahre, die ein Mensch ohne Pflegebedürftigkeit lebt",
+          "korrekt": false,
+          "erklaerung": "Die WHO-Definition ist subjektiv: die Wahrnehmung der eigenen Stellung im Leben."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-018",
@@ -645,14 +872,25 @@
           "text": "Unabhängig von Folgewirkungen",
           "korrekt": false,
           "erklaerung": "Folgewirkungen müssen abschätzbar sein."
+        },
+        {
+          "text": "Allein vom Einkommen abhängig",
+          "korrekt": false,
+          "erklaerung": "Kriterien sind u. a. wissenschaftlich begründet, ökonomisch machbar und sozial akzeptiert."
+        },
+        {
+          "text": "Rein individuell, ohne Bezug zur Gesellschaft",
+          "korrekt": false,
+          "erklaerung": "Zum prädikativen Lebensstandard gehört, dass er sozial akzeptiert und kulturell erwünscht ist."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 47",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v02-019",
@@ -679,14 +917,30 @@
           "text": "Die Nachhaltigkeit",
           "korrekt": false,
           "erklaerung": "Nachhaltigkeit ist Leitsatz 6, nicht der Ausgangspunkt."
+        },
+        {
+          "text": "Der Wille der Kostenträger",
+          "korrekt": false,
+          "erklaerung": "Ausgangspunkt ist laut den Leitsätzen die Würde des Menschen."
+        },
+        {
+          "text": "Die Senkung der Personalkosten",
+          "korrekt": false,
+          "erklaerung": "Ausgangspunkt ist laut den Leitsätzen die Würde des Menschen."
+        },
+        {
+          "text": "Die Vorgaben der Hausordnung",
+          "korrekt": false,
+          "erklaerung": "Ausgangspunkt ist laut den Leitsätzen die Würde des Menschen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 49",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -32,14 +32,30 @@
           "text": "Platon",
           "korrekt": false,
           "erklaerung": "Er wird auf den Folien nicht als Verfasser genannt."
+        },
+        {
+          "text": "Sokrates",
+          "korrekt": false,
+          "erklaerung": "Sokrates hinterließ keine eigenen Schriften; in Xenophons Schrift tritt er als Gesprächspartner auf."
+        },
+        {
+          "text": "Cicero",
+          "korrekt": false,
+          "erklaerung": "Cicero lebte Jahrhunderte später; die älteste Schrift stammt von Xenophon."
+        },
+        {
+          "text": "Adam Smith",
+          "korrekt": false,
+          "erklaerung": "Adam Smith schrieb im 18. Jahrhundert; die älteste Schrift stammt von Xenophon."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-002",
@@ -71,14 +87,25 @@
           "text": "Die Haushaltsführung ist allein Sache des Marktes",
           "korrekt": false,
           "erklaerung": "Davon ist bei Xenophon keine Rede."
+        },
+        {
+          "text": "Der Haushalt soll vor allem Gewinne auf dem Markt erzielen",
+          "korrekt": false,
+          "erklaerung": "Xenophon betont maßvollen Konsum und sittliche Verantwortung, nicht Gewinnstreben."
+        },
+        {
+          "text": "Der Konsum soll möglichst hoch sein, unabhängig von den Mitteln",
+          "korrekt": false,
+          "erklaerung": "Nach Xenophon soll der Konsum maßvoll und den Mitteln angepasst sein."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-003",
@@ -105,14 +132,30 @@
           "text": "Das ganze Haus als selbstständig wirtschaftende Einheit",
           "korrekt": false,
           "erklaerung": "Das ist der Oikos."
+        },
+        {
+          "text": "Die Lehre von der gerechten Verteilung der Arbeit im Haus",
+          "korrekt": false,
+          "erklaerung": "Chrematistik ist die Kunst des Gelderwerbs, also Bereicherung ohne Schranken."
+        },
+        {
+          "text": "Die Kunst, im Haus Vorräte für schlechte Zeiten anzulegen",
+          "korrekt": false,
+          "erklaerung": "Chrematistik meint Gelderwerb ohne Schranken, keine Vorratshaltung."
+        },
+        {
+          "text": "Die Lehre von der Erziehung der Kinder und Sklaven im Oikos",
+          "korrekt": false,
+          "erklaerung": "Chrematistik ist die Kunst des Gelderwerbs, keine Erziehungslehre."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-004",
@@ -139,14 +182,30 @@
           "text": "Ein staatlicher Betrieb zur Versorgung der Bevölkerung",
           "korrekt": false,
           "erklaerung": "Der Oikos war eine private Wirtschaftseinheit."
+        },
+        {
+          "text": "Ein Tempelbezirk, in dem Vorräte für die ganze Stadt lagerten",
+          "korrekt": false,
+          "erklaerung": "Der Oikos ist eine selbstständig wirtschaftende Einheit unter Leitung eines Hausvaters."
+        },
+        {
+          "text": "Eine Kleinfamilie aus Eltern und Kindern ohne Bedienstete",
+          "korrekt": false,
+          "erklaerung": "Zum Oikos gehörten auch Bedienstete; geleitet wurde er vom Hausvater."
+        },
+        {
+          "text": "Ein Handwerksbetrieb, der ausschließlich für den Markt produzierte",
+          "korrekt": false,
+          "erklaerung": "Der Oikos wirtschaftete vor allem für die eigene Versorgung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-005",
@@ -178,14 +237,25 @@
           "text": "Haushalte bestanden meist aus nur zwei Personen",
           "korrekt": false,
           "erklaerung": "Sie umfassten meist einen großen Personenverbund."
+        },
+        {
+          "text": "Wirtschaften war vom Alltag strikt getrennt",
+          "korrekt": false,
+          "erklaerung": "Wirtschaften war Teil des täglichen Lebens."
+        },
+        {
+          "text": "Ziel des Wirtschaftens war vor allem der Gewinn auf dem Markt",
+          "korrekt": false,
+          "erklaerung": "Ziel war die Versorgung, nicht der Gewinn."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-006",
@@ -212,14 +282,30 @@
           "text": "Die Hausarbeit wurde erstmals bezahlt",
           "korrekt": false,
           "erklaerung": "Die Haushaltsarbeit blieb unbezahlt."
+        },
+        {
+          "text": "Frauen und Männer teilten die Hausarbeit gleich auf",
+          "korrekt": false,
+          "erklaerung": "Die Industrialisierung trennte Arbeits- und Wohnort; eine gleiche Aufteilung entstand nicht."
+        },
+        {
+          "text": "Hausarbeit wurde ganz durch Maschinen ersetzt",
+          "korrekt": false,
+          "erklaerung": "Die wichtigste Veränderung war die Trennung von Arbeitsort und Wohnort."
+        },
+        {
+          "text": "Alle Haushalte wurden zu Bauernhöfen",
+          "korrekt": false,
+          "erklaerung": "Im Gegenteil: Erwerbsarbeit wanderte in Fabriken, Arbeits- und Wohnort wurden getrennt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-007",
@@ -246,14 +332,30 @@
           "text": "Der moderne Dienstleistungshaushalt",
           "korrekt": false,
           "erklaerung": "Er beschreibt heutige Haushalte."
+        },
+        {
+          "text": "Die Frau als alleinige Ernährerin der Familie",
+          "korrekt": false,
+          "erklaerung": "Im bürgerlichen Leitbild war der Mann der Ernährer."
+        },
+        {
+          "text": "Die Wohngemeinschaft ohne feste Rollen",
+          "korrekt": false,
+          "erklaerung": "Das bürgerliche Leitbild war die Hausfrauenehe mit festen Rollen."
+        },
+        {
+          "text": "Die Ehe ohne Kinder mit zwei Vollzeitstellen",
+          "korrekt": false,
+          "erklaerung": "Das bürgerliche Leitbild war die Hausfrauenehe mit dem Mann als Ernährer."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-008",
@@ -280,14 +382,30 @@
           "text": "Nur die Arbeit in staatlichen Einrichtungen",
           "korrekt": false,
           "erklaerung": "Maßstab ist der Markt."
+        },
+        {
+          "text": "Nur ehrenamtliche Arbeit in Vereinen",
+          "korrekt": false,
+          "erklaerung": "Ehrenamt bringt kein Geld ein und gilt in diesem Verständnis nicht als produktiv."
+        },
+        {
+          "text": "Jede Arbeit, die Zeit und Mühe kostet",
+          "korrekt": false,
+          "erklaerung": "Produktiv ist hier nur, was auf dem Markt Geld einbringt."
+        },
+        {
+          "text": "Nur Arbeit, die ohne Bezahlung erfolgt",
+          "korrekt": false,
+          "erklaerung": "Genau umgekehrt: Produktiv ist nur, was Geld einbringt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-009",
@@ -314,14 +432,30 @@
           "text": "1950 an der Universität Helsinki",
           "korrekt": false,
           "erklaerung": "1950 entstand dort der erste Lehrstuhl für Haushaltsökonomik."
+        },
+        {
+          "text": "1985 an der Technischen Universität München",
+          "korrekt": false,
+          "erklaerung": "Der erste Studiengang entstand 1962 in Gießen."
+        },
+        {
+          "text": "1999 an der Hochschule für Angewandte Wissenschaften Hamburg",
+          "korrekt": false,
+          "erklaerung": "Der erste Studiengang entstand 1962 in Gießen."
+        },
+        {
+          "text": "1975 an der Universität für Bodenkultur Wien",
+          "korrekt": false,
+          "erklaerung": "Der erste Studiengang entstand 1962 in Gießen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-010",
@@ -353,14 +487,25 @@
           "text": "Soziale Sicherung",
           "korrekt": false,
           "erklaerung": "Sie liegt heute beim Staat."
+        },
+        {
+          "text": "Landwirtschaftliche Produktion für den Markt",
+          "korrekt": false,
+          "erklaerung": "Die Produktion wanderte aus dem Haushalt aus; geblieben sind Versorgung, Intimität und Primärerziehung."
+        },
+        {
+          "text": "Militärische Verteidigung",
+          "korrekt": false,
+          "erklaerung": "Das ist keine Aufgabe des Familienhaushalts."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-011",
@@ -387,14 +532,30 @@
           "text": "Er ist ein Betrieb mit angestelltem Hauspersonal",
           "korrekt": false,
           "erklaerung": "Gemeint ist der normale Privathaushalt von heute."
+        },
+        {
+          "text": "Er lebt ausschließlich von staatlichen Transferleistungen",
+          "korrekt": false,
+          "erklaerung": "Kennzeichen ist, dass er viele Leistungen vom Markt bezieht, nicht die Einkommensquelle."
+        },
+        {
+          "text": "Er verzichtet weitgehend auf Haushaltsgeräte und Technik",
+          "korrekt": false,
+          "erklaerung": "Kennzeichen ist der Bezug vieler Leistungen vom Markt."
+        },
+        {
+          "text": "Er besteht immer aus mindestens drei Generationen",
+          "korrekt": false,
+          "erklaerung": "Der moderne Dienstleistungshaushalt ist durch Marktbezug gekennzeichnet, nicht durch Generationen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-012",
@@ -421,14 +582,30 @@
           "text": "Die Aufgaben, die ein einzelner Privathaushalt selbst erledigt",
           "korrekt": false,
           "erklaerung": "Es umfasst auch Netzwerke und Dienstleistungsbetriebe."
+        },
+        {
+          "text": "Ein Schulfach, in dem Kochen und Hauswirtschaft unterrichtet werden",
+          "korrekt": false,
+          "erklaerung": "Ein Versorgungsfeld ist eine regionale Struktur aus Haushalten, Netzwerken und Betrieben."
+        },
+        {
+          "text": "Die Zuständigkeit eines Sozialamts für bedürftige Haushalte",
+          "korrekt": false,
+          "erklaerung": "Ein Versorgungsfeld ist eine regionale Struktur aus Haushalten, Netzwerken und Betrieben."
+        },
+        {
+          "text": "Der Lagerbereich eines Haushalts für Vorräte und Getränke",
+          "korrekt": false,
+          "erklaerung": "Ein Versorgungsfeld ist kein Raum, sondern eine regionale Versorgungsstruktur."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-013",
@@ -455,14 +632,25 @@
           "text": "Keiner",
           "korrekt": false,
           "erklaerung": "Auch wer allein wirtschaftet, bildet einen Haushalt."
+        },
+        {
+          "text": "Drei",
+          "korrekt": false,
+          "erklaerung": "Jede der vier wirtschaftet allein, also bildet jede einen eigenen Haushalt."
+        },
+        {
+          "text": "Fünf",
+          "korrekt": false,
+          "erklaerung": "Es wohnen nur vier Personen dort, jede bildet einen eigenen Haushalt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-014",
@@ -489,14 +677,20 @@
           "text": "Vierpersonenhaushalte",
           "korrekt": false,
           "erklaerung": "9,5 %."
+        },
+        {
+          "text": "Haushalte mit fünf und mehr Personen",
+          "korrekt": false,
+          "erklaerung": "Große Haushalte sind am seltensten; am häufigsten sind Einpersonenhaushalte."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-015",
@@ -523,14 +717,30 @@
           "text": "Familie: Wohngemeinschaft; Haushalt: Verwandtschaft",
           "korrekt": false,
           "erklaerung": "Verwandtschaft kennzeichnet die Familie."
+        },
+        {
+          "text": "Familie: Einheit des Wohnens; Haushalt: Einheit der Abstammung",
+          "korrekt": false,
+          "erklaerung": "Abstammung kennzeichnet die Familie, gemeinsames Wirtschaften den Haushalt."
+        },
+        {
+          "text": "Familie: staatliche Einheit; Haushalt: kirchliche Einheit",
+          "korrekt": false,
+          "erklaerung": "Familie ist eine sozio-biologische, Haushalt eine sozio-ökonomische Einheit."
+        },
+        {
+          "text": "Familie: Einheit der Erwerbsarbeit; Haushalt: Einheit der Freizeit",
+          "korrekt": false,
+          "erklaerung": "Familie ist eine sozio-biologische, Haushalt eine sozio-ökonomische Einheit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 45",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-016",
@@ -557,14 +767,30 @@
           "text": "Nur an Mehrgenerationenhaushalte",
           "korrekt": false,
           "erklaerung": "Familienpolitik richtet sich an Eltern-Kind-Gemeinschaften."
+        },
+        {
+          "text": "Nur an Familien mit drei und mehr Kindern",
+          "korrekt": false,
+          "erklaerung": "Familienpolitik richtet sich an alle Eltern(teil)-Kind-Gemeinschaften."
+        },
+        {
+          "text": "Nur an Alleinerziehende mit Kleinkindern",
+          "korrekt": false,
+          "erklaerung": "Familienpolitik richtet sich an alle Eltern(teil)-Kind-Gemeinschaften."
+        },
+        {
+          "text": "An alle Haushalte mit Wohneigentum",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Eltern-Kind-Gemeinschaft, nicht das Wohneigentum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-017",
@@ -591,14 +817,30 @@
           "text": "Beide arbeiten Vollzeit, die Kinder sind fremdbetreut",
           "korrekt": false,
           "erklaerung": "Das Modell beschreibt Vollzeit plus Teilzeit."
+        },
+        {
+          "text": "Beide Elternteile arbeiten Teilzeit und teilen die Betreuung",
+          "korrekt": false,
+          "erklaerung": "Beim Zuverdiener-Modell arbeitet ein Elternteil Vollzeit, der andere Teilzeit."
+        },
+        {
+          "text": "Die Großeltern verdienen den Lebensunterhalt der Familie",
+          "korrekt": false,
+          "erklaerung": "Das Modell beschreibt die Aufteilung zwischen den Eltern: Vollzeit und Teilzeit."
+        },
+        {
+          "text": "Kein Elternteil ist erwerbstätig, die Familie lebt von Transfers",
+          "korrekt": false,
+          "erklaerung": "Beim Zuverdiener-Modell arbeitet ein Elternteil Vollzeit, der andere Teilzeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 50",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-018",
@@ -630,14 +872,25 @@
           "text": "Infrastruktur",
           "korrekt": false,
           "erklaerung": "Gehört zum Handlungsspielraum im Markt."
+        },
+        {
+          "text": "Gesetze und Rechtsordnung",
+          "korrekt": false,
+          "erklaerung": "Gesetze sind Teil des Umfelds, keine Ressource im Haushalt."
+        },
+        {
+          "text": "Angebote öffentlicher Einrichtungen",
+          "korrekt": false,
+          "erklaerung": "Öffentliche Angebote kommen von außen und sind keine haushaltsinternen Ressourcen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 54",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v03-019",
@@ -664,14 +917,30 @@
           "text": "Als Aufgabe, die einmal gelöst ist und dann ruht",
           "korrekt": false,
           "erklaerung": "Das Maß der Bedürfnisbefriedigung ist ein Leben lang zu finden."
+        },
+        {
+          "text": "Als Befolgen fester Vorschriften ohne eigene Entscheidungen",
+          "korrekt": false,
+          "erklaerung": "Haushälterisches Handeln ist problemlösend und gestalterisch."
+        },
+        {
+          "text": "Als Tätigkeit, die sich allein auf die Gegenwart richtet",
+          "korrekt": false,
+          "erklaerung": "Haushälterisches Handeln ist immer auch Vorsorge für die Zukunft."
+        },
+        {
+          "text": "Als Verwaltung von Geld ohne Blick auf Zeit und Kenntnisse",
+          "korrekt": false,
+          "erklaerung": "Haushälterisches Handeln ist eine umfassende, problemlösende Gestaltungsaufgabe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 55",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

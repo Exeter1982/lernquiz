@@ -32,14 +32,30 @@
           "text": "Umwelt",
           "korrekt": false,
           "erklaerung": "Oikos bedeutet Haus."
+        },
+        {
+          "text": "Gesundheit",
+          "korrekt": false,
+          "erklaerung": "Oikos heißt Haus, nicht Gesundheit."
+        },
+        {
+          "text": "Markt",
+          "korrekt": false,
+          "erklaerung": "Oikos bezeichnet das Haus, nicht den Markt."
+        },
+        {
+          "text": "Wissenschaft",
+          "korrekt": false,
+          "erklaerung": "„-logie“ steht für die Lehre bzw. Wissenschaft, „Oeco-“ für das Haus."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-002",
@@ -66,14 +82,30 @@
           "text": "Landwirtschaftliche Haushalte und städtische Haushalte",
           "korrekt": false,
           "erklaerung": "Diese Einteilung nennt das Modell nicht."
+        },
+        {
+          "text": "Private Haushalte und Industriebetriebe der Lebensmittelherstellung",
+          "korrekt": false,
+          "erklaerung": "Neben den privaten Haushalten sind die Dienstleistungsbetriebe personaler Versorgung gemeint, keine Industriebetriebe."
+        },
+        {
+          "text": "Staatshaushalte und kommunale Haushalte der Städte und Gemeinden",
+          "korrekt": false,
+          "erklaerung": "Öffentliche Haushalte im Sinne von Budgets sind nicht Gegenstand der Haushaltswissenschaft."
+        },
+        {
+          "text": "Unternehmenshaushalte und Haushalte gemeinnütziger Vereine",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind private Haushalte und Dienstleistungsbetriebe personaler Versorgung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-003",
@@ -100,14 +132,30 @@
           "text": "Einhaltung gesellschaftlicher Normen",
           "korrekt": false,
           "erklaerung": "Gesellschaft und Kultur sind eine Umfeldebene, nicht das Ziel."
+        },
+        {
+          "text": "Möglichst hoher Konsum von Marktgütern",
+          "korrekt": false,
+          "erklaerung": "Ziel ist Bedürfnisbefriedigung und Lebensqualität, nicht möglichst viel Konsum."
+        },
+        {
+          "text": "Vollständige Selbstversorgung ohne Markt",
+          "korrekt": false,
+          "erklaerung": "Das Modell nennt als Ziel Bedürfnisbefriedigung und Lebensqualität."
+        },
+        {
+          "text": "Wirtschaftswachstum der Volkswirtschaft",
+          "korrekt": false,
+          "erklaerung": "Die Alltagsversorgung zielt auf Bedürfnisbefriedigung und Lebensqualität der Menschen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-004",
@@ -144,14 +192,25 @@
           "text": "Steuerberatung",
           "korrekt": false,
           "erklaerung": "Gehört nicht zu den Handlungsfeldern des Modells."
+        },
+        {
+          "text": "Schulunterricht",
+          "korrekt": false,
+          "erklaerung": "Unterricht ist Aufgabe der Schule, kein Handlungsfeld der Alltagsversorgung."
+        },
+        {
+          "text": "Kfz-Reparatur",
+          "korrekt": false,
+          "erklaerung": "Autoreparaturen gehören nicht zu den Handlungsfeldern des Modells."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-005",
@@ -183,14 +242,25 @@
           "text": "Verpflegung",
           "korrekt": false,
           "erklaerung": "Das ist ein Handlungsfeld, keine Umfeldebene."
+        },
+        {
+          "text": "Wäschepflege",
+          "korrekt": false,
+          "erklaerung": "Wäschepflege ist ein Handlungsfeld, keine Umfeldebene."
+        },
+        {
+          "text": "Lebensqualität",
+          "korrekt": false,
+          "erklaerung": "Lebensqualität ist das Ziel der Alltagsversorgung, keine Umfeldebene."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-006",
@@ -222,14 +292,25 @@
           "text": "Agrarökonomie",
           "korrekt": false,
           "erklaerung": "Wird nicht als Teil der Haushaltswissenschaft genannt."
+        },
+        {
+          "text": "Humanmedizin",
+          "korrekt": false,
+          "erklaerung": "Die Humanmedizin ist eine eigene Disziplin und kein Teil der Haushaltswissenschaft."
+        },
+        {
+          "text": "Geologie",
+          "korrekt": false,
+          "erklaerung": "Die Geologie gehört nicht zur Haushaltswissenschaft."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-007",
@@ -256,14 +337,30 @@
           "text": "Rein historisch, mit Blick auf die Küche früherer Zeiten",
           "korrekt": false,
           "erklaerung": "Die Geschichte ist nur ein Teilaspekt."
+        },
+        {
+          "text": "Rein technisch, mit Blick auf Haushaltsgeräte und Maschinen",
+          "korrekt": false,
+          "erklaerung": "Haushaltstechnik ist nur ein Teil, die Haushaltswissenschaft ist inter- und transdisziplinär."
+        },
+        {
+          "text": "Rein juristisch, mit Blick auf das Familien- und Mietrecht",
+          "korrekt": false,
+          "erklaerung": "Die Haushaltswissenschaft ist inter- und transdisziplinär, nicht rein juristisch."
+        },
+        {
+          "text": "Rein medizinisch, mit Blick auf ernährungsbedingte Krankheiten",
+          "korrekt": false,
+          "erklaerung": "Im Mittelpunkt steht die Alltagsversorgung, nicht die Medizin."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-008",
@@ -290,14 +387,30 @@
           "text": "ca. 4,1 Millionen",
           "korrekt": false,
           "erklaerung": "Zu wenig; laut Folie ca. 41,3 Millionen."
+        },
+        {
+          "text": "ca. 83,2 Millionen",
+          "korrekt": false,
+          "erklaerung": "Rund 83 Millionen ist etwa die Einwohnerzahl, nicht die Zahl der Haushalte."
+        },
+        {
+          "text": "ca. 21,5 Millionen",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt rund 41,3 Millionen private Haushalte."
+        },
+        {
+          "text": "ca. 12,8 Millionen",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt rund 41,3 Millionen private Haushalte."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-009",
@@ -329,14 +442,25 @@
           "text": "Weniger Nachfrage nach haushaltsnahen Dienstleistungen",
           "korrekt": false,
           "erklaerung": "Laut Folie nimmt die Nachfrage zu."
+        },
+        {
+          "text": "Sinkende Zahl hilfs- und pflegebedürftiger Menschen",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt das Gegenteil: Es gibt mehr hilfs- und pflegebedürftige alte Menschen."
+        },
+        {
+          "text": "Rückgang der Ganztagsbetreuung an Schulen",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt mehr Ganztagsschulen, nicht weniger."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-010",
@@ -368,14 +492,25 @@
           "text": "Der Median des Monatsbudgets liegt bei 1.136 €",
           "korrekt": false,
           "erklaerung": "1.136 € ist der Durchschnitt, der Median liegt bei 965 €."
+        },
+        {
+          "text": "Nur 20 % der Studierenden jobben neben dem Studium",
+          "korrekt": false,
+          "erklaerung": "Laut Sozialerhebung jobben 59 % der Studierenden."
+        },
+        {
+          "text": "Studierende haben im Schnitt 2.500 € im Monat zur Verfügung",
+          "korrekt": false,
+          "erklaerung": "Der Durchschnitt liegt bei 1.136 € im Monat."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v01-011",
@@ -402,14 +537,30 @@
           "text": "Der Kachelofen im Wohnraum",
           "korrekt": false,
           "erklaerung": "Laut Folie war es die offene Feuerstelle."
+        },
+        {
+          "text": "Der elektrische Herd",
+          "korrekt": false,
+          "erklaerung": "Elektroherde gab es erst Jahrhunderte später; Mittelpunkt war die offene Feuerstelle."
+        },
+        {
+          "text": "Die Waschküche im Keller",
+          "korrekt": false,
+          "erklaerung": "Mittelpunkt des Hauses war die offene Feuerstelle."
+        },
+        {
+          "text": "Der Kühlschrank in der Küche",
+          "korrekt": false,
+          "erklaerung": "Kühlschränke gab es im 15. Jahrhundert noch nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 35–36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

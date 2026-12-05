@@ -32,14 +32,30 @@
           "text": "Beide sind immer Non-Profit",
           "korrekt": false,
           "erklaerung": "Betriebe können auch erwerbswirtschaftlich arbeiten."
+        },
+        {
+          "text": "Privathaushalte sind Profit, Betriebe sind Teil der Verwaltung",
+          "korrekt": false,
+          "erklaerung": "Privathaushalte wirtschaften nicht auf Gewinn; Betriebe können Non-Profit oder Profit sein."
+        },
+        {
+          "text": "Beide sind Profit-Unternehmen mit Pflicht zur Gewinnausschüttung",
+          "korrekt": false,
+          "erklaerung": "Privathaushalte sind Non-Profit."
+        },
+        {
+          "text": "Privathaushalte und Betriebe sind immer staatliche Einrichtungen",
+          "korrekt": false,
+          "erklaerung": "Privathaushalte sind privat; Betriebe können Non-Profit oder Profit sein."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-002",
@@ -71,14 +87,25 @@
           "text": "Personalauswahl nach Qualifikation",
           "korrekt": false,
           "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Werbung und Absatzplanung",
+          "korrekt": false,
+          "erklaerung": "Der private Haushalt verkauft keine Leistungen am Markt."
+        },
+        {
+          "text": "Aktienhandel an der Börse",
+          "korrekt": false,
+          "erklaerung": "Börsenhandel ist keine Ebene des Haushaltsmanagements."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-003",
@@ -110,14 +137,25 @@
           "text": "Folgewirkungen von Entscheidungen ausblenden",
           "korrekt": false,
           "erklaerung": "Sie sollen bewusst gemacht werden."
+        },
+        {
+          "text": "Konflikte möglichst verschweigen",
+          "korrekt": false,
+          "erklaerung": "Strategische Haushaltsführung macht Zielkonflikte transparent."
+        },
+        {
+          "text": "Ressourcen ohne Plan einsetzen",
+          "korrekt": false,
+          "erklaerung": "Zur strategischen Haushaltsführung gehört, den Ressourceneinsatz festzulegen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-004",
@@ -144,14 +182,30 @@
           "text": "Haushaltsbilanz, Haushaltsbuch, Aufwandsrechnung",
           "korrekt": false,
           "erklaerung": "Das sind Instrumente, keine Aufgaben."
+        },
+        {
+          "text": "Einkommen sparen, Kredite aufnehmen, Schulden ignorieren",
+          "korrekt": false,
+          "erklaerung": "Die Aufgaben sind Einkommen beschaffen, Versorgung sichern und Einkommen verwenden."
+        },
+        {
+          "text": "Preise vergleichen, Rabatte nutzen, Vorräte anlegen",
+          "korrekt": false,
+          "erklaerung": "Das sind Einkaufstipps, nicht die drei Aufgaben des Finanzmanagements."
+        },
+        {
+          "text": "Steuern erklären, Versicherungen kündigen, Konten schließen",
+          "korrekt": false,
+          "erklaerung": "Die Aufgaben sind Einkommen beschaffen, Versorgung sichern und Einkommen verwenden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-005",
@@ -178,14 +232,25 @@
           "text": "Vermögensbildung",
           "korrekt": false,
           "erklaerung": "Das ist eine Form der Einkommensverwendung."
+        },
+        {
+          "text": "Gewinneinkommen",
+          "korrekt": false,
+          "erklaerung": "Kindergeld ist eine staatliche Leistung und damit Sozialeinkommen."
+        },
+        {
+          "text": "Investition",
+          "korrekt": false,
+          "erklaerung": "Investition ist eine Form der Einkommensverwendung, keine Einkommensart."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 15",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Zuordnung Kindergeld → Sozialeinkommen ist allgemeines Wissen; die Folie nennt nur die Einkommensarten."
     },
     {
@@ -213,14 +278,30 @@
           "text": "Kurz-, mittel- und langfristige Ziele",
           "korrekt": false,
           "erklaerung": "Das sind Ziele der strategischen Haushaltsführung."
+        },
+        {
+          "text": "Miete, Lebensmittel, Freizeit",
+          "korrekt": false,
+          "erklaerung": "Das sind Ausgabenposten; die Formen sind Verbrauch, Investition und Vermögensbildung."
+        },
+        {
+          "text": "Einnahmen, Ausgaben und der monatliche Saldo",
+          "korrekt": false,
+          "erklaerung": "Das sind Größen einer Einnahmen-Ausgaben-Rechnung, keine Verwendungsformen."
+        },
+        {
+          "text": "Bargeld, Girokonto, Kreditkarte",
+          "korrekt": false,
+          "erklaerung": "Das sind Zahlungsmittel, keine Formen der Einkommensverwendung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-007",
@@ -252,14 +333,25 @@
           "text": "Marketing",
           "korrekt": false,
           "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Produktentwicklung",
+          "korrekt": false,
+          "erklaerung": "Produktentwicklung ist eine Aufgabe von Unternehmen, nicht des Finanzmanagements im Haushalt."
+        },
+        {
+          "text": "Lagerhaltung",
+          "korrekt": false,
+          "erklaerung": "Lagerhaltung gehört nicht zu den Aufgabenfeldern nach Steinmüller."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-008",
@@ -286,14 +378,30 @@
           "text": "Ein Vergleich mit den Kosten ähnlicher Haushalte",
           "korrekt": false,
           "erklaerung": "Das leisten Referenzbudgets."
+        },
+        {
+          "text": "Eine Liste aller Einkäufe einer Woche mit Preisen",
+          "korrekt": false,
+          "erklaerung": "Eine Bilanz stellt Vermögen und Schulden zu einem Stichtag gegenüber."
+        },
+        {
+          "text": "Ein Plan, wie viel Geld jedes Mitglied ausgeben darf",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Budgetplan, keine Bilanz."
+        },
+        {
+          "text": "Die Steuererklärung eines Haushalts für das Vorjahr",
+          "korrekt": false,
+          "erklaerung": "Eine Haushaltsbilanz stellt Vermögen und Schulden zu einem Stichtag gegenüber."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-009",
@@ -320,14 +428,25 @@
           "text": "Referenzbudget",
           "korrekt": false,
           "erklaerung": "Es liefert Vergleichsgrößen für Lebenshaltungskosten."
+        },
+        {
+          "text": "Jährliche Steuererklärung",
+          "korrekt": false,
+          "erklaerung": "Künftige Ersatzbeschaffungen berücksichtigt die Einkommens-Aufwands-Rechnung."
+        },
+        {
+          "text": "Monatlicher Kontoauszug",
+          "korrekt": false,
+          "erklaerung": "Ein Kontoauszug zeigt nur vergangene Buchungen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-010",
@@ -354,14 +473,30 @@
           "text": "Als Kreditrahmen, den eine Bank gewährt",
           "korrekt": false,
           "erklaerung": "Sie zeigen typische Lebenshaltungskosten."
+        },
+        {
+          "text": "Als Höchstbetrag für staatliche Förderungen",
+          "korrekt": false,
+          "erklaerung": "Referenzbudgets sind Vergleichsgrößen für Lebenshaltungskosten."
+        },
+        {
+          "text": "Als Vorgabe, wie viel ein Haushalt sparen muss",
+          "korrekt": false,
+          "erklaerung": "Referenzbudgets sind Vergleichsgrößen, keine Sparvorgaben."
+        },
+        {
+          "text": "Als Liste der Preise in einem Supermarkt",
+          "korrekt": false,
+          "erklaerung": "Referenzbudgets sind Vergleichsgrößen für Lebenshaltungskosten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-011",
@@ -388,14 +523,30 @@
           "text": "Wenn das Konto einmal kurz überzogen ist",
           "korrekt": false,
           "erklaerung": "Das ist kurzfristige Verschuldung."
+        },
+        {
+          "text": "Wenn er mehr als drei Kredite gleichzeitig hat",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist, ob Einkommen und Vermögen dauerhaft nicht reichen, nicht die Zahl der Kredite."
+        },
+        {
+          "text": "Wenn er eine Rechnung einmal zu spät bezahlt hat",
+          "korrekt": false,
+          "erklaerung": "Eine verspätete Zahlung ist noch keine Überschuldung."
+        },
+        {
+          "text": "Wenn er sein Vermögen in Aktien angelegt hat",
+          "korrekt": false,
+          "erklaerung": "Eine Geldanlage hat mit Überschuldung nichts zu tun."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-012",
@@ -422,14 +573,25 @@
           "text": "Überschuldung",
           "korrekt": false,
           "erklaerung": "Sie liegt erst vor, wenn Einkommen und Vermögen dauerhaft nicht reichen."
+        },
+        {
+          "text": "Langfristige Verschuldung",
+          "korrekt": false,
+          "erklaerung": "„Buy now, pay later“ ist laut Vorlesung kurzfristige Verschuldung."
+        },
+        {
+          "text": "Baufinanzierung mit Hypothek",
+          "korrekt": false,
+          "erklaerung": "Ein Smartphone ist keine Immobilie; es handelt sich um kurzfristige Verschuldung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-013",
@@ -456,14 +618,25 @@
           "text": "Rund 15 Millionen",
           "korrekt": false,
           "erklaerung": "Laut Folie sind es rund 5,5 Millionen."
+        },
+        {
+          "text": "Rund 9,8 Millionen",
+          "korrekt": false,
+          "erklaerung": "Laut Vorlesung sind rund 5,5 Millionen Menschen überschuldet."
+        },
+        {
+          "text": "Rund 500.000",
+          "korrekt": false,
+          "erklaerung": "Laut Vorlesung sind rund 5,5 Millionen Menschen überschuldet."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-014",
@@ -495,14 +668,25 @@
           "text": "Feste Ausgaben möglichst nie verändern",
           "korrekt": false,
           "erklaerung": "Schutzfaktor ist gerade die flexible Anpassung von Ausgaben."
+        },
+        {
+          "text": "Alle Ersparnisse sofort ausgeben",
+          "korrekt": false,
+          "erklaerung": "Rücklagen stärken die Resilienz; sie sofort auszugeben schwächt sie."
+        },
+        {
+          "text": "Nur eine einzige Einkommensquelle",
+          "korrekt": false,
+          "erklaerung": "Schutzfaktor ist gerade die Diversifizierung der Einkommensquellen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v07-015",
@@ -529,14 +713,30 @@
           "text": "Vollzeit, Teilzeit oder Minijob",
           "korrekt": false,
           "erklaerung": "Das betrifft die Erwerbsarbeit."
+        },
+        {
+          "text": "Kaufen, Mieten oder Leasen von Geräten",
+          "korrekt": false,
+          "erklaerung": "Bei bewusstem Handeln entscheidet ein Haushalt zwischen Eigenarbeit, Vergabe und Verzicht."
+        },
+        {
+          "text": "Heute, morgen oder nächste Woche",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die Wahl zwischen Eigenarbeit, Vergabe und Verzicht."
+        },
+        {
+          "text": "Allein, zu zweit oder in der Gruppe",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die Wahl zwischen Eigenarbeit, Vergabe und Verzicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

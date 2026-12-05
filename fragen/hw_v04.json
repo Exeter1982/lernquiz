@@ -32,14 +32,30 @@
           "text": "Einkommen, Zeit, Ausstattung",
           "korrekt": false,
           "erklaerung": "Das sind Ressourcen, also nur ein Element des Dreiecks."
+        },
+        {
+          "text": "Planung, Durchführung und Kontrolle der Arbeit",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Managementkreislauf; das Dreieck besteht aus Sinnsetzung, Ressourcen und Handlungsalternativen."
+        },
+        {
+          "text": "Einnahmen, Ausgaben und Ersparnisse des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Das sind Größen des Haushaltsbudgets, nicht die Elemente des haushälterischen Dreiecks."
+        },
+        {
+          "text": "Bedürfnisse, Bedarfe und Güter des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Das haushälterische Dreieck besteht aus Sinnsetzung, Ressourcen und Handlungsalternativen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-002",
@@ -71,14 +87,25 @@
           "text": "Einstellungen und Werte",
           "korrekt": false,
           "erklaerung": "Sie gehören zum gewählten Lebensstil."
+        },
+        {
+          "text": "Kenntnisse und Fähigkeiten",
+          "korrekt": false,
+          "erklaerung": "Kenntnisse und Fähigkeiten sind haushaltsinterne Ressourcen."
+        },
+        {
+          "text": "Finanzielle Ressourcen des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Die finanziellen Ressourcen gehören zu den haushaltsinternen Ressourcen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-003",
@@ -110,14 +137,25 @@
           "text": "Bildung, Freizeit, Unterhaltung",
           "korrekt": false,
           "erklaerung": "Veränderliche Ausgabe."
+        },
+        {
+          "text": "Kleidung und Schuhe",
+          "korrekt": false,
+          "erklaerung": "Ausgaben für Kleidung schwanken und zählen zu den variablen Ausgaben."
+        },
+        {
+          "text": "Urlaubsreisen",
+          "korrekt": false,
+          "erklaerung": "Urlaub ist eine variable Ausgabe, kein fester Betrag jeden Monat."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-004",
@@ -144,14 +182,30 @@
           "text": "Etwa 10 Stunden 30 Minuten",
           "korrekt": false,
           "erklaerung": "Der Wert der Frauen liegt bei 6:44 h."
+        },
+        {
+          "text": "Etwa 1 Stunde 15 Minuten",
+          "korrekt": false,
+          "erklaerung": "Laut Zeitverwendungserhebung sind es bei Frauen etwa 6 Stunden 44 Minuten pro Woche."
+        },
+        {
+          "text": "Etwa 14 Stunden 20 Minuten",
+          "korrekt": false,
+          "erklaerung": "Laut Zeitverwendungserhebung sind es bei Frauen etwa 6 Stunden 44 Minuten pro Woche."
+        },
+        {
+          "text": "Etwa 8 Stunden 50 Minuten",
+          "korrekt": false,
+          "erklaerung": "Laut Zeitverwendungserhebung sind es bei Frauen etwa 6 Stunden 44 Minuten pro Woche."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-005",
@@ -183,14 +237,25 @@
           "text": "Einnahmen durch Kredite dauerhaft erhöhen",
           "korrekt": false,
           "erklaerung": "Kreditaufnahmen sind ein Weg in prekäre Lebenslagen."
+        },
+        {
+          "text": "Konsumwünsche sofort erfüllen, ohne zu planen",
+          "korrekt": false,
+          "erklaerung": "Haushaltsführungskompetenz heißt, Ressourcen überlegt und weitsichtig einzusetzen."
+        },
+        {
+          "text": "Haushaltsentscheidungen vollständig anderen überlassen",
+          "korrekt": false,
+          "erklaerung": "Zu den Kompetenzen gehört, Bedürfnisse selbst wahrzunehmen und Ressourcen selbst zu steuern."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-006",
@@ -217,14 +282,30 @@
           "text": "0,24 Millionen",
           "korrekt": false,
           "erklaerung": "So viele Opfer häuslicher Gewalt gab es 2022."
+        },
+        {
+          "text": "4,35 Millionen",
+          "korrekt": false,
+          "erklaerung": "Laut Schuldner Atlas 2022 waren 2,94 Millionen Haushalte überschuldet."
+        },
+        {
+          "text": "6,80 Millionen",
+          "korrekt": false,
+          "erklaerung": "Laut Schuldner Atlas 2022 waren 2,94 Millionen Haushalte überschuldet."
+        },
+        {
+          "text": "9,12 Millionen",
+          "korrekt": false,
+          "erklaerung": "Laut Schuldner Atlas 2022 waren 2,94 Millionen Haushalte überschuldet."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-007",
@@ -251,14 +332,30 @@
           "text": "In mehreren Lebensbereichen besteht Unterversorgung",
           "korrekt": false,
           "erklaerung": "Das ist der Lebenslagenansatz."
+        },
+        {
+          "text": "Der Haushalt besitzt kein Auto und keine eigene Wohnung",
+          "korrekt": false,
+          "erklaerung": "Absolute Armut heißt, dass die physische Existenz nicht abgesichert ist."
+        },
+        {
+          "text": "Das Einkommen reicht nicht für eine Urlaubsreise im Jahr",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Zeichen relativer Benachteiligung, keine absolute Armut."
+        },
+        {
+          "text": "Ein Haushalt ist überschuldet und kann Raten nicht zahlen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Überschuldung, nicht absolute Armut."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-008",
@@ -285,14 +382,30 @@
           "text": "Als einmaliges Ereignis im Lebenslauf",
           "korrekt": false,
           "erklaerung": "Das beschreibt die Dauer der Armut, nicht den Ansatz."
+        },
+        {
+          "text": "Als Mangel an Konsumgütern im Vergleich zum Nachbarn",
+          "korrekt": false,
+          "erklaerung": "Der Lebenslagenansatz sieht Armut als gehäufte Unterversorgung in mehreren Lebensbereichen."
+        },
+        {
+          "text": "Als Folge allein persönlichen Fehlverhaltens im Haushalt",
+          "korrekt": false,
+          "erklaerung": "Der Lebenslagenansatz beschreibt Unterversorgung in mehreren Bereichen, nicht persönliche Schuld."
+        },
+        {
+          "text": "Als Einkommen unterhalb des gesetzlichen Mindestlohns",
+          "korrekt": false,
+          "erklaerung": "Der Lebenslagenansatz betrachtet mehrere Lebensbereiche, nicht nur das Einkommen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-009",
@@ -324,14 +437,25 @@
           "text": "Einkommen unter 80 % des durchschnittlichen Haushaltsnettoeinkommens",
           "korrekt": false,
           "erklaerung": "Die Schwelle liegt bei 50 %."
+        },
+        {
+          "text": "Einkommen unter 100 % des durchschnittlichen Haushaltsnettoeinkommens",
+          "korrekt": false,
+          "erklaerung": "Die Schwelle liegt bei 50 % des durchschnittlichen gewichteten Haushaltsnettoeinkommens."
+        },
+        {
+          "text": "Weniger als drei Wohnräume pro Person",
+          "korrekt": false,
+          "erklaerung": "Die Schwelle liegt bei weniger als einem Wohnraum pro Person."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-010",
@@ -363,14 +487,25 @@
           "text": "Ausschöpfen zustehender Transferleistungen",
           "korrekt": false,
           "erklaerung": "Das ist ein Weg aus prekären Lebenslagen."
+        },
+        {
+          "text": "Abschluss einer Berufsausbildung",
+          "korrekt": false,
+          "erklaerung": "Eine abgeschlossene Ausbildung schützt eher vor prekären Lebenslagen."
+        },
+        {
+          "text": "Regelmäßiges Sparen für Notfälle",
+          "korrekt": false,
+          "erklaerung": "Rücklagen schützen vor prekären Lebenslagen, sie führen nicht hinein."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 39",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-011",
@@ -397,14 +532,30 @@
           "text": "Zu geringes Einkommen des Haushalts",
           "korrekt": false,
           "erklaerung": "Individuelle Ursache."
+        },
+        {
+          "text": "Mangelnde Ordnung in der Wohnung",
+          "korrekt": false,
+          "erklaerung": "Das ist ein organisatorisches Merkmal im Haushalt, keine gesellschaftliche Ursache."
+        },
+        {
+          "text": "Unregelmäßige Mahlzeiten im Haushalt",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Merkmal im Haushalt selbst, keine gesellschaftliche Ursache."
+        },
+        {
+          "text": "Fehlende Motivation einzelner Haushaltsmitglieder",
+          "korrekt": false,
+          "erklaerung": "Das ist eine persönliche, keine gesellschaftliche Ursache."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 44",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-012",
@@ -418,12 +569,12 @@
           "erklaerung": "Fehlende Tagesstruktur und Chaos in der Wohnung."
         },
         {
-          "text": "Mangelsituation",
+          "text": "Mangelsituation im Haushalt",
           "korrekt": false,
           "erklaerung": "Dazu gehören z. B. unzureichende Ernährung und unpassende Kleidung."
         },
         {
-          "text": "Finanzielle Probleme",
+          "text": "Finanzielle Probleme des Haushalts",
           "korrekt": false,
           "erklaerung": "Dazu gehören Überschuldung und Geldmangel zum Monatsende."
         },
@@ -431,14 +582,25 @@
           "text": "Gesellschaftliche Ursachen",
           "korrekt": false,
           "erklaerung": "Ursachen sind etwas anderes als Merkmale."
+        },
+        {
+          "text": "Soziale Ungleichheit in der Gesellschaft",
+          "korrekt": false,
+          "erklaerung": "Soziale Ungleichheit ist eine gesellschaftliche Ursache, kein Merkmal im Haushalt."
+        },
+        {
+          "text": "Überschuldung des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Überschuldung ist ein finanzielles Problem; fehlende Struktur und Chaos sind organisatorisch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 44",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-013",
@@ -470,14 +632,25 @@
           "text": "Auf zustehende Transferleistungen verzichten",
           "korrekt": false,
           "erklaerung": "Diese sollen ausgeschöpft werden."
+        },
+        {
+          "text": "Soziale Kontakte abbrechen, um Kosten zu sparen",
+          "korrekt": false,
+          "erklaerung": "Genannt wird das Gegenteil: Hilfe aus Familien- und Freundeskreis annehmen."
+        },
+        {
+          "text": "Berufliche Weiterbildung grundsätzlich ablehnen",
+          "korrekt": false,
+          "erklaerung": "Genannt wird, berufliche Qualifikation und Alltagskompetenzen zu erweitern."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 46",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-014",
@@ -504,14 +677,25 @@
           "text": "Budget-Beratung",
           "korrekt": false,
           "erklaerung": "Gehört laut Folie zur Prävention."
+        },
+        {
+          "text": "Präventive Finanzbildung in Schulen",
+          "korrekt": false,
+          "erklaerung": "Finanzbildung beugt vor; bei bestehender Überschuldung hilft die Schuldnerberatung."
+        },
+        {
+          "text": "Kochkurs für preiswerte Familienküche",
+          "korrekt": false,
+          "erklaerung": "Ein Kochkurs löst keine bestehende Überschuldung; dafür gibt es die Schuldnerberatung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 48",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v04-015",
@@ -538,14 +722,30 @@
           "text": "Kurzzeit-, Mittelzeit- oder Langzeitarmut",
           "korrekt": false,
           "erklaerung": "So werden die Formen auf der Folie nicht benannt."
+        },
+        {
+          "text": "Leichte, mittlere oder schwere Armut",
+          "korrekt": false,
+          "erklaerung": "Nach der Dauer unterscheidet die Vorlesung dauerhafte, wiederkehrende und einmalige Armut."
+        },
+        {
+          "text": "Städtische, ländliche oder regionale Armut",
+          "korrekt": false,
+          "erklaerung": "Das wäre eine räumliche Einteilung, keine nach der Dauer."
+        },
+        {
+          "text": "Freiwillige, unfreiwillige oder erzwungene Armut",
+          "korrekt": false,
+          "erklaerung": "Nach der Dauer unterscheidet die Vorlesung dauerhafte, wiederkehrende und einmalige Armut."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 34",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -32,14 +32,25 @@
           "text": "Managementbezogene Ursachen",
           "korrekt": false,
           "erklaerung": "Diese Gruppe gibt es auf der Folie nicht."
+        },
+        {
+          "text": "Marktbezogene Ursachen",
+          "korrekt": false,
+          "erklaerung": "Brand, Diebstahl und technisches Versagen betreffen Sachen, also sachbezogene Ursachen."
+        },
+        {
+          "text": "Politische Ursachen",
+          "korrekt": false,
+          "erklaerung": "Brand, Diebstahl und technisches Versagen sind sachbezogene Ursachen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-002",
@@ -100,14 +111,30 @@
           "text": "Berücksichtigung von Grenzen der Planung",
           "korrekt": false,
           "erklaerung": "Das ist subjektiviertes Arbeitshandeln."
+        },
+        {
+          "text": "Verarbeitung belastender Erlebnisse nach Feierabend",
+          "korrekt": false,
+          "erklaerung": "Gefühlsarbeit richtet sich auf die Gefühle der Kund:innen, nicht auf die eigenen."
+        },
+        {
+          "text": "Ausdruck eigener Gefühle gegenüber Kolleg:innen",
+          "korrekt": false,
+          "erklaerung": "Gefühlsarbeit beeinflusst die Gefühle der Kund:innen oder Klient:innen."
+        },
+        {
+          "text": "Schulung der eigenen Empathie in Fortbildungen",
+          "korrekt": false,
+          "erklaerung": "Gefühlsarbeit meint den Einfluss auf die Gefühle der Kund:innen während der Arbeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-004",
@@ -139,14 +166,25 @@
           "text": "Haushaltsführung und Wirtschaften",
           "korrekt": false,
           "erklaerung": "Auf der Folie bei der traditionellen Hausarbeit."
+        },
+        {
+          "text": "Brot backen und Vorräte einkochen",
+          "korrekt": false,
+          "erklaerung": "Das ist klassische Hausarbeit, nicht die neue Hausarbeit nach Thiele-Wittig."
+        },
+        {
+          "text": "Wäsche von Hand waschen und bügeln",
+          "korrekt": false,
+          "erklaerung": "Das ist klassische Hausarbeit, nicht die neue Hausarbeit nach Thiele-Wittig."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-005",
@@ -173,14 +211,30 @@
           "text": "Die Sozialisation endet mit dem Ende der Kindheit",
           "korrekt": false,
           "erklaerung": "Sozialisation dauert ein Leben lang."
+        },
+        {
+          "text": "Der Mensch entwickelt sich schneller als andere Säugetiere",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist das Gegenteil: Der Mensch ist bei der Geburt unreif und auf Fürsorge angewiesen."
+        },
+        {
+          "text": "Die Geburt ist für den Menschen besonders ungefährlich",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist, dass der Mensch ohne Fürsorge anderer nicht überleben kann."
+        },
+        {
+          "text": "Neugeborene brauchen schon kurz nach der Geburt keine Pflege",
+          "korrekt": false,
+          "erklaerung": "Gerade weil der Mensch eine physiologische Frühgeburt ist, braucht er lange Fürsorge."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-006",
@@ -207,14 +261,30 @@
           "text": "Allein genetisch bestimmte Entwicklung der Persönlichkeit",
           "korrekt": false,
           "erklaerung": "Auch die Umwelt wirkt; es ist ein Zusammenspiel."
+        },
+        {
+          "text": "Anpassung an die Gesellschaft ohne eigene Mitgestaltung",
+          "korrekt": false,
+          "erklaerung": "Nach Hurrelmann setzt sich der Mensch aktiv und lebenslang mit innerer und äußerer Realität auseinander."
+        },
+        {
+          "text": "Erwerb von Fachwissen ausschließlich in Schule und Ausbildung",
+          "korrekt": false,
+          "erklaerung": "Sozialisation ist eine lebenslange Auseinandersetzung, nicht nur Wissenserwerb."
+        },
+        {
+          "text": "Prozess, der allein in den ersten drei Lebensjahren stattfindet",
+          "korrekt": false,
+          "erklaerung": "Sozialisation dauert nach Hurrelmann das ganze Leben."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-007",
@@ -241,14 +311,30 @@
           "text": "Die Werte und Normen der Gesellschaft",
           "korrekt": false,
           "erklaerung": "Sie gehören zur äußeren Realität."
+        },
+        {
+          "text": "Die Wirtschaftslage und das Einkommen des Haushalts",
+          "korrekt": false,
+          "erklaerung": "Das gehört zur äußeren Realität."
+        },
+        {
+          "text": "Die Medien und Vorbilder in sozialen Netzwerken",
+          "korrekt": false,
+          "erklaerung": "Medien gehören zur äußeren Realität."
+        },
+        {
+          "text": "Die Schule und die Lehrkräfte im Bildungssystem",
+          "korrekt": false,
+          "erklaerung": "Die Schule gehört zur äußeren, sozialen Realität."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-008",
@@ -275,14 +361,30 @@
           "text": "Sie beginnt erst mit dem Eintritt in die Schule",
           "korrekt": false,
           "erklaerung": "Sie beginnt in der frühesten Kindheit."
+        },
+        {
+          "text": "Sie findet vor allem im Berufsleben und am Arbeitsplatz statt",
+          "korrekt": false,
+          "erklaerung": "Die primäre Sozialisation findet in der frühen Kindheit statt, vor allem in der Familie."
+        },
+        {
+          "text": "Sie umfasst die Anpassung an neue Rollen im hohen Erwachsenenalter",
+          "korrekt": false,
+          "erklaerung": "Die primäre Sozialisation reicht von der frühen Kindheit bis zur Handlungsfähigkeit."
+        },
+        {
+          "text": "Sie beginnt erst nach der Pubertät mit der Wahl eines Berufs",
+          "korrekt": false,
+          "erklaerung": "Die primäre Sozialisation beginnt in der frühen Kindheit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-009",
@@ -314,14 +416,25 @@
           "text": "Abschluss der Persönlichkeitsentwicklung in der Kindheit",
           "korrekt": false,
           "erklaerung": "Sozialisation dauert ein Leben lang."
+        },
+        {
+          "text": "Vererbung körperlicher Merkmale",
+          "korrekt": false,
+          "erklaerung": "Vererbung ist biologisch, keine Leistung der Sozialisation."
+        },
+        {
+          "text": "Völlige Unabhängigkeit von gesellschaftlichen Normen",
+          "korrekt": false,
+          "erklaerung": "Sozialisation vermittelt gerade gemeinsame Werte und Normen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-010",
@@ -348,14 +461,30 @@
           "text": "Hausarbeit wird gleich zwischen den Geschlechtern verteilt",
           "korrekt": false,
           "erklaerung": "Doing Gender beschreibt einen Prozess, keine Verteilung."
+        },
+        {
+          "text": "Männer und Frauen haben dieselben Interessen",
+          "korrekt": false,
+          "erklaerung": "Doing Gender heißt, dass Geschlecht im Alltag aktiv hergestellt wird."
+        },
+        {
+          "text": "Geschlecht wird bei der Geburt endgültig festgelegt",
+          "korrekt": false,
+          "erklaerung": "Doing Gender betont, dass Geschlecht im Alltag immer wieder hergestellt wird."
+        },
+        {
+          "text": "Hausarbeit wird bezahlt und als Beruf anerkannt",
+          "korrekt": false,
+          "erklaerung": "Das hat mit Doing Gender nichts zu tun."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-011",
@@ -369,7 +498,7 @@
           "erklaerung": "So steht es auf der Folie."
         },
         {
-          "text": "Nur die Auswahl der Lebensmittel beim Einkauf",
+          "text": "Nur die Auswahl der Lebensmittel beim Einkauf im Supermarkt",
           "korrekt": false,
           "erklaerung": "Auch Zubereitung und Verzehr gehören dazu."
         },
@@ -382,14 +511,30 @@
           "text": "Die Essgewohnheiten, die ein Kind von seinen Eltern übernimmt",
           "korrekt": false,
           "erklaerung": "Das ist Teil der Ernährungssozialisation."
+        },
+        {
+          "text": "Die Zeit, die ein Mensch pro Tag mit Kochen und Essen verbringt",
+          "korrekt": false,
+          "erklaerung": "Ernährungsverhalten umfasst alle Handlungen von der Beschaffung bis zum Verzehr."
+        },
+        {
+          "text": "Nur das Verhalten bei Tisch, also die erlernten Tischsitten",
+          "korrekt": false,
+          "erklaerung": "Ernährungsverhalten umfasst auch Beschaffung und Zubereitung."
+        },
+        {
+          "text": "Die Ausgaben eines Haushalts für Lebensmittel im Monat",
+          "korrekt": false,
+          "erklaerung": "Ernährungsverhalten meint Handlungen, keine Ausgaben."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-012",
@@ -416,14 +561,30 @@
           "text": "Jeder Mensch isst nur, was ihm persönlich schmeckt",
           "korrekt": false,
           "erklaerung": "Gerade die soziale Regelung spricht dagegen."
+        },
+        {
+          "text": "Essen dient allein der Zufuhr von Energie und Nährstoffen",
+          "korrekt": false,
+          "erklaerung": "Das wäre die biologische Seite; sozial ist, dass Essen geregelt und institutionalisiert ist."
+        },
+        {
+          "text": "Jeder entscheidet völlig frei und unbeeinflusst, was er isst",
+          "korrekt": false,
+          "erklaerung": "Nach Barlösius ist Essen stark sozial geregelt."
+        },
+        {
+          "text": "Essen ist in allen Kulturen nach denselben Regeln geordnet",
+          "korrekt": false,
+          "erklaerung": "Essen ist sozial geregelt, die Regeln unterscheiden sich aber zwischen Kulturen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-013",
@@ -455,14 +616,25 @@
           "text": "Die Herstellung von Lebensmitteln in der Industrie",
           "korrekt": false,
           "erklaerung": "Das steht nicht auf der Folie."
+        },
+        {
+          "text": "Die chemische Analyse von Zusatzstoffen",
+          "korrekt": false,
+          "erklaerung": "Heranwachsende lernen Essbarkeit, Kontrolle des Esstriebs und Tischsitten, keine Lebensmittelanalytik."
+        },
+        {
+          "text": "Die Preise der Lebensmittel im Großhandel",
+          "korrekt": false,
+          "erklaerung": "Großhandelspreise gehören nicht zu dem, was Prahl und Setzwein nennen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 39",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-014",
@@ -489,14 +661,30 @@
           "text": "Vor allem durch Ernährungsunterricht in der Schule",
           "korrekt": false,
           "erklaerung": "Laut Folie geben Erwachsene ihren Ekel weiter."
+        },
+        {
+          "text": "Durch sachliche Erklärungen zum Nährwert der Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Ess-Tabus werden emotional vermittelt, durch Magisierung, Sanktionen und Ekel."
+        },
+        {
+          "text": "Durch Werbung, die Kinder gezielt vor Lebensmitteln warnt",
+          "korrekt": false,
+          "erklaerung": "Ess-Tabus werden in der Familie durch Magisierung, Sanktionen und Ekel vermittelt."
+        },
+        {
+          "text": "Gar nicht, Ess-Tabus sind jedem Menschen angeboren",
+          "korrekt": false,
+          "erklaerung": "Ess-Tabus sind erlernt und werden aktiv vermittelt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 41",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-015",
@@ -523,14 +711,30 @@
           "text": "Etwa 51 Minuten",
           "korrekt": false,
           "erklaerung": "Das ist der Wert für Japan."
+        },
+        {
+          "text": "Etwa 12 Minuten",
+          "korrekt": false,
+          "erklaerung": "Für 2021 nennt die Vorlesung etwa 147 Minuten pro Tag."
+        },
+        {
+          "text": "Etwa 395 Minuten",
+          "korrekt": false,
+          "erklaerung": "Für 2021 nennt die Vorlesung etwa 147 Minuten pro Tag."
+        },
+        {
+          "text": "Etwa 25 Minuten",
+          "korrekt": false,
+          "erklaerung": "Für 2021 nennt die Vorlesung etwa 147 Minuten pro Tag."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 45",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "hw-v05-016",
@@ -557,14 +761,30 @@
           "text": "Je seltener wir Ideale sehen, desto mehr gefallen sie uns",
           "korrekt": false,
           "erklaerung": "Umgekehrt: Je öfter wir sie sehen, desto mehr gefallen sie uns."
+        },
+        {
+          "text": "Frauen und Männer bewerten ihren Körper gleich häufig von außen",
+          "korrekt": false,
+          "erklaerung": "Die Theorie beschreibt, dass vor allem Frauen lernen, sich von außen zu bewerten."
+        },
+        {
+          "text": "Objekte im Haushalt prägen die Persönlichkeit stärker als Menschen",
+          "korrekt": false,
+          "erklaerung": "Die Theorie handelt von der Selbstbewertung aus externer Perspektive, nicht von Haushaltsgegenständen."
+        },
+        {
+          "text": "Der eigene Körper wird nur nach seiner Gesundheit bewertet",
+          "korrekt": false,
+          "erklaerung": "Die Theorie beschreibt die Bewertung des eigenen Körpers aus fremder Perspektive."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 55",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }
