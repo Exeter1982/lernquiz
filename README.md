@@ -167,9 +167,11 @@ Mitstudierende, die sich in einem Fach gut auskennen, können die Fragen dieses 
   Erklärungen hin. Die Auswertung zeigt, wie oft „sicher“ gestimmt hat.
 - **Klausurtermin je Fach** (in den Einstellungen des Fachs): Countdown, gefestigte Fragen und wie viele Fragen
   pro Tag bis zur Klausur nötig sind. Auf der Startseite gibt es dazu einen Knopf, der das Tagesziel anhebt.
-- **Gruppenziel der Woche:** Alle lernen auf ein gemeinsames Ziel hin, ohne Namen. Jede aktive Person bringt
-  ihr Tagesziel an 4 Tagen ein: mehr Aktive, größeres Ziel; weniger Aktive, kleineres Ziel. Aktiv ist, wer
-  diese Woche oder in den 14 Tagen davor gelernt hat. Geschafft: +25 Punkte für alle, die mitgelernt haben.
+- **Gruppenziel der Woche:** Alle machen automatisch mit und lernen auf ein gemeinsames Ziel hin, ohne Namen.
+  Das Ziel wächst, sobald jemand in der Woche anfängt zu lernen: Diese Person bringt ihr Tagesziel an 4 Tagen ein,
+  wer erst spät einsteigt, an so vielen Tagen, wie die Woche noch hat (Freitag: 3, Samstag: 2, Sonntag: 1). Solange diese Woche
+  noch niemand gelernt hat, gibt es kein Ziel. Einmal geschafft, bleibt die Woche geschafft, auch wenn danach noch
+  jemand dazukommt. Geschafft: +25 Punkte für alle, die in der Woche mitlernen.
 - **Erinnerung per Mail** (Seite „Konto“, freiwillig): zur gewählten Uhrzeit, höchstens eine Mail am Tag und
   nur, wenn das Tagesziel noch offen ist. Nach 7 Tagen ohne Lernen pausiert sie. Jede Mail hat einen
   Abmeldelink (ein Klick, ohne Anmeldung), Mailprogramme zeigen zusätzlich „Abbestellen“ an.

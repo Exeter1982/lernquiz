@@ -138,8 +138,8 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
 
 <section class="card">
   <h2>Gruppenziel dieser Woche</h2>
-  <p><?= number_format($gruppe['stand'], 0, ',', '.') ?> von <?= number_format($gruppe['ziel'], 0, ',', '.') ?> Fragen<?= $gruppe['geschafft'] ? ' · ✅ geschafft' : '' ?> · <?= $gruppe['aktive'] ?> aktive <?= $gruppe['aktive'] === 1 ? 'Person' : 'Personen' ?>, <?= $gruppe['dabei'] ?> diese Woche dabei</p>
-  <p class="kleintext">Jede aktive Person zählt mit ihrem Tagesziel an <?= LQ_TEAM_TAGE ?> Tagen. Aktiv ist, wer diese Woche oder in den <?= LQ_AKTIV_TAGE ?> Tagen davor gelernt hat.</p>
+  <p><?= number_format($gruppe['stand'], 0, ',', '.') ?> von <?= number_format($gruppe['ziel'], 0, ',', '.') ?> Fragen<?= $gruppe['geschafft'] ? ' · ✅ geschafft' : '' ?> · <?= $gruppe['dabei'] ?> <?= $gruppe['dabei'] === 1 ? 'Person' : 'Personen' ?> diese Woche dabei</p>
+  <p class="kleintext">Alle machen automatisch mit. Wer diese Woche anfängt zu lernen, zählt mit seinem Tagesziel an <?= LQ_TEAM_TAGE ?> Tagen (bei spätem Einstieg an so vielen Tagen, wie die Woche noch hat). Einmal geschafft, bleibt die Woche geschafft.</p>
 </section>
 
 <section class="card">

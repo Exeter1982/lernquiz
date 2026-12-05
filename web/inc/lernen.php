@@ -7,8 +7,9 @@
 // - Falsch: zurück auf Stufe 0, die Frage kommt morgen wieder.
 // - Vor dem Fälligkeitstag sicher richtig beantwortet: Der Plan bleibt (früheres Wiederholen bringt wenig).
 //
-// Gruppenziel: Jede aktive Person zählt mit ihrem Tagesziel an 4 Tagen. Mehr Aktive → größeres Ziel.
-// Aktiv ist, wer in dieser Woche oder in den 14 Tagen davor gelernt hat.
+// Gruppenziel: Alle machen automatisch mit. Das Ziel wächst, sobald jemand in der Woche anfängt zu lernen:
+// Diese Person bringt ihr Tagesziel an 4 Tagen ein (wer erst spät einsteigt, an so vielen Tagen, wie die Woche
+// noch hat). Einmal geschafft, bleibt die Woche geschafft, auch wenn danach noch jemand dazukommt.
 // Geschafft: Wer in der Woche mitgelernt hat, bekommt einmal Bonuspunkte.
 //
 // Erinnerung per Mail: nur wer sie einschaltet, höchstens eine Mail am Tag, nur wenn das Tagesziel offen ist.
@@ -18,7 +19,6 @@ const LQ_INTERVALLE = [1, 3, 7, 14, 30, 60]; // Tage bis zur nächsten Wiederhol
 const LQ_GEFESTIGT = 3;                      // ab Stufe 3 (dreimal mit Abstand richtig) gilt eine Frage als gefestigt
 const LQ_TEAM_TAGE = 4;
 const LQ_TEAM_BONUS = 25;
-const LQ_AKTIV_TAGE = 14;
 const LQ_ERINNERUNG_PAUSE = 7;
 const LQ_ERINNERUNG_STUNDEN = [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22];
 const LQ_ERINNERUNG_NACHHOLEN = 2;           // verpasste Läufe: höchstens 2 Stunden nach der gewählten Uhrzeit
@@ -127,30 +127,41 @@ function lq_gruppenziel(?string $start = null): array
 {
     $start = $start ?? lq_zeitraum_start('woche');
     $ende = lq_tag_plus(7, $start);
-    $aktive = lq_abfrage(
-        'SELECT a.nutzer_id, COALESCE(MAX(s.tagesziel), 10) AS ziel
+    // Wer diese Woche gelernt hat, mit dem ersten Lerntag der Woche und dem eigenen Tagesziel
+    $dabei = lq_abfrage(
+        'SELECT a.nutzer_id, MIN(a.tag) AS erster, COALESCE(MAX(s.tagesziel), 10) AS ziel
          FROM aktivitaet a
          JOIN nutzer n ON n.id = a.nutzer_id AND n.gesperrt = 0
          LEFT JOIN spieler s ON s.nutzer_id = a.nutzer_id
          WHERE a.tag >= ? AND a.tag < ? AND a.beantwortet > 0
          GROUP BY a.nutzer_id',
-        [lq_tag_plus(-LQ_AKTIV_TAGE, $start), $ende]
+        [$start, $ende]
     )->fetchAll();
     $ziel = 0;
-    foreach ($aktive as $r) {
-        $ziel += (int)$r['ziel'] * LQ_TEAM_TAGE;
+    $montag = new DateTimeImmutable($start);
+    foreach ($dabei as $r) {
+        $restTage = 7 - (int)$montag->diff(new DateTimeImmutable($r['erster']))->days; // Montag: 7, Sonntag: 1
+        $ziel += (int)$r['ziel'] * min(LQ_TEAM_TAGE, max(1, $restTage));
     }
     $ziel = (int)(ceil($ziel / 10) * 10);
-    $w = lq_abfrage(
-        'SELECT COALESCE(SUM(a.beantwortet), 0) AS stand, COUNT(DISTINCT a.nutzer_id) AS dabei
+    $stand = (int)lq_abfrage(
+        'SELECT COALESCE(SUM(a.beantwortet), 0)
          FROM aktivitaet a JOIN nutzer n ON n.id = a.nutzer_id AND n.gesperrt = 0
          WHERE a.tag >= ? AND a.tag < ? AND a.beantwortet > 0',
         [$start, $ende]
-    )->fetch();
-    $stand = (int)$w['stand'];
+    )->fetchColumn();
+    // Einmal geschafft, bleibt geschafft: Das Ziel von dem Moment wird gemerkt.
+    $schluessel = 'gruppe_geschafft_' . $start;
+    $gemerkt = (int)lq_einstellung($schluessel, '0');
+    if ($gemerkt > 0) {
+        $ziel = $gemerkt;
+    } elseif ($ziel > 0 && $stand >= $ziel) {
+        lq_einstellung_setzen($schluessel, (string)$ziel);
+        lq_abfrage("DELETE FROM einstellungen WHERE schluessel LIKE 'gruppe\\_geschafft\\_%' AND schluessel < ?", ['gruppe_geschafft_' . lq_tag_plus(-28, $start)]);
+    }
     return [
-        'ziel' => $ziel, 'stand' => $stand, 'aktive' => count($aktive), 'dabei' => (int)$w['dabei'],
-        'geschafft' => $ziel > 0 && $stand >= $ziel, 'bonus' => LQ_TEAM_BONUS, 'tage' => LQ_TEAM_TAGE,
+        'ziel' => $ziel, 'stand' => $stand, 'dabei' => count($dabei),
+        'geschafft' => $ziel > 0 && ($gemerkt > 0 || $stand >= $ziel), 'bonus' => LQ_TEAM_BONUS, 'tage' => LQ_TEAM_TAGE,
     ];
 }
 

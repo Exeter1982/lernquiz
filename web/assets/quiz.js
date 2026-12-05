@@ -207,11 +207,13 @@ function standHtml() {
 }
 
 function gruppeHtml(g) {
-  if (!g || !g.ziel) return "";
+  if (!g) return "";
+  if (!g.ziel) return "<div class=\"gruppe\"><div class=\"stand-kopf\"><b>👥 Gruppenziel der Woche</b></div>" +
+    "<p class=\"kleintext\" style=\"margin:0\">Diese Woche hat noch niemand gelernt. Mit deiner ersten Antwort startet das Ziel. Geschafft: +" + g.bonus + " Punkte für alle, die mitlernen.</p></div>";
   const proz = Math.min(100, Math.round(100 * g.stand / g.ziel));
   return "<div class=\"gruppe\"><div class=\"stand-kopf\"><b>👥 Gruppenziel der Woche</b><span class=\"kleintext\">" + zahl(g.stand) + " / " + zahl(g.ziel) + " Fragen" + (g.geschafft ? " · ✅ geschafft" : "") + "</span></div>" +
     "<div class=\"fortschritt\" role=\"progressbar\" aria-label=\"Gruppenziel der Woche\" aria-valuemin=\"0\" aria-valuemax=\"100\" aria-valuenow=\"" + proz + "\"><i style=\"width:" + proz + "%\"></i></div>" +
-    "<p class=\"kleintext\" style=\"margin:0\">" + plural(g.aktive, "aktive Person", "aktive Personen") + ". Das Ziel wächst mit jeder aktiven Person. Geschafft: +" + g.bonus + " Punkte für alle, die diese Woche mitlernen.</p></div>";
+    "<p class=\"kleintext\" style=\"margin:0\">" + plural(g.dabei, "Person", "Personen") + " diese Woche dabei. " + (g.geschafft ? "Wer jetzt noch lernt, bekommt die +" + g.bonus + " Punkte auch." : "Wer anfängt zu lernen, macht das Ziel etwas größer. Geschafft: +" + g.bonus + " Punkte für alle, die diese Woche mitlernen.") + "</p></div>";
 }
 
 function toast(html) {

@@ -104,9 +104,8 @@ lq_kopf('Rangliste', $u, 'rangliste');
   <?php else: ?>
     <p>Diese Woche hat noch niemand gelernt. Mit der ersten Antwort entsteht das Ziel.</p>
   <?php endif; ?>
-  <p class="kleintext" style="margin-bottom:0">Alle lernen zusammen auf ein Ziel hin, Namen werden hier nicht gezeigt. Das Ziel passt sich an: Jede aktive Person bringt ihr Tagesziel an <?= LQ_TEAM_TAGE ?> Tagen ein. Mehr Aktive, größeres Ziel; weniger Aktive, kleineres Ziel.
-    Aktiv ist, wer diese Woche oder in den <?= LQ_AKTIV_TAGE ?> Tagen davor gelernt hat (gerade <?= (int)$gruppe['aktive'] ?>).
-    Geschafft: +<?= LQ_TEAM_BONUS ?> Punkte für alle, die in der Woche mitgelernt haben.</p>
+  <p class="kleintext" style="margin-bottom:0">Alle machen automatisch mit, Namen werden hier nicht gezeigt. Das Ziel wächst mit: Wer diese Woche anfängt zu lernen, bringt sein Tagesziel an <?= LQ_TEAM_TAGE ?> Tagen ein, wer erst ab Freitag einsteigt, an weniger.<?= $gruppe['dabei'] ? ' Diese Woche ' . ((int)$gruppe['dabei'] === 1 ? 'ist 1 Person' : 'sind ' . (int)$gruppe['dabei'] . ' Personen') . ' dabei.' : '' ?>
+    Einmal geschafft, bleibt es geschafft. Dann gibt es +<?= LQ_TEAM_BONUS ?> Punkte für alle, die in der Woche mitlernen, auch für alle, die danach noch dazukommen.</p>
 </section>
 
 <section class="card">
@@ -190,7 +189,7 @@ lq_kopf('Rangliste', $u, 'rangliste');
     <li>Pro Frage und Tag zählt die erste richtige Antwort. Wiederholen an einem anderen Tag zählt wieder: Verteiltes Wiederholen festigt das Wissen am besten.</li>
     <li>Fehler ausgebügelt: War deine letzte Antwort auf eine Frage falsch und ist sie jetzt richtig, gibt es 5 Punkte extra.</li>
     <li>Tagesziel geschafft: einmal am Tag <?= LQ_ZIEL_BONUS ?> Punkte extra.</li>
-    <li>Gruppenziel der Woche geschafft: <?= LQ_TEAM_BONUS ?> Punkte für alle, die mitgelernt haben.</li>
+    <li>Gruppenziel der Woche geschafft: <?= LQ_TEAM_BONUS ?> Punkte für alle, die in der Woche mitlernen.</li>
     <li>Level: Level 2 ab 100 Punkten, Level 3 ab 300, Level 4 ab 600, Level 5 ab 1.000 und so weiter.</li>
     <li>Die Wochenwertung beginnt jeden Montag neu. So hat jede Woche jeder eine Chance.</li>
     <li>Wiederholung: Eine sicher richtig beantwortete Frage kommt nach <?= implode(', ', array_slice(LQ_INTERVALLE, 0, -1)) ?> und <?= LQ_INTERVALLE[count(LQ_INTERVALLE) - 1] ?> Tagen wieder. Falsch oder geraten: am nächsten Tag. Nach drei richtigen Antworten mit Abstand gilt eine Frage als gefestigt.</li>
