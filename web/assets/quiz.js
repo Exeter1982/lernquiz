@@ -148,6 +148,7 @@ function metaHtml(q) {
   let h = "<span class=\"badge\">" + esc(q.einheit) + "</span><span class=\"badge\">" + SCHWIERIG[q.schwierigkeit] + "</span>";
   if (imKatalog(q)) h += "<span class=\"badge kat\" title=\"" + esc(katalogVon(q.teilbereich).titel) + "\">Lernkatalog Nr. " + esc(q.katalog.join(", ")) + "</span>";
   if (q.beleg === "fachwissen") h += "<span class=\"badge warn\">Antwort nicht direkt aus den Folien</span>";
+  if (q.beleg === "aufzeichnung") h += "<span class=\"badge auf\" title=\"Die Frage stammt aus eigenen Aufzeichnungen zur Vorlesung, nicht aus Folien oder Skript.\">📝 Aus Vorlesungsaufzeichnungen, keine offiziellen Unterlagen</span>";
   if (q.status === "entwurf") h += "<span class=\"badge warn\">Entwurf, ungeprüft</span>";
   return "<div class=\"meta\">" + h + "</div>";
 }

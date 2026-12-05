@@ -654,7 +654,7 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
         . '<meta name="robots" content="noindex, nofollow">'
         . (isset($optionen['csrf']) ? '<meta name="csrf" content="' . h($optionen['csrf']) . '">' : '')
         . '<title>' . h($titel) . ' · Lernquiz</title>'
-        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=6"></head><body>';
+        . '<link rel="stylesheet" href="' . h($b) . 'assets/stil.css?v=7"></head><body>';
     echo '<header class="leiste"><div class="leiste-innen"><a class="marke" href="' . h($b) . '">Lernquiz</a>';
     if ($u) {
         echo '<nav class="nav" aria-label="Hauptmenü">';

@@ -18,6 +18,7 @@ Warnungen (kein Abbruch):
   - richtige Option bei "single" deutlich länger als alle falschen (mit "zeigen": als die meisten falschen)
   - "quelle" nennt eine PDF-Seite statt einer Folie
   - "beleg": "fachwissen" ohne "anmerkung"
+  - "beleg": "aufzeichnung", aber "quelle" sagt nicht, aus welcher Aufzeichnung
 """
 import json
 import pathlib
@@ -147,6 +148,8 @@ def pruefe(dateien):
                 warnungen.append(f"{wo}: \"quelle\" nennt eine Seite, bitte aufgedruckte Foliennummer prüfen")
             if q.get("beleg") == "fachwissen" and not q.get("anmerkung"):
                 warnungen.append(f"{wo}: \"fachwissen\" ohne \"anmerkung\"")
+            if q.get("beleg") == "aufzeichnung" and not re.search(r"aufzeichnung|mitschrift|aufarbeitung", q.get("quelle", ""), re.I):
+                warnungen.append(f"{wo}: \"aufzeichnung\": \"quelle\" soll die Aufzeichnung nennen (z. B. \"Aufzeichnung V2, Abschnitt …\")")
             if q.get("katalog"):
                 tb = d.get("teilbereich")
                 if tb not in eintraege:

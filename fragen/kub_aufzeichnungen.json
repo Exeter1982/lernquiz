@@ -1,0 +1,2042 @@
+{
+  "format": "lernquiz-fragen",
+  "formatVersion": 1,
+  "teilbereich": "Kommunizieren und Beraten",
+  "material": {
+    "titel": "Eigene Vorlesungsaufzeichnungen (keine offiziellen Unterlagen)",
+    "stand": "2026-12-05",
+    "hinweis": "Aufarbeitungen der Lernkontrollen V1–V4. Die Folien haben keine lesbare Textebene. Die Aufzeichnungen selbst liegen nicht im Repository."
+  },
+  "fragen": [
+    {
+      "id": "kub-a01-001",
+      "einheit": "V01 Kompetenzen",
+      "typ": "multi",
+      "frage": "Welche der folgenden gehören laut Aufzeichnung zu den fünf Arten von Kompetenzen?",
+      "optionen": [
+        {
+          "text": "Persönliche Kompetenz",
+          "korrekt": true,
+          "erklaerung": "Basis aus Motivation, Interesse und Frusttoleranz."
+        },
+        {
+          "text": "Sozialkompetenz",
+          "korrekt": true,
+          "erklaerung": "Fähigkeit, mit anderen Menschen umzugehen."
+        },
+        {
+          "text": "Fachkompetenz",
+          "korrekt": true,
+          "erklaerung": "Erworben durch Bildung: Erziehung, Schule, Beruf, Universität."
+        },
+        {
+          "text": "Methodenkompetenz",
+          "korrekt": true,
+          "erklaerung": "Spezialisierte Fähigkeiten, gefestigt durch berufliche Weiterbildung."
+        },
+        {
+          "text": "Medienkompetenz",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den fünf Kompetenzarten der Vorlesung."
+        },
+        {
+          "text": "Führungskompetenz",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den fünf Kompetenzarten der Vorlesung."
+        },
+        {
+          "text": "Sprachkompetenz",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den fünf Kompetenzarten der Vorlesung."
+        },
+        {
+          "text": "Kulturkompetenz",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den fünf Kompetenzarten der Vorlesung."
+        }
+      ],
+      "zeigen": 6,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Fünf Arten von Kompetenzen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a01-002",
+      "einheit": "V01 Kompetenzen",
+      "typ": "single",
+      "frage": "Was beschreibt laut Aufzeichnung die professionelle Handlungskompetenz?",
+      "optionen": [
+        {
+          "text": "Erlernte Fähigkeiten im beruflichen Umfeld anwenden können",
+          "korrekt": true,
+          "erklaerung": "Sie ist die Überschneidung der vier anderen Kompetenzen."
+        },
+        {
+          "text": "Motivation, Interesse und Frusttoleranz aus der Entwicklung",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die persönliche Kompetenz."
+        },
+        {
+          "text": "Fachwissen aus Erziehung, Schule, Beruf und Universität",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Fachkompetenz."
+        },
+        {
+          "text": "Teils angeborene Fähigkeit, mit anderen Menschen umzugehen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Sozialkompetenz."
+        },
+        {
+          "text": "Spezialisierte Fähigkeiten aus beruflicher Weiterbildung",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Methodenkompetenz."
+        },
+        {
+          "text": "Eine eigene Kompetenz, unabhängig von den vier anderen",
+          "korrekt": false,
+          "erklaerung": "Sie ist gerade die Überschneidung der vier anderen."
+        },
+        {
+          "text": "Allein die Fähigkeit, im Beruf Anweisungen zu befolgen",
+          "korrekt": false,
+          "erklaerung": "Es geht darum, Erlerntes im Beruf anzuwenden."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Fünf Arten von Kompetenzen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a01-003",
+      "einheit": "V01 Kompetenzen",
+      "typ": "single",
+      "frage": "Worauf beruht die persönliche Kompetenz laut Aufzeichnung?",
+      "optionen": [
+        {
+          "text": "Auf Motivation, Interesse und Frusttoleranz aus der Entwicklung",
+          "korrekt": true,
+          "erklaerung": "Sie entsteht durch eine gelungene psychosoziale Entwicklung."
+        },
+        {
+          "text": "Auf Fachwissen aus Erziehung, Schule und Universität",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Fachkompetenz."
+        },
+        {
+          "text": "Auf spezialisierten Fähigkeiten aus beruflicher Weiterbildung",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Methodenkompetenz."
+        },
+        {
+          "text": "Auf der teils angeborenen Fähigkeit, mit anderen umzugehen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Sozialkompetenz."
+        },
+        {
+          "text": "Auf der Anwendung erlernter Fähigkeiten im Berufsalltag",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die professionelle Handlungskompetenz."
+        },
+        {
+          "text": "Auf rhetorischer Übung durch häufiges Präsentieren",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Aufzeichnung nicht als Grundlage."
+        },
+        {
+          "text": "Auf angeborener Intelligenz, die sich kaum verändern lässt",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt eine gelungene psychosoziale Entwicklung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Fünf Arten von Kompetenzen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a01-004",
+      "einheit": "V01 Kompetenzen",
+      "typ": "single",
+      "frage": "Wodurch wird die Fachkompetenz laut Aufzeichnung erworben?",
+      "optionen": [
+        {
+          "text": "Durch Bildung: Erziehung, Schule, Beruf, Universität",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Durch eine gelungene psychosoziale Entwicklung",
+          "korrekt": false,
+          "erklaerung": "Daraus entsteht die persönliche Kompetenz."
+        },
+        {
+          "text": "Vor allem durch angeborene Begabungen",
+          "korrekt": false,
+          "erklaerung": "Teils angeboren ist laut Aufzeichnung die Sozialkompetenz."
+        },
+        {
+          "text": "Durch berufliche Weiterbildung und lebenslanges Lernen",
+          "korrekt": false,
+          "erklaerung": "Das ordnet die Aufzeichnung der Methodenkompetenz zu."
+        },
+        {
+          "text": "Durch Erfahrungen im Umgang mit anderen Menschen",
+          "korrekt": false,
+          "erklaerung": "Das gehört zur Sozialkompetenz."
+        },
+        {
+          "text": "Durch Vorbilder in Familie und Freundeskreis",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt Bildung als Weg zur Fachkompetenz."
+        },
+        {
+          "text": "Durch Selbstreflexion und Rückmeldungen im Team",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt Bildung als Weg zur Fachkompetenz."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Fünf Arten von Kompetenzen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a01-005",
+      "einheit": "V01 Kompetenzen",
+      "typ": "single",
+      "frage": "Welcher Kompetenz ordnet die Aufzeichnung das „lebenslange Lernen“ zu?",
+      "optionen": [
+        {
+          "text": "Methodenkompetenz",
+          "korrekt": true,
+          "erklaerung": "Spezialisierte Fähigkeiten, die durch berufliche Weiterbildung gefestigt werden."
+        },
+        {
+          "text": "Fachkompetenz",
+          "korrekt": false,
+          "erklaerung": "Sie wird durch Bildung erworben; das lebenslange Lernen steht bei der Methodenkompetenz."
+        },
+        {
+          "text": "Sozialkompetenz",
+          "korrekt": false,
+          "erklaerung": "Sie betrifft den Umgang mit anderen Menschen."
+        },
+        {
+          "text": "Persönliche Kompetenz",
+          "korrekt": false,
+          "erklaerung": "Sie beruht auf Motivation, Interesse und Frusttoleranz."
+        },
+        {
+          "text": "Professionelle Handlungskompetenz",
+          "korrekt": false,
+          "erklaerung": "Sie ist die Anwendung im Beruf, die Überschneidung der vier anderen."
+        },
+        {
+          "text": "Medienkompetenz",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den fünf Kompetenzarten der Vorlesung."
+        },
+        {
+          "text": "Lernkompetenz",
+          "korrekt": false,
+          "erklaerung": "Gehört nicht zu den fünf Kompetenzarten der Vorlesung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Fünf Arten von Kompetenzen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a01-006",
+      "einheit": "V01 Kompetenzen",
+      "typ": "single",
+      "frage": "Wie beschreibt die Aufzeichnung die Sozialkompetenz?",
+      "optionen": [
+        {
+          "text": "Teils angeborene, teils anerzogene Fähigkeit im Umgang mit Menschen",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Rein angeborene Fähigkeit, die sich nicht trainieren lässt",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung ist sie nur zum Teil angeboren, zum Teil anerzogen."
+        },
+        {
+          "text": "Rein erlernte Fähigkeit aus Schule und Studium",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung ist sie zum Teil auch angeboren."
+        },
+        {
+          "text": "Vertieftes Wissen im eigenen Fachgebiet",
+          "korrekt": false,
+          "erklaerung": "Das ist Fachkompetenz."
+        },
+        {
+          "text": "Fähigkeit, erlerntes Wissen im Beruf anzuwenden",
+          "korrekt": false,
+          "erklaerung": "Das ist professionelle Handlungskompetenz."
+        },
+        {
+          "text": "Motivation und Frusttoleranz aus der eigenen Entwicklung",
+          "korrekt": false,
+          "erklaerung": "Das ist persönliche Kompetenz."
+        },
+        {
+          "text": "Spezialisierte Techniken aus beruflicher Weiterbildung",
+          "korrekt": false,
+          "erklaerung": "Das ist Methodenkompetenz."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Fünf Arten von Kompetenzen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a01-007",
+      "einheit": "V01 Kompetenzen",
+      "typ": "single",
+      "frage": "Was gilt laut Aufzeichnung für die kommunikative Kompetenz?",
+      "optionen": [
+        {
+          "text": "Sie führt die vier Kompetenzbereiche je nach Situation zusammen",
+          "korrekt": true,
+          "erklaerung": "Nicht immer spielen alle Kompetenzen eine gleich große Rolle; das hängt von der Situation ab."
+        },
+        {
+          "text": "Sie ist eine eigenständige, rein angeborene Begabung",
+          "korrekt": false,
+          "erklaerung": "Sie ist ein Zusammenspiel der vier Kompetenzen."
+        },
+        {
+          "text": "Sie beruht allein auf Wissen über Kommunikationsmodelle",
+          "korrekt": false,
+          "erklaerung": "Sie verbindet Fach-, persönliche, Sozial- und Methodenkompetenz."
+        },
+        {
+          "text": "In jeder Situation zählen alle Kompetenzen gleich viel",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung ist das oft situationsabhängig."
+        },
+        {
+          "text": "Sie betrifft nur das Sprechen, nicht das Verstehen anderer",
+          "korrekt": false,
+          "erklaerung": "Auch das Verhalten anderer zu verstehen gehört dazu."
+        },
+        {
+          "text": "Sie zeigt sich nur im Beruf, nicht im privaten Alltag",
+          "korrekt": false,
+          "erklaerung": "Es geht um die Kommunikation mit Mitmenschen allgemein."
+        },
+        {
+          "text": "Sie ersetzt in Beratungsgesprächen die Fachkompetenz",
+          "korrekt": false,
+          "erklaerung": "Fachkompetenz ist ein Teil von ihr, sie ersetzt sie nicht."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Was ist kommunikative Kompetenz?“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a01-008",
+      "einheit": "V01 Kompetenzen",
+      "typ": "multi",
+      "frage": "Was gehört laut Aufzeichnung zur kommunikativen Kompetenz?",
+      "optionen": [
+        {
+          "text": "Gedanken und Bedürfnisse klar mitteilen",
+          "korrekt": true,
+          "erklaerung": "Dafür braucht es Fach- und persönliche Kompetenz."
+        },
+        {
+          "text": "Einen empathischen, respektvollen Umgang pflegen",
+          "korrekt": true,
+          "erklaerung": "Das ordnet die Aufzeichnung der Sozialkompetenz zu."
+        },
+        {
+          "text": "Das Verhalten anderer verstehen können",
+          "korrekt": true,
+          "erklaerung": "Dafür braucht es Methoden, also Methodenkompetenz."
+        },
+        {
+          "text": "Negative Folgen für andere bewusst in Kauf nehmen",
+          "korrekt": false,
+          "erklaerung": "Im Gegenteil: Negative Konsequenzen soll man bewusst vermeiden."
+        },
+        {
+          "text": "Möglichst immer den höchsten Redeanteil haben",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Eigene Bedürfnisse grundsätzlich zurückstellen",
+          "korrekt": false,
+          "erklaerung": "Eigene Bedürfnisse sollen klar mitgeteilt werden."
+        },
+        {
+          "text": "Nur sachliche Inhalte, aber keine Gefühle zeigen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 5,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V1, Abschnitt „Was ist kommunikative Kompetenz?“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-001",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "multi",
+      "frage": "Was sagt die Aufzeichnung über wissenschaftliche Modelle?",
+      "optionen": [
+        {
+          "text": "Sie bieten eine gemeinsame Verständigungsgrundlage",
+          "korrekt": true,
+          "erklaerung": "Das ist ein Vorteil von Modellen."
+        },
+        {
+          "text": "Sie können Orientierung geben",
+          "korrekt": true,
+          "erklaerung": "Das ist ein Vorteil von Modellen."
+        },
+        {
+          "text": "Sie sind kein Abbild der Wirklichkeit",
+          "korrekt": true,
+          "erklaerung": "Sie sind nur ein analytisches Konstrukt; das ist ein Nachteil."
+        },
+        {
+          "text": "Neue Studien können sie ablösen",
+          "korrekt": true,
+          "erklaerung": "Sie sind oft nur von zeitweiligem Nutzen."
+        },
+        {
+          "text": "Sie bilden die Wirklichkeit vollständig ab",
+          "korrekt": false,
+          "erklaerung": "Modelle sind nur ein analytisches Konstrukt."
+        },
+        {
+          "text": "Sie gelten unverändert für alle Zeiten",
+          "korrekt": false,
+          "erklaerung": "Neue Studien können sie ablösen."
+        },
+        {
+          "text": "Als Ausgangspunkt taugen sie nicht",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung sind sie ein guter Ausgangspunkt."
+        },
+        {
+          "text": "Sie kommen ohne jede Vereinfachung aus",
+          "korrekt": false,
+          "erklaerung": "Als Konstrukt vereinfachen sie die Wirklichkeit."
+        }
+      ],
+      "zeigen": 6,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V2, Abschnitt „Vor- und Nachteile wissenschaftlicher Modelle“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-002",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "multi",
+      "frage": "Welche der folgenden gehören laut Aufzeichnung zu den sechs Merkmalen wissenschaftlichen Arbeitens?",
+      "optionen": [
+        {
+          "text": "Objektiv",
+          "korrekt": true,
+          "erklaerung": "Eines der sechs Merkmale."
+        },
+        {
+          "text": "Transparent",
+          "korrekt": true,
+          "erklaerung": "Eines der sechs Merkmale."
+        },
+        {
+          "text": "Replizierbar",
+          "korrekt": true,
+          "erklaerung": "Eines der sechs Merkmale."
+        },
+        {
+          "text": "Präzise",
+          "korrekt": true,
+          "erklaerung": "Eines der sechs Merkmale."
+        },
+        {
+          "text": "Subjektiv",
+          "korrekt": false,
+          "erklaerung": "Das Gegenteil: Wissenschaftliches Arbeiten soll objektiv sein."
+        },
+        {
+          "text": "Spontan",
+          "korrekt": false,
+          "erklaerung": "Kein Merkmal; gefordert sind u. a. Transparenz und Verlässlichkeit."
+        },
+        {
+          "text": "Unterhaltsam",
+          "korrekt": false,
+          "erklaerung": "Kein Merkmal wissenschaftlichen Arbeitens."
+        },
+        {
+          "text": "Emotional",
+          "korrekt": false,
+          "erklaerung": "Das Gegenteil: Wissenschaftliches Arbeiten soll sachlich sein."
+        }
+      ],
+      "zeigen": 6,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V2, Abschnitt „Sechs Merkmale wissenschaftlichen Arbeitens“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-003",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "single",
+      "frage": "Welcher Zugang zu Kommunikation stellt laut Aufzeichnung biologische Mechanismen und die Evolution in den Vordergrund?",
+      "optionen": [
+        {
+          "text": "Der naturwissenschaftliche Zugang",
+          "korrekt": true,
+          "erklaerung": "Er betrachtet Kommunikation auf biologischer Ebene."
+        },
+        {
+          "text": "Der sozialwissenschaftliche Zugang",
+          "korrekt": false,
+          "erklaerung": "Er betont soziale Systeme und Beziehungen."
+        },
+        {
+          "text": "Der systemtheoretische Zugang",
+          "korrekt": false,
+          "erklaerung": "Er gehört zur sozialwissenschaftlichen Sicht und betont Relationen."
+        },
+        {
+          "text": "Der psychoanalytische Zugang",
+          "korrekt": false,
+          "erklaerung": "Er wird in der Aufzeichnung nicht so beschrieben."
+        },
+        {
+          "text": "Der sprachwissenschaftliche Zugang",
+          "korrekt": false,
+          "erklaerung": "Er wird in der Aufzeichnung nicht so beschrieben."
+        },
+        {
+          "text": "Der historische Zugang",
+          "korrekt": false,
+          "erklaerung": "Er wird in der Aufzeichnung nicht so beschrieben."
+        },
+        {
+          "text": "Der wirtschaftswissenschaftliche Zugang",
+          "korrekt": false,
+          "erklaerung": "Er wird in der Aufzeichnung nicht so beschrieben."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V2, Abschnitt „Naturwissenschaftlicher vs. sozialwissenschaftlicher Zugang“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-004",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "single",
+      "frage": "Was gilt laut Aufzeichnung für den sozialwissenschaftlichen Zugang zu Kommunikation?",
+      "optionen": [
+        {
+          "text": "Kommunikation schafft und erhält soziale Systeme",
+          "korrekt": true,
+          "erklaerung": "Diese Systeme wirken wiederum auf das Handeln des Einzelnen."
+        },
+        {
+          "text": "Kommunikation wird vor allem über die Evolution erklärt",
+          "korrekt": false,
+          "erklaerung": "Das ist der naturwissenschaftliche Zugang."
+        },
+        {
+          "text": "Kommunikation hat keinen Einfluss auf das eigene Handeln",
+          "korrekt": false,
+          "erklaerung": "Soziale Systeme beeinflussen das individuelle Handeln."
+        },
+        {
+          "text": "Kommunikation ist immer frei von Zwecken und Absichten",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung ist sie zweckgebunden, auch „manipulativ“."
+        },
+        {
+          "text": "Kommunikation dient vor allem der Weitergabe von Erbgut",
+          "korrekt": false,
+          "erklaerung": "Das hat mit dem sozialwissenschaftlichen Zugang nichts zu tun."
+        },
+        {
+          "text": "Kommunikation gibt es nur zwischen Tieren derselben Art",
+          "korrekt": false,
+          "erklaerung": "Das ist keine Aussage des sozialwissenschaftlichen Zugangs."
+        },
+        {
+          "text": "Kommunikation beschränkt sich auf Mimik und Körpersprache",
+          "korrekt": false,
+          "erklaerung": "Es geht um Bedürfnismitteilung und soziale Systeme."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V2, Abschnitt „Naturwissenschaftlicher vs. sozialwissenschaftlicher Zugang“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-005",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "single",
+      "frage": "Woraus bestehen soziale Systeme laut Aufzeichnung?",
+      "optionen": [
+        {
+          "text": "Aus den Beziehungen der Elemente zueinander",
+          "korrekt": true,
+          "erklaerung": "Systeme bestehen nicht aus den einzelnen Elementen, sondern aus ihren Relationen."
+        },
+        {
+          "text": "Aus den einzelnen Menschen als Elementen",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung gerade nicht aus den einzelnen Elementen."
+        },
+        {
+          "text": "Aus gemeinsamen biologischen Merkmalen",
+          "korrekt": false,
+          "erklaerung": "Das wäre eine naturwissenschaftliche Sicht."
+        },
+        {
+          "text": "Aus festen Regeln und schriftlichen Gesetzen",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Aufzeichnung nicht."
+        },
+        {
+          "text": "Aus den Orten, an denen man sich begegnet",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Aufzeichnung nicht."
+        },
+        {
+          "text": "Aus der Summe aller einzelnen Meinungen",
+          "korrekt": false,
+          "erklaerung": "Es zählen die Relationen, nicht die Summe der Einzelnen."
+        },
+        {
+          "text": "Aus gemeinsamen genetischen Anlagen",
+          "korrekt": false,
+          "erklaerung": "Das wäre eine biologische Sicht."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V2, Abschnitt „Naturwissenschaftlicher vs. sozialwissenschaftlicher Zugang“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-006",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "single",
+      "frage": "Was zeigt die Studie „Decoding of inconsistent communications“ laut Aufzeichnung?",
+      "optionen": [
+        {
+          "text": "Die Tonlage wirkt stärker auf den Empfänger als der Inhalt",
+          "korrekt": true,
+          "erklaerung": "Die mitschwingende Haltung zählt mehr als der ausdrückliche Inhalt."
+        },
+        {
+          "text": "Der Inhalt wirkt stärker auf den Empfänger als die Tonlage",
+          "korrekt": false,
+          "erklaerung": "Es ist umgekehrt."
+        },
+        {
+          "text": "Mimik und Gestik wirken stärker als Tonlage und Inhalt",
+          "korrekt": false,
+          "erklaerung": "Mimik und Gestik hat die Studie gar nicht untersucht."
+        },
+        {
+          "text": "Tonlage und Inhalt wirken immer genau gleich stark",
+          "korrekt": false,
+          "erklaerung": "Die Tonlage hatte den größeren Einfluss."
+        },
+        {
+          "text": "Die Beziehung der beiden Personen spielt keine Rolle",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung macht die Beziehung einen Großteil der These aus."
+        },
+        {
+          "text": "Die Wirkung hängt allein von der Wortwahl ab",
+          "korrekt": false,
+          "erklaerung": "Die Tonlage wirkte stärker als der Inhalt."
+        },
+        {
+          "text": "Geschriebene Nachrichten wirken stärker als gesprochene",
+          "korrekt": false,
+          "erklaerung": "Darum ging es in der Studie nicht."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung Vorbereitung V2, „Decoding of inconsistent Communications“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-007",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "single",
+      "frage": "Was ist laut Aufzeichnung eine Schwäche der Studie „Decoding of inconsistent communications“?",
+      "optionen": [
+        {
+          "text": "Sie lässt Mimik und Gestik außer Acht",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Sie untersucht nur schriftliche Botschaften",
+          "korrekt": false,
+          "erklaerung": "Untersucht wurden Tonlage und Inhalt gesprochener Botschaften."
+        },
+        {
+          "text": "Sie lässt die Tonlage völlig außer Acht",
+          "korrekt": false,
+          "erklaerung": "Die Tonlage war gerade der wichtigste Befund."
+        },
+        {
+          "text": "Sie lässt den Inhalt der Worte außer Acht",
+          "korrekt": false,
+          "erklaerung": "Die Studie vergleicht Tonlage und Inhalt."
+        },
+        {
+          "text": "Sie misst nur die Lautstärke der Stimme",
+          "korrekt": false,
+          "erklaerung": "Es ging um die Tonlage im Vergleich zum Inhalt."
+        },
+        {
+          "text": "Sie betrachtet nur Gespräche unter Fremden",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Aufzeichnung nicht als Schwäche."
+        },
+        {
+          "text": "Sie stützt sich nur auf Selbstauskünfte",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Aufzeichnung nicht als Schwäche."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung Vorbereitung V2, „Decoding of inconsistent Communications“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-008",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "multi",
+      "frage": "Was folgt laut Aufzeichnung aus dem Experiment von A. Mehrabian für Studium, Beruf und Präsentationen?",
+      "optionen": [
+        {
+          "text": "Wirken Mimik, Gestik und Inhalt stimmig, nimmt man den Inhalt ernster",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Passen sie nicht zusammen, steht die non- und paraverbale Ebene vorn",
+          "korrekt": true,
+          "erklaerung": "Dann zählt, wie etwas gesagt wird, mehr als der Inhalt."
+        },
+        {
+          "text": "Ein stimmiges Auftreten erhöht Aufmerksamkeit und Glaubwürdigkeit",
+          "korrekt": true,
+          "erklaerung": "Das ist die Folgerung für Präsentationen."
+        },
+        {
+          "text": "Bei Widersprüchen zählt allein der gesprochene Inhalt",
+          "korrekt": false,
+          "erklaerung": "Dann steht die non- und paraverbale Ebene im Vordergrund."
+        },
+        {
+          "text": "Körpersprache spielt in professionellen Situationen keine Rolle",
+          "korrekt": false,
+          "erklaerung": "Sie beeinflusst stark, wie andere uns wahrnehmen."
+        },
+        {
+          "text": "Ein unsicheres Auftreten macht Inhalte glaubwürdiger",
+          "korrekt": false,
+          "erklaerung": "Ein selbstsicheres, stimmiges Auftreten wirkt glaubwürdiger."
+        },
+        {
+          "text": "Die Stimme beeinflusst die Wahrnehmung durch andere nicht",
+          "korrekt": false,
+          "erklaerung": "Auch akustische Äußerungen beeinflussen die Wahrnehmung stark."
+        }
+      ],
+      "zeigen": 5,
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Aufzeichnung V2, Abschnitt „Experiment A. Mehrabian“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-009",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "multi",
+      "frage": "Welche Bewusstseinsebenen unterscheiden Ruch & Zimbardo laut Aufzeichnung?",
+      "optionen": [
+        {
+          "text": "Bewusst",
+          "korrekt": true,
+          "erklaerung": "Eine der drei Ebenen."
+        },
+        {
+          "text": "Vorbewusst",
+          "korrekt": true,
+          "erklaerung": "Eine der drei Ebenen."
+        },
+        {
+          "text": "Unbewusst",
+          "korrekt": true,
+          "erklaerung": "Eine der drei Ebenen."
+        },
+        {
+          "text": "Überbewusst",
+          "korrekt": false,
+          "erklaerung": "Diese Ebene gibt es im Modell nicht."
+        },
+        {
+          "text": "Nachbewusst",
+          "korrekt": false,
+          "erklaerung": "Diese Ebene gibt es im Modell nicht."
+        },
+        {
+          "text": "Halbbewusst",
+          "korrekt": false,
+          "erklaerung": "Diese Ebene gibt es im Modell nicht."
+        },
+        {
+          "text": "Außerbewusst",
+          "korrekt": false,
+          "erklaerung": "Diese Ebene gibt es im Modell nicht."
+        }
+      ],
+      "zeigen": 5,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V2, Abschnitt „Ruch & Zimbardo: Bewusstseinsebenen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-010",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "single",
+      "frage": "An welche Bewusstseinsebene kann man in der Ernährungsberatung laut Aufzeichnung direkt anknüpfen?",
+      "optionen": [
+        {
+          "text": "An die bewusste Ebene",
+          "korrekt": true,
+          "erklaerung": "Hier äußern Klienten Wünsche, Bedürfnisse und Gedanken, zu denen sie Zugang haben."
+        },
+        {
+          "text": "An die vorbewusste Ebene",
+          "korrekt": false,
+          "erklaerung": "Sie ist erreichbarer als das Unbewusste, braucht aber ein tieferes Verständnis."
+        },
+        {
+          "text": "An die unbewusste Ebene",
+          "korrekt": false,
+          "erklaerung": "Sie wirkt stark, ist der Person aber nicht bewusst; hier liegen laut Aufzeichnung oft die Ursachen."
+        }
+      ],
+      "zeigen": 3,
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Aufzeichnung V2, Abschnitt „Ruch & Zimbardo: Bewusstseinsebenen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a02-011",
+      "einheit": "V02 Wissenschaft und Kommunikation",
+      "typ": "single",
+      "frage": "Wie beschreibt die Aufzeichnung die vorbewusste Ebene?",
+      "optionen": [
+        {
+          "text": "Erreichbarer als das Unbewusste, aber nur mit tieferem Verständnis",
+          "korrekt": true,
+          "erklaerung": "Etwa über die Macht von Ängsten und verdrängten Konflikten."
+        },
+        {
+          "text": "Hier äußern Klienten Wünsche, zu denen sie direkt Zugang haben",
+          "korrekt": false,
+          "erklaerung": "Das ist die bewusste Ebene."
+        },
+        {
+          "text": "Sie ist in Beratungsgesprächen grundsätzlich nicht erreichbar",
+          "korrekt": false,
+          "erklaerung": "Sie ist erreichbarer als die unbewusste Ebene."
+        },
+        {
+          "text": "Sie ist nur ein anderer Name für die bewusste Ebene",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung unterscheidet drei Ebenen."
+        },
+        {
+          "text": "Sie umfasst nur das, was man in diesem Moment aktiv denkt",
+          "korrekt": false,
+          "erklaerung": "Das wäre die bewusste Ebene."
+        },
+        {
+          "text": "Sie betrifft nur körperliche Reflexe, ohne Gefühle und Ängste",
+          "korrekt": false,
+          "erklaerung": "Es geht um Ängste, Konflikte und Emotionen."
+        },
+        {
+          "text": "Sie bildet sich erst im Erwachsenenalter, nicht in der Kindheit",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V2, Abschnitt „Ruch & Zimbardo: Bewusstseinsebenen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-001",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "single",
+      "frage": "Welches Merkmal steht laut Aufzeichnung für Tiefstatus auf der verbalen Ebene?",
+      "optionen": [
+        {
+          "text": "Weichmacher wie „vielleicht“ oder „evtl.“",
+          "korrekt": true,
+          "erklaerung": "Dazu kommen Vergewisserungsfragen und weniger zusammenhängende Sätze."
+        },
+        {
+          "text": "Fachgerechte, akademische Sprache",
+          "korrekt": false,
+          "erklaerung": "Das ist Hochstatus auf der verbalen Ebene."
+        },
+        {
+          "text": "Ruhiger, kontrollierter Redefluss",
+          "korrekt": false,
+          "erklaerung": "Das ist Hochstatus auf der paraverbalen Ebene."
+        },
+        {
+          "text": "Ein hoher Redeanteil im Gespräch",
+          "korrekt": false,
+          "erklaerung": "Das ist Hochstatus auf der verbalen Ebene."
+        },
+        {
+          "text": "Aufrechter Gang mit gestärkten Schultern",
+          "korrekt": false,
+          "erklaerung": "Das ist Hochstatus auf der nonverbalen Ebene."
+        },
+        {
+          "text": "Direkte und deutliche Formulierungen",
+          "korrekt": false,
+          "erklaerung": "Das ist Hochstatus."
+        },
+        {
+          "text": "Ausführliches Beschreiben von Themen",
+          "korrekt": false,
+          "erklaerung": "Das ist Hochstatus auf der verbalen Ebene."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V3, Abschnitt „Hoch- und Tiefstatus“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-002",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "multi",
+      "frage": "Welche Merkmale zeigen laut Aufzeichnung einen Hochstatus?",
+      "optionen": [
+        {
+          "text": "Aufrechter Gang mit gestärkten Schultern",
+          "korrekt": true,
+          "erklaerung": "Hochstatus, nonverbal."
+        },
+        {
+          "text": "Ruhiger, kontrollierter Redefluss",
+          "korrekt": true,
+          "erklaerung": "Hochstatus, paraverbal."
+        },
+        {
+          "text": "Fachgerechte, akademische Sprache",
+          "korrekt": true,
+          "erklaerung": "Hochstatus, verbal."
+        },
+        {
+          "text": "Ausweichender Blick",
+          "korrekt": false,
+          "erklaerung": "Tiefstatus, nonverbal."
+        },
+        {
+          "text": "Vergewisserungsfragen am Satzende („oder?“)",
+          "korrekt": false,
+          "erklaerung": "Tiefstatus, verbal."
+        },
+        {
+          "text": "Zitternde, bebende Stimme",
+          "korrekt": false,
+          "erklaerung": "Tiefstatus, paraverbal."
+        },
+        {
+          "text": "Gebückte, in sich gekehrte Haltung",
+          "korrekt": false,
+          "erklaerung": "Tiefstatus, nonverbal."
+        }
+      ],
+      "zeigen": 5,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V3, Abschnitt „Hoch- und Tiefstatus“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-003",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "single",
+      "frage": "Zu welcher Kommunikationsebene gehört laut Aufzeichnung eine bebende, zitternde Stimme im Tiefstatus?",
+      "optionen": [
+        {
+          "text": "Zur paraverbalen Ebene",
+          "korrekt": true,
+          "erklaerung": "Sie betrifft, wie etwas gesagt wird: Stimme, Redefluss."
+        },
+        {
+          "text": "Zur nonverbalen Ebene",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Blick und Körperhaltung."
+        },
+        {
+          "text": "Zur verbalen Ebene",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Wortwahl und Satzbau."
+        }
+      ],
+      "zeigen": 3,
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V3, Abschnitt „Hoch- und Tiefstatus“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-004",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "single",
+      "frage": "Was gilt laut Aufzeichnung für Hoch- und Tiefstatus?",
+      "optionen": [
+        {
+          "text": "Beide können in jeder menschlichen Beziehung auftreten",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Hochstatus kommt nur bei Vorgesetzten vor",
+          "korrekt": false,
+          "erklaerung": "Er kann in jeder Beziehung auftreten."
+        },
+        {
+          "text": "Tiefstatus zeigt sich nur in der Körpersprache",
+          "korrekt": false,
+          "erklaerung": "Er zeigt sich nonverbal, paraverbal und verbal."
+        },
+        {
+          "text": "Der Status bleibt in allen Situationen gleich",
+          "korrekt": false,
+          "erklaerung": "Jede Situation fordert anderes."
+        },
+        {
+          "text": "Tiefstatus tritt nur im Kontakt mit Fremden auf",
+          "korrekt": false,
+          "erklaerung": "Er kann in jeder Beziehung auftreten."
+        },
+        {
+          "text": "Hochstatus zeigt sich nur in der Wortwahl",
+          "korrekt": false,
+          "erklaerung": "Er zeigt sich nonverbal, paraverbal und verbal."
+        },
+        {
+          "text": "Status spielt nur in Prüfungen eine Rolle",
+          "korrekt": false,
+          "erklaerung": "Er kann in jeder Beziehung auftreten."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V3, Abschnitt „Status und Beziehungsqualität“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-005",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "single",
+      "frage": "Was besagt das Embodiment-Modell laut Aufzeichnung?",
+      "optionen": [
+        {
+          "text": "Umwelt, Körper und Psyche beeinflussen sich ständig gegenseitig",
+          "korrekt": true,
+          "erklaerung": "Sie stehen in ständigem Austausch."
+        },
+        {
+          "text": "Die Psyche steuert den Körper, aber nicht umgekehrt",
+          "korrekt": false,
+          "erklaerung": "Der Einfluss geht in alle Richtungen."
+        },
+        {
+          "text": "Der Körper wirkt auf die Psyche, die Umwelt zählt nicht",
+          "korrekt": false,
+          "erklaerung": "Auch die Umwelt wirkt maßgeblich mit."
+        },
+        {
+          "text": "Die Umwelt allein bestimmt Körper und Psyche",
+          "korrekt": false,
+          "erklaerung": "Alle drei wirken wechselseitig aufeinander."
+        },
+        {
+          "text": "Körper und Psyche arbeiten unabhängig voneinander",
+          "korrekt": false,
+          "erklaerung": "Sie beeinflussen sich gegenseitig."
+        },
+        {
+          "text": "Nur die Psyche wirkt auf die Umwelt und den Körper",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung beeinflusst der Geist allein nicht alles."
+        },
+        {
+          "text": "Die Umwelt wirkt nur auf den Körper, nie auf die Psyche",
+          "korrekt": false,
+          "erklaerung": "Auch die Psyche wird von außen beeinflusst."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V3, Abschnitt „Embodiment-Modell“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-006",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "single",
+      "frage": "Wie sind Geist, Körper und Umwelt im Embodiment-Modell laut Aufzeichnung ineinander eingebettet?",
+      "optionen": [
+        {
+          "text": "Der Geist in den Körper, der Körper in die Umwelt",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Der Körper in den Geist, der Geist in die Umwelt",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Der Geist ist in den Körper eingebettet."
+        },
+        {
+          "text": "Die Umwelt in den Körper, der Körper in den Geist",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Der Körper ist in die Umwelt eingebettet."
+        },
+        {
+          "text": "Der Geist in die Umwelt, die Umwelt in den Körper",
+          "korrekt": false,
+          "erklaerung": "Der Körper ist in die Umwelt eingebettet, nicht umgekehrt."
+        },
+        {
+          "text": "Die Umwelt in den Geist, der Geist in den Körper",
+          "korrekt": false,
+          "erklaerung": "Die Umwelt ist das Äußerste: Der Körper ist in sie eingebettet."
+        },
+        {
+          "text": "Der Körper in den Geist, die Umwelt bleibt außen vor",
+          "korrekt": false,
+          "erklaerung": "Die Umwelt gehört zum Modell dazu."
+        },
+        {
+          "text": "Geist und Körper getrennt, beide in der Umwelt",
+          "korrekt": false,
+          "erklaerung": "Der Geist ist in den Körper eingebettet."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V3, Abschnitt „Embodiment-Modell“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-007",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "single",
+      "frage": "Was folgt laut Aufzeichnung aus dem Embodiment-Modell für das Präsentieren?",
+      "optionen": [
+        {
+          "text": "Eine abweisende Miene im Publikum gilt nicht unbedingt mir",
+          "korrekt": true,
+          "erklaerung": "Was hat auf diese Person heute schon eingewirkt? Nicht alles liegt in der eigenen Hand."
+        },
+        {
+          "text": "Jede Reaktion im Publikum ist eine Reaktion auf mich",
+          "korrekt": false,
+          "erklaerung": "Leute können Dinge ausstrahlen, die gar nichts mit mir zu tun haben."
+        },
+        {
+          "text": "Wer gut vorbereitet ist, hat alles in der eigenen Hand",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung liegt nicht alles in der eigenen Hand."
+        },
+        {
+          "text": "Die Ausstrahlung des Publikums wirkt nicht auf mich",
+          "korrekt": false,
+          "erklaerung": "Sie kann einen unsicher machen, das soll man sich bewusst machen."
+        },
+        {
+          "text": "Unsicherheit lässt sich allein mit Gedanken abstellen",
+          "korrekt": false,
+          "erklaerung": "Körper und Umwelt wirken mit, nicht nur der Geist."
+        },
+        {
+          "text": "Fehler beim Vortrag liegen immer nur an mir selbst",
+          "korrekt": false,
+          "erklaerung": "Man soll nicht so hart zu sich selbst sein."
+        },
+        {
+          "text": "Man sollte das Publikum möglichst gar nicht ansehen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Aufzeichnung V3, Abschnitt „Relevanz für Präsentation“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a03-008",
+      "einheit": "V03 Status und Embodiment",
+      "typ": "multi",
+      "frage": "Welche Folgerungen zieht die Aufzeichnung aus dem Embodiment-Modell für das Selbstmanagement?",
+      "optionen": [
+        {
+          "text": "In Prüfungsphasen trotzdem rausgehen und sich bewegen",
+          "korrekt": true,
+          "erklaerung": "Sich nicht von der Welt abkapseln."
+        },
+        {
+          "text": "Nicht jedes Problem allein bei sich selbst suchen",
+          "korrekt": true,
+          "erklaerung": "Nicht jedes Problem kommt aus einem selbst heraus."
+        },
+        {
+          "text": "Weiter mit anderen Menschen in Kontakt bleiben",
+          "korrekt": true,
+          "erklaerung": "Menschen sind soziale Wesen."
+        },
+        {
+          "text": "Sich in Prüfungsphasen ganz von anderen abkapseln",
+          "korrekt": false,
+          "erklaerung": "Im Gegenteil: sich nicht abkapseln."
+        },
+        {
+          "text": "Probleme grundsätzlich bei sich selbst suchen",
+          "korrekt": false,
+          "erklaerung": "Nicht jedes Problem kommt aus einem selbst."
+        },
+        {
+          "text": "Bewegung bis nach den Prüfungen verschieben",
+          "korrekt": false,
+          "erklaerung": "Bewegung, Spazierengehen und Sport helfen gerade in Prüfungsphasen."
+        },
+        {
+          "text": "Die Umwelt möglichst ganz ausblenden",
+          "korrekt": false,
+          "erklaerung": "Wer die Umwelt nicht mehr wahrnimmt, fühlt sich oft schlechter."
+        }
+      ],
+      "zeigen": 5,
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Aufzeichnung V3, Abschnitt „Embodiment-Modell im Selbstmanagement“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-001",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Was gibt die Mimik laut Aufzeichnung vor allem an?",
+      "optionen": [
+        {
+          "text": "Die grundlegende Emotion des Gegenübers",
+          "korrekt": true,
+          "erklaerung": "Mimik zeigt die Basisemotion."
+        },
+        {
+          "text": "Die Herkunft und Kultur des Gegenübers",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung ist Mimik nicht kulturell bedingt."
+        },
+        {
+          "text": "Den Bildungsstand des Gegenübers",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Die Fachkompetenz des Gegenübers",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Das genaue Alter des Gegenübers",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Den Beruf des Gegenübers",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Ob das Gesagte wahr ist",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung; Deutungen können sogar täuschen."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Bedeutung der Mimik“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-002",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Was gilt laut Aufzeichnung für die Grundemotionen in der Mimik?",
+      "optionen": [
+        {
+          "text": "Sie sind genetisch bedingt, nicht kulturell",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Sie sind kulturell erlernt, nicht genetisch",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: genetisch, nicht kulturell."
+        },
+        {
+          "text": "Sie werden erst in der Schulzeit erworben",
+          "korrekt": false,
+          "erklaerung": "Sie sind genetisch bedingt."
+        },
+        {
+          "text": "Sie unterscheiden sich von Land zu Land stark",
+          "korrekt": false,
+          "erklaerung": "Sie sind nicht kulturell bedingt."
+        },
+        {
+          "text": "Sie entstehen nur durch Nachahmen der Eltern",
+          "korrekt": false,
+          "erklaerung": "Sie sind genetisch bedingt."
+        },
+        {
+          "text": "Sie sind bei jedem Menschen völlig anders",
+          "korrekt": false,
+          "erklaerung": "Als genetisches Phänomen sind sie allen Menschen gemeinsam."
+        },
+        {
+          "text": "Sie zeigen sich nur bei Erwachsenen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Bedeutung der Mimik“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-003",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Womit ist die mimische Muskulatur laut Aufzeichnung direkt verbunden?",
+      "optionen": [
+        {
+          "text": "Mit dem limbischen System",
+          "korrekt": true,
+          "erklaerung": "Es ist maßgeblich für die Verarbeitung von Emotionen verantwortlich."
+        },
+        {
+          "text": "Mit dem Kleinhirn",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt das limbische System."
+        },
+        {
+          "text": "Mit dem Sehzentrum",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt das limbische System."
+        },
+        {
+          "text": "Mit dem Sprachzentrum",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt das limbische System."
+        },
+        {
+          "text": "Mit dem Hörzentrum",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt das limbische System."
+        },
+        {
+          "text": "Mit der Schilddrüse",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt das limbische System."
+        },
+        {
+          "text": "Mit dem Gleichgewichtsorgan",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung nennt das limbische System."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Bedeutung der Mimik“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-004",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Warum ist laut Aufzeichnung Vorsicht bei der Deutung von Gesichtsausdrücken geboten?",
+      "optionen": [
+        {
+          "text": "Eigene Deutungen können zu Fehleinschätzungen führen",
+          "korrekt": true,
+          "erklaerung": "Vorsicht vor Missverständnissen."
+        },
+        {
+          "text": "Gesichtsausdrücke verraten keinerlei Gefühle",
+          "korrekt": false,
+          "erklaerung": "Mimik zeigt die Basisemotion, nur die Deutung kann danebenliegen."
+        },
+        {
+          "text": "Mimik ist rein kulturell und deshalb nicht deutbar",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung ist sie nicht kulturell bedingt."
+        },
+        {
+          "text": "Nur Fachleute dürfen Gesichtsausdrücke deuten",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Mimik täuscht grundsätzlich über die Gefühle",
+          "korrekt": false,
+          "erklaerung": "Sie zeigt die Basisemotion; die eigene Deutung ist das Risiko."
+        },
+        {
+          "text": "Gesichtsausdrücke ändern sich zu langsam",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Blickkontakt sagt nichts über Gefühle aus",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung gibt Blickkontakt Auskunft über den emotionalen Zustand."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Bedeutung der Mimik“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-005",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Wie nutzt die Aufzeichnung die Facial-Feedback-Hypothese im Beruf?",
+      "optionen": [
+        {
+          "text": "Bei Kritik den Unmut nicht sofort im Gesicht zeigen",
+          "korrekt": true,
+          "erklaerung": "So hat man mehr Raum, über die Kritik nachzudenken, und wirkt professioneller."
+        },
+        {
+          "text": "Bei Kritik den Unmut deutlich zeigen, um ehrlich zu wirken",
+          "korrekt": false,
+          "erklaerung": "Die Aufzeichnung empfiehlt das Gegenteil."
+        },
+        {
+          "text": "Im Kundengespräch möglichst gar keine Mimik zeigen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Bei Lob bewusst neutral und ernst schauen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Auf Kritik grundsätzlich nur schriftlich antworten",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Im Team immer die Mimik der Chefin spiegeln",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Bei Stress den Blickkontakt ganz vermeiden",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "anwenden",
+      "quelle": "Aufzeichnung V4, Abschnitt „Facial-Feedback-Hypothese“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-006",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "multi",
+      "frage": "Welche der folgenden gehören laut Aufzeichnung zu den fünf prägenden Aspekten der paraverbalen Kommunikation?",
+      "optionen": [
+        {
+          "text": "Stimme und Atmung",
+          "korrekt": true,
+          "erklaerung": "Einer der fünf Aspekte."
+        },
+        {
+          "text": "Tonhöhe",
+          "korrekt": true,
+          "erklaerung": "Einer der fünf Aspekte."
+        },
+        {
+          "text": "Betonung",
+          "korrekt": true,
+          "erklaerung": "Einer der fünf Aspekte."
+        },
+        {
+          "text": "Sprechtempo",
+          "korrekt": true,
+          "erklaerung": "Einer der fünf Aspekte."
+        },
+        {
+          "text": "Gestik",
+          "korrekt": false,
+          "erklaerung": "Das ist nonverbal."
+        },
+        {
+          "text": "Wortwahl",
+          "korrekt": false,
+          "erklaerung": "Das ist verbal."
+        },
+        {
+          "text": "Blickkontakt",
+          "korrekt": false,
+          "erklaerung": "Das ist nonverbal."
+        },
+        {
+          "text": "Körperabstand",
+          "korrekt": false,
+          "erklaerung": "Das ist nonverbal."
+        }
+      ],
+      "zeigen": 6,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Fünf Aspekte der paraverbalen Kommunikation“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-007",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Wie wirkt laut Aufzeichnung eine tiefere Stimme?",
+      "optionen": [
+        {
+          "text": "Entspannt, glaubwürdig und souverän",
+          "korrekt": true,
+          "erklaerung": "Eine tiefere Stimme wird mit Ausgeglichenheit und Souveränität verbunden."
+        },
+        {
+          "text": "Angespannt, nervös und gehetzt",
+          "korrekt": false,
+          "erklaerung": "Das verbindet man eher mit einer hohen Stimme."
+        },
+        {
+          "text": "Desinteressiert und gelangweilt",
+          "korrekt": false,
+          "erklaerung": "Desinteresse entsteht laut Aufzeichnung durch Monotonie, nicht durch eine tiefe Stimme."
+        },
+        {
+          "text": "Unsicher, zögerlich und schüchtern",
+          "korrekt": false,
+          "erklaerung": "Eine tiefere Stimme wirkt souverän."
+        },
+        {
+          "text": "Aggressiv, laut und bedrohlich",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Kindlich, unreif und unerfahren",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Hektisch, fahrig und unkonzentriert",
+          "korrekt": false,
+          "erklaerung": "Eine tiefere Stimme wirkt ausgeglichen."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Fünf Aspekte der paraverbalen Kommunikation“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-008",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Was bewirkt laut Aufzeichnung eine monotone Tonhöhe?",
+      "optionen": [
+        {
+          "text": "Desinteresse beim Publikum",
+          "korrekt": true,
+          "erklaerung": "Wechselnde Tonhöhe wirkt interessanter."
+        },
+        {
+          "text": "Mehr Glaubwürdigkeit beim Publikum",
+          "korrekt": false,
+          "erklaerung": "Monotonie bewirkt Desinteresse."
+        },
+        {
+          "text": "Höhere Aufmerksamkeit beim Publikum",
+          "korrekt": false,
+          "erklaerung": "Monotonie bewirkt Desinteresse."
+        },
+        {
+          "text": "Ein Gefühl von Spannung",
+          "korrekt": false,
+          "erklaerung": "Monotonie bewirkt Desinteresse."
+        },
+        {
+          "text": "Mehr Vertrauen in die Kompetenz",
+          "korrekt": false,
+          "erklaerung": "Monotonie bewirkt Desinteresse."
+        },
+        {
+          "text": "Einen Eindruck von Begeisterung",
+          "korrekt": false,
+          "erklaerung": "Monotonie bewirkt Desinteresse."
+        },
+        {
+          "text": "Bessere Merkfähigkeit der Inhalte",
+          "korrekt": false,
+          "erklaerung": "Monotonie bewirkt Desinteresse."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Fünf Aspekte der paraverbalen Kommunikation“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-009",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Wozu dient laut Aufzeichnung das Senken der Stimme als Betonungshelfer?",
+      "optionen": [
+        {
+          "text": "Es kündigt Pausen an und markiert ein Satzende",
+          "korrekt": true,
+          "erklaerung": "Es gliedert das Gesagte und kennzeichnet Satz- oder Gedankenende."
+        },
+        {
+          "text": "Es kündigt eine Frage an das Publikum an",
+          "korrekt": false,
+          "erklaerung": "Das Senken der Stimme markiert ein Ende, keine Frage."
+        },
+        {
+          "text": "Es zeigt Aufregung und Anspannung an",
+          "korrekt": false,
+          "erklaerung": "Anspannung verbindet man eher mit einer hohen Stimme."
+        },
+        {
+          "text": "Es macht das Gesagte schneller und dynamischer",
+          "korrekt": false,
+          "erklaerung": "Es kündigt Pausen an."
+        },
+        {
+          "text": "Es lädt das Publikum zum Unterbrechen ein",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Es zeigt Zweifel am eigenen Inhalt",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Es erhöht die Lautstärke zum Satzende",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 2,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Fünf Aspekte der paraverbalen Kommunikation“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-010",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Worüber gibt das Sprechtempo laut Aufzeichnung Auskunft?",
+      "optionen": [
+        {
+          "text": "Wohlbefinden, Selbstbewusstsein und Vertrautheit mit dem Stoff",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Alter, Herkunft und Bildungsstand der sprechenden Person",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Allein die Lungenkapazität der sprechenden Person",
+          "korrekt": false,
+          "erklaerung": "Das Tempo sagt etwas über Wohlbefinden und Sicherheit."
+        },
+        {
+          "text": "Fachwissen und Vorkenntnisse des Publikums im Saal",
+          "korrekt": false,
+          "erklaerung": "Es geht um die sprechende Person."
+        },
+        {
+          "text": "Die geplante Länge des Vortrags und der Pausen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Die Größe des Raums und die Zahl der Zuhörenden",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Den Dialekt und die Muttersprache der Person",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Fünf Aspekte der paraverbalen Kommunikation“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-011",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Was signalisiert laut Aufzeichnung eine Atmung in den unteren und mittleren Atemraum?",
+      "optionen": [
+        {
+          "text": "Gelassenheit und Konzentration",
+          "korrekt": true,
+          "erklaerung": "Im Schlaf, also tief entspannt, atmen wir vermehrt in den Bauch."
+        },
+        {
+          "text": "Aufregung und Angst",
+          "korrekt": false,
+          "erklaerung": "Das zeigt eher die Atmung in den oberen Atemraum."
+        },
+        {
+          "text": "Kurzatmigkeit und Beklemmung",
+          "korrekt": false,
+          "erklaerung": "Das zeigt die Atmung in den oberen Atemraum."
+        },
+        {
+          "text": "Emotionalen Stress",
+          "korrekt": false,
+          "erklaerung": "Das zeigt die Atmung in den oberen Atemraum."
+        },
+        {
+          "text": "Müdigkeit und Desinteresse",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Ärger und Ungeduld",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Körperliche Erschöpfung",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Bedeutung der Atmung“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-012",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "single",
+      "frage": "Worauf deutet laut Aufzeichnung eine Atmung vor allem in den oberen Atemraum hin?",
+      "optionen": [
+        {
+          "text": "Auf emotionalen Stress, etwa Aufregung oder Angst",
+          "korrekt": true,
+          "erklaerung": "Sie zeigt Kurzatmigkeit: Wir sind aufgeregt oder fühlen uns beklemmt."
+        },
+        {
+          "text": "Auf tiefe Entspannung wie im Schlaf",
+          "korrekt": false,
+          "erklaerung": "Im Schlaf atmen wir vermehrt in den Bauch."
+        },
+        {
+          "text": "Auf Gelassenheit und Konzentration",
+          "korrekt": false,
+          "erklaerung": "Das zeigt die Atmung in den unteren und mittleren Atemraum."
+        },
+        {
+          "text": "Auf eine besonders gute körperliche Kondition",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Auf hohe Souveränität beim Sprechen",
+          "korrekt": false,
+          "erklaerung": "Sie deutet auf Stress, nicht auf Souveränität."
+        },
+        {
+          "text": "Auf Langeweile und fehlendes Interesse",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Auf eine entspannte Präsenz im Stehen",
+          "korrekt": false,
+          "erklaerung": "Sie deutet auf emotionalen Stress."
+        }
+      ],
+      "zeigen": 4,
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Bedeutung der Atmung“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-013",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "multi",
+      "frage": "Welche Tipps zur Körperhaltung beim Präsentieren nennt die Aufzeichnung?",
+      "optionen": [
+        {
+          "text": "Hüftbreiter Stand mit gutem Bodenkontakt",
+          "korrekt": true,
+          "erklaerung": "Signalisiert Gelassenheit und Selbstbewusstsein."
+        },
+        {
+          "text": "Mittlere Körperspannung",
+          "korrekt": true,
+          "erklaerung": "Weist auf Vitalität und Glaubhaftigkeit hin."
+        },
+        {
+          "text": "Freie, lockere Bauchdecke",
+          "korrekt": true,
+          "erklaerung": "Gibt der Atmung Raum, man wirkt gelassener."
+        },
+        {
+          "text": "Möglichst hohe Körperspannung",
+          "korrekt": false,
+          "erklaerung": "Empfohlen ist eine mittlere Körperspannung."
+        },
+        {
+          "text": "Beine eng zusammen, Gewicht auf einem Bein",
+          "korrekt": false,
+          "erklaerung": "Empfohlen ist ein hüftbreiter Stand mit gutem Bodenkontakt."
+        },
+        {
+          "text": "Bauch einziehen für eine gerade Haltung",
+          "korrekt": false,
+          "erklaerung": "Empfohlen ist eine freie, lockere Bauchdecke."
+        },
+        {
+          "text": "Leicht nach vorn sinken, um nahbar zu wirken",
+          "korrekt": false,
+          "erklaerung": "Empfohlen ist ein aufrechter Stand."
+        }
+      ],
+      "zeigen": 5,
+      "schwierigkeit": 1,
+      "niveau": "wissen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Fünf Tipps zur Körperhaltung“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    },
+    {
+      "id": "kub-a04-014",
+      "einheit": "V04 Mimik und paraverbale Kommunikation",
+      "typ": "multi",
+      "frage": "Was spricht laut Aufzeichnung gegen das Präsentieren im Sitzen?",
+      "optionen": [
+        {
+          "text": "Es schränkt die Flexibilität ein",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Im Sitzen ist weniger Körperspannung vorhanden",
+          "korrekt": true,
+          "erklaerung": "So steht es in der Aufzeichnung."
+        },
+        {
+          "text": "Man versteckt sich eher vor dem Publikum",
+          "korrekt": true,
+          "erklaerung": "Wegen der angepassten Höhe."
+        },
+        {
+          "text": "Im Sitzen spricht man automatisch zu laut",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        },
+        {
+          "text": "Das Publikum steht in der Regel",
+          "korrekt": false,
+          "erklaerung": "Laut Aufzeichnung sitzt das Publikum meistens."
+        },
+        {
+          "text": "Sitzen wirkt zu dominant auf das Publikum",
+          "korrekt": false,
+          "erklaerung": "Im Gegenteil: Aufmerksamkeit wird nicht automatisch gewonnen."
+        },
+        {
+          "text": "Im Sitzen kann man keine Folien zeigen",
+          "korrekt": false,
+          "erklaerung": "Davon steht nichts in der Aufzeichnung."
+        }
+      ],
+      "zeigen": 5,
+      "schwierigkeit": 1,
+      "niveau": "verstehen",
+      "quelle": "Aufzeichnung V4, Abschnitt „Präsentieren im Sitzen“",
+      "beleg": "aufzeichnung",
+      "status": "entwurf",
+      "version": 1
+    }
+  ]
+}

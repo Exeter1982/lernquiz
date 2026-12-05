@@ -36,7 +36,7 @@ KONTEXT
 INHALTLICHE REGELN
 1. Frage nur ab, was im Material steht. Erfinde nichts dazu.
 2. Gib bei jeder Frage die Fundstelle an ("quelle"), z. B. "Folie 42". Verwende die auf der Folie AUFGEDRUCKTE Nummer, nicht die Seitenzahl des PDFs. Für Inhalte aus der Mitschrift: "Mitschrift" und das Thema.
-3. "beleg": "material", wenn die richtige Antwort im Material steht. "beleg": "fachwissen", wenn du dafür Wissen außerhalb des Materials brauchst; erkläre dann im Feld "anmerkung", was im Material fehlt.
+3. "beleg": "material", wenn die richtige Antwort im Material steht. "beleg": "fachwissen", wenn du dafür Wissen außerhalb des Materials brauchst; erkläre dann im Feld "anmerkung", was im Material fehlt. Sind es eigene Vorlesungsaufzeichnungen (Mitschrift, Aufarbeitung) statt offizieller Unterlagen, setze bei allen Fragen "beleg": "aufzeichnung" und nenne in "quelle" Aufzeichnung und Abschnitt.
 4. Überspringe Folien ohne prüfbaren Inhalt (Titelfolien, offene Diskussionsfragen, Bilder ohne Text).
 5. Frage Wichtiges ab (Definitionen, Zusammenhänge, Rechenwege), keine Nebensächlichkeiten.
 6. Niveau: etwa 40 % "wissen", 35 % "verstehen", 25 % "anwenden" (neue Situationen und Zahlen, nicht die Folienbeispiele wörtlich). Schwierigkeit: etwa 30 % 1, 50 % 2, 20 % 3.
@@ -117,7 +117,7 @@ Gib ausschließlich gültiges JSON aus, ohne Text davor oder danach. Das Beispie
   ]
 }
 
-Pflichtfelder jeder Frage: id, einheit, typ (single|multi), frage, optionen (je Option: text, korrekt, erklaerung), schwierigkeit (1|2|3), niveau (wissen|verstehen|anwenden), quelle, beleg (material|fachwissen), status (immer "entwurf"), version (immer 1), zeigen. Optional: anmerkung.
+Pflichtfelder jeder Frage: id, einheit, typ (single|multi), frage, optionen (je Option: text, korrekt, erklaerung), schwierigkeit (1|2|3), niveau (wissen|verstehen|anwenden), quelle, beleg (material|fachwissen|aufzeichnung), status (immer "entwurf"), version (immer 1), zeigen. Optional: anmerkung.
 
 SELBSTKONTROLLE VOR DER AUSGABE
 Prüfe jede Frage: Ist die als richtig markierte Option laut Material eindeutig richtig? Ist bei "single" genau eine Option richtig? Stimmen alle Rechnungen? Ist die richtige Option nicht auffällig länger als die anderen? Korrigiere Fehler vor der Ausgabe.

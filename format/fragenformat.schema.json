@@ -150,14 +150,15 @@
         "quelle": {
           "type": "string",
           "minLength": 3,
-          "description": "Fundstelle im Material, z. B. 'Folie 42' (aufgedruckte Foliennummer)"
+          "description": "Fundstelle im Material, z. B. 'Folie 42' (aufgedruckte Foliennummer); bei Aufzeichnungen z. B. 'Aufzeichnung V2, Abschnitt „Merkmale wissenschaftlichen Arbeitens“'"
         },
         "beleg": {
           "enum": [
             "material",
-            "fachwissen"
+            "fachwissen",
+            "aufzeichnung"
           ],
-          "description": "material = Antwort steht im Material; fachwissen = Antwort stammt aus allgemeinem Fachwissen und muss besonders geprüft werden"
+          "description": "material = Antwort steht im Material; fachwissen = Antwort stammt aus allgemeinem Fachwissen und muss besonders geprüft werden; aufzeichnung = Antwort stammt aus eigenen Vorlesungsaufzeichnungen (Mitschrift, Aufarbeitung), nicht aus offiziellen Unterlagen"
         },
         "status": {
           "enum": [

@@ -948,6 +948,39 @@
       "einheiten": [],
       "hinweis": "Passwortgeschützt bzw. Text nicht extrahierbar; keine Fragen erzeugt. Eine Fassung ohne Passwort mit Textebene ablegen.",
       "verarbeitet_am": "2026-12-04"
+    },
+    {
+      "datei": "Eigene Aufarbeitungen KuB V1–V4 (vom Nutzer hochgeladen, nicht im Repository)",
+      "teilbereich": "Kommunizieren und Beraten",
+      "art": "aufzeichnung",
+      "einheiten": [
+        {
+          "einheit": "V01 Kompetenzen",
+          "folien": "Aufarbeitung V1",
+          "fragendatei": "fragen/kub_aufzeichnungen.json",
+          "id_praefix": "kub-a01"
+        },
+        {
+          "einheit": "V02 Wissenschaft und Kommunikation",
+          "folien": "Vorbereitung V2 und Aufarbeitung V2",
+          "fragendatei": "fragen/kub_aufzeichnungen.json",
+          "id_praefix": "kub-a02"
+        },
+        {
+          "einheit": "V03 Status und Embodiment",
+          "folien": "Aufarbeitung V3",
+          "fragendatei": "fragen/kub_aufzeichnungen.json",
+          "id_praefix": "kub-a03"
+        },
+        {
+          "einheit": "V04 Mimik und paraverbale Kommunikation",
+          "folien": "Aufarbeitung V4",
+          "fragendatei": "fragen/kub_aufzeichnungen.json",
+          "id_praefix": "kub-a04"
+        }
+      ],
+      "hinweis": "Fragen mit beleg \"aufzeichnung\": eigene Aufzeichnungen statt offizieller Folien (die Folien haben keine lesbare Textebene).",
+      "verarbeitet_am": "2026-12-05"
     }
   ]
 }

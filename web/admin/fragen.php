@@ -248,6 +248,7 @@ lq_kopf($istAdmin ? 'Fragen' : 'Prüfen', $u, 'admin/fragen.php', ['breit' => tr
         <span class="badge"><?= $q['typ'] === 'multi' ? 'mehrere richtig' : 'eine richtig' ?> · <?= $schwierig[$q['schwierigkeit']] ?? '' ?></span>
         <?php if (!empty($q['katalog'])): ?><span class="badge kat">Lernkatalog Nr. <?= h(implode(', ', $q['katalog'])) ?></span><?php endif; ?>
         <?php if ($q['beleg'] === 'fachwissen'): ?><span class="badge warn">Fachwissen, nicht aus den Folien</span><?php endif; ?>
+        <?php if ($q['beleg'] === 'aufzeichnung'): ?><span class="badge auf">📝 Aus Vorlesungsaufzeichnungen, keine offiziellen Unterlagen</span><?php endif; ?>
         <?php if ($mel): ?>
           <?php if ($istAdmin): ?><a class="badge bad" href="meldungen.php?frage=<?= urlencode($q['id']) ?>"><?= count($mel) ?> Meldung<?= count($mel) > 1 ? 'en' : '' ?></a>
           <?php else: ?><span class="badge bad"><?= count($mel) ?> Meldung<?= count($mel) > 1 ? 'en' : '' ?></span><?php endif; ?>

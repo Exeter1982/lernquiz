@@ -67,6 +67,11 @@ Ein Argument wie `/neue-fragen BWL` schränkt auf diesen Teilbereich ein.
     weiteren falschen Optionen: `zeigen` = Zahl der Optionen (bewusst fest).
   - jede Option mit eigener `erklaerung`
   - `status` immer `"entwurf"`, `version` 1
+- **Eigene Aufzeichnungen:** Lädt der Nutzer eigene Mitschriften oder Aufarbeitungen hoch (weil die Folien nicht
+  lesbar sind), bei allen Fragen daraus `beleg: "aufzeichnung"` setzen. `quelle`: z. B.
+  `"Aufzeichnung V2, Abschnitt „Merkmale wissenschaftlichen Arbeitens“"`. Nur Fachinhalte abfragen, keine
+  persönlichen Beispiele. Offensichtliche Fehler in der Aufzeichnung nicht übernehmen, sondern dem Nutzer melden.
+  Die Dateien nie ins Repository legen.
 - **Ergänzungen:**
   - Gibt es zum Fach einen Fragenkatalog, ihn heranziehen (Regel 8 der Vorlage). Gibt es dazu
     `kataloge/<kuerzel>.json`, bei jeder Frage die abgedeckten Nummern in `katalog` eintragen

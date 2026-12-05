@@ -57,7 +57,11 @@ Katalognummern und eigenen Kurztiteln. Jede Frage nennt im Feld `katalog` die Nu
   - `optionen`: 2–6 (mit `zeigen` bis 10), jede mit `text`, `korrekt` und `erklaerung`
   - `schwierigkeit` (1–3), `niveau` (wissen/verstehen/anwenden)
   - `quelle`: aufgedruckte Foliennummer
-  - `beleg` (material/fachwissen), `status` (entwurf/geprueft/verworfen), `version`
+  - `beleg` (material/fachwissen/aufzeichnung), `status` (entwurf/geprueft/verworfen), `version`
+- **Fragen aus eigenen Vorlesungsaufzeichnungen** (Mitschrift, Aufarbeitung, wenn die Folien nicht nutzbar sind):
+  `beleg: "aufzeichnung"`, `quelle` nennt Aufzeichnung und Abschnitt. Quiz und Prüfseite zeigen dazu
+  „📝 Aus Vorlesungsaufzeichnungen, keine offiziellen Unterlagen“. Die Aufzeichnungen selbst kommen nicht ins
+  Repository. Stand: Kommunizieren und Beraten V1–V4 (`fragen/kub_aufzeichnungen.json`).
 - Optional: `katalog` (Nummern im Lernkatalog des Fachs), `vorschlag` (Nummer eines Nutzervorschlags), `anmerkung`,
   `zeigen` (siehe unten; der Prüfer warnt, wenn es fehlt).
 - Die App mischt die Reihenfolge der Optionen bei jedem Durchgang neu. Die richtige Antwort steht dabei nie an derselben
