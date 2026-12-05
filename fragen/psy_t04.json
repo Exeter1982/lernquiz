@@ -33,14 +33,30 @@
           "text": "Wissenschaft vom Lernen durch Beobachtung anderer",
           "korrekt": false,
           "erklaerung": "Das ist Beobachtungslernen, ein Teil der Lernpsychologie."
+        },
+        {
+          "text": "Untersucht, wie das Gehirn Sinnesreize in Signale umwandelt",
+          "korrekt": false,
+          "erklaerung": "Das ist Wahrnehmungsforschung; Sozialpsychologie fragt nach dem Einfluss anderer Menschen."
+        },
+        {
+          "text": "Beschreibt, wie sich die Persönlichkeit im Lebenslauf entwickelt",
+          "korrekt": false,
+          "erklaerung": "Das ist Entwicklungs- bzw. Persönlichkeitspsychologie."
+        },
+        {
+          "text": "Erforscht, wie Menschen allein ohne andere Probleme lösen",
+          "korrekt": false,
+          "erklaerung": "Sozialpsychologie fragt gerade nach dem Einfluss anderer Menschen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Definition Sozialpsychologie“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-002",
@@ -69,6 +85,7 @@
           "erklaerung": "Diese Form gibt es in der Definition nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Definition: Beispiel Ernährung“",
@@ -103,6 +120,7 @@
           "erklaerung": "Laut Folie ist das ein Beispiel für implizite Anwesenheit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Definition: Beispiel Ernährung“",
@@ -135,14 +153,30 @@
           "text": "Persönliche Vorlieben einzelner Menschen",
           "korrekt": false,
           "erklaerung": "Normen sind geteilt, nicht individuell."
+        },
+        {
+          "text": "Statistische Durchschnittswerte für Körpergröße und Gewicht",
+          "korrekt": false,
+          "erklaerung": "Soziale Normen sind geteilte Regeln und Standards einer Gruppe."
+        },
+        {
+          "text": "Technische Vorschriften wie DIN-Normen",
+          "korrekt": false,
+          "erklaerung": "DIN-Normen sind technische, keine sozialen Normen."
+        },
+        {
+          "text": "Einzelne Ratschläge von Fachleuten",
+          "korrekt": false,
+          "erklaerung": "Soziale Normen sind geteilte Regeln einer Gruppe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Definition Soziale Normen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-005",
@@ -169,14 +203,20 @@
           "text": "Persönliche Norm",
           "korrekt": false,
           "erklaerung": "Es geht um das Verhalten der Gruppe."
+        },
+        {
+          "text": "Technische Norm",
+          "korrekt": false,
+          "erklaerung": "Was die meisten tatsächlich tun, ist eine deskriptive Norm."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Deskriptiv vs. injunktiv“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-006",
@@ -203,14 +243,30 @@
           "text": "Welche Strafen auf ein Verhalten folgen",
           "korrekt": false,
           "erklaerung": "Das gehört zur operanten Konditionierung."
+        },
+        {
+          "text": "Was gesetzlich ausdrücklich verboten ist",
+          "korrekt": false,
+          "erklaerung": "Injunktive Normen beschreiben, was man tun sollte, nicht Gesetze."
+        },
+        {
+          "text": "Welche Vorlieben eine Person hat",
+          "korrekt": false,
+          "erklaerung": "Injunktive Normen sind geteilte Sollvorstellungen, keine persönlichen Vorlieben."
+        },
+        {
+          "text": "Wie häufig ein Verhalten statistisch vorkommt",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt deskriptive Normen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Deskriptiv vs. injunktiv“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-007",
@@ -242,14 +298,25 @@
           "text": "Ersatz für eigene Bedürfnisse",
           "korrekt": false,
           "erklaerung": "Steht nicht auf der Folie."
+        },
+        {
+          "text": "Abschaffung jeder Gruppenzugehörigkeit",
+          "korrekt": false,
+          "erklaerung": "Normen fördern Zugehörigkeit."
+        },
+        {
+          "text": "Garantie für gesundes Verhalten",
+          "korrekt": false,
+          "erklaerung": "Normen können auch ungesundes Verhalten fördern."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Funktionen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-008",
@@ -276,14 +343,25 @@
           "text": "Nur Kinder ließen sich von Verzehrnormen beeinflussen",
           "korrekt": false,
           "erklaerung": "Davon steht nichts auf der Folie."
+        },
+        {
+          "text": "Verzehrnormen beeinflussten nur den Geschmack, nicht die Menge",
+          "korrekt": false,
+          "erklaerung": "Hohe Verzehrnormen führten zu höherer Nahrungsaufnahme."
+        },
+        {
+          "text": "Niedrige Verzehrnormen führten zu höherer Nahrungsaufnahme",
+          "korrekt": false,
+          "erklaerung": "Hohe, nicht niedrige Verzehrnormen erhöhten die Nahrungsaufnahme."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Review und Meta-Analyse von Robinson et al. (2014)“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-009",
@@ -310,14 +388,30 @@
           "text": "Zuschauer haben keinen Einfluss auf die Leistung",
           "korrekt": false,
           "erklaerung": "Die Anwesenheit anderer wirkt auf die Leistung."
+        },
+        {
+          "text": "Leistungsminus bei leichten, Leistungsplus bei schweren Aufgaben",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Leistungsplus bei leichten, Leistungsminus bei schweren Aufgaben."
+        },
+        {
+          "text": "Gemeinsames Arbeiten erleichtert jede Aufgabe gleichermaßen",
+          "korrekt": false,
+          "erklaerung": "Die Wirkung hängt von der Schwierigkeit der Aufgabe ab."
+        },
+        {
+          "text": "Allein erbringt man bei allen Aufgaben die beste Leistung",
+          "korrekt": false,
+          "erklaerung": "Bei leichten Aufgaben steigt die Leistung vor Publikum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Soziale Erleichterung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-010",
@@ -344,14 +438,30 @@
           "text": "Ein unbekanntes Rätsel lösen",
           "korrekt": false,
           "erklaerung": "Schwierige Aufgabe: eher soziale Hemmung."
+        },
+        {
+          "text": "Ein schwieriges Gedicht neu auswendig lernen",
+          "korrekt": false,
+          "erklaerung": "Neue, schwierige Aufgaben gelingen vor Publikum eher schlechter."
+        },
+        {
+          "text": "Eine komplizierte Rechenaufgabe im Kopf lösen",
+          "korrekt": false,
+          "erklaerung": "Schwierige Aufgaben gelingen vor Publikum eher schlechter."
+        },
+        {
+          "text": "Zum ersten Mal ein Instrument spielen",
+          "korrekt": false,
+          "erklaerung": "Ungeübte Aufgaben gelingen vor Publikum eher schlechter."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Soziale Erleichterung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-011",
@@ -378,14 +488,25 @@
           "text": "In Gesellschaft wurde immer weniger gegessen",
           "korrekt": false,
           "erklaerung": "Mit Freund:innen wurde mehr gegessen."
+        },
+        {
+          "text": "Die Anzahl der Personen hatte keinen Einfluss",
+          "korrekt": false,
+          "erklaerung": "Mit Freund:innen wurde mehr gegessen als allein."
+        },
+        {
+          "text": "Mit Freund:innen wurde weniger gegessen als allein",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Mit Freund:innen wurde mehr gegessen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Ruddock et al. (2019): Review und Meta-Analyse“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-012",
@@ -412,14 +533,30 @@
           "text": "Leistungssteigerung durch die Anwesenheit anderer",
           "korrekt": false,
           "erklaerung": "Das ist soziale Erleichterung."
+        },
+        {
+          "text": "Das Bedürfnis, sich in einer Gruppe den anderen anzupassen",
+          "korrekt": false,
+          "erklaerung": "Das ist Konformität; Dissonanz ist eine Spannung durch Widersprüche."
+        },
+        {
+          "text": "Die Unfähigkeit, zwei Aufgaben zur gleichen Zeit zu erledigen",
+          "korrekt": false,
+          "erklaerung": "Kognitive Dissonanz ist eine Spannung durch Widersprüche zwischen Kognitionen."
+        },
+        {
+          "text": "Ein Lernvorgang, bei dem zwei Reize miteinander verknüpft werden",
+          "korrekt": false,
+          "erklaerung": "Das ist klassische Konditionierung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Kognitive Dissonanz“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-013",
@@ -446,14 +583,25 @@
           "text": "Widersprüchliche Informationen vermeiden",
           "korrekt": false,
           "erklaerung": "Z. B. keine Berichte über Tierhaltung ansehen."
+        },
+        {
+          "text": "Soziale Erleichterung durch andere",
+          "korrekt": false,
+          "erklaerung": "Der Widerspruch wird kleingeredet: Trivialisierung."
+        },
+        {
+          "text": "Reizgeneralisierung auf andere Tiere",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Lernmechanismus, keine Strategie der Dissonanzreduktion."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Möglichkeiten der Dissonanzreduktion“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t04-014",
@@ -480,14 +628,25 @@
           "text": "Der Dissonanzprozess wurde direkt nachgewiesen",
           "korrekt": false,
           "erklaerung": "Das Experiment weist den Prozess nicht unmittelbar nach."
+        },
+        {
+          "text": "Es gab keinen Unterschied zwischen den beiden Gruppen",
+          "korrekt": false,
+          "erklaerung": "Nach Beef Jerky wurden weniger Tierarten als schutzwürdig eingestuft."
+        },
+        {
+          "text": "Die Teilnehmenden hielten Cashews für ein tierisches Produkt",
+          "korrekt": false,
+          "erklaerung": "Cashews dienten als pflanzliche Vergleichsbedingung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie „Experiment von Loughnan et al. (2010)“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -57,6 +57,7 @@ Ein Argument wie `/lernkatalog BWL` nennt das Fach. Ohne Argument: nach dem Fach
 - Für jede abfragbare Nummer ohne Frage 1–3 neue Fragen aus den Folien erzeugen:
   - Regeln exakt wie in `prompt/PROMPT-VORLAGE.md` (Abschnitt „Prompt“): etwa ⅔ `single`, ⅓ `multi`,
     Optionen gleich lang, die richtige nicht die längste, jede Option mit eigener `erklaerung`.
+    `single`: 6 falsche Optionen und `zeigen: 4`; `multi`: 2 falsche zusätzlich und `zeigen` = Zahl pro Durchgang.
   - Fakten und Zahlen nur von der Folie, `quelle` = aufgedruckte Foliennummer.
   - Steht die Antwort nicht auf den Folien: `beleg: "fachwissen"` mit `anmerkung`.
   - Folien, deren Aussage nur in einer Grafik steckt, nicht abfragen; im Bericht nennen.

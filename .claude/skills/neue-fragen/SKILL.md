@@ -63,7 +63,8 @@ Ein Argument wie `/neue-fragen BWL` schränkt auf diesen Teilbereich ein.
   - Rechenwege als `single`, mit typischen Rechenfehlern als falschen Optionen
   - falsche Optionen plausibel; alle Optionen gleich lang, die richtige nicht die längste
   - `single`: 1 richtige und 6 falsche Optionen, `zeigen: 4`. `multi`: 2 falsche zusätzlich und `zeigen`
-    = Zahl pro Durchgang. So wechseln die falschen Antworten bei jedem Durchgang.
+    = Zahl pro Durchgang. So wechseln die falschen Antworten bei jedem Durchgang. Gibt es keine sinnvollen
+    weiteren falschen Optionen: `zeigen` = Zahl der Optionen (bewusst fest).
   - jede Option mit eigener `erklaerung`
   - `status` immer `"entwurf"`, `version` 1
 - **Ergänzungen:**
@@ -87,7 +88,8 @@ Ein Argument wie `/neue-fragen BWL` schränkt auf diesen Teilbereich ein.
 - Jede Frage noch einmal gegen die Folie prüfen, die in `quelle` steht. Dafür den Prüf-Prompt aus
   `prompt/PROMPT-VORLAGE.md` nehmen. Fehler sofort korrigieren.
 - `python3 werkzeuge/pruefe_fragen.py` ausführen und Fehler beheben. Warnungen zur Länge der richtigen
-  Option ernst nehmen und die Optionen angleichen.
+  Option ernst nehmen und die Optionen angleichen. Die Warnung „kein \"zeigen\"“ heißt: falsche Optionen
+  fehlen.
 
 ## 6. App bauen und veröffentlichen
 

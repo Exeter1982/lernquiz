@@ -46,7 +46,8 @@ INHALTLICHE REGELN
 REGELN FÜR DIE ANTWORTOPTIONEN
 - "single": genau eine richtige und 6 falsche Optionen, dazu "zeigen": 4. Die App zeigt jedes Mal die richtige und 3 zufällig gewählte falsche, so sieht man nicht immer dieselben.
 - "multi": 4–5 Optionen pro Durchgang, mindestens eine richtig und mindestens eine falsch. Schreibe 2 falsche Optionen zusätzlich und setze "zeigen" auf die Zahl pro Durchgang (die App zeigt immer alle richtigen).
-- Falsche Optionen müssen plausibel sein: typische Verwechslungen, vertauschte Begriffe, Rechenfehler, Begriffe aus benachbarten Folien.
+- Gibt es keine weiteren sinnvollen falschen Optionen (z. B. nur drei Kategorien), setze "zeigen" auf die Zahl der Optionen. Dann bleiben die Optionen fest.
+- Falsche Optionen müssen plausibel, aber eindeutig falsch sein: typische Verwechslungen, vertauschte Begriffe, Rechenfehler, Begriffe aus benachbarten Folien.
 - Alle Optionen etwa gleich lang und im gleichen Stil. Die richtige darf NICHT die längste oder genaueste sein.
 - Verboten: "Alle genannten", "Keine der genannten", "A und B", doppelte Verneinungen, Verweise auf andere Optionen (die App mischt die Reihenfolge).
 - Jede Option bekommt eine eigene "erklaerung" (1–2 Sätze): warum richtig bzw. falsch; bei falschen, wohin der Begriff stattdessen gehört.

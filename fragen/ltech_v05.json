@@ -379,6 +379,7 @@
           "erklaerung": "Das wäre ein geschlossenes System; im Durchlauferhitzer strömt Wasser."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 38",

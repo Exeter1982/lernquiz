@@ -294,6 +294,7 @@
           "erklaerung": "Keime bis 5 mm sind in Klasse II zulässig."
         }
       ],
+      "zeigen": 3,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 7",

@@ -59,12 +59,15 @@ Katalognummern und eigenen Kurztiteln. Jede Frage nennt im Feld `katalog` die Nu
   - `quelle`: aufgedruckte Foliennummer
   - `beleg` (material/fachwissen), `status` (entwurf/geprueft/verworfen), `version`
 - Optional: `katalog` (Nummern im Lernkatalog des Fachs), `vorschlag` (Nummer eines Nutzervorschlags), `anmerkung`,
-  `zeigen` (siehe unten).
+  `zeigen` (siehe unten; der Prüfer warnt, wenn es fehlt).
 - Die App mischt die Reihenfolge der Optionen bei jedem Durchgang neu. Die richtige Antwort steht dabei nie an derselben
   Stelle wie beim letzten Mal. Optionen dürfen sich deshalb nicht aufeinander beziehen.
 - **Wechselnde falsche Antworten:** Hat eine Frage mehr Optionen als `zeigen`, zeigt die App jedes Mal alle richtigen
-  und zufällig gewählte falsche, bevorzugt solche, die beim letzten Mal nicht dran waren. Neue Fragen bekommen bei
-  `single` 6 falsche Optionen und `zeigen: 4`, bei `multi` 2 falsche zusätzlich. Bestehende Fragen ergänzt
+  und zufällig gewählte falsche, bevorzugt solche, die beim letzten Mal nicht dran waren. Das gilt für alle Fragen,
+  auch für neue und für übernommene Vorschläge: bei `single` 6 falsche Optionen und `zeigen: 4`, bei `multi`
+  2 falsche zusätzlich und `zeigen` = Zahl pro Durchgang. Gibt es keine sinnvollen weiteren falschen Optionen
+  (z. B. nur drei Kategorien), steht `zeigen` auf der Zahl der Optionen: Dann bleiben sie bewusst fest.
+  `python3 werkzeuge/pruefe_fragen.py` warnt bei jeder Frage ohne `zeigen`. Bestehende Fragen ergänzt
   `werkzeuge/ergaenze_optionen.py` (Eingabe: `{"<ID>": [{"text": …, "erklaerung": …}, …]}`; setzt `zeigen`,
   `version` + 1 und `status: "entwurf"`). Die Auswertung auf dem Server bleibt gleich, weil alle richtigen
   Optionen immer angezeigt werden.

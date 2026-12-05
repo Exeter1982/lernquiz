@@ -130,7 +130,7 @@
           "type": "integer",
           "minimum": 2,
           "maximum": 6,
-          "description": "Optional: so viele Optionen zeigt die App pro Durchgang (alle richtigen plus zufällig gewählte falsche, möglichst andere als beim letzten Mal). Muss kleiner sein als die Zahl der Optionen. Ohne Angabe: alle Optionen."
+          "description": "So viele Optionen zeigt die App pro Durchgang (alle richtigen plus zufällig gewählte falsche, möglichst andere als beim letzten Mal). Kleiner als die Zahl der Optionen: wechselnde falsche Antworten (Regel für jede Frage). Gleich der Zahl der Optionen: bewusst feste Optionen, wenn es keine sinnvollen weiteren falschen gibt. Ohne Angabe zeigt die App alle Optionen, der Prüfer warnt."
         },
         "schwierigkeit": {
           "enum": [

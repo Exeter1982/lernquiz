@@ -33,14 +33,30 @@
           "text": "Angeborenes Temperament, das sich nie verändert",
           "korrekt": false,
           "erklaerung": "Persönlichkeit kann sich verändern."
+        },
+        {
+          "text": "Der äußere Eindruck, den ein Mensch auf andere macht",
+          "korrekt": false,
+          "erklaerung": "Persönlichkeit ist nichtpathologische Individualität in Verhalten und Erleben."
+        },
+        {
+          "text": "Die Intelligenz eines Menschen, gemessen als IQ-Wert",
+          "korrekt": false,
+          "erklaerung": "Intelligenz ist nur ein Teilbereich; Persönlichkeit ist Individualität in Verhalten und Erleben."
+        },
+        {
+          "text": "Die Rolle, die ein Mensch im Beruf übernehmen muss",
+          "korrekt": false,
+          "erklaerung": "Eine Rolle ist keine Persönlichkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Definition Persönlichkeit“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-002",
@@ -67,14 +83,30 @@
           "text": "Trait: eher positiv; State: eher negativ",
           "korrekt": false,
           "erklaerung": "Beide können positiv oder negativ sein."
+        },
+        {
+          "text": "Trait: körperlich; State: seelisch",
+          "korrekt": false,
+          "erklaerung": "Trait heißt überdauernd, State vorübergehend."
+        },
+        {
+          "text": "Trait: bewusst; State: unbewusst",
+          "korrekt": false,
+          "erklaerung": "Trait heißt überdauernd, State vorübergehend."
+        },
+        {
+          "text": "Trait: einzeln; State: in der Gruppe",
+          "korrekt": false,
+          "erklaerung": "Trait heißt überdauernd, State vorübergehend."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Traits vs. States“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-003",
@@ -101,14 +133,20 @@
           "text": "Eine Persönlichkeitsstörung",
           "korrekt": false,
           "erklaerung": "Davon ist hier nicht die Rede."
+        },
+        {
+          "text": "Einen Persönlichkeitstyp",
+          "korrekt": false,
+          "erklaerung": "Gerade aufgeregt zu sein ist ein vorübergehender Zustand, also ein State."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Traits vs. States“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-004",
@@ -135,14 +173,30 @@
           "text": "Allein die genetische Ausstattung",
           "korrekt": false,
           "erklaerung": "Davon spricht das Modell nicht."
+        },
+        {
+          "text": "Allein die Erziehung in der Kindheit",
+          "korrekt": false,
+          "erklaerung": "Erleben und Verhalten entstehen aus Person, Situation und ihrem Zusammenspiel."
+        },
+        {
+          "text": "Allein der Zufall im jeweiligen Moment",
+          "korrekt": false,
+          "erklaerung": "Erleben und Verhalten entstehen aus Person, Situation und ihrem Zusammenspiel."
+        },
+        {
+          "text": "Allein das Einkommen der Person",
+          "korrekt": false,
+          "erklaerung": "Erleben und Verhalten entstehen aus Person, Situation und ihrem Zusammenspiel."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Wodurch wird Erleben und Verhalten bestimmt?“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-005",
@@ -169,14 +223,30 @@
           "text": "Persönlichkeit hängt von der Muttersprache ab",
           "korrekt": false,
           "erklaerung": "Die Sprache spiegelt Unterschiede, sie erzeugt sie nicht."
+        },
+        {
+          "text": "Wer viele Fremdsprachen spricht, hat eine stärkere Persönlichkeit",
+          "korrekt": false,
+          "erklaerung": "Die Hypothese besagt, dass wichtige Unterschiede sich in Wörtern niederschlagen."
+        },
+        {
+          "text": "Persönlichkeitsmerkmale lassen sich nur mit Fragebögen in Zahlen messen",
+          "korrekt": false,
+          "erklaerung": "Die Hypothese handelt davon, dass sich Persönlichkeitsunterschiede in der Sprache zeigen."
+        },
+        {
+          "text": "Die Sprache eines Menschen verändert seine Persönlichkeit dauerhaft",
+          "korrekt": false,
+          "erklaerung": "Die Hypothese besagt, dass bedeutsame Unterschiede in der Sprache sichtbar werden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Big Five: Lexikalischer Ansatz“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-006",
@@ -203,14 +273,25 @@
           "text": "Längsschnittanalyse",
           "korrekt": false,
           "erklaerung": "Sie untersucht Veränderungen über die Zeit."
+        },
+        {
+          "text": "Inhaltsanalyse",
+          "korrekt": false,
+          "erklaerung": "Die Dimensionen wurden mit der Faktorenanalyse gewonnen."
+        },
+        {
+          "text": "Zeitreihenanalyse",
+          "korrekt": false,
+          "erklaerung": "Die Dimensionen wurden mit der Faktorenanalyse gewonnen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Big Five: Lexikalischer Ansatz“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-007",
@@ -242,14 +323,25 @@
           "text": "Ehrlichkeit",
           "korrekt": false,
           "erklaerung": "Keine Big-Five-Dimension."
+        },
+        {
+          "text": "Humor",
+          "korrekt": false,
+          "erklaerung": "Humor ist keine der Big-Five-Dimensionen."
+        },
+        {
+          "text": "Religiosität",
+          "korrekt": false,
+          "erklaerung": "Religiosität ist keine der Big-Five-Dimensionen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie „Big Five: Dimensionen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-008",
@@ -276,14 +368,20 @@
           "text": "Verträglichkeit",
           "korrekt": false,
           "erklaerung": "Betrifft Rücksicht auf die Wünsche anderer."
+        },
+        {
+          "text": "Neurotizismus",
+          "korrekt": false,
+          "erklaerung": "Planen und Durchhalten passen zu hoher Gewissenhaftigkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Big Five: Gewissenhaftigkeit“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-009",
@@ -310,14 +408,20 @@
           "text": "Verträglichkeit (hoch)",
           "korrekt": false,
           "erklaerung": "Betrifft kooperatives, rücksichtsvolles Verhalten."
+        },
+        {
+          "text": "Extraversion (niedrig)",
+          "korrekt": false,
+          "erklaerung": "Neugier auf Neues kennzeichnet Offenheit für Erfahrungen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Big Five: Offenheit für Erfahrungen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-010",
@@ -344,14 +448,30 @@
           "text": "Er beschreibt die Neugier auf neue Erfahrungen",
           "korrekt": false,
           "erklaerung": "Das ist Offenheit für Erfahrungen."
+        },
+        {
+          "text": "Er ist bei allen Menschen gleich ausgeprägt",
+          "korrekt": false,
+          "erklaerung": "Menschen unterscheiden sich in ihrem Neurotizismus."
+        },
+        {
+          "text": "Er lässt sich nur bei Kindern messen",
+          "korrekt": false,
+          "erklaerung": "Neurotizismus lässt sich in jedem Alter erfassen."
+        },
+        {
+          "text": "Er beschreibt die Hilfsbereitschaft",
+          "korrekt": false,
+          "erklaerung": "Hilfsbereitschaft gehört zur Verträglichkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Big Five: Neurotizismus“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-011",
@@ -383,14 +503,25 @@
           "text": "Jede Person gehört genau einem von fünf Typen an",
           "korrekt": false,
           "erklaerung": "Die Big Five sind Dimensionen, keine Typen."
+        },
+        {
+          "text": "Die fünf Dimensionen hängen von der Muttersprache ab",
+          "korrekt": false,
+          "erklaerung": "Die Big Five sind ein sprachübergreifendes Modell."
+        },
+        {
+          "text": "Ausprägungen ändern sich im Leben nie",
+          "korrekt": false,
+          "erklaerung": "Ausprägungen verändern sich im Lebensverlauf, z. B. steigt die Gewissenhaftigkeit."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Big Five-Modell“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-012",
@@ -417,14 +548,30 @@
           "text": "Keine; die Persönlichkeit ist ab 18 festgelegt",
           "korrekt": false,
           "erklaerung": "Sie kann sich auch im Erwachsenenalter verändern."
+        },
+        {
+          "text": "Neurotizismus und Ängstlichkeit",
+          "korrekt": false,
+          "erklaerung": "Neurotizismus nimmt eher ab; zu nehmen Gewissenhaftigkeit und emotionale Stabilität."
+        },
+        {
+          "text": "Impulsivität und Neurotizismus",
+          "korrekt": false,
+          "erklaerung": "Zu nehmen Gewissenhaftigkeit und emotionale Stabilität."
+        },
+        {
+          "text": "Keine; alle Dimensionen nehmen ab",
+          "korrekt": false,
+          "erklaerung": "Gewissenhaftigkeit und emotionale Stabilität nehmen zu."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Big Five: Entwicklung über die Lebensspanne“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-013",
@@ -451,14 +598,30 @@
           "text": "Gruppen leisten mehr als Einzelne",
           "korrekt": false,
           "erklaerung": "Das betrifft eher die Sozialpsychologie."
+        },
+        {
+          "text": "Wer viele Freunde hat, verdient später mehr Geld",
+          "korrekt": false,
+          "erklaerung": "Die Theorie besagt, dass neue soziale Rollen die Persönlichkeit verändern."
+        },
+        {
+          "text": "Soziale Medien bestimmen die Persönlichkeit vollständig",
+          "korrekt": false,
+          "erklaerung": "Die Theorie handelt von sozialen Rollen, nicht von sozialen Medien."
+        },
+        {
+          "text": "Persönlichkeit verändert sich nur durch Therapie",
+          "korrekt": false,
+          "erklaerung": "Nach der Theorie verändern neue soziale Rollen die Persönlichkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Big Five: Entwicklung über die Lebensspanne“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-014",
@@ -485,14 +648,30 @@
           "text": "Hohe Gewissenhaftigkeit führte zu ungünstigeren Blutfetten",
           "korrekt": false,
           "erklaerung": "Gering, nicht hoch."
+        },
+        {
+          "text": "Gewissenhaftigkeit als Kind hing nur mit dem späteren Einkommen zusammen",
+          "korrekt": false,
+          "erklaerung": "Die Studie fand einen Zusammenhang mit späteren Adipositaswerten."
+        },
+        {
+          "text": "Nur Neurotizismus im Kindesalter sagte das spätere Gewicht voraus",
+          "korrekt": false,
+          "erklaerung": "Die Studie zeigt einen Zusammenhang mit geringer Gewissenhaftigkeit."
+        },
+        {
+          "text": "Persönlichkeit wurde in der Studie erst ab 60 Jahren gemessen",
+          "korrekt": false,
+          "erklaerung": "Die Persönlichkeit wurde im Kindesalter erfasst."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Big Five: Bedeutung für die Gesundheit“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t05-015",
@@ -519,14 +698,30 @@
           "text": "Die tatsächliche Persönlichkeit hing vom Gewicht ab",
           "korrekt": false,
           "erklaerung": "Untersucht wurden zugeschriebene, nicht tatsächliche Eigenschaften."
+        },
+        {
+          "text": "Leichteren Körpern wurden häufiger negative Eigenschaften zugeschrieben",
+          "korrekt": false,
+          "erklaerung": "Schwereren Körpern wurden häufiger negative Eigenschaften zugeschrieben."
+        },
+        {
+          "text": "Den Körpermodellen wurden gar keine Eigenschaften zugeschrieben",
+          "korrekt": false,
+          "erklaerung": "Den Modellen wurden Eigenschaften zugeschrieben, schwereren häufiger negative."
+        },
+        {
+          "text": "Nur Männer schrieben den Körpern überhaupt Eigenschaften zu",
+          "korrekt": false,
+          "erklaerung": "Die Studie zeigt Zuschreibungen nach Körperform, nicht nach Geschlecht der Teilnehmenden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Persönlichkeitseinschätzung und Gewichtsstigma“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

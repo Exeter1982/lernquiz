@@ -52,7 +52,9 @@ Quelle und Anmerkung. Der Admin nimmt Vorschläge an. Im Admin-Bereich (Vorschl�
 
 - Regeln exakt wie in `prompt/PROMPT-VORLAGE.md` (Abschnitt „Prompt“):
   - Formulierung des Vorschlags möglichst beibehalten, nur sprachlich glätten und eindeutig machen.
-  - Eine richtige Antwort: `single` mit 3–4 Optionen. Mehrere Zeilen in der Antwort: `multi` mit 4–5 Optionen.
+  - Eine richtige Antwort: `single` mit 1 richtigen und 6 falschen Optionen, `zeigen: 4`. Mehrere Zeilen in
+    der Antwort: `multi` mit 4–5 Optionen pro Durchgang, 2 falsche zusätzlich, `zeigen` = Zahl pro Durchgang.
+    So wechseln die falschen Antworten bei jedem Durchgang.
   - Falsche Optionen plausibel, aus dem Material (benachbarte Begriffe, typische Verwechslungen; die
     Anmerkung des Vorschlags nutzen). Alle Optionen gleich lang, die richtige nicht die längste.
   - Jede Option mit eigener `erklaerung`.

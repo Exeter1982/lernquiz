@@ -33,14 +33,30 @@
           "text": "Die Fähigkeit, Informationen langfristig zu speichern",
           "korrekt": false,
           "erklaerung": "Das ist Gedächtnis."
+        },
+        {
+          "text": "Die Fähigkeit, Bewegungen genau zu steuern und zu koordinieren",
+          "korrekt": false,
+          "erklaerung": "Das ist Motorik; Aufmerksamkeit wählt Informationen aus."
+        },
+        {
+          "text": "Die Bereitschaft, sich in andere Menschen hineinzuversetzen",
+          "korrekt": false,
+          "erklaerung": "Das ist Empathie, nicht Aufmerksamkeit."
+        },
+        {
+          "text": "Die Fähigkeit, gelernte Inhalte schnell wieder abzurufen",
+          "korrekt": false,
+          "erklaerung": "Das betrifft das Gedächtnis, nicht die Aufmerksamkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie „Definition Aufmerksamkeit“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-002",
@@ -67,14 +83,30 @@
           "text": "Das Ergänzen fehlender Konturen zu einem Objekt",
           "korrekt": false,
           "erklaerung": "Das ist Wahrnehmungsorganisation."
+        },
+        {
+          "text": "Vorübergehendes Erblinden durch zu helles, grelles Licht",
+          "korrekt": false,
+          "erklaerung": "Veränderungsblindheit heißt, große Veränderungen zu übersehen, weil man woanders hinschaut."
+        },
+        {
+          "text": "Die angeborene Unfähigkeit, bekannte Gesichter wiederzuerkennen",
+          "korrekt": false,
+          "erklaerung": "Das ist Gesichtsblindheit, nicht Veränderungsblindheit."
+        },
+        {
+          "text": "Das schnelle Gewöhnen an einen gleichbleibenden Geruch",
+          "korrekt": false,
+          "erklaerung": "Das ist Gewöhnung beim Riechen, keine Veränderungsblindheit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Change blindness“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-003",
@@ -101,14 +133,30 @@
           "text": "Ein Video zeigt mehrere Personen, die sich bewegen",
           "korrekt": false,
           "erklaerung": "Das beschreibt eher das Whodunnit-Video."
+        },
+        {
+          "text": "Ein Ton wird abwechselnd laut und leise abgespielt, ohne Pause",
+          "korrekt": false,
+          "erklaerung": "Bei der Flicker-Aufgabe wechseln zwei fast gleiche Bilder mit Störreiz dazwischen."
+        },
+        {
+          "text": "Eine Lampe flackert, während man Wörter laut vorliest",
+          "korrekt": false,
+          "erklaerung": "Bei der Flicker-Aufgabe wechseln sich zwei fast gleiche Bilder ab."
+        },
+        {
+          "text": "Ein Bild wird gedreht, bis man ein verstecktes Objekt erkennt",
+          "korrekt": false,
+          "erklaerung": "Bei der Flicker-Aufgabe wechseln zwei fast gleiche Bilder, dazwischen ein Störreiz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Change blindness: Flicker-Aufgabe“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-004",
@@ -135,14 +183,25 @@
           "text": "Auditiv",
           "korrekt": false,
           "erklaerung": "Das ist Hören mit den Ohren."
+        },
+        {
+          "text": "Kinästhetisch",
+          "korrekt": false,
+          "erklaerung": "Kinästhetisch betrifft die Wahrnehmung von Bewegung; Riechen ist olfaktorisch."
+        },
+        {
+          "text": "Vestibulär",
+          "korrekt": false,
+          "erklaerung": "Vestibulär betrifft den Gleichgewichtssinn; Riechen ist olfaktorisch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie „Arten der Wahrnehmung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-005",
@@ -169,14 +228,25 @@
           "text": "Flüchtige Substanzen (chemisch)",
           "korrekt": false,
           "erklaerung": "Grundlage der olfaktorischen Wahrnehmung."
+        },
+        {
+          "text": "Gelöste Substanzen (chemisch)",
+          "korrekt": false,
+          "erklaerung": "Gelöste Substanzen sind der Reiz für das Schmecken; Hören beruht auf Schallwellen."
+        },
+        {
+          "text": "Temperaturunterschiede (physikalisch)",
+          "korrekt": false,
+          "erklaerung": "Temperatur ist der Reiz für den Temperatursinn; Hören beruht auf Schallwellen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Arten der Wahrnehmung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-006",
@@ -203,14 +273,30 @@
           "text": "Sie wandelt Reize in elektrische Signale um",
           "korrekt": false,
           "erklaerung": "Das ist die Transduktion."
+        },
+        {
+          "text": "Sie ist rein zufällig und folgt weder Wissen noch Erwartungen",
+          "korrekt": false,
+          "erklaerung": "Top-down ist gerade wissensgesteuert."
+        },
+        {
+          "text": "Sie verarbeitet ausschließlich Geräusche, keine Bilder",
+          "korrekt": false,
+          "erklaerung": "Top-down-Verarbeitung gibt es in allen Sinnen."
+        },
+        {
+          "text": "Sie findet nur im Schlaf statt, wenn keine Reize eintreffen",
+          "korrekt": false,
+          "erklaerung": "Top-down wirkt bei jeder Wahrnehmung mit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Prozess der Wahrnehmung: Zwei Verarbeitungsrichtungen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-007",
@@ -242,14 +328,25 @@
           "text": "Top-down kommt nur bei optischen Täuschungen vor",
           "korrekt": false,
           "erklaerung": "Top-down wirkt bei jeder Wahrnehmung mit."
+        },
+        {
+          "text": "Bottom-up wird allein von Erwartungen gesteuert",
+          "korrekt": false,
+          "erklaerung": "Bottom-up geht von den Sinnesreizen aus; Erwartungen wirken top-down."
+        },
+        {
+          "text": "Top-down ist bei Erwachsenen vollständig abgeschaltet",
+          "korrekt": false,
+          "erklaerung": "Top-down wirkt bei der Wahrnehmung typischerweise mit."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Prozess der Wahrnehmung: Zwei Verarbeitungsrichtungen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-008",
@@ -276,14 +373,30 @@
           "text": "Einfluss von Vorwissen auf die Deutung",
           "korrekt": false,
           "erklaerung": "Das ist Top-down-Verarbeitung."
+        },
+        {
+          "text": "Weiterleitung von Hormonen über das Blut zum Gehirn",
+          "korrekt": false,
+          "erklaerung": "Transduktion ist die Umwandlung von Reizen in elektrische Signale."
+        },
+        {
+          "text": "Speichern von Eindrücken im Langzeitgedächtnis",
+          "korrekt": false,
+          "erklaerung": "Transduktion meint die Umwandlung von Reizen in elektrische Signale."
+        },
+        {
+          "text": "Übertragen von Gefühlen auf andere Menschen",
+          "korrekt": false,
+          "erklaerung": "Transduktion meint die Umwandlung von Reizen in elektrische Signale."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Prozess der Wahrnehmung: Bottom up“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-009",
@@ -310,14 +423,30 @@
           "text": "Kultur beeinflusst die Deutung mehrdeutiger Bilder",
           "korrekt": false,
           "erklaerung": "Das zeigen kulturelle Einflüsse."
+        },
+        {
+          "text": "Schatten machen Farben grundsätzlich unsichtbar",
+          "korrekt": false,
+          "erklaerung": "Die Illusion zeigt, dass gleiche Helligkeiten je nach Kontext verschieden wirken."
+        },
+        {
+          "text": "Schachspieler nehmen Helligkeiten genauer wahr als andere",
+          "korrekt": false,
+          "erklaerung": "Das Schachbrett ist nur das Motiv; es geht um den Einfluss des Kontexts."
+        },
+        {
+          "text": "Dunkle Felder wirken immer kleiner als helle Felder",
+          "korrekt": false,
+          "erklaerung": "Es geht um Helligkeit im Kontext, nicht um Größe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Einfluss von Kontext und Erwartungen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-010",
@@ -344,14 +473,30 @@
           "text": "Sie hatten das Kleid unterschiedlich lange angesehen",
           "korrekt": false,
           "erklaerung": "Entscheidend waren die Annahmen über das Licht."
+        },
+        {
+          "text": "Das Foto wurde mehrfach mit verschiedenen Filtern verändert",
+          "korrekt": false,
+          "erklaerung": "Alle sahen dasselbe Foto; der Unterschied lag in den Annahmen über die Beleuchtung."
+        },
+        {
+          "text": "Sie hatten unterschiedliche Lieblingsfarben",
+          "korrekt": false,
+          "erklaerung": "Die Lieblingsfarbe spielt keine Rolle; entscheidend waren Annahmen über die Beleuchtung."
+        },
+        {
+          "text": "Ihre Augen hatten unterschiedlich viele Stäbchen und Zapfen",
+          "korrekt": false,
+          "erklaerung": "Die Erklärung liegt in den Annahmen über die Beleuchtung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „#dressgate“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-011",
@@ -378,14 +523,30 @@
           "text": "Wir sehen im peripheren Gesichtsfeld schärfer als zentral",
           "korrekt": false,
           "erklaerung": "Im peripheren Gesichtsfeld werden Punkte teils gar nicht wahrgenommen."
+        },
+        {
+          "text": "Wir sehen nur Objekte, die näher als zehn Meter vor uns liegen",
+          "korrekt": false,
+          "erklaerung": "Wir sehen auch weit Entferntes; die Grenze liegt im kleinen sichtbaren Ausschnitt des Spektrums."
+        },
+        {
+          "text": "Wir sehen nachts genauso scharf und farbig wie tagsüber",
+          "korrekt": false,
+          "erklaerung": "Nachts sehen wir schlechter und kaum Farben."
+        },
+        {
+          "text": "Wir sehen nur Farben, aber keine Helligkeitsunterschiede",
+          "korrekt": false,
+          "erklaerung": "Wir nehmen auch Helligkeitsunterschiede wahr."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Biologische Möglichkeiten und Grenzen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "UV und Infrarot als Beispiele sind allgemeines Wissen."
     },
     {
@@ -413,14 +574,30 @@
           "text": "Sie ist bei allen Menschen völlig gleich",
           "korrekt": false,
           "erklaerung": "Kulturelle Erfahrungen und Erwartungen unterscheiden sich."
+        },
+        {
+          "text": "Sie ist eine genaue Messung wie mit einem Messgerät",
+          "korrekt": false,
+          "erklaerung": "Wahrnehmung ist ein aktiver, konstruktiver Prozess."
+        },
+        {
+          "text": "Sie wird nur durch die Sprache bestimmt",
+          "korrekt": false,
+          "erklaerung": "Wahrnehmung ist ein aktiver, konstruktiver Prozess mit vielen Einflüssen."
+        },
+        {
+          "text": "Sie zeigt immer die Welt, wie sie wirklich ist",
+          "korrekt": false,
+          "erklaerung": "Wahrnehmung konstruiert die Welt, sie bildet sie nicht 1:1 ab."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Fazit: Wie objektiv ist die menschliche Wahrnehmung?“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-013",
@@ -447,14 +624,25 @@
           "text": "Die Verpackung hatte keinen Einfluss auf das Urteil",
           "korrekt": false,
           "erklaerung": "Sie hatte einen Einfluss."
+        },
+        {
+          "text": "Mit Erwachsenen-Etikett schmeckte der Snack am besten",
+          "korrekt": false,
+          "erklaerung": "Am besten schmeckte der Snack mit dem Etikett „Gesund + Spaß“."
+        },
+        {
+          "text": "Mit durchsichtiger Verpackung schmeckte der Snack am besten",
+          "korrekt": false,
+          "erklaerung": "Am besten schmeckte der Snack mit dem Etikett „Gesund + Spaß“."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Studie der Woche“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t02-014",
@@ -481,14 +669,25 @@
           "text": "Figuren wirkten nur bei gesunden Lebensmitteln",
           "korrekt": false,
           "erklaerung": "Untersucht wurden ernährungsphysiologisch ungünstige Lebensmittel."
+        },
+        {
+          "text": "Figuren wirkten nur bei Erwachsenen",
+          "korrekt": false,
+          "erklaerung": "Die Metaanalyse betraf Kinderlebensmittel; Figuren erhöhten die Geschmackspräferenz."
+        },
+        {
+          "text": "Figuren steigerten nur den Preis, nicht die Vorliebe",
+          "korrekt": false,
+          "erklaerung": "Figuren führten zu höherer Geschmackspräferenz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Was zeigt die Forschung insgesamt?“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

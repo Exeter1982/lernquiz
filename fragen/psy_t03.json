@@ -33,14 +33,30 @@
           "text": "Auswahl von Informationen bei gleichzeitiger Ausblendung anderer",
           "korrekt": false,
           "erklaerung": "Das ist Aufmerksamkeit."
+        },
+        {
+          "text": "Körperliches Wachstum und Reifung ohne äußere Einflüsse",
+          "korrekt": false,
+          "erklaerung": "Reifung ist kein Lernen; Lernen ist eine Veränderung durch Erfahrung."
+        },
+        {
+          "text": "Vorübergehende Leistungssteigerung durch Koffein oder Zucker",
+          "korrekt": false,
+          "erklaerung": "Kurzfristige Veränderungen durch Substanzen gelten nicht als Lernen."
+        },
+        {
+          "text": "Einmalige Reaktion auf einen Reiz, die sofort wieder verschwindet",
+          "korrekt": false,
+          "erklaerung": "Lernen ist eine relativ langfristige Veränderung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Definition Lernen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-002",
@@ -67,14 +83,20 @@
           "text": "Die konditionierte Reaktion (CR)",
           "korrekt": false,
           "erklaerung": "Das ist der Speichelfluss auf die Glocke."
+        },
+        {
+          "text": "Die unkonditionierte Reaktion (UR)",
+          "korrekt": false,
+          "erklaerung": "Die UR ist der Speichelfluss; das Futter ist der Stimulus, der sie auslöst."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Pawlows Experiment“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-003",
@@ -101,14 +123,20 @@
           "text": "Unkonditionierte Reaktion (UR)",
           "korrekt": false,
           "erklaerung": "Das ist das positive Geschmackserleben."
+        },
+        {
+          "text": "Neutraler Stimulus (NS)",
+          "korrekt": false,
+          "erklaerung": "Vor dem Lernen war der Serienbeginn neutral; jetzt löst er Lust aus und ist ein CS."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Relevanz im Kontext Ernährung (Beispiel)“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-004",
@@ -135,14 +163,30 @@
           "text": "Die gelernte Reaktion wird endgültig vergessen",
           "korrekt": false,
           "erklaerung": "Löschung ist ausdrücklich kein Vergessen."
+        },
+        {
+          "text": "Der US kommt ohne den CS, die Reaktion wird stärker",
+          "korrekt": false,
+          "erklaerung": "Bei der Löschung kommt der CS ohne den US, die CR wird schwächer."
+        },
+        {
+          "text": "Der CS löst nach jeder Darbietung eine stärkere CR aus",
+          "korrekt": false,
+          "erklaerung": "Bei der Löschung wird die CR schwächer."
+        },
+        {
+          "text": "Ein neuer Reiz wird mit dem CS gepaart und übernimmt ihn",
+          "korrekt": false,
+          "erklaerung": "Bei der Löschung kommt der CS wiederholt ohne den US."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Wichtige Mechanismen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-005",
@@ -169,14 +213,25 @@
           "text": "Erwerb (Akquisition)",
           "korrekt": false,
           "erklaerung": "Damit ist der Aufbau der Verknüpfung gemeint."
+        },
+        {
+          "text": "Spontanerholung",
+          "korrekt": false,
+          "erklaerung": "Spontanerholung ist das Wiederauftreten einer gelöschten Reaktion; hier lösen ähnliche Reize die Reaktion aus."
+        },
+        {
+          "text": "Modelllernen",
+          "korrekt": false,
+          "erklaerung": "Hier wird niemand beobachtet; ähnliche Reize lösen die Reaktion aus."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Wichtige Mechanismen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-006",
@@ -203,14 +258,30 @@
           "text": "Jedes Verhalten wird nach einiger Zeit vergessen",
           "korrekt": false,
           "erklaerung": "Davon handelt das Effektgesetz nicht."
+        },
+        {
+          "text": "Belohnung wirkt nur, wenn sie lange nach dem Verhalten folgt",
+          "korrekt": false,
+          "erklaerung": "Das Effektgesetz sagt: Verhalten mit befriedigenden Folgen wird eher wiederholt."
+        },
+        {
+          "text": "Verhalten mit unangenehmen Folgen wird häufiger gezeigt",
+          "korrekt": false,
+          "erklaerung": "Verhalten mit befriedigenden Folgen wird eher wiederholt."
+        },
+        {
+          "text": "Lernen geschieht nur durch Wiederholung, ohne Folgen",
+          "korrekt": false,
+          "erklaerung": "Nach Thorndike entscheiden gerade die Folgen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Einführung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-007",
@@ -242,14 +313,25 @@
           "text": "Klassische Konditionierung geht auf Skinner zurück",
           "korrekt": false,
           "erklaerung": "Sie geht auf Pawlow zurück; Skinner steht für operante Konditionierung."
+        },
+        {
+          "text": "Operante Konditionierung kommt ohne Konsequenzen aus",
+          "korrekt": false,
+          "erklaerung": "Operant heißt Lernen durch Konsequenzen."
+        },
+        {
+          "text": "Klassisch: Lernen durch Belohnung von Verhalten",
+          "korrekt": false,
+          "erklaerung": "Belohnung gehört zur operanten Konditionierung."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Verstärkungslernen“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-008",
@@ -276,14 +358,25 @@
           "text": "Typ-II-Bestrafung",
           "korrekt": false,
           "erklaerung": "Dabei wird etwas Angenehmes entfernt; das Verhalten wird seltener."
+        },
+        {
+          "text": "Löschung",
+          "korrekt": false,
+          "erklaerung": "Das Verhalten wird häufiger, weil etwas Unangenehmes wegfällt: negative Verstärkung."
+        },
+        {
+          "text": "Modelllernen",
+          "korrekt": false,
+          "erklaerung": "Das Kind beobachtet niemanden; es lernt durch Wegfall von etwas Unangenehmem."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Verstärkung und Bestrafung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-009",
@@ -310,14 +403,30 @@
           "text": "Positive Verstärkung",
           "korrekt": false,
           "erklaerung": "Dabei wird etwas Angenehmes hinzugefügt."
+        },
+        {
+          "text": "Klassische Konditionierung (Reizkopplung)",
+          "korrekt": false,
+          "erklaerung": "Etwas Angenehmes wird entzogen: Typ-II-Bestrafung."
+        },
+        {
+          "text": "Beobachtungslernen (Lernen am Modell)",
+          "korrekt": false,
+          "erklaerung": "Hier wird eine Konsequenz gesetzt, kein Modell beobachtet."
+        },
+        {
+          "text": "Löschung (Extinktion) des Verhaltens",
+          "korrekt": false,
+          "erklaerung": "Entzug von etwas Angenehmem ist Typ-II-Bestrafung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Verstärkung und Bestrafung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-010",
@@ -344,14 +453,30 @@
           "text": "Er besteht aus Aktivitäten wie Kino oder Sport",
           "korrekt": false,
           "erklaerung": "Das sind Aktivitätsverstärker."
+        },
+        {
+          "text": "Er wirkt nur, wenn er unmittelbar Schmerzen beendet",
+          "korrekt": false,
+          "erklaerung": "Ein sekundärer Verstärker ist erlernt, z. B. Geld."
+        },
+        {
+          "text": "Er ist angeboren und bei allen Lebewesen gleich",
+          "korrekt": false,
+          "erklaerung": "Angeborene Verstärker sind primäre Verstärker."
+        },
+        {
+          "text": "Er ist eine Strafe, die auf ein Verhalten folgt",
+          "korrekt": false,
+          "erklaerung": "Ein Verstärker erhöht ein Verhalten, er ist keine Strafe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Arten von Verstärkern“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-011",
@@ -378,14 +503,30 @@
           "text": "Lob wirkt nur bei Kindern verstärkend",
           "korrekt": false,
           "erklaerung": "Davon steht nichts auf der Folie."
+        },
+        {
+          "text": "Lob wirkt bei allen Menschen gleich und immer verstärkend",
+          "korrekt": false,
+          "erklaerung": "Ob Lob verstärkt, hängt von Person und Lerngeschichte ab."
+        },
+        {
+          "text": "Öffentliches Lob ist in Schulen und Betrieben gesetzlich verboten",
+          "korrekt": false,
+          "erklaerung": "Das ist kein Grund; es hängt von Person und Lerngeschichte ab."
+        },
+        {
+          "text": "Lob ist ein unkonditionierter Stimulus ohne jede Wirkung",
+          "korrekt": false,
+          "erklaerung": "Lob wirkt meist als Verstärker, aber nicht bei jeder Person."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Individuelle Wirkung von Verstärkern“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-012",
@@ -417,14 +558,25 @@
           "text": "Intelligenz",
           "korrekt": false,
           "erklaerung": "Kein Faktor in Banduras Theorie."
+        },
+        {
+          "text": "Körpergröße des Modells",
+          "korrekt": false,
+          "erklaerung": "Die vier Faktoren sind Aufmerksamkeit, Gedächtnis, motorische Reproduktion und Motivation."
+        },
+        {
+          "text": "Angeborene Reflexe",
+          "korrekt": false,
+          "erklaerung": "Reflexe gehören nicht zu Banduras vier Faktoren."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Entstehung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-013",
@@ -451,14 +603,30 @@
           "text": "Aggressives Verhalten war angeboren und nicht gelernt",
           "korrekt": false,
           "erklaerung": "Das Experiment zeigt das Gegenteil."
+        },
+        {
+          "text": "Kinder spielten nach dem Film deutlich ruhiger als zuvor",
+          "korrekt": false,
+          "erklaerung": "Kinder ahmten das beobachtete aggressive Verhalten häufiger nach."
+        },
+        {
+          "text": "Die Puppe selbst machte die Kinder aggressiv, ohne Vorbild",
+          "korrekt": false,
+          "erklaerung": "Entscheidend war das beobachtete Vorbild."
+        },
+        {
+          "text": "Kinder ahmten nur Verhalten nach, das sie selbst erlebt hatten",
+          "korrekt": false,
+          "erklaerung": "Die Kinder ahmten beobachtetes Verhalten nach."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Banduras Bobo-Doll-Experiment (1961)“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t03-014",
@@ -485,14 +653,30 @@
           "text": "Reizgeneralisierung",
           "korrekt": false,
           "erklaerung": "Ein Mechanismus der klassischen Konditionierung."
+        },
+        {
+          "text": "Reizdiskrimination (Unterscheidung)",
+          "korrekt": false,
+          "erklaerung": "Das Kind lernt durch Beobachten der Eltern: Modelllernen."
+        },
+        {
+          "text": "Löschung (Extinktion) einer Reaktion",
+          "korrekt": false,
+          "erklaerung": "Das Kind lernt durch Beobachten der Eltern: Modelllernen."
+        },
+        {
+          "text": "Negative Verstärkung (Wegfall von Unangenehmem)",
+          "korrekt": false,
+          "erklaerung": "Es fällt nichts Unangenehmes weg; das Kind ahmt die Eltern nach."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie „Relevanz im Kontext Ernährung (mögliche Beispiele)“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

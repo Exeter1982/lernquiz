@@ -9,9 +9,12 @@ Fehler (Abbruch, Exit-Code 1):
   - "single" ohne genau eine richtige Option, "multi" ohne richtige oder ohne falsche Option
   - doppelte IDs, auch dateiübergreifend
   - verbotene Formulierungen ("Alle genannten", "Keine der genannten", ...)
+  - "zeigen" größer als die Zahl der Optionen, größer als 6 oder zu klein für alle richtigen plus falsche
   - "katalog" nennt eine Nummer, die es im Lernkatalog des Teilbereichs (kataloge/*.json) nicht gibt
   - Lernkatalog-Datei fehlerhaft (doppelte Nummern, unbekannter Teilbereich)
 Warnungen (kein Abbruch):
+  - Frage ohne "zeigen": Sie zeigt jedes Mal dieselben falschen Antworten. Falsche Optionen ergänzen
+    (werkzeuge/ergaenze_optionen.py) oder, wenn es keine sinnvollen weiteren gibt, "zeigen" = Zahl der Optionen
   - richtige Option bei "single" deutlich länger als alle falschen (mit "zeigen": als die meisten falschen)
   - "quelle" nennt eine PDF-Seite statt einer Folie
   - "beleg": "fachwissen" ohne "anmerkung"
@@ -114,22 +117,26 @@ def pruefe(dateien):
                 lf = max(len(o.get("text", "")) for o in falsch)
                 if lf and lr > lf * LAENGE_FAKTOR:
                     warnungen.append(f"{wo}: richtige Option ist auffällig länger ({lr} vs. max. {lf} Zeichen)")
-            # "zeigen": nur ein Teil der falschen Optionen erscheint pro Durchgang
+            # "zeigen": nur ein Teil der falschen Optionen erscheint pro Durchgang.
+            # "zeigen" = Zahl der Optionen heißt: bewusst feste Optionen (es gibt keine sinnvollen weiteren falschen).
             zeigen = q.get("zeigen")
             if zeigen is not None:
-                if not isinstance(zeigen, int) or isinstance(zeigen, bool) or zeigen > 6 or zeigen >= len(opts):
-                    fehler.append(f"{wo}: \"zeigen\" muss eine Zahl bis 6 sein und kleiner als die Zahl der Optionen ({len(opts)})")
+                if not isinstance(zeigen, int) or isinstance(zeigen, bool) or zeigen > 6 or zeigen > len(opts):
+                    fehler.append(f"{wo}: \"zeigen\" muss eine Zahl bis 6 sein und höchstens so groß wie die Zahl der Optionen ({len(opts)})")
                 elif zeigen < len(richtig) + (2 if q.get("typ") == "single" else 1):
                     fehler.append(f"{wo}: \"zeigen\" ist zu klein: alle richtigen Optionen plus mindestens {2 if q.get('typ') == 'single' else 1} falsche")
-                elif q.get("typ") == "single" and len(richtig) == 1 and falsch:
+                elif zeigen < len(opts) and q.get("typ") == "single" and len(richtig) == 1 and falsch:
                     # Aus den falschen wird zufällig gewählt: Die richtige darf auch nicht länger sein als die meisten falschen
                     lr = len(richtig[0].get("text", ""))
                     laengen = sorted(len(o.get("text", "")) for o in falsch)
                     median = laengen[len(laengen) // 2]
-                    if median and lr > median * LAENGE_FAKTOR:
+                    if median and lr > median * LAENGE_FAKTOR and lr - median >= 5:  # kurze Zahlen nicht anmahnen
                         warnungen.append(f"{wo}: richtige Option ist länger als die meisten falschen ({lr} vs. Median {median} Zeichen)")
             elif len(opts) > 6:
                 fehler.append(f"{wo}: mehr als 6 Optionen gehen nur mit \"zeigen\"")
+            elif q.get("status") != "verworfen":
+                warnungen.append(f"{wo}: kein \"zeigen\", die falschen Antworten sind immer dieselben"
+                                 " (falsche Optionen ergänzen oder \"zeigen\" = Zahl der Optionen für feste Optionen)")
             gesehen = set()
             for o in opts:
                 t = re.sub(r"\s+", " ", o.get("text", "")).strip().lower()

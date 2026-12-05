@@ -33,14 +33,30 @@
           "text": "Lehre von den Emotionen und Gefühlen des Menschen",
           "korrekt": false,
           "erklaerung": "Zu eng: Es geht um Erleben und Verhalten insgesamt."
+        },
+        {
+          "text": "Lehre von der Deutung von Träumen und dem Unbewussten",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung definiert Psychologie als Wissenschaft des Erlebens und Verhaltens."
+        },
+        {
+          "text": "Wissenschaft von den Nerven und Hormonen des Körpers",
+          "korrekt": false,
+          "erklaerung": "Das wäre eher Physiologie; Psychologie ist die Wissenschaft des Erlebens und Verhaltens."
+        },
+        {
+          "text": "Lehre von den gesellschaftlichen Strukturen und Gruppen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eher die Soziologie."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie „Psychologie Definition“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t01-002",
@@ -67,14 +83,30 @@
           "text": "psyche = Gefühl; logos = Vernunft, Denken",
           "korrekt": false,
           "erklaerung": "Psyche heißt Seele oder Geist."
+        },
+        {
+          "text": "psyche = Natur, Umwelt; logos = Gesetz, Ordnung, Regel",
+          "korrekt": false,
+          "erklaerung": "Psyche heißt Seele bzw. Geist, logos Wort, Kunde bzw. Wissenschaft."
+        },
+        {
+          "text": "psyche = Gehirn, Nerven; logos = Messung, Zahl, Rechnung",
+          "korrekt": false,
+          "erklaerung": "Psyche heißt Seele bzw. Geist, logos Wort, Kunde bzw. Wissenschaft."
+        },
+        {
+          "text": "psyche = Mensch; logos = Gesellschaft, Gemeinschaft",
+          "korrekt": false,
+          "erklaerung": "Psyche heißt Seele bzw. Geist, logos Wort, Kunde bzw. Wissenschaft."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie „Psychologie Definition“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t01-003",
@@ -106,14 +138,25 @@
           "text": "Ökologische Faktoren",
           "korrekt": false,
           "erklaerung": "Kein eigener Baustein des Modells."
+        },
+        {
+          "text": "Astrologische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Das Modell nennt biologische, psychologische und soziale Faktoren."
+        },
+        {
+          "text": "Politische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Das Modell nennt biologische, psychologische und soziale Faktoren."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie „Bio-psycho-soziales Modell“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t01-004",
@@ -140,14 +183,25 @@
           "text": "Kognitive Faktoren",
           "korrekt": false,
           "erklaerung": "Kein eigener Baustein des Modells."
+        },
+        {
+          "text": "Genetische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Gene gehören zu den biologischen Faktoren; Kultur und Situationen sind soziale Faktoren."
+        },
+        {
+          "text": "Ökonomische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Kultur und soziale Situationen gehören zu den sozialen Faktoren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Erleben und Verhalten: Beispiele“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t01-005",
@@ -174,14 +228,25 @@
           "text": "Emotionale Faktoren",
           "korrekt": false,
           "erklaerung": "Emotionen gehören zu den psychologischen Faktoren."
+        },
+        {
+          "text": "Kulturelle Faktoren",
+          "korrekt": false,
+          "erklaerung": "Sinneszellen gehören zu den biologischen Faktoren."
+        },
+        {
+          "text": "Ökonomische Faktoren",
+          "korrekt": false,
+          "erklaerung": "Sinneszellen gehören zu den biologischen Faktoren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie „Erleben und Verhalten: Beispiele“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "psy-t01-006",
@@ -213,14 +278,25 @@
           "text": "Der Blutzuckerspiegel allein",
           "korrekt": false,
           "erklaerung": "Das ist ein biologischer Faktor."
+        },
+        {
+          "text": "Die Verdauungsenzyme im Darm",
+          "korrekt": false,
+          "erklaerung": "Verdauungsenzyme sind ein biologischer, kein psychologischer Faktor."
+        },
+        {
+          "text": "Der Preis der Schokolade im Supermarkt",
+          "korrekt": false,
+          "erklaerung": "Der Preis ist kein psychologischer Faktor."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie „Warum Psychologie … im Studium der Oecotrophologie?“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }
