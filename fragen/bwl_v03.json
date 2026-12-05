@@ -42,14 +42,25 @@
           "text": "Marktforschung",
           "korrekt": false,
           "erklaerung": "Marktforschung wird in dieser Gliederung nicht genannt."
+        },
+        {
+          "text": "Qualitätskontrolle",
+          "korrekt": false,
+          "erklaerung": "Qualitätskontrolle gehört zur Produktion, nicht zu den Forschungskategorien."
+        },
+        {
+          "text": "Produktionsplanung",
+          "korrekt": false,
+          "erklaerung": "Produktionsplanung ist keine Forschungskategorie."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 52–53, 64",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-002",
@@ -76,14 +87,30 @@
           "text": "Design",
           "korrekt": false,
           "erklaerung": "Beim Design sind Technologie und Material vorgegeben, Output sind Anleitungen und Zeichnungen."
+        },
+        {
+          "text": "Defensive Forschung",
+          "korrekt": false,
+          "erklaerung": "Defensive Forschung verteidigt eine Marktposition. Hier fehlt jeder Anwendungsbezug: Grundlagenforschung."
+        },
+        {
+          "text": "Vertragsforschung",
+          "korrekt": false,
+          "erklaerung": "Es gibt keinen Auftraggeber mit konkretem Anwendungsziel. Das ist Grundlagenforschung."
+        },
+        {
+          "text": "Marktforschung",
+          "korrekt": false,
+          "erklaerung": "Marktforschung untersucht Märkte, keine Materialeigenschaften."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 53",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-003",
@@ -110,14 +137,30 @@
           "text": "Technologie und Materialien sind vorgegeben, Output sind Anleitungen, Zeichnungen und Zeitpläne",
           "korrekt": false,
           "erklaerung": "Das sind Merkmale des Designs."
+        },
+        {
+          "text": "Ohne Zeit- und Kostendruck, Ziel ist allein die Erweiterung des wissenschaftlichen Grundwissens",
+          "korrekt": false,
+          "erklaerung": "Das passt zur Grundlagenforschung. Entwicklung steht unter Zeit- und Kostendruck."
+        },
+        {
+          "text": "Output sind Patente, finanziert ausschließlich durch Lizenzeinnahmen anderer Unternehmen",
+          "korrekt": false,
+          "erklaerung": "Entwicklung liefert konkrete Produkte oder Technologien, meist unternehmensfinanziert."
+        },
+        {
+          "text": "Output sind Marktanalysen, meist im Auftrag von Branchenverbänden erstellt und finanziert",
+          "korrekt": false,
+          "erklaerung": "Marktanalysen sind kein Output der Entwicklung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 53",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-004",
@@ -144,14 +187,25 @@
           "text": "Vertragsforschung",
           "korrekt": false,
           "erklaerung": "Vertragsforschung betreiben Forschungsinstitute im Auftrag von Unternehmen."
+        },
+        {
+          "text": "Industrielle Gemeinschaftsforschung",
+          "korrekt": false,
+          "erklaerung": "Hier forscht ein einzelnes Unternehmen, um seine Position zu halten: defensive Forschung."
+        },
+        {
+          "text": "Marktforschung",
+          "korrekt": false,
+          "erklaerung": "Es geht um die Rezeptur, also um Forschung zur Verteidigung der Marktposition."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 54",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-005",
@@ -178,14 +232,30 @@
           "text": "25 Jahre",
           "korrekt": false,
           "erklaerung": "Diese Laufzeit nennt die Folie nicht."
+        },
+        {
+          "text": "5 Jahre",
+          "korrekt": false,
+          "erklaerung": "Ein Patent schützt bis zu 20 Jahre."
+        },
+        {
+          "text": "15 Jahre",
+          "korrekt": false,
+          "erklaerung": "Die Schutzdauer beträgt 20 Jahre."
+        },
+        {
+          "text": "50 Jahre",
+          "korrekt": false,
+          "erklaerung": "Zu lang, ein Patent schützt 20 Jahre."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 55",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Folie 55 nennt für das Gebrauchsmuster 8 Jahre; nach Gebrauchsmustergesetz sind es höchstens 10 Jahre. Außerdem steht „Gebrauchsmuster“ zweimal auf der Folie (das zweite meint wohl das Designrecht). Mit dem Skript bzw. Dozenten klären."
     },
     {
@@ -208,14 +278,25 @@
           "text": "Marken- und Warenzeichen",
           "korrekt": false,
           "erklaerung": "Diese schützen Wort- und Bildkombinationen zur Warenbezeichnung, nicht die Technik."
+        },
+        {
+          "text": "Eingetragenes Design (Geschmacksmuster)",
+          "korrekt": false,
+          "erklaerung": "Ein Design schützt die Gestalt, nicht die technische Funktion."
+        },
+        {
+          "text": "Urheberrecht",
+          "korrekt": false,
+          "erklaerung": "Das Urheberrecht schützt Werke wie Texte oder Musik, keine technischen Gegenstände."
         }
       ],
+      "zeigen": 3,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 55",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-007",
@@ -252,14 +333,25 @@
           "text": "Grundlagenforschung durch staatlich finanzierte Konsortien",
           "korrekt": false,
           "erklaerung": "Das ist eine Kategorie von Forschungsaktivitäten (Folie 53)."
+        },
+        {
+          "text": "Offensive Forschung zur Erschließung neuer Märkte",
+          "korrekt": false,
+          "erklaerung": "Offensiv oder defensiv beschreibt die Zielrichtung, nicht die Form der Industrieforschung."
+        },
+        {
+          "text": "Marktforschung durch Befragung der Kundschaft",
+          "korrekt": false,
+          "erklaerung": "Marktforschung zählt nicht zu den Formen der Industrieforschung."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 57",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-008",
@@ -273,7 +365,7 @@
           "erklaerung": "Forschungsvereinigungen einer Branche forschen gemeinsam für ihre Mitglieder."
         },
         {
-          "text": "Vertragsforschung",
+          "text": "Vertragsforschung durch ein Institut",
           "korrekt": false,
           "erklaerung": "Hier forscht ein Institut im Auftrag eines einzelnen Unternehmens."
         },
@@ -283,17 +375,33 @@
           "erklaerung": "Hier forscht jedes Unternehmen für sich allein."
         },
         {
-          "text": "Lizenzvergabe",
+          "text": "Lizenzvergabe zwischen Brauereien",
           "korrekt": false,
           "erklaerung": "Hier wird ein Nutzungsrecht vergeben, es wird nicht gemeinsam geforscht."
+        },
+        {
+          "text": "Defensive Forschung",
+          "korrekt": false,
+          "erklaerung": "Gefragt ist die Organisationsform: Mehrere Firmen forschen über ihren Verband gemeinsam."
+        },
+        {
+          "text": "Staatliche Grundlagenforschung",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Forschungskategorie, keine Form der Industrieforschung."
+        },
+        {
+          "text": "Spezialisierungsabkommen",
+          "korrekt": false,
+          "erklaerung": "Dabei teilen sich Unternehmen Aufgaben auf. Hier forschen sie gemeinsam über den Verband."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 57",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-009",
@@ -325,14 +433,25 @@
           "text": "Kürzere Lieferzeiten durch häufige Konstruktionsänderungen",
           "korrekt": false,
           "erklaerung": "Umgekehrt: Zu viele Konstruktionsänderungen führen zu Lieferzeitmängeln."
+        },
+        {
+          "text": "Schnellere Markteinführung durch parallele Arbeit",
+          "korrekt": false,
+          "erklaerung": "Fehlende Koordination verzögert die Markteinführung."
+        },
+        {
+          "text": "Geringere Kosten für Service und Ersatzteile",
+          "korrekt": false,
+          "erklaerung": "Die Kosten für Service und Ersatzteile steigen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 58",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-010",
@@ -359,14 +478,30 @@
           "text": "Grobkonzept, Detailkonzept und Entwicklung",
           "korrekt": false,
           "erklaerung": "Das sind Phasen des Gate-Modells."
+        },
+        {
+          "text": "Planung, Durchführung und Kontrolle",
+          "korrekt": false,
+          "erklaerung": "Das ist ein allgemeiner Managementkreislauf. Die drei Schritte sind Initiation, Adoption und Implementation."
+        },
+        {
+          "text": "Erfindung, Patentierung und Vermarktung",
+          "korrekt": false,
+          "erklaerung": "Die generischen Prozessschritte heißen Initiation, Adoption und Implementation."
+        },
+        {
+          "text": "Initiation, Diffusion und Imitation",
+          "korrekt": false,
+          "erklaerung": "Auf Initiation folgen Adoption und Implementation."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 59, 64",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-011",
@@ -393,14 +528,30 @@
           "text": "Die Grobkonzeptphase (Rough Concept Phase)",
           "korrekt": false,
           "erklaerung": "Über sie entscheidet Gate I."
+        },
+        {
+          "text": "Die Ideenfindung (Idea Generation)",
+          "korrekt": false,
+          "erklaerung": "Die Ideenfindung liegt vor dem ersten Gate."
+        },
+        {
+          "text": "Die Testphase (Testing Phase)",
+          "korrekt": false,
+          "erklaerung": "Gate III gibt die Entwicklungsphase frei."
+        },
+        {
+          "text": "Die Nachkontrolle (Post Launch Review)",
+          "korrekt": false,
+          "erklaerung": "Die Nachkontrolle folgt erst nach der Markteinführung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 62",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-012",
@@ -427,14 +578,30 @@
           "text": "Markteinführung (Market Introduction)",
           "korrekt": false,
           "erklaerung": "Dort geht es um Packungsgröße, Preisliste und Schulung des Vertriebs."
+        },
+        {
+          "text": "Ideenphase (Idea Phase)",
+          "korrekt": false,
+          "erklaerung": "Marktgröße, Wettbewerb und Preise werden zuerst in der Grobkonzeptphase geprüft."
+        },
+        {
+          "text": "Testphase (Testing Phase)",
+          "korrekt": false,
+          "erklaerung": "Diese Punkte werden schon früher geprüft, in der Grobkonzeptphase."
+        },
+        {
+          "text": "Nachkontrolle (Post Launch Review)",
+          "korrekt": false,
+          "erklaerung": "Die Nachkontrolle folgt erst nach der Markteinführung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 62",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-013",
@@ -466,14 +633,25 @@
           "text": "Staat: Förderprogramme, Patentrecht",
           "korrekt": false,
           "erklaerung": "Eine staatliche Ebene enthält der Überblick nicht."
+        },
+        {
+          "text": "Branche: Lieferanten, Verbände, Normen",
+          "korrekt": false,
+          "erklaerung": "Der Überblick unterscheidet Individuum, Gruppe und Unternehmen."
+        },
+        {
+          "text": "Gesellschaft: Werte, Medien, Bildung",
+          "korrekt": false,
+          "erklaerung": "Eine gesellschaftliche Ebene nennt der Überblick nicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 63",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v03-014",
@@ -500,14 +678,30 @@
           "text": "Unternehmensebene, Aspekt Struktur",
           "korrekt": false,
           "erklaerung": "Zur Struktur gehören Dezentralisierung, Komplexität und Ambidextrie."
+        },
+        {
+          "text": "Individuelle Ebene, Aspekt Persönlichkeit",
+          "korrekt": false,
+          "erklaerung": "Es geht um das Unternehmen als Ganzes, nicht um einzelne Personen."
+        },
+        {
+          "text": "Gruppenebene, Aspekt Führung",
+          "korrekt": false,
+          "erklaerung": "Fehlertoleranz im ganzen Unternehmen ist ein Aspekt der Unternehmenskultur."
+        },
+        {
+          "text": "Unternehmensebene, Aspekt Strategie",
+          "korrekt": false,
+          "erklaerung": "Experimente unterstützen und Fehlschläge tolerieren ordnet der Überblick der Kultur zu."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 63",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

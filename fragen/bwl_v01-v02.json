@@ -33,14 +33,30 @@
           "text": "Als wissenschaftliche Lehre vom Wirtschaften, die untersucht, wie Unternehmen mit knappen Ressourcen und unendlichen Bedürfnissen umgehen.",
           "korrekt": false,
           "erklaerung": "Das ist die Betriebswirtschaftslehre („Lehre vom Wirtschaften der Betriebe“, Folie 9), nicht der Betrieb selbst."
+        },
+        {
+          "text": "Als Zusammenschluss mehrerer Unternehmen einer Branche, die gemeinsam Preise und Mengen für ihre Produkte am Markt festlegen.",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt ein Kartell. Ein Betrieb kombiniert Produktionsfaktoren, um Güter herzustellen und abzusetzen."
+        },
+        {
+          "text": "Als öffentliche Einrichtung, die Güter ohne Gewinnabsicht bereitstellt und dabei vollständig aus Steuermitteln finanziert wird.",
+          "korrekt": false,
+          "erklaerung": "Das trifft nur auf manche öffentlichen Betriebe zu. Die Definition ist allgemeiner."
+        },
+        {
+          "text": "Als Ort, an dem ausschließlich Sachgüter in Serie gefertigt werden, während Dienstleister nicht als Betriebe gelten.",
+          "korrekt": false,
+          "erklaerung": "Auch Dienstleistungsbetriebe sind Betriebe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v01-002",
@@ -67,14 +83,30 @@
           "text": "Wenn das Eigenkapital des Betriebs größer ist als das Fremdkapital.",
           "korrekt": false,
           "erklaerung": "Die Kapitalstruktur ist nicht das Kriterium der Folie. Entscheidend sind Ein- und Auszahlungen."
+        },
+        {
+          "text": "Wenn der Betrieb keinerlei Kredite bei Banken aufgenommen hat.",
+          "korrekt": false,
+          "erklaerung": "Fremdkapital schließt das finanzielle Gleichgewicht nicht aus. Entscheidend ist der Zahlungsfluss."
+        },
+        {
+          "text": "Wenn der Umsatz eines Jahres höher ist als der des Vorjahres.",
+          "korrekt": false,
+          "erklaerung": "Umsatzwachstum sagt nichts über die Zahlungsfähigkeit aus."
+        },
+        {
+          "text": "Wenn die Kosten in jeder Periode möglichst gering gehalten werden.",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist: Einzahlungen decken langfristig die Auszahlungen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v01-003",
@@ -106,14 +138,25 @@
           "text": "Rohstoffgewinnungsbetriebe",
           "korrekt": false,
           "erklaerung": "Sie zählen zu den Sachleistungsbetrieben (wie Produktionsmittel- und Verbrauchsgüterbetriebe)."
+        },
+        {
+          "text": "Investitionsgüterbetriebe",
+          "korrekt": false,
+          "erklaerung": "Sie stellen Sachgüter her und zählen zu den Sachleistungsbetrieben."
+        },
+        {
+          "text": "Produktionsgüterbetriebe",
+          "korrekt": false,
+          "erklaerung": "Auch sie gehören zu den Sachleistungsbetrieben."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v01-004",
@@ -140,14 +183,30 @@
           "text": "500 €",
           "korrekt": false,
           "erklaerung": "Das ist die Differenz der Nettopreise (Rohgewinn), keine Steuer."
+        },
+        {
+          "text": "0 €",
+          "korrekt": false,
+          "erklaerung": "Der Händler muss die Differenz aus Umsatzsteuer (300 €) und Vorsteuer (200 €) abführen: 100 €."
+        },
+        {
+          "text": "83,33 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Steuer aus 500 € herausgerechnet, als wäre es ein Bruttobetrag. Die Preise sind aber netto: 20 % von 500 € = 100 €."
+        },
+        {
+          "text": "600 €",
+          "korrekt": false,
+          "erklaerung": "Das ist die Differenz der Bruttopreise (1.800 € − 1.200 €). Die Zahllast ist 300 € − 200 € = 100 €."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 15–17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v01-005",
@@ -174,14 +233,30 @@
           "text": "Weil der Kaufpreis von 10.000 € unter der Grenze für umsatzsteuerpflichtige Geschäfte liegt.",
           "korrekt": false,
           "erklaerung": "Eine solche Betragsgrenze spielt im Beispiel keine Rolle. Der Grund ist, dass W Privatperson ist."
+        },
+        {
+          "text": "Weil Möbel als Güter des täglichen Bedarfs generell mit einem Steuersatz von 0 % besteuert werden.",
+          "korrekt": false,
+          "erklaerung": "Einen solchen Nullsatz für Möbel gibt es nicht. Entscheidend ist, dass W keine Unternehmerin ist."
+        },
+        {
+          "text": "Weil die Umsatzsteuer erst beim letzten Verkauf an einen Endverbraucher berechnet wird.",
+          "korrekt": false,
+          "erklaerung": "Umsatzsteuer fällt auf jeder Stufe an, auf der ein Unternehmer verkauft."
+        },
+        {
+          "text": "Weil W die Umsatzsteuer als Vorsteuer sofort vom Finanzamt zurückerstattet bekäme.",
+          "korrekt": false,
+          "erklaerung": "Vorsteuerabzug haben nur Unternehmer. W ist Privatperson, deshalb fällt keine Umsatzsteuer an."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 14, 16–17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v01-006",
@@ -208,14 +283,30 @@
           "text": "Niemand, weil sich Vorsteuer und Umsatzsteuer über die Handelskette gegenseitig aufheben.",
           "korrekt": false,
           "erklaerung": "Das Finanzamt erhält insgesamt 6.000 € (4.000 € von A + 2.000 € von B). Bezahlt werden sie vom Endverbraucher C."
+        },
+        {
+          "text": "Die Privatperson W, weil sie den Schrank als Erste in die Handelskette eingebracht hat.",
+          "korrekt": false,
+          "erklaerung": "W ist keine Unternehmerin, auf ihren Verkauf fällt keine Umsatzsteuer an."
+        },
+        {
+          "text": "Das Finanzamt, weil es den Händlern A und B die gezahlte Vorsteuer erstatten muss.",
+          "korrekt": false,
+          "erklaerung": "Das Finanzamt erhält die Steuer. Wirtschaftlich trägt sie der Endabnehmer C."
+        },
+        {
+          "text": "Händler A allein, weil er als erster Unternehmer der Kette Umsatzsteuer berechnet.",
+          "korrekt": false,
+          "erklaerung": "A kann die Vorsteuer abziehen. Belastet bleibt nur der Endabnehmer C."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v01-007",
@@ -242,14 +333,30 @@
           "text": "Weil die gestiegenen Energiekosten dem Endverbraucher am Ende noch einmal gesondert in Rechnung gestellt werden.",
           "korrekt": false,
           "erklaerung": "Es gibt keine gesonderte Berechnung. Die 38 % entstehen durch das Aufeinanderaufbauen der Aufschläge."
+        },
+        {
+          "text": "Weil sich die Aufschläge einfach addieren und die Molkerei zusätzlich einen Mengenzuschlag für kleine Abnehmer verlangt.",
+          "korrekt": false,
+          "erklaerung": "Einen Mengenzuschlag gibt es im Beispiel nicht. Die Aufschläge bauen aufeinander auf (Zinseszinseffekt)."
+        },
+        {
+          "text": "Weil jede Stufe ihre 10 % auf den ursprünglichen Erzeugerpreis aufschlägt und zusätzlich Transportkosten anfallen.",
+          "korrekt": false,
+          "erklaerung": "Würden alle auf den Erzeugerpreis aufschlagen, wäre der Anstieg kleiner. Jede Stufe schlägt auf ihren eigenen Einkaufspreis auf."
+        },
+        {
+          "text": "Weil der Staat auf Milch neben den Aufschlägen der Händler noch eine besondere Verbrauchsteuer erhebt.",
+          "korrekt": false,
+          "erklaerung": "Eine Verbrauchsteuer auf Milch gibt es nicht. Der Effekt entsteht durch die aufeinander aufbauenden Aufschläge."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-001",
@@ -281,14 +388,25 @@
           "text": "Die Auswahl des Werbemotivs für die nächste Kampagne",
           "korrekt": false,
           "erklaerung": "Das ist eine kurzfristige, laufende Entscheidung und setzt keinen langfristigen Rahmen."
+        },
+        {
+          "text": "Die Festlegung der Preise im Tagesgeschäft",
+          "korrekt": false,
+          "erklaerung": "Das ist eine laufende, keine konstitutive Entscheidung."
+        },
+        {
+          "text": "Die Einteilung der Schichten für die nächste Woche",
+          "korrekt": false,
+          "erklaerung": "Schichtpläne gehören zum laufenden Betrieb."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-002",
@@ -320,14 +438,25 @@
           "text": "Offene Handelsgesellschaft (OHG)",
           "korrekt": false,
           "erklaerung": "Die OHG ist eine Personengesellschaft und gehört damit zu den Personenunternehmen."
+        },
+        {
+          "text": "Kommanditgesellschaft (KG)",
+          "korrekt": false,
+          "erklaerung": "Die KG ist eine Personengesellschaft."
+        },
+        {
+          "text": "Gesellschaft bürgerlichen Rechts (GbR)",
+          "korrekt": false,
+          "erklaerung": "Die GbR ist eine Personengesellschaft."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-003",
@@ -359,14 +488,25 @@
           "text": "Wahl des Unternehmensstandorts",
           "korrekt": false,
           "erklaerung": "Die Standortwahl ist eine eigene konstitutive Entscheidung und kein Merkmal, in dem sich Rechtsformen unterscheiden."
+        },
+        {
+          "text": "Höhe der Umsatzsteuer auf verkaufte Waren",
+          "korrekt": false,
+          "erklaerung": "Der Umsatzsteuersatz hängt von der Ware ab, nicht von der Rechtsform."
+        },
+        {
+          "text": "Anzahl der angebotenen Produkte",
+          "korrekt": false,
+          "erklaerung": "Das Sortiment ist keine Frage der Rechtsform."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-004",
@@ -393,14 +533,30 @@
           "text": "Alle drei Prinzipien verlangen, den Output unabhängig vom eingesetzten Input zu maximieren.",
           "korrekt": false,
           "erklaerung": "Das ökonomische Prinzip bezieht sich immer auf das Verhältnis von Output und Input (Folie 13)."
+        },
+        {
+          "text": "Beim Minimumprinzip soll ein gegebener Output mit möglichst viel Input erreicht werden.",
+          "korrekt": false,
+          "erklaerung": "Beim Minimumprinzip wird der Input minimiert."
+        },
+        {
+          "text": "Beim Maximumprinzip sollen Input und Output gleichzeitig minimiert werden.",
+          "korrekt": false,
+          "erklaerung": "Beim Maximumprinzip ist der Input gegeben und der Output wird maximiert."
+        },
+        {
+          "text": "Das Optimumprinzip gilt nur für Betriebe ohne Gewinnerzielungsabsicht.",
+          "korrekt": false,
+          "erklaerung": "Das Optimumprinzip ist eine allgemeine Version des ökonomischen Prinzips: das beste Verhältnis von Input zu Output."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 26–27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-005",
@@ -422,14 +578,25 @@
           "text": "Optimumprinzip",
           "korrekt": false,
           "erklaerung": "Beim Optimumprinzip wäre weder Input noch Output fest. Hier ist der Output aber vorgegeben."
+        },
+        {
+          "text": "Rentabilitätsprinzip",
+          "korrekt": false,
+          "erklaerung": "Das ist keine Version des ökonomischen Prinzips. Output ist gegeben, Input wird minimiert: Minimumprinzip."
+        },
+        {
+          "text": "Bedarfsdeckungsprinzip",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eine Zielsetzung öffentlicher Betriebe, keine Version des ökonomischen Prinzips."
         }
       ],
+      "zeigen": 3,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folien 26–27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-006",
@@ -456,14 +623,30 @@
           "text": "Als die Kunden und Lieferanten, mit denen das Unternehmen laufende Verträge abgeschlossen hat.",
           "korrekt": false,
           "erklaerung": "Zu eng gefasst. Auch Gruppen ohne Vertrag mit dem Unternehmen, z. B. Gewerkschaften oder der Staat, sind Stakeholder."
+        },
+        {
+          "text": "Als die Banken und Kreditgeber, die dem Unternehmen Fremdkapital zur Verfügung stellen.",
+          "korrekt": false,
+          "erklaerung": "Kreditgeber sind nur eine von vielen Anspruchsgruppen."
+        },
+        {
+          "text": "Als die Behörden, die überwachen, ob das Unternehmen die Gesetze einhält.",
+          "korrekt": false,
+          "erklaerung": "Der Staat ist eine Anspruchsgruppe unter vielen. Stakeholder sind alle, die Ansprüche haben."
+        },
+        {
+          "text": "Als die Mitglieder des Aufsichtsrats, die die Geschäftsführung kontrollieren.",
+          "korrekt": false,
+          "erklaerung": "Der Begriff ist viel weiter: alle Anspruchsgruppen des Unternehmens."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 28, 37",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-007",
@@ -490,14 +673,30 @@
           "text": "Er beginnt mit der Umsatzphase und endet mit der Krise.",
           "korrekt": false,
           "erklaerung": "Vor der Umsatzphase liegen Gründung und Wachstum. Auf die Krise folgt Turn-around oder Liquidation."
+        },
+        {
+          "text": "Er beginnt mit der Gründungsphase und endet mit der Reifephase.",
+          "korrekt": false,
+          "erklaerung": "Nach der Reife können Krise und Liquidation folgen. Das Ende ist die Liquidationsphase."
+        },
+        {
+          "text": "Er beginnt mit der Planungsphase und endet mit der Wachstumsphase.",
+          "korrekt": false,
+          "erklaerung": "Der Zyklus beginnt mit der Gründung und endet mit der Liquidation."
+        },
+        {
+          "text": "Er beginnt mit der Krise und endet mit der Liquidationsphase.",
+          "korrekt": false,
+          "erklaerung": "Am Anfang steht die Gründungsphase."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 29, 37",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-008",
@@ -524,14 +723,30 @@
           "text": "Durchführungsebene",
           "korrekt": false,
           "erklaerung": "Dazu gehören Arbeiter und Sachbearbeiter ohne Leitungsfunktion."
+        },
+        {
+          "text": "Aufsichtsratsebene",
+          "korrekt": false,
+          "erklaerung": "Der Aufsichtsrat kontrolliert die Unternehmensleitung und ist keine Leitungsebene."
+        },
+        {
+          "text": "Stabsebene",
+          "korrekt": false,
+          "erklaerung": "Stäbe beraten, sie haben keine Leitungsfunktion. Abteilungsleitungen sind mittlere Ebene."
+        },
+        {
+          "text": "Projektebene",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung unterscheidet obere, mittlere und untere Leitungsebene sowie die Durchführungsebene."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-009",
@@ -563,14 +778,25 @@
           "text": "Finanzziele",
           "korrekt": false,
           "erklaerung": "Finanzziele (z. B. Kapitalbeschaffung) zählen in der Übersicht zu den Sachzielen."
+        },
+        {
+          "text": "Sozialziele",
+          "korrekt": false,
+          "erklaerung": "Sozialziele sind keine Formalziele (Erfolgsziele)."
+        },
+        {
+          "text": "Ökologische Ziele",
+          "korrekt": false,
+          "erklaerung": "Ökologische Ziele zählen nicht zu den Formalzielen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 40, 47",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-010",
@@ -597,14 +823,30 @@
           "text": "Beide Kennzahlen messen dasselbe Verhältnis, werden aber in unterschiedlichen Branchen jeweils anders bezeichnet.",
           "korrekt": false,
           "erklaerung": "Es sind zwei verschiedene Formalziele mit unterschiedlichen Formeln."
+        },
+        {
+          "text": "Die Produktivität misst den Gewinn je Beschäftigten, die Wirtschaftlichkeit den Umsatz je eingesetztem Euro Eigenkapital.",
+          "korrekt": false,
+          "erklaerung": "Produktivität ist mengenmäßig (Ergebnis/Einsatzmenge), Wirtschaftlichkeit wertmäßig (Ertrag/Aufwand)."
+        },
+        {
+          "text": "Die Produktivität bezieht sich nur auf Maschinen, die Wirtschaftlichkeit nur auf die menschliche Arbeitskraft im Betrieb.",
+          "korrekt": false,
+          "erklaerung": "Der Unterschied liegt in Menge gegenüber Wert, nicht in Maschine gegenüber Mensch."
+        },
+        {
+          "text": "Die Wirtschaftlichkeit ist immer größer als 1, die Produktivität kann dagegen auch Werte kleiner als 1 annehmen.",
+          "korrekt": false,
+          "erklaerung": "Die Wirtschaftlichkeit kann kleiner als 1 sein, dann macht der Betrieb Verlust."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 41–42",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-011",
@@ -631,14 +873,30 @@
           "text": "Sie beträgt 12.000 €, das entspricht dem Monatsgewinn.",
           "korrekt": false,
           "erklaerung": "12.000 € ist der absolute Gewinn. Die Wirtschaftlichkeit ist eine dimensionslose Verhältniszahl."
+        },
+        {
+          "text": "Sie beträgt 0,8, der Betrieb arbeitet also mit Gewinn.",
+          "korrekt": false,
+          "erklaerung": "0,8 wäre Aufwand/Ertrag. Wirtschaftlichkeit = Ertrag/Aufwand = 1,25."
+        },
+        {
+          "text": "Sie beträgt 20 %, das entspricht der Umsatzrendite.",
+          "korrekt": false,
+          "erklaerung": "Wirtschaftlichkeit ist Ertrag/Aufwand = 60.000/48.000 = 1,25."
+        },
+        {
+          "text": "Sie beträgt 1,0, der Betrieb arbeitet kostendeckend.",
+          "korrekt": false,
+          "erklaerung": "Erträge und Aufwendungen sind nicht gleich: 60.000/48.000 = 1,25."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 42",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-012",
@@ -665,14 +923,30 @@
           "text": "8,3 %",
           "korrekt": false,
           "erklaerung": "Hier wurde Kapital durch Gewinn geteilt (Kehrwert). Richtig ist Gewinn / Kapital × 100."
+        },
+        {
+          "text": "1,2 %",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 30.000/250.000 = 0,12 = 12 %."
+        },
+        {
+          "text": "120 %",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 0,12 entspricht 12 %."
+        },
+        {
+          "text": "25 %",
+          "korrekt": false,
+          "erklaerung": "Das ist das Verhältnis von Eigen- zu Fremdkapital, nicht die Rentabilität."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v02-013",
@@ -694,14 +968,20 @@
           "text": "Indifferent",
           "korrekt": false,
           "erklaerung": "Indifferent wären Ziele, die sich nicht beeinflussen. Kosten und Qualität hängen aber zusammen."
+        },
+        {
+          "text": "Identisch",
+          "korrekt": false,
+          "erklaerung": "Identische Ziele wären inhaltlich gleich. Kostensenkung und Qualitätssteigerung behindern sich typischerweise."
         }
       ],
+      "zeigen": 3,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 45, 47",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Die Folien nennen nur die Begriffe komplementär/konkurrierend/indifferent. Die Definitionen wurden in der Vorlesung mündlich erklärt; bitte mit der Mitschrift abgleichen."
     }
   ]

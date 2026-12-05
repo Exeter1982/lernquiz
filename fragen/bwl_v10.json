@@ -32,14 +32,30 @@
           "text": "Gesamtheit von Aufgaben, Techniken und Mitteln, mit denen ein Projekt abgewickelt wird",
           "korrekt": false,
           "erklaerung": "Das ist die Definition von Projektmanagement."
+        },
+        {
+          "text": "Fähigkeit, Aufgaben schneller und besser zu erledigen als alle Gruppenmitglieder",
+          "korrekt": false,
+          "erklaerung": "Führung heißt, andere zu beeinflussen und zu inspirieren, nicht alles selbst zu machen."
+        },
+        {
+          "text": "Verwaltung von Personalakten und Arbeitszeiten durch die Personalabteilung",
+          "korrekt": false,
+          "erklaerung": "Das ist Personalverwaltung, keine Führung."
+        },
+        {
+          "text": "Prozess, in dem Gruppenmitglieder durch Belohnung und Strafe zur Arbeit gezwungen werden",
+          "korrekt": false,
+          "erklaerung": "Nach Haslam folgen die Mitglieder dem Ziel inspiriert, nicht gezwungen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 180, 189",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-002",
@@ -66,14 +82,30 @@
           "text": "Kooperation, Konsequenz, Kreativität",
           "korrekt": false,
           "erklaerung": "Konsequenz und Kreativität gehören nicht zu Freys 3 K."
+        },
+        {
+          "text": "Konsequenz, Kontrolle, Kooperation",
+          "korrekt": false,
+          "erklaerung": "Die 3 K sind Kommunikation, Kooperation und Kompetenz."
+        },
+        {
+          "text": "Kompetenz, Kreativität, Kritik",
+          "korrekt": false,
+          "erklaerung": "Kreativität und Kritik gehören nicht zu den 3 K."
+        },
+        {
+          "text": "Kundennähe, Kostenbewusstsein, Kontrolle",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind Kommunikation, Kooperation und Kompetenz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 181",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-003",
@@ -105,14 +137,25 @@
           "text": "Manche Fragen sind tabu, um die Autorität zu wahren",
           "korrekt": false,
           "erklaerung": "Bei Frey ist keine Frage tabu."
+        },
+        {
+          "text": "Die Führungskraft entscheidet allein und erklärt nichts",
+          "korrekt": false,
+          "erklaerung": "Frey setzt auf Kommunikation und Führen durch Fragen."
+        },
+        {
+          "text": "Ehrfurcht vor der Hierarchie geht vor Respekt vor Menschen",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Respekt vor Menschen statt Ehrfurcht vor Hierarchie."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 181",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-004",
@@ -139,14 +182,30 @@
           "text": "Durch die Abwesenheit von Hygienefaktoren",
           "korrekt": false,
           "erklaerung": "Daraus resultiert Arbeitsunzufriedenheit."
+        },
+        {
+          "text": "Durch eine höhere Bezahlung allein",
+          "korrekt": false,
+          "erklaerung": "Bezahlung ist ein Hygienefaktor. Sie verhindert Unzufriedenheit, schafft aber keine Zufriedenheit."
+        },
+        {
+          "text": "Durch gute Arbeitsbedingungen",
+          "korrekt": false,
+          "erklaerung": "Arbeitsbedingungen sind Hygienefaktoren."
+        },
+        {
+          "text": "Durch strenge Kontrolle der Arbeit",
+          "korrekt": false,
+          "erklaerung": "Zufriedenheit entsteht durch Motivatoren wie Anerkennung und Verantwortung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 182",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-005",
@@ -173,14 +232,30 @@
           "text": "Bezahlung und Beziehungen zählen bei Herzberg zu den Motivatoren",
           "korrekt": false,
           "erklaerung": "Bezahlung und soziale Beziehungen gehören zum Arbeitskontext, also zu den Hygienefaktoren."
+        },
+        {
+          "text": "Die Bezahlung ist ein Motivator, deshalb ist er unzufrieden",
+          "korrekt": false,
+          "erklaerung": "Bezahlung ist ein Hygienefaktor."
+        },
+        {
+          "text": "Unzufriedenheit hängt bei Herzberg nur von der Persönlichkeit ab",
+          "korrekt": false,
+          "erklaerung": "Herzberg erklärt Unzufriedenheit mit fehlenden Hygienefaktoren."
+        },
+        {
+          "text": "Eine Beförderung würde die Unzufriedenheit sicher beseitigen",
+          "korrekt": false,
+          "erklaerung": "Motivatoren beseitigen keine Unzufriedenheit, dafür braucht es Hygienefaktoren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 182",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-006",
@@ -212,14 +287,25 @@
           "text": "Status und Sicherheit",
           "korrekt": false,
           "erklaerung": "Gehören zu den Grundbedürfnissen, also zu den Hygienefaktoren."
+        },
+        {
+          "text": "Gehalt",
+          "korrekt": false,
+          "erklaerung": "Das Gehalt ist ein Hygienefaktor."
+        },
+        {
+          "text": "Beziehung zu Vorgesetzten",
+          "korrekt": false,
+          "erklaerung": "Beziehungen zählen zu den Hygienefaktoren."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 182",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-007",
@@ -251,14 +337,25 @@
           "text": "Organisationales Commitment",
           "korrekt": false,
           "erklaerung": "Das ist ein Grund, warum soft facts auf hard facts wirken."
+        },
+        {
+          "text": "Arbeitszufriedenheit",
+          "korrekt": false,
+          "erklaerung": "Zufriedenheit ist ein soft fact."
+        },
+        {
+          "text": "Teamklima",
+          "korrekt": false,
+          "erklaerung": "Das Klima ist schwer messbar und zählt zu den soft facts."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 184",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-008",
@@ -285,14 +382,30 @@
           "text": "Motivatoren nach Herzberg",
           "korrekt": false,
           "erklaerung": "Herzberg beschreibt Ursachen von Zufriedenheit, kein Menschenbild der Führungskraft."
+        },
+        {
+          "text": "Hygienefaktoren nach Herzberg",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Motivationstheorie, kein Menschenbild. Ihr Bild entspricht Theorie X."
+        },
+        {
+          "text": "Laissez-faire-Führung",
+          "korrekt": false,
+          "erklaerung": "Laissez-faire heißt, kaum zu führen. Sie kontrolliert dagegen jeden Schritt."
+        },
+        {
+          "text": "Transformationale Führung",
+          "korrekt": false,
+          "erklaerung": "Die setzt auf Inspiration. Misstrauen und Kontrolle passen zu Theorie X."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 185",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-009",
@@ -319,14 +432,30 @@
           "text": "Die durchschnittliche Person versucht, Arbeit zu vermeiden",
           "korrekt": false,
           "erklaerung": "Das gehört zu Theorie X."
+        },
+        {
+          "text": "Menschen arbeiten nur für Geld und Sicherheit",
+          "korrekt": false,
+          "erklaerung": "Das passt zu Theorie X."
+        },
+        {
+          "text": "Menschen brauchen ständige Kontrolle",
+          "korrekt": false,
+          "erklaerung": "Kontrolle ist typisch für Theorie X."
+        },
+        {
+          "text": "Menschen vermeiden Verantwortung, wo sie können",
+          "korrekt": false,
+          "erklaerung": "Das ist Theorie X. Nach Theorie Y suchen Menschen Verantwortung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 185",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-010",
@@ -353,14 +482,30 @@
           "text": "Persönliche Werte der Führungskräfte, unabhängig von Politik und Gesellschaft",
           "korrekt": false,
           "erklaerung": "Die Definition betont gerade die Wechselwirkungen mit Politik und Gesellschaft."
+        },
+        {
+          "text": "Marketingstrategien, mit denen Unternehmen ihr Image in der Gesellschaft verbessern",
+          "korrekt": false,
+          "erklaerung": "Imagepflege ist Marketing, nicht Ethik."
+        },
+        {
+          "text": "Steuerliche Pflichten der Unternehmen gegenüber Bund, Ländern und Gemeinden",
+          "korrekt": false,
+          "erklaerung": "Das ist Steuerrecht."
+        },
+        {
+          "text": "Religiöse Vorschriften, die Mitarbeitende im Arbeitsalltag beachten müssen",
+          "korrekt": false,
+          "erklaerung": "Es geht um Werturteile aus dem Zusammenspiel von Unternehmen, Politik und Gesellschaft."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 186, 189",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v10-011",
@@ -392,14 +537,25 @@
           "text": "Sie spielt in der öffentlichen Diskussion erst seit wenigen Jahren eine Rolle",
           "korrekt": false,
           "erklaerung": "Laut Folie 186 wird sie seit den 1980er-Jahren zunehmend diskutiert."
+        },
+        {
+          "text": "Sie liefert für jeden Konflikt eine feste Regel",
+          "korrekt": false,
+          "erklaerung": "Sie bietet gerade keine einfache Lösungsformel."
+        },
+        {
+          "text": "Sie hat mit dem strategischen Management nichts zu tun",
+          "korrekt": false,
+          "erklaerung": "Über CSR ist sie eng mit dem strategischen Management verbunden."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 187, 189",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

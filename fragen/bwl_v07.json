@@ -32,14 +32,30 @@
           "text": "Die Festlegung von Aufgaben, Kompetenzen und Verantwortung je Stelle",
           "korrekt": false,
           "erklaerung": "Das leistet die Stellenbeschreibung."
+        },
+        {
+          "text": "Die Kontrolle, ob Mitarbeitende ihre Aufgaben pünktlich erledigen",
+          "korrekt": false,
+          "erklaerung": "Kontrolle ist nicht dasselbe wie Koordination, also Abstimmung auf ein Ziel."
+        },
+        {
+          "text": "Die raumzeitliche Gestaltung der einzelnen Arbeitsabläufe",
+          "korrekt": false,
+          "erklaerung": "Das ist die Ablauforganisation."
+        },
+        {
+          "text": "Die Auswahl und Einstellung neuer Mitarbeitender",
+          "korrekt": false,
+          "erklaerung": "Das ist Personalbeschaffung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 122",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-002",
@@ -71,14 +87,25 @@
           "text": "Generelle Regelungen durch Einzelfallentscheidungen ersetzen",
           "korrekt": false,
           "erklaerung": "Umgekehrt: Routinearbeiten werden über generelle Regelungen erledigt."
+        },
+        {
+          "text": "Alle Entscheidungen bei der Unternehmensleitung bündeln",
+          "korrekt": false,
+          "erklaerung": "Das belastet die Leitung zusätzlich."
+        },
+        {
+          "text": "Routinearbeiten einzeln von der Leitung genehmigen lassen",
+          "korrekt": false,
+          "erklaerung": "Für Routinearbeiten sollen generelle Regelungen gelten."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 123",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-003",
@@ -105,14 +132,30 @@
           "text": "Die schaubildartige Darstellung einer bestehenden Organisationsstruktur",
           "korrekt": false,
           "erklaerung": "Das ist ein Organigramm."
+        },
+        {
+          "text": "Die Planung des Personalbedarfs für die kommenden Jahre",
+          "korrekt": false,
+          "erklaerung": "Das ist Personalplanung."
+        },
+        {
+          "text": "Die Reihenfolge, in der Aufträge bearbeitet werden",
+          "korrekt": false,
+          "erklaerung": "Abläufe regelt die Ablauforganisation."
+        },
+        {
+          "text": "Die rechtliche Form, in der das Unternehmen geführt wird",
+          "korrekt": false,
+          "erklaerung": "Das ist die Rechtsform, eine konstitutive Entscheidung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 124",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-004",
@@ -139,14 +182,30 @@
           "text": "Mit der Personalbedarfsplanung",
           "korrekt": false,
           "erklaerung": "Sie ermittelt, wie viele Mitarbeiter gebraucht werden."
+        },
+        {
+          "text": "Mit der Leitungsspanne",
+          "korrekt": false,
+          "erklaerung": "Die Leitungsspanne gehört zur Aufbauorganisation."
+        },
+        {
+          "text": "Mit der Stabsorganisation",
+          "korrekt": false,
+          "erklaerung": "Es geht um Reihenfolge und Ort von Arbeitsschritten: Ablauforganisation."
+        },
+        {
+          "text": "Mit der Wahl der Rechtsform",
+          "korrekt": false,
+          "erklaerung": "Die Rechtsform hat mit Arbeitsabläufen nichts zu tun."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 124",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-005",
@@ -173,14 +232,30 @@
           "text": "Nach dem Mehrliniensystem",
           "korrekt": false,
           "erklaerung": "Das beschreibt Weisungsbeziehungen, nicht die Gliederung der Abteilungen."
+        },
+        {
+          "text": "Nach Regionen (Absatzgebieten)",
+          "korrekt": false,
+          "erklaerung": "Die Abteilungen sind nach Produktgruppen gebildet, nicht nach Gebieten."
+        },
+        {
+          "text": "Nach Leitungsspanne",
+          "korrekt": false,
+          "erklaerung": "Die Leitungsspanne ist kein Gliederungsmuster für Abteilungen."
+        },
+        {
+          "text": "Nach Kundengruppen",
+          "korrekt": false,
+          "erklaerung": "Molkereiprodukte, Backwaren und Getränke sind Produkte, keine Kundengruppen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 125",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Folie 125 zeigt die Muster Verrichtung/Objekt nur als Grafik; die Erklärung stammt aus Fachwissen."
     },
     {
@@ -208,14 +283,30 @@
           "text": "Eine steile Konfiguration hat eine große Leitungsspanne",
           "korrekt": false,
           "erklaerung": "Die steile Konfiguration hat eine kleine Spanne (2) und eine große Tiefe (4)."
+        },
+        {
+          "text": "Je kleiner die Leitungsspanne, desto geringer die Leitungstiefe",
+          "korrekt": false,
+          "erklaerung": "Kleine Spannen brauchen mehr Ebenen, die Tiefe steigt."
+        },
+        {
+          "text": "Eine flache Konfiguration hat eine große Leitungstiefe",
+          "korrekt": false,
+          "erklaerung": "Flach heißt wenige Ebenen, also geringe Leitungstiefe."
+        },
+        {
+          "text": "Leitungsspanne und Leitungstiefe sind immer gleich groß",
+          "korrekt": false,
+          "erklaerung": "Sie verhalten sich gegenläufig."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 126",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-007",
@@ -242,14 +333,30 @@
           "text": "2",
           "korrekt": false,
           "erklaerung": "Tiefe 2 reicht bei Spanne 4 nur für 16 Ausführungsstellen."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "Eine Ebene reicht nicht, wenn jede Stelle nur 4 Personen führt: 64 → 16 → 4 → 1."
+        },
+        {
+          "text": "5",
+          "korrekt": false,
+          "erklaerung": "64 / 4 = 16, 16 / 4 = 4, 4 / 4 = 1: drei Leitungsebenen."
+        },
+        {
+          "text": "8",
+          "korrekt": false,
+          "erklaerung": "Es wird wiederholt durch 4 geteilt: 64 → 16 → 4 → 1, also 3 Ebenen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 126",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-008",
@@ -276,14 +383,30 @@
           "text": "Mit eingeschränkter Weisungsbefugnis für bestimmte Fachfragen",
           "korrekt": false,
           "erklaerung": "Das beschreibt Zentralstellen."
+        },
+        {
+          "text": "Nur gegenüber gleichrangigen Stellen weisungsberechtigt",
+          "korrekt": false,
+          "erklaerung": "Linienstellen weisen nach unten an und sind nach oben gebunden."
+        },
+        {
+          "text": "Weisungsberechtigt nur in Abwesenheit der vorgesetzten Stelle",
+          "korrekt": false,
+          "erklaerung": "Das Weisungsrecht nach unten gilt immer."
+        },
+        {
+          "text": "Frei von allen Weisungen, sie kontrollieren die Leitung",
+          "korrekt": false,
+          "erklaerung": "Linienstellen sind nach oben weisungsgebunden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 127",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-009",
@@ -310,14 +433,30 @@
           "text": "Ausführungsstelle",
           "korrekt": false,
           "erklaerung": "Ausführungsstellen erledigen Aufgaben und bereiten keine Entscheidungen der Leitung vor."
+        },
+        {
+          "text": "Instanz (Leitungsstelle)",
+          "korrekt": false,
+          "erklaerung": "Eine Instanz darf anweisen. Der Referent berät nur: Stabstelle."
+        },
+        {
+          "text": "Abteilungsleiterstelle",
+          "korrekt": false,
+          "erklaerung": "Abteilungsleitungen haben Weisungsbefugnis."
+        },
+        {
+          "text": "Projektleitungsstelle",
+          "korrekt": false,
+          "erklaerung": "Ohne Weisungsbefugnis und mit beratender Aufgabe ist es eine Stabstelle."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 127",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-010",
@@ -349,14 +488,25 @@
           "text": "Höhe der Vergütung",
           "korrekt": false,
           "erklaerung": "Die Vergütung nennt die Folie nicht als Inhalt der Stellenbeschreibung."
+        },
+        {
+          "text": "Name der Person, die die Stelle innehat",
+          "korrekt": false,
+          "erklaerung": "Stellenbeschreibungen gelten unabhängig von der Person."
+        },
+        {
+          "text": "Urlaubsplanung der Stelle",
+          "korrekt": false,
+          "erklaerung": "Urlaub gehört nicht in die Stellenbeschreibung."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 130",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-011",
@@ -388,14 +538,25 @@
           "text": "Fehlende Stellenbeschreibungen",
           "korrekt": false,
           "erklaerung": "Stellenbeschreibungen sind ein Instrument der Organisation, keine genannte Herausforderung."
+        },
+        {
+          "text": "Abschreibung von Maschinen",
+          "korrekt": false,
+          "erklaerung": "Abschreibungen betreffen das Anlagevermögen, nicht die Personalplanung."
+        },
+        {
+          "text": "Festlegung der Verkaufspreise",
+          "korrekt": false,
+          "erklaerung": "Preise gehören zur Absatzpolitik."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 132",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-012",
@@ -422,14 +583,30 @@
           "text": "40 zusätzliche Mitarbeiter",
           "korrekt": false,
           "erklaerung": "Hier wurden auch die Zugänge addiert statt abgezogen."
+        },
+        {
+          "text": "35 zusätzliche Mitarbeiter",
+          "korrekt": false,
+          "erklaerung": "Die 5 Auszubildenden wurden nicht abgezogen. 300 − (280 − 15 + 5) = 30."
+        },
+        {
+          "text": "25 zusätzliche Mitarbeiter",
+          "korrekt": false,
+          "erklaerung": "Hier wurden Zu- und Abgänge vertauscht. Richtig: 300 − 270 = 30."
+        },
+        {
+          "text": "300 zusätzliche Mitarbeiter",
+          "korrekt": false,
+          "erklaerung": "300 ist der Bruttobedarf. Der vorhandene Bestand (270) wird abgezogen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 133, 135",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v07-013",
@@ -461,14 +638,25 @@
           "text": "Einführung von Kurzarbeit im betroffenen Bereich",
           "korrekt": false,
           "erklaerung": "Kurzarbeit senkt die Kapazität. Sie passt zu einem Personalüberhang, nicht zu einem Bedarf."
+        },
+        {
+          "text": "Abbau von Überstunden im betroffenen Bereich",
+          "korrekt": false,
+          "erklaerung": "Das verringert die Arbeitszeit und vergrößert die Lücke."
+        },
+        {
+          "text": "Kündigung von Mitarbeitern im betroffenen Bereich",
+          "korrekt": false,
+          "erklaerung": "Kündigungen verringern das Personal."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 135",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

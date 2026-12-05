@@ -37,14 +37,25 @@
           "text": "Bestellung",
           "korrekt": false,
           "erklaerung": "Gehört zur Materialbeschaffung."
+        },
+        {
+          "text": "Lieferantenauswahl",
+          "korrekt": false,
+          "erklaerung": "Die Lieferantenauswahl gehört zur Beschaffung, nicht zur Materialverwaltung."
+        },
+        {
+          "text": "Bedarfsermittlung",
+          "korrekt": false,
+          "erklaerung": "Die Bedarfsermittlung ist eine eigene Aufgabe der Materialwirtschaft, nicht der Materialverwaltung."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 69",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Zuordnung aus dem zweispaltigen Folienlayout abgeleitet, bitte mit Folie 69 abgleichen."
     },
     {
@@ -72,14 +83,30 @@
           "text": "Den Umsatz durch ein möglichst breites Materialangebot steigern",
           "korrekt": false,
           "erklaerung": "Umsatz ist kein Ziel der Materialwirtschaft im Sinne der Folie."
+        },
+        {
+          "text": "Möglichst viel Material auf Vorrat kaufen, um Rabatte zu sichern",
+          "korrekt": false,
+          "erklaerung": "Große Vorräte binden Kapital. Ziel ist, alle Kosten zu minimieren."
+        },
+        {
+          "text": "Für jedes Material nur einen einzigen Lieferanten haben",
+          "korrekt": false,
+          "erklaerung": "Das ist kein Ziel, sondern höchstens eine Strategie. Ziel ist die Kostenminimierung."
+        },
+        {
+          "text": "Materialkosten vollständig an die Kunden weitergeben",
+          "korrekt": false,
+          "erklaerung": "Ziel der Materialwirtschaft ist, die Kosten von Beschaffung und Bereitstellung zu minimieren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 70, 82",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-003",
@@ -111,14 +138,25 @@
           "text": "Zum niedrigsten Marktpreis",
           "korrekt": false,
           "erklaerung": "Ein günstiger Preis ist wünschenswert, gehört aber nicht zu den genannten Anforderungen der Bereitstellung."
+        },
+        {
+          "text": "Beim regionalsten Lieferanten",
+          "korrekt": false,
+          "erklaerung": "Regionalität ist keine der genannten Anforderungen."
+        },
+        {
+          "text": "In möglichst großen Vorratsmengen",
+          "korrekt": false,
+          "erklaerung": "Gefordert sind die benötigten Mengen, nicht möglichst große."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 69",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-004",
@@ -145,14 +183,30 @@
           "text": "Geringe Kapitalbindung gegenüber geringen Lagerbeständen",
           "korrekt": false,
           "erklaerung": "Weniger Bestand bindet weniger Kapital, beide Ziele passen zusammen."
+        },
+        {
+          "text": "Hohe Lieferbereitschaft gegenüber hohen Lagerbeständen",
+          "korrekt": false,
+          "erklaerung": "Hohe Bestände fördern die Lieferbereitschaft, beides geht in dieselbe Richtung."
+        },
+        {
+          "text": "Niedrige Lagerkosten gegenüber geringer Kapitalbindung",
+          "korrekt": false,
+          "erklaerung": "Beides wird durch niedrige Bestände erreicht und steht nicht im Konflikt."
+        },
+        {
+          "text": "Niedrige Bestellkosten gegenüber seltenen Bestellungen",
+          "korrekt": false,
+          "erklaerung": "Seltene Bestellungen senken die Bestellkosten, das ist kein Zielkonflikt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 71",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-005",
@@ -179,14 +233,30 @@
           "text": "Nach dem Ergebnis eines Scoringmodells",
           "korrekt": false,
           "erklaerung": "Ein Scoringmodell dient der Lieferantenauswahl."
+        },
+        {
+          "text": "Nach den Kundenaufträgen der nächsten Periode",
+          "korrekt": false,
+          "erklaerung": "Das wäre programmgebunden. Verbrauchsgebunden schaut auf die Vergangenheit."
+        },
+        {
+          "text": "Nach der Stückliste des geplanten Produkts",
+          "korrekt": false,
+          "erklaerung": "Stücklisten nutzt die programmgebundene Bedarfsermittlung."
+        },
+        {
+          "text": "Nach der Lagerkapazität des Betriebs",
+          "korrekt": false,
+          "erklaerung": "Grundlage ist der Verbrauch der vergangenen Periode."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 72, 82",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-006",
@@ -213,14 +283,30 @@
           "text": "A: programmgesteuert, B: gröbere Schätzungen, C: verbrauchsgesteuert",
           "korrekt": false,
           "erklaerung": "B und C sind vertauscht."
+        },
+        {
+          "text": "A: verbrauchsgesteuert, B: gröbere Schätzungen, C: programmgesteuert",
+          "korrekt": false,
+          "erklaerung": "Die wertvollen A-Güter werden programmgesteuert geplant, C-Güter grob geschätzt."
+        },
+        {
+          "text": "A: gröbere Schätzungen, B: programmgesteuert, C: verbrauchsgesteuert",
+          "korrekt": false,
+          "erklaerung": "Grob geschätzt werden die geringwertigen C-Güter."
+        },
+        {
+          "text": "A, B und C: alle programmgesteuert",
+          "korrekt": false,
+          "erklaerung": "Für B und C lohnt sich der Aufwand nicht. Empfohlen werden verbrauchsgesteuert und grobe Schätzung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 73, 82",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-007",
@@ -247,14 +333,30 @@
           "text": "Sie entfallen, weil sie zu den unmittelbaren Beschaffungskosten zählen",
           "korrekt": false,
           "erklaerung": "Zinskosten sind laut Folie Bestandteil der Lagerkosten."
+        },
+        {
+          "text": "Sie steigen, weil Safran mehr Lagerfläche braucht als andere Gewürze",
+          "korrekt": false,
+          "erklaerung": "Die Menge bleibt gleich. Die Zinskosten steigen wegen des höheren Werts."
+        },
+        {
+          "text": "Sie sinken, weil teures Material schneller verbraucht wird",
+          "korrekt": false,
+          "erklaerung": "Zinskosten sind proportional zum Wert des Lagers, sie steigen also."
+        },
+        {
+          "text": "Sie bleiben gleich, weil sie nur vom Zinssatz abhängen",
+          "korrekt": false,
+          "erklaerung": "Sie hängen vom Zinssatz und vom Wert des gelagerten Materials ab."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 73",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-008",
@@ -281,14 +383,30 @@
           "text": "Die bestellfixen Kosten und die Lagerkosten steigen",
           "korrekt": false,
           "erklaerung": "Die bestellfixen Kosten sinken, weil seltener bestellt wird."
+        },
+        {
+          "text": "Beide Kostenarten bleiben unverändert",
+          "korrekt": false,
+          "erklaerung": "Mit größeren Bestellungen wird seltener bestellt und mehr gelagert."
+        },
+        {
+          "text": "Nur die Lagerkosten ändern sich, sie sinken",
+          "korrekt": false,
+          "erklaerung": "Größere Mengen erhöhen den Durchschnittsbestand, die Lagerkosten steigen."
+        },
+        {
+          "text": "Nur die bestellfixen Kosten ändern sich, sie steigen",
+          "korrekt": false,
+          "erklaerung": "Bei größeren Mengen wird seltener bestellt, die bestellfixen Kosten sinken."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 76",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-009",
@@ -315,14 +433,30 @@
           "text": "16-mal",
           "korrekt": false,
           "erklaerung": "Hier wurde mit der halben Bestellmenge gerechnet; die braucht man nur für den durchschnittlichen Lagerbestand."
+        },
+        {
+          "text": "4-mal",
+          "korrekt": false,
+          "erklaerung": "24.000 / 3.000 = 8."
+        },
+        {
+          "text": "800-mal",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 24.000 / 3.000 = 8."
+        },
+        {
+          "text": "12-mal",
+          "korrekt": false,
+          "erklaerung": "Einmal im Monat wäre zu oft gerechnet: 24.000 / 3.000 = 8."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 76",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-010",
@@ -349,14 +483,30 @@
           "text": "800 kg",
           "korrekt": false,
           "erklaerung": "Hier steht p · q im Zähler statt im Nenner: √(1.600.000 · 0,4) = 800 kg."
+        },
+        {
+          "text": "4.000 kg",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Preis vergessen: √(2 · 10.000 · 80 / 0,1). Richtig ist √(2 · 10.000 · 80 / (4 · 0,1)) = 2.000 kg."
+        },
+        {
+          "text": "4.000.000 kg",
+          "korrekt": false,
+          "erklaerung": "Die Wurzel wurde vergessen. √4.000.000 = 2.000 kg."
+        },
+        {
+          "text": "2.828 kg",
+          "korrekt": false,
+          "erklaerung": "Hier wurde der Faktor 2 doppelt gerechnet. Richtig: √(2 · 10.000 · 80 / 0,4) = 2.000 kg."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 77, 80",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-011",
@@ -383,14 +533,30 @@
           "text": "40 €",
           "korrekt": false,
           "erklaerung": "Hier wurde q mit 0,01 statt 0,1 eingesetzt."
+        },
+        {
+          "text": "200 €",
+          "korrekt": false,
+          "erklaerung": "Der Preis fehlt. Lagerkosten = m/2 · p · q = 1.000 · 4 · 0,1 = 400 €."
+        },
+        {
+          "text": "100 €",
+          "korrekt": false,
+          "erklaerung": "Der Preis von 4 €/kg fehlt: 1.000 · 4 · 0,1 = 400 €."
+        },
+        {
+          "text": "8.000 €",
+          "korrekt": false,
+          "erklaerung": "Das ist der Wert einer Bestellung. Lagerkosten = 1.000 · 4 · 0,1 = 400 €."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 70, 79",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-012",
@@ -417,14 +583,30 @@
           "text": "Die mittelbaren Beschaffungskosten sind dort am niedrigsten",
           "korrekt": false,
           "erklaerung": "Am niedrigsten sind sie bei 18.000 Flaschen (500 €)."
+        },
+        {
+          "text": "Die Lagerkosten sind dort am höchsten",
+          "korrekt": false,
+          "erklaerung": "Lagerkosten steigen mit der Bestellmenge weiter. Im Optimum sind sie gleich den mittelbaren Beschaffungskosten."
+        },
+        {
+          "text": "Die Gesamtkosten entsprechen genau den Lagerkosten",
+          "korrekt": false,
+          "erklaerung": "Zu den Gesamtkosten gehören auch die Beschaffungskosten."
+        },
+        {
+          "text": "Die mittelbaren Beschaffungskosten sind doppelt so hoch wie die Lagerkosten",
+          "korrekt": false,
+          "erklaerung": "Im Optimum sind beide gleich hoch (je 1.500 €)."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 79",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-013",
@@ -456,14 +638,25 @@
           "text": "Hohe Mindestabnahmemengen beim Lieferanten",
           "korrekt": false,
           "erklaerung": "Das Modell nimmt an, dass es keine Mindestabnahmemengen gibt."
+        },
+        {
+          "text": "Mengenrabatte bei großen Bestellungen",
+          "korrekt": false,
+          "erklaerung": "Das Grundmodell nimmt konstante Preise an. Mengenrabatte sind keine seiner Annahmen."
+        },
+        {
+          "text": "Begrenzte Lagerkapazität",
+          "korrekt": false,
+          "erklaerung": "Das Grundmodell nimmt gerade an, dass es keine Kapazitätsengpässe gibt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 81",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v04-014",
@@ -490,14 +683,30 @@
           "text": "Marktsondierung und Rangfolge der Lieferanten",
           "korrekt": false,
           "erklaerung": "Das sind Schritte der Lieferantenauswahl."
+        },
+        {
+          "text": "Andler-Formel und Harris-Modell",
+          "korrekt": false,
+          "erklaerung": "Das ist das Grundmodell selbst, nicht der Ausweg."
+        },
+        {
+          "text": "Make-or-buy und Outsourcing",
+          "korrekt": false,
+          "erklaerung": "Das sind Entscheidungen über Eigen- oder Fremdbezug, keine Bestellheuristiken."
+        },
+        {
+          "text": "XYZ-Analyse und Lieferantenbewertung",
+          "korrekt": false,
+          "erklaerung": "Als Heuristiken nennt die Vorlesung Bestellpunkt- und Bestellrhythmussystem."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 81",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

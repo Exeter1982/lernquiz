@@ -32,14 +32,25 @@
           "text": "Strategisch: Produkte; taktisch: Mengen; operativ: Produktfelder",
           "korrekt": false,
           "erklaerung": "Taktisch und operativ sind vertauscht."
+        },
+        {
+          "text": "Strategisch: Produktfelder; taktisch: Mengen; operativ: Produkte",
+          "korrekt": false,
+          "erklaerung": "Mengen werden operativ geplant, nicht taktisch."
+        },
+        {
+          "text": "Strategisch: Mengen; taktisch: Produkte; operativ: Produktfelder",
+          "korrekt": false,
+          "erklaerung": "Die Mengenplanung ist die operative Ebene."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 90",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-002",
@@ -66,14 +77,30 @@
           "text": "An der Personalplanung",
           "korrekt": false,
           "erklaerung": "Davon ist auf den Folien zu Produktion und Absatz nicht die Rede."
+        },
+        {
+          "text": "An der Investitionsplanung",
+          "korrekt": false,
+          "erklaerung": "Die Produktion richtet sich nach dem, was abgesetzt werden kann."
+        },
+        {
+          "text": "An der Lagerkapazität",
+          "korrekt": false,
+          "erklaerung": "Maßgeblich ist die Absatzplanung."
+        },
+        {
+          "text": "An der Steuerplanung",
+          "korrekt": false,
+          "erklaerung": "Die Produktionsplanung orientiert sich an der Absatzplanung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 88, 98",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-003",
@@ -100,14 +127,30 @@
           "text": "Variable Stückkosten minus Absatzpreis",
           "korrekt": false,
           "erklaerung": "Die Reihenfolge ist umgekehrt, das Vorzeichen wäre falsch."
+        },
+        {
+          "text": "Absatzpreis plus variable Stückkosten",
+          "korrekt": false,
+          "erklaerung": "Die variablen Stückkosten werden abgezogen: p − k_v."
+        },
+        {
+          "text": "Fixkosten geteilt durch die Absatzmenge",
+          "korrekt": false,
+          "erklaerung": "Das sind die fixen Stückkosten."
+        },
+        {
+          "text": "Umsatz minus variable Kosten minus Fixkosten",
+          "korrekt": false,
+          "erklaerung": "Das ist der Gewinn. Die Deckungsspanne ist p − k_v je Stück."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 92",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-004",
@@ -168,14 +211,30 @@
           "text": "55.000 €",
           "korrekt": false,
           "erklaerung": "Hier wurden die Stückdeckungsbeiträge addiert (16 €) und mit der Gesamtmenge 5.000 multipliziert."
+        },
+        {
+          "text": "17.000 €",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Mengen vertauscht. Richtig: 2.000 · 10 € + 3.000 · 6 € − 25.000 € = 13.000 €."
+        },
+        {
+          "text": "92.000 €",
+          "korrekt": false,
+          "erklaerung": "Das ist der Umsatz. Gewinn = Deckungsbeitrag 38.000 € − Fixkosten 25.000 €."
+        },
+        {
+          "text": "29.000 €",
+          "korrekt": false,
+          "erklaerung": "Das sind variable Kosten minus Fixkosten. Gewinn = 38.000 € − 25.000 € = 13.000 €."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 92",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-006",
@@ -202,14 +261,30 @@
           "text": "Produkte mit negativem Deckungsbeitrag brauchen die meiste Zeit und fallen deshalb weg",
           "korrekt": false,
           "erklaerung": "Sie fallen wegen des negativen Deckungsbeitrags weg, nicht wegen der Zeit."
+        },
+        {
+          "text": "Die Nachfrage ist für alle Produkte unbegrenzt, deshalb wird jedes Produkt hergestellt",
+          "korrekt": false,
+          "erklaerung": "Produkte mit negativem Deckungsbeitrag werden nicht hergestellt. Die Kapazität reicht für die übrigen."
+        },
+        {
+          "text": "Die Bearbeitungszeit zählt erst bei Produkten mit negativem Deckungsbeitrag",
+          "korrekt": false,
+          "erklaerung": "Solche Produkte fallen ohnehin weg. Die übrigen brauchen nur 85.000 von 90.000 Zeiteinheiten."
+        },
+        {
+          "text": "Die Fallstudie rechnet mit Fremdbezug, deshalb fällt keine eigene Fertigungszeit an",
+          "korrekt": false,
+          "erklaerung": "Es wird selbst gefertigt. Die Kapazität reicht aber für alle Produkte mit positivem Deckungsbeitrag."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folien 91–92",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-007",
@@ -241,14 +316,25 @@
           "text": "Die Kapazität der Produktion",
           "korrekt": false,
           "erklaerung": "Die Kapazität betrifft die Produktion, sie ist keine Determinante des Absatzmarktes."
+        },
+        {
+          "text": "Die Höhe der eigenen Fixkosten",
+          "korrekt": false,
+          "erklaerung": "Fixkosten sind eine interne Größe, keine Determinante des Absatzmarktes."
+        },
+        {
+          "text": "Die Zinsen der Hausbank",
+          "korrekt": false,
+          "erklaerung": "Zinsen betreffen den Kapitalmarkt, nicht den Absatzmarkt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 98",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-008",
@@ -280,14 +366,25 @@
           "text": "Die Fixkosten bestimmen die Steigung der Kostengeraden",
           "korrekt": false,
           "erklaerung": "Die Fixkosten verschieben die Kostengerade nach oben, die Steigung gibt k_v an."
+        },
+        {
+          "text": "Die Gewinnschwelle liegt dort, wo die Umsatzgerade die Fixkostenlinie schneidet",
+          "korrekt": false,
+          "erklaerung": "Sie liegt am Schnittpunkt von Umsatz- und Gesamtkostengerade."
+        },
+        {
+          "text": "Bei p kleiner als k_v wird die Gewinnschwelle früher erreicht",
+          "korrekt": false,
+          "erklaerung": "Bei p < k_v wird die Gewinnschwelle nie erreicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 95",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-009",
@@ -314,14 +411,30 @@
           "text": "rund 211 Gläser",
           "korrekt": false,
           "erklaerung": "Hier wurden p und k_v addiert statt subtrahiert."
+        },
+        {
+          "text": "8.000 Gläser",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 4.000 € / 5 € = 800 Gläser."
+        },
+        {
+          "text": "80 Gläser",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 4.000 / 5 = 800."
+        },
+        {
+          "text": "400 Gläser",
+          "korrekt": false,
+          "erklaerung": "Bei 400 Gläsern sind erst 2.000 € Fixkosten gedeckt. Break-even: 4.000 / (12 − 7) = 800."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 96–97",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v05-010",
@@ -348,14 +461,30 @@
           "text": "9.000 €",
           "korrekt": false,
           "erklaerung": "Hier wurden die Fixkosten addiert statt abgezogen."
+        },
+        {
+          "text": "3.000 €",
+          "korrekt": false,
+          "erklaerung": "Das ist 7.000 € − 4.000 €. Gewinn = 1.000 · (12 − 7) − 4.000 = 1.000 €."
+        },
+        {
+          "text": "12.000 €",
+          "korrekt": false,
+          "erklaerung": "Das ist der Umsatz, nicht der Gewinn."
+        },
+        {
+          "text": "−1.000 €",
+          "korrekt": false,
+          "erklaerung": "Vorzeichenfehler: Der Deckungsbeitrag von 5.000 € übersteigt die Fixkosten, es bleiben +1.000 €."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 96",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

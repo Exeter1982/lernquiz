@@ -37,14 +37,25 @@
           "text": "Wie viele Mitarbeitende stellen wir im nächsten Quartal ein?",
           "korrekt": false,
           "erklaerung": "Das ist eine operative Frage der Personalplanung."
+        },
+        {
+          "text": "Welche Büromöbel schaffen wir als Nächstes an?",
+          "korrekt": false,
+          "erklaerung": "Das ist eine operative Einzelentscheidung, keine strategische Frage."
+        },
+        {
+          "text": "Wie hoch war der Krankenstand im letzten Monat?",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Kennzahl, keine Frage der Strategie."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 141, 156",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-002",
@@ -71,14 +82,30 @@
           "text": "Taktik: Ziele des Krieges festlegen; Strategie: Truppen im Gelände bewegen",
           "korrekt": false,
           "erklaerung": "Das gibt Clausewitz nicht wieder."
+        },
+        {
+          "text": "Taktik: Beschaffung der Waffen; Strategie: Ausbildung der Soldaten im Frieden",
+          "korrekt": false,
+          "erklaerung": "Clausewitz unterscheidet den Gebrauch der Streitkräfte im Gefecht (Taktik) und den Gebrauch der Gefechte für den Krieg (Strategie)."
+        },
+        {
+          "text": "Taktik und Strategie meinen bei ihm dasselbe, nämlich die Führung der Truppen",
+          "korrekt": false,
+          "erklaerung": "Er grenzt beide Begriffe klar voneinander ab."
+        },
+        {
+          "text": "Taktik: Gebrauch der Gefechte im Frieden; Strategie: Verhandlungen mit dem Gegner",
+          "korrekt": false,
+          "erklaerung": "Taktik ist der Gebrauch der Streitkräfte im Gefecht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 141",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-003",
@@ -105,14 +132,30 @@
           "text": "Jede Abteilung mit eigenen, unabhängigen Zielen und Budgets ausstatten",
           "korrekt": false,
           "erklaerung": "Strategieziele werden gerade durchgängig auf die Ebenen heruntergebrochen."
+        },
+        {
+          "text": "Alle Geschäftsfelder gleich stark mit Kapital ausstatten, unabhängig vom Erfolg",
+          "korrekt": false,
+          "erklaerung": "Strategie heißt gerade, Schwerpunkte in den wichtigsten Geschäften zu setzen."
+        },
+        {
+          "text": "Die Zahl der Konkurrenten durch Übernahmen möglichst schnell verringern",
+          "korrekt": false,
+          "erklaerung": "Ziel sind verteidigungsfähige Vorteile, nicht Übernahmen."
+        },
+        {
+          "text": "Die Zahl der Beschäftigten in allen Bereichen dauerhaft minimieren",
+          "korrekt": false,
+          "erklaerung": "Das ist höchstens eine Maßnahme, nicht das Ziel einer Strategie."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 141",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-004",
@@ -139,14 +182,30 @@
           "text": "Strategien und Maßnahmen dienen beide nur der Effektivität",
           "korrekt": false,
           "erklaerung": "Die Folie ordnet Maßnahmen der Effizienz zu."
+        },
+        {
+          "text": "Strategien dienen der Produktivität, Maßnahmen der Rentabilität",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung ordnet Strategien der Effektivität und Maßnahmen der Effizienz zu."
+        },
+        {
+          "text": "Effektivität und Effizienz sind Synonyme und meinen dasselbe",
+          "korrekt": false,
+          "erklaerung": "Effektivität: das Richtige tun. Effizienz: es richtig tun."
+        },
+        {
+          "text": "Strategien dienen der Liquidität, Maßnahmen der Sicherheit",
+          "korrekt": false,
+          "erklaerung": "Liquidität und Sicherheit sind Finanzierungsziele."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 144",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-005",
@@ -173,14 +232,30 @@
           "text": "Auf gesetzlichen Vorgaben und der aktuellen Bilanz des Unternehmens",
           "korrekt": false,
           "erklaerung": "Davon ist auf der Folie nicht die Rede."
+        },
+        {
+          "text": "Auf dem Umsatz des Vorjahres und den Zielen der Eigentümer",
+          "korrekt": false,
+          "erklaerung": "Grundlage sind interne Stärken und Schwächen sowie erwartete Veränderungen im Umfeld."
+        },
+        {
+          "text": "Auf den Empfehlungen externer Berater und aktuellen Trends",
+          "korrekt": false,
+          "erklaerung": "Die Position soll aus eigenen Stärken und dem Umfeld abgeleitet werden."
+        },
+        {
+          "text": "Auf einer Kopie der Strategie des größten Wettbewerbers",
+          "korrekt": false,
+          "erklaerung": "Eine Kopie führt nicht zu einer einzigartigen Position."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 145, 156",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-006",
@@ -207,14 +282,30 @@
           "text": "Strategiekontrolle",
           "korrekt": false,
           "erklaerung": "Hier wird überprüft, ob Ziele erreicht und Aktionen ausgeführt wurden."
+        },
+        {
+          "text": "Zielvereinbarung",
+          "korrekt": false,
+          "erklaerung": "Die Fragen nach Umfeld, Wettbewerb und Stärken gehören zur Strategieanalyse."
+        },
+        {
+          "text": "Maßnahmenplanung",
+          "korrekt": false,
+          "erklaerung": "Maßnahmen folgen erst nach Analyse und Entwicklung der Strategie."
+        },
+        {
+          "text": "Budgetierung",
+          "korrekt": false,
+          "erklaerung": "Das Team analysiert noch die Ausgangslage."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 146",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-007",
@@ -246,14 +337,25 @@
           "text": "Imageziele",
           "korrekt": false,
           "erklaerung": "Diese Zielart nennt die Folie nicht."
+        },
+        {
+          "text": "Lieferantenziele",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt Finanz-, Kunden-, Prozess- und Potenzialziele."
+        },
+        {
+          "text": "Wettbewerberziele",
+          "korrekt": false,
+          "erklaerung": "Diese Zielart nennt die Vorlesung nicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 147",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-008",
@@ -280,14 +382,25 @@
           "text": "Typenzahl reduzieren → Konstruktionszeichnungen vereinheitlichen → Typ A und B zusammenlegen",
           "korrekt": false,
           "erklaerung": "Abteilungs- und Teamziel sind vertauscht."
+        },
+        {
+          "text": "Typ A und B zusammenlegen → Konstruktionszeichnungen vereinheitlichen → Typenzahl reduzieren",
+          "korrekt": false,
+          "erklaerung": "Zuerst kommt das allgemeinste Ziel: Typenzahl reduzieren."
+        },
+        {
+          "text": "Konstruktionszeichnungen vereinheitlichen → Typenzahl reduzieren → Typ A und B zusammenlegen",
+          "korrekt": false,
+          "erklaerung": "Die Ziele werden vom Allgemeinen zum Konkreten heruntergebrochen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 148",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-009",
@@ -314,14 +427,30 @@
           "text": "Ein vom Kunden wahrgenommenes Merkmal, für das er aber nicht mehr zahlen möchte",
           "korrekt": false,
           "erklaerung": "Zur Definition gehört die Zahlungsbereitschaft des Kunden."
+        },
+        {
+          "text": "Ein Merkmal, das die Konkurrenz bietet und das Unternehmen kopiert, um mitzuhalten",
+          "korrekt": false,
+          "erklaerung": "Ein Wettbewerbsvorteil ist ein Merkmal, das die Konkurrenz gerade nicht bietet."
+        },
+        {
+          "text": "Ein gesetzlich geschütztes Merkmal, das Kunden nicht wahrnehmen, das aber den Preis erhöht",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist, dass Kunden das Merkmal wahrnehmen und dafür zahlen."
+        },
+        {
+          "text": "Ein Merkmal, das nur die Beschäftigten wahrnehmen und das ihre Motivation steigert",
+          "korrekt": false,
+          "erklaerung": "Der Vorteil muss vom Kunden wahrgenommen werden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 150, 156",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-010",
@@ -348,14 +477,30 @@
           "text": "Globale Präsenz",
           "korrekt": false,
           "erklaerung": "Das ist das Beispiel General Electric."
+        },
+        {
+          "text": "Kostenvorteil durch Massenproduktion",
+          "korrekt": false,
+          "erklaerung": "Es geht um nachweislich bessere Leistung, nicht um Kosten."
+        },
+        {
+          "text": "Zeitvorteil durch schnelle Lieferung",
+          "korrekt": false,
+          "erklaerung": "Die lange Haltbarkeit ist ein objektiver Leistungsvorteil."
+        },
+        {
+          "text": "Bekanntheit durch viel Werbung",
+          "korrekt": false,
+          "erklaerung": "Der Vorteil ist nachweisbar, er beruht nicht auf Werbung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 151",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-011",
@@ -382,14 +527,30 @@
           "text": "Funktionalstrategie",
           "korrekt": false,
           "erklaerung": "Das ist eine Ebene der Strategie, keine der generischen Strategien Porters."
+        },
+        {
+          "text": "Geschäftsbereichsstrategie",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Strategieebene, keine der generischen Strategien nach Porter."
+        },
+        {
+          "text": "Normstrategie",
+          "korrekt": false,
+          "erklaerung": "Normstrategien stammen aus der Portfolioanalyse, nicht von Porter."
+        },
+        {
+          "text": "Marktdurchdringung",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Wachstumsstrategie nach Ansoff."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 155",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-012",
@@ -403,12 +564,12 @@
           "erklaerung": "Sie beschränkt sich bewusst auf ein Segment."
         },
         {
-          "text": "Kostenführerschaft",
+          "text": "Kostenführerschaft in der Branche",
           "korrekt": false,
           "erklaerung": "Kostenführerschaft zielt branchenweit auf einen Kostenvorsprung."
         },
         {
-          "text": "Differenzierung",
+          "text": "Differenzierung im Gesamtmarkt",
           "korrekt": false,
           "erklaerung": "Differenzierung zielt branchenweit auf Einzigartigkeit, nicht auf ein einzelnes Segment."
         },
@@ -416,14 +577,30 @@
           "text": "Geschäftsbereichsstrategie",
           "korrekt": false,
           "erklaerung": "Das ist eine Strategieebene, keine generische Strategie."
+        },
+        {
+          "text": "Funktionalstrategie",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Strategieebene, keine generische Strategie."
+        },
+        {
+          "text": "Normstrategie",
+          "korrekt": false,
+          "erklaerung": "Normstrategien gehören zur Portfolioanalyse."
+        },
+        {
+          "text": "Unternehmensstrategie",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Strategieebene. Die Bäckerei bedient eine klar abgegrenzte Nische."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 155",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-013",
@@ -455,14 +632,25 @@
           "text": "Normstrategie",
           "korrekt": false,
           "erklaerung": "Diesen Begriff nennt die Vorlesung nicht."
+        },
+        {
+          "text": "Projektstrategie",
+          "korrekt": false,
+          "erklaerung": "Die Ebenen sind Unternehmens-, Geschäftsbereichs- und Funktionalstrategie."
+        },
+        {
+          "text": "Länderstrategie",
+          "korrekt": false,
+          "erklaerung": "Eine solche Ebene nennt die Zusammenfassung nicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 156",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v08-014",
@@ -489,14 +677,30 @@
           "text": "Beide Sichtweisen beschreiben nur Maßnahmen zur Gestaltung der Ressourcenbasis",
           "korrekt": false,
           "erklaerung": "Die Folie unterscheidet interne und externe Maßnahmen."
+        },
+        {
+          "text": "Resource-based view: Kostensenkung (extern); market-based view: Mitarbeiterführung (intern)",
+          "korrekt": false,
+          "erklaerung": "RBV gestaltet die internen Ressourcen, MBV positioniert im Markt."
+        },
+        {
+          "text": "Resource-based view betrachtet nur die Kunden, market-based view nur die Lieferanten",
+          "korrekt": false,
+          "erklaerung": "Die RBV schaut nach innen auf Ressourcen, die MBV nach außen auf den Markt."
+        },
+        {
+          "text": "Market-based view: Ressourcengestaltung (extern); resource-based view: Preisgestaltung (intern)",
+          "korrekt": false,
+          "erklaerung": "Ressourcengestaltung gehört zur RBV, Marktpositionierung zur MBV."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 156",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

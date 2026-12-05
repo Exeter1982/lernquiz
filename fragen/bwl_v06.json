@@ -32,14 +32,30 @@
           "text": "Aktiva: Erträge; Passiva: Aufwendungen",
           "korrekt": false,
           "erklaerung": "Erträge und Aufwendungen gehören in die Gewinn- und Verlustrechnung, nicht in die Bilanz."
+        },
+        {
+          "text": "Aktiva: Schulden; Passiva: Vermögen",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Aktiva zeigen das Vermögen, Passiva die Finanzierung (Eigen- und Fremdkapital)."
+        },
+        {
+          "text": "Aktiva: Einzahlungen; Passiva: Auszahlungen",
+          "korrekt": false,
+          "erklaerung": "Die Bilanz zeigt Bestände, keine Zahlungsströme."
+        },
+        {
+          "text": "Aktiva: Kosten; Passiva: Leistungen",
+          "korrekt": false,
+          "erklaerung": "Kosten und Leistungen gehören zur Kostenrechnung, nicht zur Bilanz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 108, 118",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-002",
@@ -66,14 +82,30 @@
           "text": "Im Fremdkapital",
           "korrekt": false,
           "erklaerung": "Fremdkapital sind Schulden, also ebenfalls Mittelherkunft."
+        },
+        {
+          "text": "In den Rückstellungen",
+          "korrekt": false,
+          "erklaerung": "Rückstellungen sind Fremdkapital. Ein Gerät für zehn Jahre ist Anlagevermögen."
+        },
+        {
+          "text": "In den Forderungen",
+          "korrekt": false,
+          "erklaerung": "Forderungen sind Ansprüche gegen Kunden, kein Gerät."
+        },
+        {
+          "text": "In den Warenvorräten",
+          "korrekt": false,
+          "erklaerung": "Vorräte werden verbraucht oder verkauft. Der Dämpfer dient dem Betrieb dauerhaft."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 109",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-003",
@@ -105,14 +137,25 @@
           "text": "Geschäftsausstattung",
           "korrekt": false,
           "erklaerung": "Sie dient dem Betrieb auf Dauer und gehört zum Anlagevermögen."
+        },
+        {
+          "text": "Gebäude",
+          "korrekt": false,
+          "erklaerung": "Gebäude dienen dem Betrieb dauerhaft und sind Anlagevermögen."
+        },
+        {
+          "text": "Beteiligungen",
+          "korrekt": false,
+          "erklaerung": "Beteiligungen sind Finanzanlagen und gehören zum Anlagevermögen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 109, 116",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-004",
@@ -139,14 +182,30 @@
           "text": "Auf der Passivseite ändert sich nichts",
           "korrekt": false,
           "erklaerung": "Der einbehaltene Gewinn erhöht das Eigenkapital."
+        },
+        {
+          "text": "Die Verbindlichkeiten sinken",
+          "korrekt": false,
+          "erklaerung": "Der einbehaltene Gewinn erhöht das Eigenkapital. Die Verbindlichkeiten ändern sich dadurch nicht."
+        },
+        {
+          "text": "Das Eigenkapital sinkt",
+          "korrekt": false,
+          "erklaerung": "Einbehaltene Gewinne erhöhen das Eigenkapital."
+        },
+        {
+          "text": "Das gezeichnete Kapital wird halbiert",
+          "korrekt": false,
+          "erklaerung": "Das gezeichnete Kapital bleibt gleich. Der Gewinn erhöht das Eigenkapital."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 109",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-005",
@@ -173,14 +232,30 @@
           "text": "Zahlungsmittel und Warenvorräte",
           "korrekt": false,
           "erklaerung": "Das ist Umlaufvermögen auf der Aktivseite."
+        },
+        {
+          "text": "Grundstücke und Gebäude",
+          "korrekt": false,
+          "erklaerung": "Das ist Anlagevermögen auf der Aktivseite."
+        },
+        {
+          "text": "Gezeichnetes Kapital und Rücklagen",
+          "korrekt": false,
+          "erklaerung": "Das ist Eigenkapital."
+        },
+        {
+          "text": "Umsatzerlöse und sonstige Erträge",
+          "korrekt": false,
+          "erklaerung": "Erträge stehen in der Gewinn- und Verlustrechnung, nicht in der Bilanz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 109",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-006",
@@ -189,9 +264,9 @@
       "frage": "Nach welchen zwei Kriterien lassen sich laut Vorlesung alle Finanzierungsmöglichkeiten unterteilen?",
       "optionen": [
         {
-          "text": "Rechtsstellung der Kapitalgeber und Weg der Mittelbereitstellung",
+          "text": "Rechtsstellung der Kapitalgeber und Herkunft der Mittel",
           "korrekt": true,
-          "erklaerung": "So steht es auf Folie 112."
+          "erklaerung": "Folie 112: Rechtsstellung der Kapitalgeber (Eigen- oder Fremdkapital) und Weg der Mittelbereitstellung (Innen- oder Außenfinanzierung)."
         },
         {
           "text": "Höhe des Kapitalbedarfs und Dauer der Investition",
@@ -207,14 +282,30 @@
           "text": "Anlagevermögen und Umlaufvermögen",
           "korrekt": false,
           "erklaerung": "Das ist die Gliederung der Aktivseite."
+        },
+        {
+          "text": "Zinshöhe und Laufzeit der aufgenommenen Kredite",
+          "korrekt": false,
+          "erklaerung": "Das sind Merkmale einzelner Kredite. Unterteilt wird nach Kapitalgeber und Mittelbereitstellung."
+        },
+        {
+          "text": "Branche und Größe des finanzierten Unternehmens",
+          "korrekt": false,
+          "erklaerung": "Das sind Merkmale des Unternehmens, keine Kriterien der Finanzierung."
+        },
+        {
+          "text": "Zahl der Gesellschafter und gewählte Rechtsform",
+          "korrekt": false,
+          "erklaerung": "Kriterien sind Rechtsstellung der Kapitalgeber (Eigen/Fremd) und Weg der Mittel (Innen/Außen)."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 112",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-007",
@@ -246,14 +337,25 @@
           "text": "Produktivität",
           "korrekt": false,
           "erklaerung": "Produktivität ist eine Kennzahl, aber kein Finanzierungsziel der Folie."
+        },
+        {
+          "text": "Umsatzwachstum",
+          "korrekt": false,
+          "erklaerung": "Umsatzwachstum ist ein Marktziel, kein Finanzierungsziel."
+        },
+        {
+          "text": "Marktanteil",
+          "korrekt": false,
+          "erklaerung": "Der Marktanteil ist ein Marktziel."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 113",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-008",
@@ -280,14 +382,30 @@
           "text": "Liquidität",
           "korrekt": false,
           "erklaerung": "Liquidität meint die Zahlungsfähigkeit."
+        },
+        {
+          "text": "Wirtschaftlichkeit",
+          "korrekt": false,
+          "erklaerung": "Wirtschaftlichkeit ist kein Finanzierungsziel. Es geht um Mitsprache, also Unabhängigkeit."
+        },
+        {
+          "text": "Produktivität",
+          "korrekt": false,
+          "erklaerung": "Produktivität ist kein Finanzierungsziel."
+        },
+        {
+          "text": "Wachstum",
+          "korrekt": false,
+          "erklaerung": "Sie verzichtet sogar auf Kapital für Wachstum, um unabhängig zu bleiben."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 113",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-009",
@@ -314,14 +432,30 @@
           "text": "Unabhängigkeit; sie steht der Liquidität gegenüber",
           "korrekt": false,
           "erklaerung": "Diese Gegenüberstellung nennt die Zusammenfassung nicht."
+        },
+        {
+          "text": "Liquidität; sie steht der Sicherheit gegenüber",
+          "korrekt": false,
+          "erklaerung": "Der Gegenspieler der Liquidität ist die Rentabilität."
+        },
+        {
+          "text": "Rentabilität; sie steht der Liquidität gegenüber",
+          "korrekt": false,
+          "erklaerung": "Dominant ist die Liquidität, nicht die Rentabilität."
+        },
+        {
+          "text": "Sicherheit; sie steht der Rentabilität gegenüber",
+          "korrekt": false,
+          "erklaerung": "Dominant ist die Liquidität."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 113, 118",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-010",
@@ -348,14 +482,30 @@
           "text": "Strategisch über 5 Jahre; mittelfristig 1 bis 12 Monate; Finanzplan 1 bis 5 Jahre",
           "korrekt": false,
           "erklaerung": "Mittelfristig und kurzfristig sind vertauscht."
+        },
+        {
+          "text": "Strategisch über 5 Jahre; mittelfristig 6 bis 12 Monate; Finanzplan 1 bis 4 Wochen",
+          "korrekt": false,
+          "erklaerung": "Mittelfristig sind 1 bis 5 Jahre, der Finanzplan umfasst 1 bis 12 Monate."
+        },
+        {
+          "text": "Strategisch 1 bis 12 Monate; mittelfristig 1 bis 5 Jahre; Finanzplan über 5 Jahre",
+          "korrekt": false,
+          "erklaerung": "Strategisch und Finanzplan sind vertauscht."
+        },
+        {
+          "text": "Strategisch über 3 Jahre; mittelfristig 1 bis 3 Jahre; Finanzplan 1 bis 6 Monate",
+          "korrekt": false,
+          "erklaerung": "Die Grenzen liegen bei 5 Jahren und 12 Monaten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 114–115",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-011",
@@ -382,14 +532,30 @@
           "text": "Die Rentabilität maximieren und dafür vorübergehende Zahlungsengpässe in Kauf nehmen",
           "korrekt": false,
           "erklaerung": "Unterliquidität soll gerade vermieden werden."
+        },
+        {
+          "text": "Möglichst viel Fremdkapital aufnehmen, damit das Eigenkapital der Gesellschafter geschont wird",
+          "korrekt": false,
+          "erklaerung": "Aufgabe ist eine kostengünstige, ausgeglichene Liquidität, nicht möglichst viel Fremdkapital."
+        },
+        {
+          "text": "Alle Zahlungen nachträglich erfassen und am Jahresende in der Gewinn- und Verlustrechnung zeigen",
+          "korrekt": false,
+          "erklaerung": "Die Finanzplanung plant voraus. Die GuV ist Teil des Jahresabschlusses."
+        },
+        {
+          "text": "Die Investitionen mit dem höchsten Umsatz auswählen, unabhängig davon, wie sie finanziert werden",
+          "korrekt": false,
+          "erklaerung": "Die Finanzplanung kombiniert Zahlungsströme so, dass weder Über- noch Unterliquidität entsteht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 114",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-012",
@@ -421,14 +587,25 @@
           "text": "Nettoprinzip",
           "korrekt": false,
           "erklaerung": "Gefordert ist das Bruttoprinzip, also keine Verrechnung von Ein- und Auszahlungen."
+        },
+        {
+          "text": "Niederstwertprinzip",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Bewertungsgrundsatz der Bilanz, keine Anforderung an den Finanzplan."
+        },
+        {
+          "text": "Realisationsprinzip",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Bilanzierungsgrundsatz für Gewinne."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 115",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-013",
@@ -455,14 +632,30 @@
           "text": "160 %",
           "korrekt": false,
           "erklaerung": "Hier wurde der Kehrwert gerechnet (80 / 50)."
+        },
+        {
+          "text": "87,5 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurden Forderungen und Vorräte genommen. Liquidität 2. Grades = (20 + 30) / 80."
+        },
+        {
+          "text": "50 %",
+          "korrekt": false,
+          "erklaerung": "Das sind nur die Vorräte (40/80). Gefragt sind Zahlungsmittel plus Forderungen."
+        },
+        {
+          "text": "75 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurden Zahlungsmittel und Vorräte genommen. Richtig: (20 + 30) / 80 = 62,5 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 116–117",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v06-014",
@@ -489,14 +682,30 @@
           "text": "Das Eigenkapital übersteigt die gesamten Schulden des Unternehmens um 20 %",
           "korrekt": false,
           "erklaerung": "Liquiditätsgrade setzen Vermögen ins Verhältnis zu kurzfristigen Verbindlichkeiten, nicht zum Eigenkapital."
+        },
+        {
+          "text": "Das Anlagevermögen ist vollständig durch Eigenkapital gedeckt",
+          "korrekt": false,
+          "erklaerung": "Das wäre ein Anlagendeckungsgrad. Die Liquidität 3. Grades betrifft kurzfristige Verbindlichkeiten."
+        },
+        {
+          "text": "Die Forderungen übersteigen die Verbindlichkeiten um 20 %",
+          "korrekt": false,
+          "erklaerung": "In die Liquidität 3. Grades gehen auch Zahlungsmittel und Vorräte ein."
+        },
+        {
+          "text": "Das Unternehmen erzielt eine Rentabilität von 20 %",
+          "korrekt": false,
+          "erklaerung": "Liquidität sagt nichts über die Rentabilität aus."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 117",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

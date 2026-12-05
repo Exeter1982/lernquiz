@@ -42,14 +42,25 @@
           "text": "Geringe Unsicherheit bei Kosten und Dauer",
           "korrekt": false,
           "erklaerung": "Die Folie nennt eine hohe Unsicherheit bezüglich Durchführungszeit und Kosten."
+        },
+        {
+          "text": "Wird ohne festes Budget durchgeführt",
+          "korrekt": false,
+          "erklaerung": "Projekte haben meist ein festgelegtes Budget."
+        },
+        {
+          "text": "Wird stets von einer einzelnen Person erledigt",
+          "korrekt": false,
+          "erklaerung": "Projekte erfordern interdisziplinäre Zusammenarbeit."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 162",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-002",
@@ -76,14 +87,30 @@
           "text": "Die monatliche Abrechnung der Löhne aller Beschäftigten",
           "korrekt": false,
           "erklaerung": "Das ist eine wiederkehrende Routineaufgabe."
+        },
+        {
+          "text": "Die tägliche Reinigung der Küche nach Dienstschluss",
+          "korrekt": false,
+          "erklaerung": "Das ist Routine, kein einmaliges Vorhaben."
+        },
+        {
+          "text": "Die jährliche Hygieneschulung aller Beschäftigten",
+          "korrekt": false,
+          "erklaerung": "Sie wiederholt sich jedes Jahr und gehört zur Routine."
+        },
+        {
+          "text": "Die laufende Pflege des Speiseplans auf der Website",
+          "korrekt": false,
+          "erklaerung": "Eine laufende Aufgabe ist kein Projekt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 162",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-003",
@@ -110,14 +137,30 @@
           "text": "Hierarchische Strukturierung von Aufgaben, Kompetenzen und Verantwortlichkeiten",
           "korrekt": false,
           "erklaerung": "Das beschreibt die Aufbauorganisation."
+        },
+        {
+          "text": "Gesamtheit aller Verfahren zur Bewertung des Anlagevermögens in der Bilanz",
+          "korrekt": false,
+          "erklaerung": "Das gehört zur Rechnungslegung, nicht zum Projektmanagement."
+        },
+        {
+          "text": "Kontrolle der Projektkosten durch das Rechnungswesen nach Projektende",
+          "korrekt": false,
+          "erklaerung": "Projektmanagement umfasst Führung, Organisation, Techniken und Mittel während der Abwicklung."
+        },
+        {
+          "text": "Gesamtheit der technischen Normen, die ein Projekt einhalten muss",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind Führungsaufgaben, -organisation, -techniken und -mittel."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 162, 176",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-004",
@@ -144,14 +187,30 @@
           "text": "Kosten, Dauer und Mitarbeiterzahl",
           "korrekt": false,
           "erklaerung": "Statt der Mitarbeiterzahl gehört die Qualität ins Dreieck."
+        },
+        {
+          "text": "Umsatz, Gewinn und Liquidität",
+          "korrekt": false,
+          "erklaerung": "Das magische Dreieck umfasst Qualität, Kosten und Dauer."
+        },
+        {
+          "text": "Qualität, Dauer und Teamgröße",
+          "korrekt": false,
+          "erklaerung": "Statt Teamgröße gehören die Kosten dazu."
+        },
+        {
+          "text": "Risiko, Nutzen und Akzeptanz",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind Qualität, Kosten und Dauer."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 164, 176",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-005",
@@ -178,14 +237,25 @@
           "text": "Als offener Opponent",
           "korrekt": false,
           "erklaerung": "Er zeigt seine Ablehnung gerade nicht offen."
+        },
+        {
+          "text": "Als Projektsponsor",
+          "korrekt": false,
+          "erklaerung": "Ein Sponsor fördert das Projekt. Wer offen zustimmt und verdeckt blockiert, ist verdeckter Opponent."
+        },
+        {
+          "text": "Als Machtpromotor",
+          "korrekt": false,
+          "erklaerung": "Ein Promotor treibt das Projekt voran, er blockiert es nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 163",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Folie 163 nennt die vier Typen nur in einer Matrix aus Einstellung und Verhalten. Die Zuordnung der Felder ist Fachwissen, bitte mit der Grafik abgleichen."
     },
     {
@@ -218,14 +288,25 @@
           "text": "Nur wer im Projektteam mitarbeitet",
           "korrekt": false,
           "erklaerung": "Auch Betroffene und Interessierte außerhalb des Teams sind Stakeholder."
+        },
+        {
+          "text": "Nur wer im Unternehmen eine Leitungsfunktion hat",
+          "korrekt": false,
+          "erklaerung": "Auch Betroffene ohne Leitungsfunktion sind Stakeholder."
+        },
+        {
+          "text": "Nur wer vertraglich an das Projekt gebunden ist",
+          "korrekt": false,
+          "erklaerung": "Stakeholder sind auch Betroffene und Interessierte ohne Vertrag."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 165",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-007",
@@ -252,14 +333,30 @@
           "text": "Ziele und Erwartungen feststellen → Stakeholder erkennen → Konfliktpotential einschätzen",
           "korrekt": false,
           "erklaerung": "Erst erkennen, dann Ziele und Erwartungen feststellen."
+        },
+        {
+          "text": "Stakeholder erkennen → Einflussstärke einschätzen → Ziele und Erwartungen feststellen",
+          "korrekt": false,
+          "erklaerung": "Erst werden Ziele und Erwartungen festgestellt, dann die Einflussstärke."
+        },
+        {
+          "text": "Maßnahmen planen → Stakeholder erkennen → Einflussstärke einschätzen",
+          "korrekt": false,
+          "erklaerung": "Maßnahmen stehen am Ende. Zuerst werden die Stakeholder erkannt."
+        },
+        {
+          "text": "Konfliktpotential einschätzen → Ziele feststellen → Stakeholder erkennen",
+          "korrekt": false,
+          "erklaerung": "Der erste Schritt ist, die Stakeholder zu erkennen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 166",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-008",
@@ -286,14 +383,30 @@
           "text": "Interesse am Projekt und Anzahl der Personen",
           "korrekt": false,
           "erklaerung": "Diese Dimensionen nennt die Folie nicht."
+        },
+        {
+          "text": "Alter und Betriebszugehörigkeit der Stakeholder",
+          "korrekt": false,
+          "erklaerung": "Die Heatmap ordnet nach Einflussnahme und Widerstand."
+        },
+        {
+          "text": "Budget und Zeitplan des Projektes",
+          "korrekt": false,
+          "erklaerung": "Die Achsen sind potentielle Einflussnahme und potentieller Widerstand."
+        },
+        {
+          "text": "Wissen und Erfahrung im Projektthema",
+          "korrekt": false,
+          "erklaerung": "Fachwissen ist keine Achse der Heatmap."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 166",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-009",
@@ -320,14 +433,25 @@
           "text": "Break-even-Analyse",
           "korrekt": false,
           "erklaerung": "Sie ermittelt die Gewinnschwelle, keine Projekttermine."
+        },
+        {
+          "text": "ABC-Analyse",
+          "korrekt": false,
+          "erklaerung": "Die ABC-Analyse ordnet Güter nach Wert. Vom Endtermin aus rückwärts plant die Rückwärtsrechnung."
+        },
+        {
+          "text": "Deckungsbeitragsrechnung",
+          "korrekt": false,
+          "erklaerung": "Sie bewertet Produkte, nicht Termine."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 170",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-010",
@@ -359,14 +483,25 @@
           "text": "Sie sind beliebige Arbeitsschritte ohne festes Zwischenergebnis",
           "korrekt": false,
           "erklaerung": "Meilensteine sind wesentliche Projekt-Zwischenergebnisse."
+        },
+        {
+          "text": "Jedes Teammitglied darf sie jederzeit frei verschieben",
+          "korrekt": false,
+          "erklaerung": "Meilensteine sind verbindlich und im Voraus festgelegt."
+        },
+        {
+          "text": "Sie haben keinen Einfluss auf die Freigabe der nächsten Phase",
+          "korrekt": false,
+          "erklaerung": "Oft wird die nächste Phase erst nach einem Meilenstein freigegeben."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 171",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-011",
@@ -393,14 +528,30 @@
           "text": "Wenn alle Mitarbeitenden für die neuen Kassen trainiert sind",
           "korrekt": false,
           "erklaerung": "Das Training findet erst in KW 10 statt."
+        },
+        {
+          "text": "Erst nachdem die neuen Kassen in den Betriebsferien eingebaut sind",
+          "korrekt": false,
+          "erklaerung": "Der Einbau setzt die Angebote voraus, nicht umgekehrt."
+        },
+        {
+          "text": "Direkt am ersten Projekttag, noch bevor Anforderungen besprochen werden",
+          "korrekt": false,
+          "erklaerung": "Ohne geklärte Anforderungen lassen sich keine passenden Angebote einholen."
+        },
+        {
+          "text": "Sobald der Termin für den Regelbetrieb in KW 11 feststeht",
+          "korrekt": false,
+          "erklaerung": "Voraussetzung ist die abgeschlossene Klärung der Anforderungen mit dem Rechnungswesen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folien 172–173",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-012",
@@ -427,14 +578,30 @@
           "text": "KW 3, parallel zur Abstimmung mit dem Rechnungswesen",
           "korrekt": false,
           "erklaerung": "In KW 3 werden die Anforderungen abgestimmt."
+        },
+        {
+          "text": "KW 12, nach dem Start des Regelbetriebs",
+          "korrekt": false,
+          "erklaerung": "Die Kassen müssen vor dem Regelbetrieb eingebaut sein, also in KW 10."
+        },
+        {
+          "text": "KW 1, direkt zu Projektbeginn",
+          "korrekt": false,
+          "erklaerung": "Zu Beginn sind die Anforderungen noch nicht geklärt. Eingebaut wird in KW 10."
+        },
+        {
+          "text": "KW 5, vor dem Einholen der Angebote",
+          "korrekt": false,
+          "erklaerung": "Ohne Angebote gibt es noch keine Kassen. Eingebaut wird in KW 10."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 172–174",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "bwl-v09-013",
@@ -461,14 +628,30 @@
           "text": "Produktions-, Absatz- und Logistikprojekte",
           "korrekt": false,
           "erklaerung": "Diese Arten nennt die Zusammenfassung nicht."
+        },
+        {
+          "text": "Event-, Schulungs- und Umzugsprojekte",
+          "korrekt": false,
+          "erklaerung": "Am häufigsten sind Strategie-, Organisations- und IT-Projekte."
+        },
+        {
+          "text": "Qualitäts-, Umwelt- und Sicherheitsprojekte",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt Strategie-, Organisations- und IT-Projekte."
+        },
+        {
+          "text": "Export-, Vertriebs- und Werbeprojekte",
+          "korrekt": false,
+          "erklaerung": "Diese Projektarten sind laut Vorlesung nicht die häufigsten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 176",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }
