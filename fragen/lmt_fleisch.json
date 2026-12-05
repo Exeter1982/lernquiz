@@ -37,14 +37,25 @@
           "text": "Die Ausbeute ist geringer als bei Handzerlegung",
           "korrekt": false,
           "erklaerung": "Die Folie nennt hocheffiziente Zerlegeergebnisse."
+        },
+        {
+          "text": "Hygiene spielt bei der Zerlegung keine Rolle",
+          "korrekt": false,
+          "erklaerung": "Die Hygienebedingungen sind laut Vorlesung sehr gut."
+        },
+        {
+          "text": "Zerlegt wird nur in kleinen Handwerksbetrieben",
+          "korrekt": false,
+          "erklaerung": "Das Beispiel zeigt die vollautomatische Zerlegung in einem Großbetrieb."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-002",
@@ -71,14 +82,30 @@
           "text": "Kollagenes Bindegewebe der Hüllen",
           "korrekt": false,
           "erklaerung": "Bindegewebe umhüllt die Fasern, ist aber kein Muskelgewebe."
+        },
+        {
+          "text": "Fettgewebe zwischen den Muskelfasern",
+          "korrekt": false,
+          "erklaerung": "Fleisch im eigentlichen Sinne ist quergestreiftes Skelettmuskelgewebe."
+        },
+        {
+          "text": "Knochenmark aus den Röhrenknochen",
+          "korrekt": false,
+          "erklaerung": "Knochenmark ist kein Muskelgewebe."
+        },
+        {
+          "text": "Sehnengewebe an Muskeln und Gelenken",
+          "korrekt": false,
+          "erklaerung": "Sehnen sind Bindegewebe, kein Muskelgewebe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-003",
@@ -110,14 +137,25 @@
           "text": "Jede Faser ist von einer Fetthülle umgeben",
           "korrekt": false,
           "erklaerung": "Sie ist von feinsten Blutgefäßen und einer kollagenen Bindegewebshülle umgeben."
+        },
+        {
+          "text": "Sie bestehen hauptsächlich aus Fett",
+          "korrekt": false,
+          "erklaerung": "Muskelfasern bestehen vor allem aus Myofibrillen, also Eiweiß."
+        },
+        {
+          "text": "Sie enthalten keine Myofibrillen",
+          "korrekt": false,
+          "erklaerung": "Muskelfasern enthalten parallel ausgerichtete Myofibrillen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-004",
@@ -144,14 +182,30 @@
           "text": "Lysozym und Lactalbumin gleiten auseinander, dabei wird ATP gespalten",
           "korrekt": false,
           "erklaerung": "Lysozym und Lactalbumin sind Ei- bzw. Milchproteine, keine Muskelproteine."
+        },
+        {
+          "text": "Kollagen und Elastin ziehen sich zusammen, dabei wird Fett abgebaut",
+          "korrekt": false,
+          "erklaerung": "Die Kontraktion beruht auf Aktin und Myosin, die unter ATP-Spaltung ineinandergleiten."
+        },
+        {
+          "text": "Myoglobin bindet Sauerstoff und dehnt so die Muskelfaser aus",
+          "korrekt": false,
+          "erklaerung": "Myoglobin speichert Sauerstoff; die Kontraktion leisten Aktin und Myosin."
+        },
+        {
+          "text": "Die Muskelfaser wächst bei jeder Kontraktion durch Zellteilung",
+          "korrekt": false,
+          "erklaerung": "Bei der Kontraktion gleiten Aktin und Myosin ineinander, die Faser teilt sich nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 50",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Klausur-Beispielfrage der Vorlesung (Folie 50). Die Lösung steht nicht auf den Folien, der Ablauf ist nur als Grafik zu sehen."
     },
     {
@@ -184,14 +238,25 @@
           "text": "DFD – dry, fat, dark",
           "korrekt": false,
           "erklaerung": "DFD steht für dark, firm, dry."
+        },
+        {
+          "text": "RFN – red, fat, normal",
+          "korrekt": false,
+          "erklaerung": "RFN steht für reddish-pink, firm, non-exudative."
+        },
+        {
+          "text": "PSE – pale, sticky, elastic",
+          "korrekt": false,
+          "erklaerung": "PSE steht für pale, soft, exudative."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-006",
@@ -218,14 +283,30 @@
           "text": "Die Reifung erfolgt kühl, damit das Fleisch möglichst schnell zart wird",
           "korrekt": false,
           "erklaerung": "Kühlung verhindert Verderb, verlangsamt die Reifung aber."
+        },
+        {
+          "text": "DFD-Fleisch ist blass, weich und wässrig und entsteht vor allem bei Geflügel",
+          "korrekt": false,
+          "erklaerung": "Blass, weich und wässrig beschreibt PSE; DFD ist dunkel, fest und trocken."
+        },
+        {
+          "text": "Fleisch wird bei der Reifung durch Zugabe von Wasser besonders zart und saftig",
+          "korrekt": false,
+          "erklaerung": "Zart wird Fleisch durch eigene Enzyme, nicht durch Wasserzugabe."
+        },
+        {
+          "text": "Nach der Schlachtung wird Fleisch sofort verzehrt, weil Reifung es zäh macht",
+          "korrekt": false,
+          "erklaerung": "Reifung macht Fleisch zart; direkt nach der Schlachtung ist es oft zäh."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 51",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Klausur-Beispielfrage der Vorlesung (Folie 51). Die Lösung und die Ursachen von PSE/DFD stehen nicht als Text auf den Folien, bitte prüfen."
     },
     {
@@ -253,14 +334,30 @@
           "text": "Schweine etwa 230 Tage, Hühner etwa 30 Tage",
           "korrekt": false,
           "erklaerung": "Die Schweinemast dauert deutlich kürzer."
+        },
+        {
+          "text": "Schweine etwa 30 Tage, Hühner etwa 115 Tage",
+          "korrekt": false,
+          "erklaerung": "Vertauscht: Schweine etwa 115 Tage, Hühner etwa 32 Tage."
+        },
+        {
+          "text": "Schweine etwa 2 Jahre, Hühner etwa 1 Jahr",
+          "korrekt": false,
+          "erklaerung": "Die konventionelle Mast ist viel kürzer: Schweine etwa 115, Hühner etwa 32 Tage."
+        },
+        {
+          "text": "Schweine etwa 60 Tage, Hühner etwa 10 Tage",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt etwa 115 Tage für Schweine und etwa 32 Tage für Hühner."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 48",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Klausur-Beispielfrage der Vorlesung (Folie 48). Die Lösung steht nicht auf den Folien; 115/32 Tage ist die übliche Angabe, bitte prüfen."
     },
     {
@@ -288,14 +385,30 @@
           "text": "Stickstoffgehalt der Probe multipliziert mit 6,25",
           "korrekt": false,
           "erklaerung": "Das ist das Gesamteiweiß, nicht BEFFE."
+        },
+        {
+          "text": "Gesamteiweiß minus Fett und Wasser, bezogen auf die Trockenmasse",
+          "korrekt": false,
+          "erklaerung": "Abgezogen werden Fremdeiweiß, Nichteiweiß-N-Verbindungen und Bindegewebseiweiß."
+        },
+        {
+          "text": "Fremdeiweiß plus Bindegewebseiweiß, ohne Abzug von Nichteiweiß-N",
+          "korrekt": false,
+          "erklaerung": "BEFFE ist das Gesamteiweiß abzüglich Fremdeiweiß, Nichteiweiß-N und Bindegewebseiweiß."
+        },
+        {
+          "text": "Hydroxyprolingehalt multipliziert mit 8, bezogen auf das Gesamteiweiß",
+          "korrekt": false,
+          "erklaerung": "Hydroxyprolin × 8 ergibt das Bindegewebseiweiß, das vom Gesamteiweiß abgezogen wird."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 41",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-009",
@@ -327,14 +440,25 @@
           "text": "Der Stickstoffwert wird mit 8 multipliziert",
           "korrekt": false,
           "erklaerung": "Der Faktor für Stickstoff ist 6,25; mit 8 wird Hydroxyprolin multipliziert."
+        },
+        {
+          "text": "Bei Kjeldahl wird bei Raumtemperatur ohne Säure aufgeschlossen",
+          "korrekt": false,
+          "erklaerung": "Aufgeschlossen wird mit konzentrierter Schwefelsäure bei 300–400 °C."
+        },
+        {
+          "text": "Bindegewebseiweiß = Stickstoff × 6,25",
+          "korrekt": false,
+          "erklaerung": "Bindegewebseiweiß = Hydroxyprolin × 8; Stickstoff × 6,25 ergibt das Gesamteiweiß."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-010",
@@ -361,14 +485,30 @@
           "text": "Weil Fleisch zu 6,25 % aus Fremdeiweiß besteht",
           "korrekt": false,
           "erklaerung": "Fremdeiweiß wird nach Rezeptur eingerechnet und hat mit dem Faktor nichts zu tun."
+        },
+        {
+          "text": "Weil Fett beim Aufschluss 6,25 % Stickstoff freisetzt",
+          "korrekt": false,
+          "erklaerung": "Fett enthält keinen Stickstoff; Protein enthält rund 16 % Stickstoff."
+        },
+        {
+          "text": "Weil 6,25 g Schwefelsäure pro Gramm Probe verbraucht werden",
+          "korrekt": false,
+          "erklaerung": "Der Faktor ergibt sich aus 100 : 16, weil Protein rund 16 % Stickstoff enthält."
+        },
+        {
+          "text": "Weil Protein rund 6,25 % Kohlenstoff enthält",
+          "korrekt": false,
+          "erklaerung": "Der Faktor bezieht sich auf den Stickstoffgehalt von rund 16 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Auf Folie 43 steht „16,7 % × 6,25 = 100 %“. Rechnerisch passt 6,25 zu 16 % (16,7 % × 6,25 ≈ 104 %)."
     },
     {
@@ -396,14 +536,30 @@
           "text": "13,0 %",
           "korrekt": false,
           "erklaerung": "Hier wurde nur das Fremdeiweiß abgezogen, das Bindegewebseiweiß fehlt."
+        },
+        {
+          "text": "11,8 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde Hydroxyprolin mit 6,25 statt mit 8 multipliziert: richtig ist 14 − 1 − 0,2 × 8 = 11,4 %."
+        },
+        {
+          "text": "13,4 %",
+          "korrekt": false,
+          "erklaerung": "Das Sojaeiweiß wurde addiert statt abgezogen: richtig ist 14 − 1 − 1,6 = 11,4 %."
+        },
+        {
+          "text": "9,8 %",
+          "korrekt": false,
+          "erklaerung": "Hydroxyprolin wurde mit 16 statt mit 8 multipliziert: richtig ist 14 − 1 − 1,6 = 11,4 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 42–43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-012",
@@ -430,14 +586,30 @@
           "text": "In der Trinkwasserverordnung",
           "korrekt": false,
           "erklaerung": "Sie regelt Trinkwasser, nicht Fleischerzeugnisse."
+        },
+        {
+          "text": "In den Richtlinien des Bundesamts für Strahlenschutz",
+          "korrekt": false,
+          "erklaerung": "Die Mindestwerte stehen in den Leitsätzen des Deutschen Lebensmittelbuches."
+        },
+        {
+          "text": "In der Bedarfsgegenständeverordnung",
+          "korrekt": false,
+          "erklaerung": "Diese Verordnung regelt Bedarfsgegenstände wie Verpackungen, nicht Fleischeiweiß."
+        },
+        {
+          "text": "In der Mineral- und Tafelwasserverordnung",
+          "korrekt": false,
+          "erklaerung": "Die Mindestwerte stehen in den Leitsätzen des Deutschen Lebensmittelbuches."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 45",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-fleisch-013",
@@ -464,14 +636,30 @@
           "text": "Saccharose (Haushaltszucker)",
           "korrekt": false,
           "erklaerung": "Saccharose entsteht nicht aus Fleischeiweiß."
+        },
+        {
+          "text": "Citrat (Zitronensäure)",
+          "korrekt": false,
+          "erklaerung": "Aus dem Abbau von Fleischeiweiß entsteht Glutamat."
+        },
+        {
+          "text": "Acetat (Essigsäure)",
+          "korrekt": false,
+          "erklaerung": "Aus dem Abbau von Fleischeiweiß entsteht Glutamat."
+        },
+        {
+          "text": "Ascorbat (Ascorbinsäure)",
+          "korrekt": false,
+          "erklaerung": "Ascorbinsäure ist Vitamin C und kein Abbauprodukt von Eiweiß."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Fleischaroma“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

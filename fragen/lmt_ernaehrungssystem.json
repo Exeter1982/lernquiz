@@ -42,14 +42,25 @@
           "text": "Rückgang der Gehirnentwicklung",
           "korrekt": false,
           "erklaerung": "Die Folie nennt die Gehirnentwicklung als Folge, nicht ihren Rückgang."
+        },
+        {
+          "text": "Größere Backenzähne zum Zermahlen roher Kost",
+          "korrekt": false,
+          "erklaerung": "Durch das Erhitzen wurden Kiefer und Zähne eher kleiner, weil weniger gekaut werden musste."
+        },
+        {
+          "text": "Deutlich längere Kauzeiten pro Tag",
+          "korrekt": false,
+          "erklaerung": "Erhitzte Nahrung ist weicher, die Kauzeiten wurden kürzer."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Erhitzen von Nahrung“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-system-002",
@@ -76,14 +87,30 @@
           "text": "Fleisch sowie Obst und Gemüse je etwa 100 %",
           "korrekt": false,
           "erklaerung": "Die Region erzeugt viel mehr Fleisch und viel weniger Obst und Gemüse, als sie verbraucht."
+        },
+        {
+          "text": "Fleisch etwa 30 %, Obst und Gemüse etwa 250 %",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Bei Fleisch liegt der Selbstversorgungsgrad bei etwa 700 %, bei Obst und Gemüse bei etwa 6 %."
+        },
+        {
+          "text": "Fleisch etwa 7 %, Obst und Gemüse etwa 700 %",
+          "korrekt": false,
+          "erklaerung": "Vertauscht: Fleisch etwa 700 %, Obst und Gemüse etwa 6 %."
+        },
+        {
+          "text": "Fleisch etwa 300 %, Obst und Gemüse etwa 90 %",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt etwa 700 % bei Fleisch und nur etwa 6 % bei Obst und Gemüse."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie „Selbstversorgungsgrad im Münsterland“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-system-003",
@@ -115,14 +142,25 @@
           "text": "Pro Jahr verschwindet etwa eine Nutztierrasse",
           "korrekt": false,
           "erklaerung": "Laut Folie verschwindet pro Monat eine."
+        },
+        {
+          "text": "Die FAO listet nur etwa 100 Nutztierrassen weltweit",
+          "korrekt": false,
+          "erklaerung": "Die FAO listet 7.616 Rassen."
+        },
+        {
+          "text": "Die Industrialisierung der Landwirtschaft begann erst nach 2000",
+          "korrekt": false,
+          "erklaerung": "Sie begann laut Vorlesung in den 1950er-Jahren."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 60",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-system-004",
@@ -149,14 +187,30 @@
           "text": "Regionalität, Saisonalität und Bio",
           "korrekt": false,
           "erklaerung": "Das sind Einkaufskriterien, nicht die drei Strategien."
+        },
+        {
+          "text": "Reduzieren, Wiederverwenden und Recyceln",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Leitsatz der Abfallwirtschaft; die Strategien sind Effizienz, Konsistenz und Suffizienz."
+        },
+        {
+          "text": "Produktion, Verarbeitung und Handel",
+          "korrekt": false,
+          "erklaerung": "Das sind Stufen der Lebensmittelkette, keine Nachhaltigkeitsstrategien."
+        },
+        {
+          "text": "Klima, Wasser und Biodiversität",
+          "korrekt": false,
+          "erklaerung": "Das sind Schutzgüter, keine Strategien."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie „Öko-Effizienz und Tierwohl“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-system-005",
@@ -183,14 +237,30 @@
           "text": "Produktion, Handel und Konsum",
           "korrekt": false,
           "erklaerung": "Das sind Stufen des Ernährungssystems."
+        },
+        {
+          "text": "Erzeugung, Verarbeitung und Entsorgung",
+          "korrekt": false,
+          "erklaerung": "Das sind Stufen der Lebensmittelkette; die Dimensionen sind Ökologie, Ökonomie und Soziales."
+        },
+        {
+          "text": "Regionalität, Saisonalität und Bio",
+          "korrekt": false,
+          "erklaerung": "Das sind Einkaufskriterien, keine Dimensionen der Nachhaltigkeit."
+        },
+        {
+          "text": "Gesundheit, Genuss und Preis",
+          "korrekt": false,
+          "erklaerung": "Die drei Dimensionen sind Ökologie, Ökonomie und Soziales."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Übungsfragen (letzte Folie)",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Übungsfrage der Vorlesung; die Antwort steht nicht als Text auf den Folien. Bitte mit deinen Notizen abgleichen."
     },
     {
@@ -218,14 +288,30 @@
           "text": "Schwache gilt für Industrieländer, starke für Entwicklungsländer",
           "korrekt": false,
           "erklaerung": "Die Unterscheidung hat nichts mit Ländergruppen zu tun."
+        },
+        {
+          "text": "Schwache verbietet jeden Ressourcenverbrauch, starke erlaubt ihn",
+          "korrekt": false,
+          "erklaerung": "Der Unterschied liegt darin, ob Naturkapital als ersetzbar gilt."
+        },
+        {
+          "text": "Schwache und starke Nachhaltigkeit meinen genau dasselbe",
+          "korrekt": false,
+          "erklaerung": "Schwache hält Naturkapital für ersetzbar, starke nicht."
+        },
+        {
+          "text": "Schwache gilt nur für Unternehmen, starke nur für Haushalte",
+          "korrekt": false,
+          "erklaerung": "Der Unterschied liegt in der Ersetzbarkeit von Naturkapital, nicht bei den Akteuren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Übungsfragen (letzte Folie)",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Übungsfrage der Vorlesung; die Folie „Schwache und starke Nachhaltigkeit“ ist eine Grafik. Antwort nach der üblichen Definition, bitte prüfen."
     },
     {
@@ -253,14 +339,30 @@
           "text": "Der Anteil regionaler Lebensmittel am eigenen Einkauf",
           "korrekt": false,
           "erklaerung": "Das hat mit dem ökologischen Fußabdruck nichts zu tun."
+        },
+        {
+          "text": "Die Zahl der Kilometer, die ein Lebensmittel transportiert wird",
+          "korrekt": false,
+          "erklaerung": "Das sind Food Miles; der Fußabdruck misst beanspruchte produktive Fläche."
+        },
+        {
+          "text": "Der Energiegehalt eines Lebensmittels in Kilokalorien",
+          "korrekt": false,
+          "erklaerung": "Der ökologische Fußabdruck misst Fläche, nicht Energiegehalt."
+        },
+        {
+          "text": "Die Menge an Verpackungsmüll, die ein Haushalt erzeugt",
+          "korrekt": false,
+          "erklaerung": "Der ökologische Fußabdruck misst die beanspruchte produktive Fläche."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Übungsfragen (letzte Folie)",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Übungsfrage der Vorlesung (Aufgabe: eigenen Fußabdruck in gha berechnen). Antwort nach der üblichen Definition, bitte prüfen."
     },
     {
@@ -285,17 +387,28 @@
           "erklaerung": "Deutlich zu hoch."
         },
         {
-          "text": "etwa 90 %",
+          "text": "etwa neun Zehntel",
           "korrekt": false,
           "erklaerung": "Deutlich zu hoch."
+        },
+        {
+          "text": "etwa ein Hundertstel",
+          "korrekt": false,
+          "erklaerung": "Das Ernährungssystem verursacht etwa ein Drittel der menschengemachten Treibhausgase."
+        },
+        {
+          "text": "etwa drei Viertel",
+          "korrekt": false,
+          "erklaerung": "Das Ernährungssystem verursacht etwa ein Drittel."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Übungsfragen (letzte Folie)",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Übungsfrage der Vorlesung; die Zahl steht nicht als Text auf den Folien. Wert aus der Literatur (IPCC, Crippa et al. 2021), bitte mit der Vorlesung abgleichen."
     }
   ]

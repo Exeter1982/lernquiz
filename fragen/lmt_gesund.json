@@ -32,14 +32,30 @@
           "text": "Länder mit vielen Nobelpreisen essen weniger Schokolade",
           "korrekt": false,
           "erklaerung": "Die Daten zeigen das Gegenteil: Beide Größen steigen gemeinsam."
+        },
+        {
+          "text": "Ein hoher Kakaogehalt senkt nachweislich das Risiko für Demenz",
+          "korrekt": false,
+          "erklaerung": "Das Beispiel zeigt nur, dass eine Korrelation keinen ursächlichen Zusammenhang beweist."
+        },
+        {
+          "text": "Ländervergleiche erlauben sichere Aussagen über einzelne Menschen",
+          "korrekt": false,
+          "erklaerung": "Gerade das nicht: Aus Ländervergleichen folgt nichts über Einzelne oder über Ursachen."
+        },
+        {
+          "text": "Schokolade sollte deshalb in jeder Schulverpflegung angeboten werden",
+          "korrekt": false,
+          "erklaerung": "Aus einer Korrelation lässt sich keine Empfehlung ableiten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie „Chocolate Consumption … Nobel Laureates“",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-002",
@@ -66,14 +82,30 @@
           "text": "Nur das Muskelfleisch von Rind, Schwein und Schaf",
           "korrekt": false,
           "erklaerung": "Auch Geflügel und erlegtes Wild zählen dazu."
+        },
+        {
+          "text": "Alle tierischen Lebensmittel einschließlich Milch und Eiern",
+          "korrekt": false,
+          "erklaerung": "Fleisch sind die zum Verzehr bestimmten Teile geschlachteter oder erlegter Warmblüter."
+        },
+        {
+          "text": "Nur Muskelfleisch von Tieren, die älter als ein Jahr sind",
+          "korrekt": false,
+          "erklaerung": "Die Definition umfasst alle zum Verzehr bestimmten Teile von Warmblütern, unabhängig vom Alter."
+        },
+        {
+          "text": "Alle eiweißreichen Lebensmittel, auch pflanzliche Ersatzprodukte",
+          "korrekt": false,
+          "erklaerung": "Fleisch stammt von geschlachteten oder erlegten Warmblütern."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-003",
@@ -100,14 +132,30 @@
           "text": "Die Art der Haltbarmachung",
           "korrekt": false,
           "erklaerung": "Sie macht aus Fleisch Fleischerzeugnisse, bestimmt aber nicht die Sorte."
+        },
+        {
+          "text": "Der Preis pro Kilogramm",
+          "korrekt": false,
+          "erklaerung": "Die Fleischsorte richtet sich nach der Tierart."
+        },
+        {
+          "text": "Die Region der Aufzucht",
+          "korrekt": false,
+          "erklaerung": "Die Fleischsorte richtet sich nach der Tierart, nicht nach der Herkunft."
+        },
+        {
+          "text": "Der Fettgehalt des Stücks",
+          "korrekt": false,
+          "erklaerung": "Die Fleischsorte richtet sich nach der Tierart."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-004",
@@ -134,14 +182,30 @@
           "text": "Lammfleisch aus der Weidehaltung",
           "korrekt": false,
           "erklaerung": "Lammfleisch zählt zum roten Fleisch."
+        },
+        {
+          "text": "Rindfleisch vom Jungbullen",
+          "korrekt": false,
+          "erklaerung": "Rindfleisch zählt zum roten Fleisch."
+        },
+        {
+          "text": "Wildschweinfleisch",
+          "korrekt": false,
+          "erklaerung": "Wildfleisch zählt zum roten Fleisch."
+        },
+        {
+          "text": "Pferdefleisch",
+          "korrekt": false,
+          "erklaerung": "Pferdefleisch ist myoglobinreich und zählt zum roten Fleisch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-005",
@@ -168,14 +232,30 @@
           "text": "Nüchterung",
           "korrekt": false,
           "erklaerung": "Die Nüchterung steht ganz am Anfang."
+        },
+        {
+          "text": "Zerlegen in Teilstücke",
+          "korrekt": false,
+          "erklaerung": "Zerlegt wird erst ganz am Ende; direkt nach der Betäubung wird entblutet."
+        },
+        {
+          "text": "Kühlen des Schlachtkörpers",
+          "korrekt": false,
+          "erklaerung": "Gekühlt wird erst nach dem Ausnehmen; direkt nach der Betäubung wird entblutet."
+        },
+        {
+          "text": "Fleischbeschau",
+          "korrekt": false,
+          "erklaerung": "Die Fleischuntersuchung folgt später; direkt nach der Betäubung wird entblutet."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-006",
@@ -207,14 +287,25 @@
           "text": "Das Enzym Papain zum künstlichen Zartmachen stammt aus Mikroorganismen",
           "korrekt": false,
           "erklaerung": "Papain stammt aus der Papaya; Enzyme aus Mikroorganismen sind eine weitere Möglichkeit."
+        },
+        {
+          "text": "In der Totenstarre steigt der pH-Wert auf etwa 9",
+          "korrekt": false,
+          "erklaerung": "Durch Laktatbildung fällt der pH von 7 auf 5,5."
+        },
+        {
+          "text": "Fleisch wird zarter, je kürzer es reift",
+          "korrekt": false,
+          "erklaerung": "Zart wird Fleisch gerade durch die Reifung."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-007",
@@ -241,14 +332,30 @@
           "text": "Die Kühlkette wurde zu streng eingehalten",
           "korrekt": false,
           "erklaerung": "Kühlung ist notwendig und macht Fleisch nicht zäh."
+        },
+        {
+          "text": "Das Filet stammt aus einem stark beanspruchten Muskel",
+          "korrekt": false,
+          "erklaerung": "Das Filet ist wenig beansprucht und zart; zäh ist es, weil Totenstarre und Reifung fehlen."
+        },
+        {
+          "text": "Das Fleisch wurde vor dem Braten zu lange gereift",
+          "korrekt": false,
+          "erklaerung": "Es wurde gar nicht gereift, sondern sofort gebraten."
+        },
+        {
+          "text": "Das Rind war vor der Schlachtung zu gut genährt",
+          "korrekt": false,
+          "erklaerung": "Ursache ist, dass Totenstarre und Reifung noch nicht durchlaufen waren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-008",
@@ -275,14 +382,30 @@
           "text": "Ente (Durchschnitt)",
           "korrekt": false,
           "erklaerung": "18,1 g/100 g."
+        },
+        {
+          "text": "Schweinebauch (durchwachsen)",
+          "korrekt": false,
+          "erklaerung": "Schweinebauch ist fettreich und hat weniger Eiweiß als Hähnchenbrust."
+        },
+        {
+          "text": "Lammkotelett (mit Fett)",
+          "korrekt": false,
+          "erklaerung": "Durch den Fettanteil ist der Eiweißgehalt niedriger als bei Hähnchenbrust."
+        },
+        {
+          "text": "Gänsefleisch (Durchschnitt)",
+          "korrekt": false,
+          "erklaerung": "Gänsefleisch ist fettreich und hat weniger Eiweiß als Hähnchenbrust."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-009",
@@ -309,14 +432,25 @@
           "text": "Rindfleisch hat eine höhere biologische Wertigkeit als Schweinefleisch",
           "korrekt": false,
           "erklaerung": "Schwein 86, Rind 83."
+        },
+        {
+          "text": "Beim Zubereiten bleiben alle Aminosäuren vollständig erhalten",
+          "korrekt": false,
+          "erklaerung": "Hitzeempfindliche Aminosäuren wie Lysin werden teilweise zerstört."
+        },
+        {
+          "text": "Die biologische Wertigkeit von Fleisch liegt unter 20",
+          "korrekt": false,
+          "erklaerung": "Sie liegt bei Schweinefleisch bei 86 und bei Rindfleisch bei 83."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-010",
@@ -348,14 +482,25 @@
           "text": "Myofibrilläre Proteine – Myoglobin",
           "korrekt": false,
           "erklaerung": "Myoglobin ist ein Sarkoplasmaprotein."
+        },
+        {
+          "text": "Bindegewebsproteine – Myosin, Actin",
+          "korrekt": false,
+          "erklaerung": "Myosin und Actin sind myofibrilläre Proteine."
+        },
+        {
+          "text": "Sarkoplasmaproteine – Elastin",
+          "korrekt": false,
+          "erklaerung": "Elastin ist ein Bindegewebsprotein."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-011",
@@ -382,14 +527,30 @@
           "text": "Den Anteil an sichtbarem Fett im Fleisch",
           "korrekt": false,
           "erklaerung": "BEFFE bezieht sich auf das Eiweiß."
+        },
+        {
+          "text": "Den Anteil an Kochsalz in Fleischerzeugnissen",
+          "korrekt": false,
+          "erklaerung": "BEFFE steht für bindegewebseiweißfreies Fleischeiweiß."
+        },
+        {
+          "text": "Den Gehalt an Myoglobin und damit die Fleischfarbe",
+          "korrekt": false,
+          "erklaerung": "BEFFE gibt den Anteil an bindegewebseiweißfreiem Fleischeiweiß an."
+        },
+        {
+          "text": "Den Energiegehalt des Fleisches in Kilokalorien",
+          "korrekt": false,
+          "erklaerung": "BEFFE ist ein Eiweißwert, kein Energiewert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-012",
@@ -416,14 +577,25 @@
           "text": "300 mg/100 g",
           "korrekt": false,
           "erklaerung": "300 mg ist die empfohlene Höchstmenge pro Tag."
+        },
+        {
+          "text": "150–200 mg/100 g",
+          "korrekt": false,
+          "erklaerung": "Fleisch enthält laut Vorlesung etwa 50–70 mg/100 g."
+        },
+        {
+          "text": "1.000–1.500 mg/100 g",
+          "korrekt": false,
+          "erklaerung": "Fleisch enthält laut Vorlesung etwa 50–70 mg/100 g."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-013",
@@ -450,14 +622,30 @@
           "text": "Sie enthalten besonders viel Vitamin B₁",
           "korrekt": false,
           "erklaerung": "Vitamin B₁ ist kein Gichtauslöser."
+        },
+        {
+          "text": "Sie enthalten besonders viel Calcium",
+          "korrekt": false,
+          "erklaerung": "Für Gicht entscheidend sind die Purine, die zu Harnsäure abgebaut werden."
+        },
+        {
+          "text": "Sie enthalten besonders viel Milchzucker",
+          "korrekt": false,
+          "erklaerung": "Fleisch enthält keinen Milchzucker; problematisch sind die Purine."
+        },
+        {
+          "text": "Sie enthalten besonders viele Ballaststoffe",
+          "korrekt": false,
+          "erklaerung": "Fleisch enthält keine Ballaststoffe; problematisch sind die Purine."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-014",
@@ -484,14 +672,30 @@
           "text": "Nur bei Rindfleisch, weil es viel Linolensäure enthält",
           "korrekt": false,
           "erklaerung": "Rind enthält nur 20 mg Linolensäure/100 g."
+        },
+        {
+          "text": "Ja, Schweineschmalz besteht fast nur aus Omega-3-Fettsäuren",
+          "korrekt": false,
+          "erklaerung": "Schmalz enthält vor allem gesättigte und einfach ungesättigte Fettsäuren."
+        },
+        {
+          "text": "Ja, wenn das Fleisch vor dem Essen gut durchgebraten wird",
+          "korrekt": false,
+          "erklaerung": "Braten erhöht den Gehalt an mehrfach ungesättigten Fettsäuren nicht."
+        },
+        {
+          "text": "Nur bei Wurstwaren, weil Wurst grundsätzlich Fischöl enthält",
+          "korrekt": false,
+          "erklaerung": "Wurst enthält kein Fischöl; Fleisch liefert insgesamt wenig mehrfach ungesättigte Fettsäuren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-015",
@@ -518,14 +722,30 @@
           "text": "ca. 1,3 g",
           "korrekt": false,
           "erklaerung": "Das ist der Wert für Linolensäure (0,5 E%)."
+        },
+        {
+          "text": "ca. 8,2 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 7 kcal/g gerechnet; Fett hat 9 kcal/g: 57,5 kcal : 9 = 6,4 g."
+        },
+        {
+          "text": "ca. 63,9 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 25 % statt 2,5 % gerechnet."
+        },
+        {
+          "text": "ca. 0,6 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 0,25 % statt 2,5 % gerechnet."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-016",
@@ -547,14 +767,25 @@
           "text": "Hähnchenbrust",
           "korrekt": false,
           "erklaerung": "Nur 70 µg/100 g."
+        },
+        {
+          "text": "Putenbrust",
+          "korrekt": false,
+          "erklaerung": "Putenfleisch enthält wenig Vitamin B₁; besonders reich ist Schweinefleisch."
+        },
+        {
+          "text": "Lammfleisch",
+          "korrekt": false,
+          "erklaerung": "Lammfleisch enthält deutlich weniger Vitamin B₁ als Schweinefleisch."
         }
       ],
+      "zeigen": 3,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 30–31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-017",
@@ -581,14 +812,30 @@
           "text": "Fleischeisen liegt frei als Ion vor, nicht an Proteine gebunden",
           "korrekt": false,
           "erklaerung": "Es liegt als Hämoglobin-, Myoglobin- und Ferritin-Eisen vor."
+        },
+        {
+          "text": "Fleisch enthält Phytinsäure, die die Eisenaufnahme verbessert",
+          "korrekt": false,
+          "erklaerung": "Phytinsäure steckt in Pflanzen und hemmt die Eisenaufnahme."
+        },
+        {
+          "text": "Häm-Eisen wird erst im Dickdarm durch Bakterien freigesetzt",
+          "korrekt": false,
+          "erklaerung": "Häm-Eisen ist zweiwertig und wird im Dünndarm ohne Reduktion aufgenommen."
+        },
+        {
+          "text": "Fleisch enthält mehr Eisen als jedes andere Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Form: Häm-Eisen ist zweiwertig und gut verfügbar."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-018",
@@ -620,14 +867,25 @@
           "text": "Kochschinken – Rohpökelware",
           "korrekt": false,
           "erklaerung": "Kochschinken ist Kochpökelware; Rohpökelware ist z. B. Rohschinken."
+        },
+        {
+          "text": "Leberwurst – Rohwurst",
+          "korrekt": false,
+          "erklaerung": "Leberwurst ist eine Kochwurst."
+        },
+        {
+          "text": "Salami – Brühwurst",
+          "korrekt": false,
+          "erklaerung": "Salami ist eine schnittfeste Rohwurst."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-019",
@@ -659,14 +917,25 @@
           "text": "Putenbrustaufschnitt ist besonders fettreich",
           "korrekt": false,
           "erklaerung": "Nur 1,6 g Fett/100 g."
+        },
+        {
+          "text": "Wurstwaren sind durchweg kochsalzarm",
+          "korrekt": false,
+          "erklaerung": "Viele Wurstwaren enthalten sehr viel Kochsalz."
+        },
+        {
+          "text": "Leberwurst enthält kein Cholesterin",
+          "korrekt": false,
+          "erklaerung": "Leberwurst hat einen sehr hohen Cholesteringehalt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-020",
@@ -693,14 +962,20 @@
           "text": "Kategorie 3: nicht einstufbar",
           "korrekt": false,
           "erklaerung": "Verarbeitetes Fleisch ist in Kategorie 1 eingestuft."
+        },
+        {
+          "text": "Kategorie 4: wahrscheinlich nicht krebserregend",
+          "korrekt": false,
+          "erklaerung": "Verarbeitetes Fleisch ist in Kategorie 1 eingestuft: krebserregend beim Menschen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 34",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmt-gesund-021",
@@ -732,14 +1007,25 @@
           "text": "Kollagen, weil es die Nitrosierung fördert",
           "korrekt": false,
           "erklaerung": "Das schreibt die Folie dem Häm-Eisen zu."
+        },
+        {
+          "text": "Vitamin C, weil es die Nitrosaminbildung fördert",
+          "korrekt": false,
+          "erklaerung": "Vitamin C hemmt die Nitrosaminbildung eher."
+        },
+        {
+          "text": "Calcium, weil es DNA-Addukte bildet",
+          "korrekt": false,
+          "erklaerung": "Calcium wird nicht als krebsfördernder Stoff im Fleisch genannt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }
