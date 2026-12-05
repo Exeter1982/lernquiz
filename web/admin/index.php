@@ -36,6 +36,10 @@ $nutzerProFach = [];
 foreach (lq_abfrage("SELECT nf.fach, COUNT(*) AS n FROM nutzer_faecher nf JOIN nutzer n ON n.id = nf.nutzer_id WHERE n.gesperrt = 0 GROUP BY nf.fach")->fetchAll() as $r) {
     $nutzerProFach[$r['fach']] = (int)$r['n'];
 }
+$prueferProFach = [];
+foreach (lq_abfrage("SELECT pf.fach, COUNT(*) AS n FROM pruefer_faecher pf JOIN nutzer n ON n.id = pf.nutzer_id WHERE n.gesperrt = 0 GROUP BY pf.fach")->fetchAll() as $r) {
+    $prueferProFach[$r['fach']] = (int)$r['n'];
+}
 $stand = lq_fragen_daten()['stand'] ?? '';
 // Lernkatalog: wie viele abfragbare Nummern haben mindestens eine nicht verworfene Frage?
 $katAbdeckung = [];
@@ -88,7 +92,7 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
 <section class="card">
   <h2>Fragen nach Fach</h2>
   <div class="tabellenrahmen"><table class="tabelle">
-    <thead><tr><th>Fach</th><th class="zahl">Entwurf</th><th class="zahl">Freigegeben</th><th class="zahl">Verworfen</th><th class="zahl">Lernkatalog</th><th class="zahl">Nutzer</th></tr></thead>
+    <thead><tr><th>Fach</th><th class="zahl">Entwurf</th><th class="zahl">Freigegeben</th><th class="zahl">Verworfen</th><th class="zahl">Lernkatalog</th><th class="zahl">Nutzer</th><th class="zahl">Prüfer</th></tr></thead>
     <tbody>
     <?php foreach ($proFach as $fach => $z): ?>
       <tr>
@@ -98,11 +102,12 @@ lq_kopf('Admin', $u, 'admin/', ['breit' => true]);
         <td class="zahl"><?= $z['verworfen'] ?></td>
         <td class="zahl"><?= isset($katAbdeckung[$fach]) ? '<a href="fragen.php?fach=' . urlencode($fach) . '&amp;katalog=ja" title="Katalognummern mit Fragen">' . h($katAbdeckung[$fach]) . '</a>' : '–' ?></td>
         <td class="zahl"><?= $nutzerProFach[$fach] ?? 0 ?></td>
+        <td class="zahl"><?= $prueferProFach[$fach] ?? 0 ?></td>
       </tr>
     <?php endforeach; ?>
     </tbody>
   </table></div>
-  <p class="kleintext">Fragenstand: <?= $stand ? h(lq_datum($stand)) : 'noch keine Fragendatei hochgeladen' ?>. Lernkatalog: Nummern des Fragenkatalogs, zu denen es Fragen gibt (ohne nicht abfragbare Nummern).</p>
+  <p class="kleintext">Fragenstand: <?= $stand ? h(lq_datum($stand)) : 'noch keine Fragendatei hochgeladen' ?>. Lernkatalog: Nummern des Fragenkatalogs, zu denen es Fragen gibt (ohne nicht abfragbare Nummern). Prüfer setzt du unter <a href="nutzer.php">Nutzer</a> ein.</p>
 </section>
 
 <section class="card">

@@ -168,4 +168,24 @@ return [
         letzte DATE NULL,
         CONSTRAINT fk_erinnerung_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Prüfer (Co-Admins): Wer darf in welchem Fach Fragen freigeben?
+    "CREATE TABLE IF NOT EXISTS pruefer_faecher (
+        nutzer_id INT UNSIGNED NOT NULL,
+        fach VARCHAR(100) NOT NULL,
+        PRIMARY KEY (nutzer_id, fach),
+        CONSTRAINT fk_pruefer_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE CASCADE
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+
+    // Protokoll der Freigaben: wer hat wann welchen Status gesetzt (für „freigegeben von …“)
+    "CREATE TABLE IF NOT EXISTS pruefungen (
+        id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+        frage_id VARCHAR(80) NOT NULL,
+        version INT UNSIGNED NOT NULL,
+        nutzer_id INT UNSIGNED NULL,
+        status ENUM('entwurf','geprueft','verworfen') NOT NULL,
+        erstellt DATETIME NOT NULL,
+        KEY ix_frage (frage_id, version),
+        CONSTRAINT fk_pruefungen_nutzer FOREIGN KEY (nutzer_id) REFERENCES nutzer(id) ON DELETE SET NULL
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
 ];

@@ -15,7 +15,7 @@ const LQ_SYMBOLE = [
 ];
 const LQ_MIN_PASSWORT = 10;
 const LQ_SITZUNG_TAGE = 30;
-const LQ_SCHEMA_VERSION = 4; // bei neuen Tabellen erhöhen, sie werden dann automatisch angelegt
+const LQ_SCHEMA_VERSION = 5; // bei neuen Tabellen erhöhen, sie werden dann automatisch angelegt
 
 date_default_timezone_set('Europe/Berlin');
 mb_internal_encoding('UTF-8');
@@ -280,6 +280,13 @@ function lq_faecher_von(int $nutzerId): array
     return array_values(array_filter($alle, fn($f) => in_array($f, $hat, true)));
 }
 
+// Fächer, in denen ein Nutzer als Prüfer (Co-Admin) Fragen freigeben darf
+function lq_pruef_faecher_von(int $nutzerId): array
+{
+    $hat = lq_abfrage('SELECT fach FROM pruefer_faecher WHERE nutzer_id = ?', [$nutzerId])->fetchAll(PDO::FETCH_COLUMN);
+    return array_values(array_filter(lq_faecher(), fn($f) => in_array($f, $hat, true)));
+}
+
 // Der angemeldete Nutzer oder null. Prüft bei jedem Aufruf die Datenbank:
 // gesperrte oder entfernte Nutzer sind sofort abgemeldet.
 function lq_nutzer(bool $neuLaden = false): ?array
@@ -297,6 +304,7 @@ function lq_nutzer(bool $neuLaden = false): ?array
             lq_schema_aktualisieren();
             $u['admin'] = $u['rolle'] === 'admin';
             $u['faecher'] = $u['admin'] ? lq_faecher() : lq_faecher_von((int)$u['id']);
+            $u['pruefen'] = $u['admin'] ? lq_faecher() : lq_pruef_faecher_von((int)$u['id']);
             $cache = $u;
         } else {
             lq_abmelden();
@@ -350,6 +358,16 @@ function lq_admin_noetig(): array
     $u = lq_login_noetig();
     if (!$u['admin']) {
         lq_fehlerseite('Kein Zugriff', 'Dieser Bereich ist nur für den Admin.', 403);
+    }
+    return $u;
+}
+
+// Admin oder Prüfer mit mindestens einem Fach
+function lq_pruefer_noetig(): array
+{
+    $u = lq_login_noetig();
+    if (!$u['pruefen']) {
+        lq_fehlerseite('Kein Zugriff', 'Dieser Bereich ist nur für den Admin und für Prüfer.', 403);
     }
     return $u;
 }
@@ -494,10 +512,36 @@ function lq_status(array $q, array $freigaben): string
     return $freigaben[$q['id'] . '|' . $q['version']] ?? (string)$q['status'];
 }
 
+// Setzt den Status einer Frage (genau diese Version) und merkt, wer ihn gesetzt hat
+function lq_status_setzen(string $frageId, int $version, string $status, int $nutzerId): void
+{
+    $jetzt = lq_jetzt();
+    lq_abfrage(
+        'INSERT INTO freigaben (frage_id, version, status, geaendert) VALUES (?, ?, ?, ?) ON DUPLICATE KEY UPDATE status = VALUES(status), geaendert = VALUES(geaendert)',
+        [$frageId, $version, $status, $jetzt]
+    );
+    lq_abfrage('INSERT INTO pruefungen (frage_id, version, nutzer_id, status, erstellt) VALUES (?, ?, ?, ?, ?)', [$frageId, $version, $nutzerId, $status, $jetzt]);
+}
+
+// Letzte Statusänderung je "id|version": nutzer_id, status, erstellt, email, rolle
+function lq_letzte_pruefungen(): array
+{
+    $m = [];
+    $sql = 'SELECT p.frage_id, p.version, p.nutzer_id, p.status, p.erstellt, n.email, n.rolle FROM pruefungen p
+            JOIN (SELECT MAX(id) AS id FROM pruefungen GROUP BY frage_id, version) l ON l.id = p.id
+            LEFT JOIN nutzer n ON n.id = p.nutzer_id';
+    foreach (lq_abfrage($sql)->fetchAll() as $r) {
+        $m[$r['frage_id'] . '|' . $r['version']] = $r;
+    }
+    return $m;
+}
+
 function lq_fragen_fuer(array $u): array
 {
     $freigaben = lq_freigaben();
     $entwuerfe = $u['admin'] || lq_entwuerfe_sichtbar();
+    // Prüfer sehen in ihren Fächern auch Entwürfe, sonst könnten sie sie im Quiz nicht ausprobieren
+    $entwurfFach = array_flip($u['pruefen'] ?? []);
     $erlaubt = array_flip($u['faecher']);
     $aus = [];
     foreach (lq_fragen_daten()['fragen'] as $q) {
@@ -505,7 +549,7 @@ function lq_fragen_fuer(array $u): array
             continue;
         }
         $s = lq_status($q, $freigaben);
-        if ($s === 'verworfen' || ($s === 'entwurf' && !$entwuerfe)) {
+        if ($s === 'verworfen' || ($s === 'entwurf' && !$entwuerfe && !isset($entwurfFach[$q['teilbereich']]))) {
             continue;
         }
         $q['status'] = $s;
@@ -620,6 +664,8 @@ function lq_kopf(string $titel, ?array $u = null, string $bereich = '', array $o
                 $aktiv = $bereich === $ziel ? ' aria-current="page"' : '';
                 echo '<a href="' . h($b . $ziel) . '"' . $aktiv . '>' . h($name) . '</a>';
             }
+        } elseif (!empty($u['pruefen'])) {
+            echo '<a href="' . h($b) . 'admin/fragen.php"' . ($bereich === 'admin/fragen.php' ? ' aria-current="page"' : '') . '>Prüfen</a>';
         }
         echo '<a href="' . h($b) . 'rangliste.php"' . ($bereich === 'rangliste' ? ' aria-current="page"' : '') . '>Rangliste</a>';
         echo '<a href="' . h($b) . 'konto.php"' . ($bereich === 'konto' ? ' aria-current="page"' : '') . '>Konto</a>';

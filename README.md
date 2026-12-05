@@ -102,12 +102,36 @@ Ordner `web/`: PHP 8.1 oder neuer, MySQL/MariaDB. Läuft z. B. unter `https://sr
 **Admin-Bereich** (oben im Menü, nur für dich)
 
 - *Übersicht:* Zahlen, Einstellung „Entwürfe für Nutzer sichtbar“, Freigaben herunterladen.
-- *Nutzer:* einladen, Fächer zuweisen, Links erzeugen, sperren, entfernen.
+- *Nutzer:* einladen, Fächer zuweisen, Prüfer einsetzen, Links erzeugen, sperren, entfernen.
 - *Fragen:* je Fach und Einheit prüfen, freigeben oder verwerfen.
   - Eine Freigabe gilt für genau eine Version einer Frage.
   - Wird eine Frage korrigiert (`version` + 1), ist sie wieder Entwurf.
 - *Meldungen:* Fehlermeldungen der Nutzer, mit Link zur Frage. Als erledigt markieren.
 - *Vorschläge:* Fragen, die Nutzer vorschlagen (siehe unten).
+
+**Prüfer (Co-Admins)**
+
+Mitstudierende, die sich in einem Fach gut auskennen, können die Fragen dieses Fachs prüfen und freigeben.
+
+- **Einsetzen:** *Nutzer* → bei der Person „Als Prüfer einsetzen“ → Fächer anhaken → speichern.
+  - Die Person braucht ein Konto (vorher einladen).
+  - Die Prüf-Fächer bekommt sie automatisch auch als Lernfächer.
+  - Wieder entfernen: alle Haken raus und speichern.
+- **Was Prüfer sehen:** oben im Menü „Prüfen“. Die Seite zeigt nur ihre Fächer, mit allen Antworten, Lösungen,
+  Erklärungen und der Folie (Quelle). Dazu den Stand „x von y freigegeben“ und offene Meldungen zur Frage
+  (ohne Namen).
+- **Was Prüfer dürfen:**
+  - einzelne Fragen freigeben und eine Freigabe zurücknehmen;
+  - Fehler melden (landet bei dir unter *Meldungen*, mit dem Zeichen „Prüfer“).
+- **Was nur du darfst:** verwerfen, Sammelaktionen, Nutzer, Meldungen bearbeiten, Vorschläge, Einstellungen,
+  Freigaben herunterladen.
+- **Im Quiz** sehen Prüfer in ihren Fächern auch Entwürfe, selbst wenn „Entwürfe für Nutzer sichtbar“ aus ist.
+- **Wer hat freigegeben?** Du siehst unter *Fragen* bei jeder Frage, wer sie wann freigegeben hat, und unter
+  *Nutzer*, wie viele Freigaben jemand hat. Prüfer sehen nur „von dir“, „vom Admin“ oder „von einem anderen
+  Prüfer“. Die Übersicht zeigt die Zahl der Prüfer je Fach.
+- **Export:** Die heruntergeladenen Freigaben enthalten weiter keine Namen, nur Frage, Version, Status und Datum.
+- **Datenschutz:** Neu gespeichert wird, wer wann welche Frage freigegeben, zurückgenommen oder verworfen hat,
+  und wer in welchem Fach prüft. Das gehört in die Datenschutzerklärung (Abschnitt Lernquiz).
 
 **Punkte, Level und Rangliste**
 

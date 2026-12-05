@@ -1,14 +1,14 @@
 <?php
-// Nutzerverwaltung: Einladen, Fächer zuweisen, Links erzeugen, sperren, entfernen
+// Nutzerverwaltung: Einladen, Fächer zuweisen, Prüfer bestimmen, Links erzeugen, sperren, entfernen
 require __DIR__ . '/../inc/app.php';
 
 $admin = lq_admin_noetig();
 $faecher = lq_faecher();
 $mailAktiv = !empty(lq_config()['mail_aktiv']);
 
-function lq_faecher_aus_post(array $erlaubt): array
+function lq_faecher_aus_post(array $erlaubt, string $feld = 'faecher'): array
 {
-    $gew = $_POST['faecher'] ?? [];
+    $gew = $_POST[$feld] ?? [];
     return is_array($gew) ? array_values(array_intersect($erlaubt, array_map('strval', $gew))) : [];
 }
 
@@ -62,6 +62,16 @@ if (lq_ist_post()) {
             lq_faecher_speichern($id, lq_faecher_aus_post($faecher));
             lq_meldung('Fächer für ' . $n['email'] . ' gespeichert.');
             break;
+        case 'pruefen':
+            // Prüfer (Co-Admin): darf in diesen Fächern Fragen freigeben. Wer prüft, lernt das Fach auch.
+            $pf = lq_faecher_aus_post($faecher, 'pruefen');
+            lq_abfrage('DELETE FROM pruefer_faecher WHERE nutzer_id = ?', [$id]);
+            foreach ($pf as $f) {
+                lq_abfrage('INSERT INTO pruefer_faecher (nutzer_id, fach) VALUES (?, ?)', [$id, $f]);
+                lq_abfrage('INSERT IGNORE INTO nutzer_faecher (nutzer_id, fach) VALUES (?, ?)', [$id, $f]);
+            }
+            lq_meldung($pf ? $n['email'] . ' prüft jetzt: ' . implode(', ', $pf) . '.' : $n['email'] . ' ist kein Prüfer mehr.');
+            break;
         case 'link':
             lq_link_ausgeben($n, false);
             break;
@@ -108,12 +118,24 @@ $zuordnung = [];
 foreach (lq_abfrage('SELECT nutzer_id, fach FROM nutzer_faecher')->fetchAll() as $r) {
     $zuordnung[(int)$r['nutzer_id']][] = $r['fach'];
 }
+$prueft = [];
+foreach (lq_abfrage('SELECT nutzer_id, fach FROM pruefer_faecher')->fetchAll() as $r) {
+    $prueft[(int)$r['nutzer_id']][] = $r['fach'];
+}
+// Freigaben je Prüfer, die noch gelten (letzte Änderung dieser Person, Frage weiter freigegeben)
+$freigabenVon = [];
+$freigaben = lq_freigaben();
+foreach (lq_letzte_pruefungen() as $schl => $p) {
+    if ($p['nutzer_id'] !== null && $p['status'] === 'geprueft' && ($freigaben[$schl] ?? '') === 'geprueft') {
+        $freigabenVon[(int)$p['nutzer_id']] = ($freigabenVon[(int)$p['nutzer_id']] ?? 0) + 1;
+    }
+}
 
-function lq_faecher_felder(array $faecher, array $gewaehlt): string
+function lq_faecher_felder(array $faecher, array $gewaehlt, string $feld = 'faecher'): string
 {
     $h = '<div class="faecherwahl">';
     foreach ($faecher as $f) {
-        $h .= '<label class="wahl"><input type="checkbox" name="faecher[]" value="' . h($f) . '"' . (in_array($f, $gewaehlt, true) ? ' checked' : '') . '><span>' . h($f) . '</span></label>';
+        $h .= '<label class="wahl"><input type="checkbox" name="' . h($feld) . '[]" value="' . h($f) . '"' . (in_array($f, $gewaehlt, true) ? ' checked' : '') . '><span>' . h($f) . '</span></label>';
     }
     return $h . '</div>';
 }
@@ -165,6 +187,7 @@ lq_kopf('Nutzer', $admin, 'admin/nutzer.php', ['breit' => true]);
   <?php foreach ($liste as $n):
       $id = (int)$n['id'];
       $gew = $zuordnung[$id] ?? [];
+      $pf = array_values(array_intersect($faecher, $prueft[$id] ?? []));
       if ((int)$n['gesperrt']) {
           $status = '<span class="badge bad">gesperrt</span>';
       } elseif ($n['passwort'] === null) {
@@ -174,15 +197,16 @@ lq_kopf('Nutzer', $admin, 'admin/nutzer.php', ['breit' => true]);
           $status = '<span class="badge ok">aktiv</span>';
       }
   ?>
-    <div class="nutzer" id="n<?= $id ?>" data-suche="<?= h(mb_strtolower($n['email'] . ' ' . $n['name'] . ' ' . implode(' ', $gew))) ?>">
+    <div class="nutzer" id="n<?= $id ?>" data-suche="<?= h(mb_strtolower($n['email'] . ' ' . $n['name'] . ' ' . implode(' ', $gew) . ($pf ? ' prüfer' : ''))) ?>">
       <div class="nutzer-kopf">
         <span><strong><?= h($n['email']) ?></strong><?= $n['name'] !== '' ? ' <span class="kleintext">· ' . h($n['name']) . '</span>' : '' ?></span>
-        <span class="meta" style="margin:0"><?= $status ?></span>
+        <span class="meta" style="margin:0"><?= $pf ? '<span class="badge kat">Prüfer</span> ' : '' ?><?= $status ?></span>
       </div>
       <p class="kleintext" style="margin:2px 0 0">
         Fächer: <?= $gew ? h(implode(', ', array_values(array_intersect($faecher, $gew)))) : '<b>keine</b>' ?>
         · zuletzt angemeldet: <?= h(lq_datum($n['letzter_login'])) ?>
         · <?= (int)$n['xp'] ?> Punkte<?= $n['spielname'] !== null && (int)$n['rangliste'] ? ' · Rangliste als „' . h($n['spielname']) . '“' : '' ?>
+        <?php if ($pf): ?><br>Prüft: <b><?= h(implode(', ', $pf)) ?></b> · <?php $fz = $freigabenVon[$id] ?? 0; ?><?= $fz ?> <?= $fz === 1 ? 'Frage' : 'Fragen' ?> freigegeben<?php endif; ?>
       </p>
       <details>
         <summary class="kleintext">Fächer ändern</summary>
@@ -191,6 +215,16 @@ lq_kopf('Nutzer', $admin, 'admin/nutzer.php', ['breit' => true]);
           <input type="hidden" name="aktion" value="faecher"><input type="hidden" name="id" value="<?= $id ?>">
           <?= lq_faecher_felder($faecher, $gew) ?>
           <button class="btn klein" type="submit">Fächer speichern</button>
+        </form>
+      </details>
+      <details>
+        <summary class="kleintext"><?= $pf ? 'Prüfer-Fächer ändern' : 'Als Prüfer einsetzen' ?></summary>
+        <form method="post">
+          <?= lq_csrf_feld() ?>
+          <input type="hidden" name="aktion" value="pruefen"><input type="hidden" name="id" value="<?= $id ?>">
+          <p class="kleintext" style="margin:6px 0">Prüfer sehen unter „Prüfen“ alle Fragen ihrer Fächer mit Lösungen, können sie freigeben und Fehler melden. Verwerfen kannst nur du.</p>
+          <?= lq_faecher_felder($faecher, $pf, 'pruefen') ?>
+          <button class="btn klein" type="submit">Prüfer-Fächer speichern</button>
         </form>
       </details>
       <div class="zeile">

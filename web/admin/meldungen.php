@@ -42,7 +42,7 @@ if ($frage !== '') {
     $werte[] = $frage;
 }
 $liste = lq_abfrage(
-    'SELECT m.*, n.email FROM meldungen m LEFT JOIN nutzer n ON n.id = m.nutzer_id'
+    'SELECT m.*, n.email, (SELECT COUNT(*) FROM pruefer_faecher pf WHERE pf.nutzer_id = m.nutzer_id) AS prueft FROM meldungen m LEFT JOIN nutzer n ON n.id = m.nutzer_id'
     . ($wo ? ' WHERE ' . implode(' AND ', $wo) : '') . ' ORDER BY m.erstellt DESC LIMIT 500',
     $werte
 )->fetchAll();
@@ -66,7 +66,7 @@ lq_kopf('Meldungen', $admin, 'admin/meldungen.php', ['breit' => true]);
   <section class="card">
     <div class="nutzer-kopf">
       <span><code><?= h($m['frage_id']) ?></code> <span class="kleintext">Version <?= (int)$m['version'] ?><?= $q && (int)$q['version'] !== (int)$m['version'] ? ' (aktuell: Version ' . (int)$q['version'] . ')' : '' ?></span></span>
-      <span class="kleintext"><?= h(lq_datum($m['erstellt'])) ?> · <?= $m['email'] !== null ? h($m['email']) : 'entfernter Nutzer' ?></span>
+      <span class="kleintext"><?= h(lq_datum($m['erstellt'])) ?> · <?= $m['email'] !== null ? h($m['email']) : 'entfernter Nutzer' ?><?= (int)$m['prueft'] ? ' <span class="badge kat">Prüfer</span>' : '' ?></span>
     </div>
     <?php if ($q): ?>
       <p class="kleintext" style="margin:6px 0 0"><?= h($q['teilbereich']) ?> · <?= h($q['einheit']) ?></p>
