@@ -37,14 +37,25 @@
           "text": "In verbundenen Gefäßen stehen sie verschieden hoch",
           "korrekt": false,
           "erklaerung": "Sie steigen in verbundenen Gefäßen gleich hoch (hydrostatisches Paradoxon)."
+        },
+        {
+          "text": "Flüssigkeiten haben eine feste Form wie Festkörper",
+          "korrekt": false,
+          "erklaerung": "Flüssigkeiten haben keine eigene Gestalt."
+        },
+        {
+          "text": "Ihre Oberfläche ist in ruhenden Gefäßen stets schräg",
+          "korrekt": false,
+          "erklaerung": "Die Oberfläche ruhender Flüssigkeiten liegt horizontal."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-002",
@@ -71,14 +82,30 @@
           "text": "200 000 Pa",
           "korrekt": false,
           "erklaerung": "Fehler: 1 bar pro Meter statt pro 10 m Wassersäule angenommen."
+        },
+        {
+          "text": "196 200 Pa",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 1000 × 9,81 × 2 = 19 620 Pa."
+        },
+        {
+          "text": "1962 Pa",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 1000 × 9,81 × 2 = 19 620 Pa."
+        },
+        {
+          "text": "9810 Pa",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 1 m statt mit 2 m gerechnet."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-003",
@@ -105,14 +132,25 @@
           "text": "Von der Erdbeschleunigung am Ort des Gefäßes",
           "korrekt": false,
           "erklaerung": "Die Erdbeschleunigung g steht in p = ρ · g · h."
+        },
+        {
+          "text": "Von der Art der Flüssigkeit, z. B. Wasser oder Öl",
+          "korrekt": false,
+          "erklaerung": "Verschiedene Flüssigkeiten haben verschiedene Dichten, davon hängt der Druck ab."
+        },
+        {
+          "text": "Von der Tiefe unter der Oberfläche, in der gemessen wird",
+          "korrekt": false,
+          "erklaerung": "Der Druck wächst mit der Tiefe."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-004",
@@ -139,14 +177,30 @@
           "text": "500 N",
           "korrekt": false,
           "erklaerung": "Fehler: Kraft mit der kleinen Fläche multipliziert."
+        },
+        {
+          "text": "20 000 N",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 100 N × 100 cm² : 5 cm² = 2000 N."
+        },
+        {
+          "text": "200 N",
+          "korrekt": false,
+          "erklaerung": "Die Kraft wächst mit dem Flächenverhältnis 20: 100 N × 20 = 2000 N."
+        },
+        {
+          "text": "10 000 N",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit der Fläche multipliziert, ohne durch 5 cm² zu teilen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-005",
@@ -173,14 +227,25 @@
           "text": "Alkohol im Wasser erhöht die Oberflächenspannung des Wassers",
           "korrekt": false,
           "erklaerung": "Verunreinigungen wie Alkohol oder Tenside senken die Oberflächenspannung."
+        },
+        {
+          "text": "Tenside erhöhen die Oberflächenspannung",
+          "korrekt": false,
+          "erklaerung": "Tenside setzen die Oberflächenspannung herab."
+        },
+        {
+          "text": "Wasser benetzt fettige Flächen besonders gut",
+          "korrekt": false,
+          "erklaerung": "Fettige Flächen werden von Wasser schlecht benetzt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 23–25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-006",
@@ -207,14 +272,25 @@
           "text": "Sie bleibt gleich",
           "korrekt": false,
           "erklaerung": "Die Steighöhe hängt vom Radius der Kapillare ab."
+        },
+        {
+          "text": "Sie sinkt auf ein Viertel",
+          "korrekt": false,
+          "erklaerung": "Die Steighöhe ist umgekehrt proportional zum Radius: halber Radius, doppelte Höhe."
+        },
+        {
+          "text": "Sie verachtfacht sich",
+          "korrekt": false,
+          "erklaerung": "Die Steighöhe ist umgekehrt proportional zum Radius, sie verdoppelt sich."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-007",
@@ -241,14 +317,25 @@
           "text": "1 m/s",
           "korrekt": false,
           "erklaerung": "Fehler: Bei kleinerem Querschnitt muss das Wasser schneller fließen."
+        },
+        {
+          "text": "2 m/s",
+          "korrekt": false,
+          "erklaerung": "Der Querschnitt sinkt auf ein Viertel, die Geschwindigkeit steigt auf das Vierfache."
+        },
+        {
+          "text": "8 m/s",
+          "korrekt": false,
+          "erklaerung": "v₂ = 1 m/s × 4 cm² : 1 cm² = 4 m/s."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-008",
@@ -275,14 +362,20 @@
           "text": "Er wird negativ",
           "korrekt": false,
           "erklaerung": "Er sinkt, wird aber nicht automatisch negativ."
+        },
+        {
+          "text": "Er verdoppelt sich",
+          "korrekt": false,
+          "erklaerung": "Wo die Strömung schneller wird, sinkt der statische Druck."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 38",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-009",
@@ -309,14 +402,25 @@
           "text": "8-fach",
           "korrekt": false,
           "erklaerung": "Das wäre r³, im Gesetz steht r⁴."
+        },
+        {
+          "text": "32-fach",
+          "korrekt": false,
+          "erklaerung": "Der Druckabfall wächst mit 1/r⁴: 2⁴ = 16."
+        },
+        {
+          "text": "64-fach",
+          "korrekt": false,
+          "erklaerung": "Der Druckabfall wächst mit 1/r⁴: 2⁴ = 16."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 44",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-010",
@@ -343,14 +447,25 @@
           "text": "Erwärmen bei konstanter Temperatur",
           "korrekt": false,
           "erklaerung": "Beim Erwärmen steigt die Temperatur gerade an."
+        },
+        {
+          "text": "Erwärmen bei konstanter Dichte",
+          "korrekt": false,
+          "erklaerung": "Im offenen Kochtopf bleibt der Druck konstant."
+        },
+        {
+          "text": "Erwärmen im luftleeren Raum",
+          "korrekt": false,
+          "erklaerung": "Ein normaler Kochtopf steht unter Umgebungsdruck."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 48–49",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-011",
@@ -377,14 +492,25 @@
           "text": "Verdampfen braucht etwa so viel Energie wie 1 °C Erwärmung",
           "korrekt": false,
           "erklaerung": "Es braucht knapp 540-mal so viel Energie (2256 kJ/kg)."
+        },
+        {
+          "text": "Beim Verdampfen steigt die Temperatur des Wassers weiter an",
+          "korrekt": false,
+          "erklaerung": "Beim Verdampfen bleibt die Temperatur konstant."
+        },
+        {
+          "text": "Aus 1 l Wasser entsteht rund 1 l Dampf",
+          "korrekt": false,
+          "erklaerung": "Aus 1 l Wasser entstehen rund 1672 l Dampf."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 53–56",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-012",
@@ -411,14 +537,30 @@
           "text": "209 kJ",
           "korrekt": false,
           "erklaerung": "Fehler: nur die Erwärmung von 0 °C auf 100 °C gerechnet (c · m · ΔT)."
+        },
+        {
+          "text": "1,128 kJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 0,5 kg × 2256 kJ/kg = 1128 kJ."
+        },
+        {
+          "text": "11 280 kJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 0,5 kg × 2256 kJ/kg = 1128 kJ."
+        },
+        {
+          "text": "1337 kJ",
+          "korrekt": false,
+          "erklaerung": "Das Wasser siedet bereits; zusätzliches Erwärmen (209 kJ) ist nicht nötig."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 55, 58",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-013",
@@ -445,14 +587,30 @@
           "text": "Der Luftdruck im Ballon verhindert jede Erwärmung des Wassers",
           "korrekt": false,
           "erklaerung": "Das Wasser erwärmt sich durchaus, aber nur bis zur Siedetemperatur."
+        },
+        {
+          "text": "Die Gummihülle ist hitzebeständig bis weit über 500 °C",
+          "korrekt": false,
+          "erklaerung": "Die Hülle hält nur, weil das Wasser sie auf höchstens 100 °C hält."
+        },
+        {
+          "text": "Das Wasser gefriert durch die Hitze an der Hülle sofort",
+          "korrekt": false,
+          "erklaerung": "Hitze lässt Wasser nicht gefrieren; es hält die Temperatur bei höchstens 100 °C."
+        },
+        {
+          "text": "Der Grill erzeugt unter dem Ballon ein Vakuum ohne Wärme",
+          "korrekt": false,
+          "erklaerung": "Der Grill gibt Wärme ab; das Wasser nimmt sie auf und begrenzt die Temperatur."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 54",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-014",
@@ -479,14 +637,25 @@
           "text": "Der kritische Punkt von Wasser liegt bei etwa 100 °C",
           "korrekt": false,
           "erklaerung": "Er liegt bei rund 374 °C."
+        },
+        {
+          "text": "Am Tripelpunkt ist Wasser nur gasförmig",
+          "korrekt": false,
+          "erklaerung": "Am Tripelpunkt koexistieren Eis, Wasser und Dampf."
+        },
+        {
+          "text": "Am kritischen Punkt gefriert Wasser schlagartig",
+          "korrekt": false,
+          "erklaerung": "Am kritischen Punkt sind Flüssigkeit und Dampf nicht mehr unterscheidbar."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 61–62",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-015",
@@ -513,14 +682,30 @@
           "text": "Verdunsten ist der Übergang von Dampf zu Flüssigkeit",
           "korrekt": false,
           "erklaerung": "Das wäre Kondensation; Verdunsten führt von flüssig zu gasförmig."
+        },
+        {
+          "text": "Verdunsten braucht im Gegensatz zum Verdampfen keine Energie",
+          "korrekt": false,
+          "erklaerung": "Auch Verdunsten braucht Energie, deshalb kühlt es."
+        },
+        {
+          "text": "Verdunsten ist der Übergang von Eis direkt zu Dampf",
+          "korrekt": false,
+          "erklaerung": "Das ist Sublimation."
+        },
+        {
+          "text": "Verdunsten findet nur in geschlossenen Gefäßen statt",
+          "korrekt": false,
+          "erklaerung": "Verdunsten findet an jeder freien Oberfläche statt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 64",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-016",
@@ -547,14 +732,30 @@
           "text": "Der Dampfdruck des Wassers ist dort deutlich höher",
           "korrekt": false,
           "erklaerung": "Der Dampfdruck hängt von der Temperatur ab; niedriger ist der Umgebungsdruck."
+        },
+        {
+          "text": "Im Gebirge enthält das Wasser mehr gelösten Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Grund ist der niedrigere Luftdruck, bei dem Wasser schon unter 100 °C siedet."
+        },
+        {
+          "text": "Die Herdplatten liefern dort weniger elektrische Leistung",
+          "korrekt": false,
+          "erklaerung": "Die Leistung ist gleich; das Wasser siedet bei niedrigerer Temperatur."
+        },
+        {
+          "text": "Wasser kann im Hochgebirge überhaupt nicht zum Sieden kommen",
+          "korrekt": false,
+          "erklaerung": "Wasser siedet dort, nur bei niedrigerer Temperatur."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 71–72",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-017",
@@ -581,14 +782,25 @@
           "text": "0,5 %",
           "korrekt": false,
           "erklaerung": "Fehler: 0,5 direkt als Prozentwert gelesen."
+        },
+        {
+          "text": "100 %",
+          "korrekt": false,
+          "erklaerung": "1150 Pa : 2300 Pa = 0,5, also 50 %."
+        },
+        {
+          "text": "25 %",
+          "korrekt": false,
+          "erklaerung": "1150 Pa : 2300 Pa = 50 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 73",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-018",
@@ -620,14 +832,25 @@
           "text": "Bevorzugt bei niedriger Luftfeuchtigkeit",
           "korrekt": false,
           "erklaerung": "Hohe Luftfeuchtigkeit begünstigt die Taubildung."
+        },
+        {
+          "text": "Auf heißen, trockenen Oberflächen in der Sonne",
+          "korrekt": false,
+          "erklaerung": "Tau bildet sich auf Flächen, die kälter als der Taupunkt der Luft sind."
+        },
+        {
+          "text": "Bevorzugt in sehr trockener Wüstenluft am Mittag",
+          "korrekt": false,
+          "erklaerung": "Für Tau muss die Luft an einer kalten Fläche unter den Taupunkt abkühlen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 76",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v06-019",
@@ -654,14 +877,30 @@
           "text": "bei 640 m",
           "korrekt": false,
           "erklaerung": "Fehler: mit 0,8 multipliziert statt durch 0,8 geteilt."
+        },
+        {
+          "text": "bei 2500 m",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 20 °C statt mit der Differenz von 8 K gerechnet: 8 × 125 m = 1000 m."
+        },
+        {
+          "text": "bei 1500 m",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit dem Taupunkt statt mit der Differenz gerechnet: 8 × 125 m = 1000 m."
+        },
+        {
+          "text": "bei 100 m",
+          "korrekt": false,
+          "erklaerung": "8 K × 125 m/K = 1000 m."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 79",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

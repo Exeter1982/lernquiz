@@ -32,14 +32,25 @@
           "text": "Die Rotationsenergie von Rädern zählt zur inneren Energie",
           "korrekt": false,
           "erklaerung": "Sie ist eine makroskopische Energie, keine innere Energie."
+        },
+        {
+          "text": "Energie kann aus dem Nichts erzeugt werden",
+          "korrekt": false,
+          "erklaerung": "Energie kann nicht erzeugt, nur umgewandelt werden."
+        },
+        {
+          "text": "Energie geht bei jeder Umwandlung vollständig verloren",
+          "korrekt": false,
+          "erklaerung": "Energie bleibt erhalten, sie wird nur umgewandelt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folien 6–8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-002",
@@ -76,14 +87,25 @@
           "text": "Uran",
           "korrekt": false,
           "erklaerung": "Kernbrennstoff, ein Primärenergieträger."
+        },
+        {
+          "text": "Steinkohle",
+          "korrekt": false,
+          "erklaerung": "Steinkohle kommt so in der Natur vor und ist ein Primärenergieträger."
+        },
+        {
+          "text": "Sonnenstrahlung",
+          "korrekt": false,
+          "erklaerung": "Sonnenstrahlung ist ein Primärenergieträger."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-003",
@@ -110,14 +132,30 @@
           "text": "8 kJ",
           "korrekt": false,
           "erklaerung": "Fehler: MJ und kJ verwechselt."
+        },
+        {
+          "text": "0,8 MJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 0,5 kg × 16 MJ/kg = 8 MJ."
+        },
+        {
+          "text": "80 MJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 0,5 kg × 16 MJ/kg = 8 MJ."
+        },
+        {
+          "text": "4 MJ",
+          "korrekt": false,
+          "erklaerung": "0,5 kg × 16 MJ/kg = 8 MJ."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 10, 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-004",
@@ -144,14 +182,30 @@
           "text": "200 N und 2 m",
           "korrekt": false,
           "erklaerung": "Fehler: Die Zugkraft sinkt beim Flaschenzug auf ein Viertel."
+        },
+        {
+          "text": "50 N und 0,125 m",
+          "korrekt": false,
+          "erklaerung": "Die Kraft sinkt auf ein Viertel, der Weg wird dafür viermal so lang: 2 m."
+        },
+        {
+          "text": "800 N und 2 m",
+          "korrekt": false,
+          "erklaerung": "Der Flaschenzug verringert die Kraft auf 50 N, er erhöht sie nicht."
+        },
+        {
+          "text": "100 N und 1 m",
+          "korrekt": false,
+          "erklaerung": "Das gilt für 2 Rollen; bei 4 Rollen sind es 50 N und 2 m."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-005",
@@ -178,14 +232,30 @@
           "text": "50 000 J",
           "korrekt": false,
           "erklaerung": "Fehler: Druck durch das Volumen geteilt."
+        },
+        {
+          "text": "2 J",
+          "korrekt": false,
+          "erklaerung": "2 l = 0,002 m³; 100 000 Pa × 0,002 m³ = 200 J."
+        },
+        {
+          "text": "20 J",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 100 000 Pa × 0,002 m³ = 200 J."
+        },
+        {
+          "text": "2000 J",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 100 000 Pa × 0,002 m³ = 200 J."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-006",
@@ -212,14 +282,30 @@
           "text": "0,1 kJ",
           "korrekt": false,
           "erklaerung": "Fehler: 0,1 kWh mit 0,1 kJ verwechselt."
+        },
+        {
+          "text": "36 kJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 2000 W × 180 s = 360 kJ."
+        },
+        {
+          "text": "3600 kJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 2000 W × 180 s = 360 kJ."
+        },
+        {
+          "text": "120 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde nur mit 60 s gerechnet; 3 Minuten sind 180 s."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-007",
@@ -246,14 +332,25 @@
           "text": "Geschlossen: Das Volumen des Systems ist stets konstant",
           "korrekt": false,
           "erklaerung": "Konstant ist die Stoffmenge; das Volumen kann sich ändern."
+        },
+        {
+          "text": "Isoliert: Nur Energie überquert die Grenze",
+          "korrekt": false,
+          "erklaerung": "Beim isolierten System überquert weder Energie noch Materie die Grenze."
+        },
+        {
+          "text": "Offen: Weder Materie noch Energie überquert die Grenze",
+          "korrekt": false,
+          "erklaerung": "Beim offenen System überqueren Materie und Energie die Grenze."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-008",
@@ -314,14 +411,25 @@
           "text": "Sie bleibt gleich",
           "korrekt": false,
           "erklaerung": "Das gilt nur für isolierte Systeme ohne Energieaustausch."
+        },
+        {
+          "text": "Sie sinkt um 300 J",
+          "korrekt": false,
+          "erklaerung": "Wärme und Arbeit werden zugeführt, beide erhöhen die innere Energie: +700 J."
+        },
+        {
+          "text": "Sie sinkt um 700 J",
+          "korrekt": false,
+          "erklaerung": "Zugeführte Energie erhöht die innere Energie."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-010",
@@ -348,14 +456,30 @@
           "text": "Das Produkt aus Druck und Temperatur eines Systems",
           "korrekt": false,
           "erklaerung": "In H = U + p · V steht das Volumen, nicht die Temperatur."
+        },
+        {
+          "text": "Die Energie, die bei 0 K in einem System übrig bleibt",
+          "korrekt": false,
+          "erklaerung": "Enthalpie ist innere Energie plus Volumenänderungsarbeit (H = U + p · V)."
+        },
+        {
+          "text": "Der Anteil der Wärme, der nicht in Arbeit umwandelbar ist",
+          "korrekt": false,
+          "erklaerung": "Enthalpie ist die Summe aus innerer Energie und p · V."
+        },
+        {
+          "text": "Die Summe aus kinetischer und potenzieller Energie eines Körpers",
+          "korrekt": false,
+          "erklaerung": "Das ist mechanische Energie; Enthalpie ist H = U + p · V."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-011",
@@ -382,14 +506,25 @@
           "text": "Die Energie eines abgeschlossenen Systems ist konstant",
           "korrekt": false,
           "erklaerung": "Das ist der erste Hauptsatz, nicht der zweite."
+        },
+        {
+          "text": "Wärme fließt von selbst vom kalten zum warmen Körper",
+          "korrekt": false,
+          "erklaerung": "Von selbst fließt Wärme nur vom warmen zum kalten Körper."
+        },
+        {
+          "text": "Wärme lässt sich vollständig in Arbeit umwandeln",
+          "korrekt": false,
+          "erklaerung": "Nach dem zweiten Hauptsatz ist das nicht möglich."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 42",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-012",
@@ -416,14 +551,25 @@
           "text": "Isotherm: Das Gas kühlt sich bei Ausdehnung stark ab",
           "korrekt": false,
           "erklaerung": "Bei isothermen Prozessen bleibt die Temperatur gleich."
+        },
+        {
+          "text": "Isotherm: Die Temperatur ändert sich stark",
+          "korrekt": false,
+          "erklaerung": "Isotherm heißt bei gleichbleibender Temperatur."
+        },
+        {
+          "text": "Adiabatisch: Wärme wird ständig mit der Umgebung getauscht",
+          "korrekt": false,
+          "erklaerung": "Adiabatisch heißt ohne Wärmeaustausch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 47, 50",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-013",
@@ -450,14 +596,30 @@
           "text": "etwa 250 %",
           "korrekt": false,
           "erklaerung": "Fehler: Kehrwert berechnet; das wäre die Leistungszahl."
+        },
+        {
+          "text": "etwa 12 %",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit Celsius gerechnet; nötig sind Kelvin: 1 − 300 K : 500 K = 40 %."
+        },
+        {
+          "text": "etwa 67 %",
+          "korrekt": false,
+          "erklaerung": "η = 1 − T_kalt : T_warm = 1 − 300 : 500 = 40 %."
+        },
+        {
+          "text": "etwa 100 %",
+          "korrekt": false,
+          "erklaerung": "Kein Carnot-Prozess erreicht 100 %; hier sind es 40 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 52",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-014",
@@ -484,14 +646,25 @@
           "text": "220 %",
           "korrekt": false,
           "erklaerung": "Fehler: Wirkungsgrade addiert; es gilt stets η < 1."
+        },
+        {
+          "text": "etwa 81 %",
+          "korrekt": false,
+          "erklaerung": "Der Kraftwerkswirkungsgrad von 0,4 fehlt: 0,4 × 0,9 × 0,9 ≈ 32 %."
+        },
+        {
+          "text": "etwa 90 %",
+          "korrekt": false,
+          "erklaerung": "Die Wirkungsgrade werden multipliziert: 0,4 × 0,9 × 0,9 ≈ 32 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 54",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-015",
@@ -518,14 +691,20 @@
           "text": "Beleuchtung",
           "korrekt": false,
           "erklaerung": "7,9 %."
+        },
+        {
+          "text": "Mechanische Energie",
+          "korrekt": false,
+          "erklaerung": "Den größten Anteil hatte 2023 die sonstige Prozesswärme."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 70",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-016",
@@ -552,14 +731,25 @@
           "text": "etwa 1,09",
           "korrekt": false,
           "erklaerung": "Fehler: nur T_H / T_L berechnet."
+        },
+        {
+          "text": "etwa 10,7",
+          "korrekt": false,
+          "erklaerung": "Das ist die Leistungszahl als Kältemaschine (268 K : 25 K); für die Wärmepumpe gilt 293 K : 25 K."
+        },
+        {
+          "text": "etwa 1,25",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit Celsius gerechnet; nötig ist 293 K : 25 K ≈ 11,7."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 76–77",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-017",
@@ -586,14 +776,20 @@
           "text": "Sie wird negativ",
           "korrekt": false,
           "erklaerung": "ε = 1 / (1 − T_L / T_H) bleibt positiv, solange T_H > T_L."
+        },
+        {
+          "text": "Sie wird unendlich groß",
+          "korrekt": false,
+          "erklaerung": "Unendlich groß würde sie bei der Differenz null; größere Differenz heißt kleinere Leistungszahl."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 87",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-018",
@@ -620,14 +816,30 @@
           "text": "So entsteht ein isoliertes System",
           "korrekt": false,
           "erklaerung": "Wärme wird mit der Umgebung ausgetauscht; das System ist nicht isoliert."
+        },
+        {
+          "text": "So kann auf einen Verdichter verzichtet werden",
+          "korrekt": false,
+          "erklaerung": "Der Verdichter ist nötig; Phasenübergänge erlauben große Energiemengen."
+        },
+        {
+          "text": "So bleibt die Temperatur überall im Kreislauf gleich",
+          "korrekt": false,
+          "erklaerung": "Im Kreislauf gibt es eine kalte und eine warme Seite."
+        },
+        {
+          "text": "So wird das Kältemittel chemisch zu Wasser umgewandelt",
+          "korrekt": false,
+          "erklaerung": "Das Kältemittel wechselt nur den Aggregatzustand, es reagiert nicht chemisch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 80",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v05-019",
@@ -664,14 +876,25 @@
           "text": "Niedrige Wärmeleitfähigkeit",
           "korrekt": false,
           "erklaerung": "Gefordert ist eine hohe Wärmeleitfähigkeit."
+        },
+        {
+          "text": "Hohes Treibhauspotenzial",
+          "korrekt": false,
+          "erklaerung": "Ein Kältemittel sollte möglichst wenig zum Treibhauseffekt beitragen."
+        },
+        {
+          "text": "Leicht entzündlich und giftig",
+          "korrekt": false,
+          "erklaerung": "Ideal ist ein ungefährliches Kältemittel."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 82",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

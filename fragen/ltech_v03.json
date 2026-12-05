@@ -32,14 +32,30 @@
           "text": "293,15 K",
           "korrekt": false,
           "erklaerung": "Das ist die Anfangstemperatur 20 °C in Kelvin, nicht die Differenz."
+        },
+        {
+          "text": "−55 K",
+          "korrekt": false,
+          "erklaerung": "Die Temperatur steigt, die Differenz ist positiv: 75 − 20 = 55 K."
+        },
+        {
+          "text": "95 K",
+          "korrekt": false,
+          "erklaerung": "Hier wurden die Temperaturen addiert statt subtrahiert."
+        },
+        {
+          "text": "273,15 K",
+          "korrekt": false,
+          "erklaerung": "273,15 K entspricht 0 °C; eine Differenz von 55 °C entspricht 55 K."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-002",
@@ -66,14 +82,25 @@
           "text": "313,15 °F",
           "korrekt": false,
           "erklaerung": "Fehler: mit der Umrechnung in Kelvin verwechselt."
+        },
+        {
+          "text": "4,4 °F",
+          "korrekt": false,
+          "erklaerung": "Hier wurde in die falsche Richtung umgerechnet: (40 − 32) : 1,8."
+        },
+        {
+          "text": "40 °F",
+          "korrekt": false,
+          "erklaerung": "Celsius und Fahrenheit stimmen nur bei −40 überein; 40 °C sind 40 × 1,8 + 32 = 104 °F."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-003",
@@ -100,14 +127,25 @@
           "text": "Volumen",
           "korrekt": false,
           "erklaerung": "Systeme im Gleichgewicht können unterschiedliche Volumina haben."
+        },
+        {
+          "text": "Dichte",
+          "korrekt": false,
+          "erklaerung": "Nach dem nullten Hauptsatz stimmt die Temperatur überein."
+        },
+        {
+          "text": "Innere Energie",
+          "korrekt": false,
+          "erklaerung": "Die innere Energie hängt von der Stoffmenge ab; gleich ist die Temperatur."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-004",
@@ -134,14 +172,25 @@
           "text": "Widerstandsthermometer – Thermoelektrizität",
           "korrekt": false,
           "erklaerung": "Widerstandsthermometer nutzen die temperaturabhängige Leitfähigkeit, z. B. von Platin."
+        },
+        {
+          "text": "Flüssigkeitsthermometer – Schwarzkörperstrahlung",
+          "korrekt": false,
+          "erklaerung": "Flüssigkeitsthermometer beruhen auf thermischer Expansion."
+        },
+        {
+          "text": "Pyrometer – thermische Expansion",
+          "korrekt": false,
+          "erklaerung": "Das Pyrometer misst berührungslos über die Wärmestrahlung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-005",
@@ -168,14 +217,30 @@
           "text": "2,31 m",
           "korrekt": false,
           "erklaerung": "Fehler: 10⁻³ statt 10⁻⁶ für den Koeffizienten verwendet."
+        },
+        {
+          "text": "0,924 mm",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 20 K statt mit 50 K gerechnet."
+        },
+        {
+          "text": "1,16 mm",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 1 m statt 2 m Länge gerechnet."
+        },
+        {
+          "text": "23,1 mm",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 23,1 · 10⁻⁶ K⁻¹ × 2,0 m × 50 K = 2,31 mm."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-006",
@@ -202,14 +267,25 @@
           "text": "Wasser dehnt sich bei jeder Erwärmung aus, auch knapp über 0 °C",
           "korrekt": false,
           "erklaerung": "Bei 0 °C ist der Ausdehnungskoeffizient negativ (−0,068 · 10⁻³ K⁻¹): Bis 4 °C zieht sich Wasser beim Erwärmen zusammen."
+        },
+        {
+          "text": "Eis sinkt in Wasser zu Boden",
+          "korrekt": false,
+          "erklaerung": "Eis hat eine geringere Dichte und schwimmt oben."
+        },
+        {
+          "text": "Wasser hat bei 0 °C seine größte Dichte",
+          "korrekt": false,
+          "erklaerung": "Die größte Dichte hat Wasser bei 4 °C."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 12, 15–16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-007",
@@ -236,14 +312,30 @@
           "text": "2 000 000 Pa",
           "korrekt": false,
           "erklaerung": "Fehler: 25 cm² wie 25 mm² (0,000025 m²) behandelt."
+        },
+        {
+          "text": "1 250 Pa",
+          "korrekt": false,
+          "erklaerung": "Hier wurde multipliziert statt dividiert: p = F : A."
+        },
+        {
+          "text": "0,5 Pa",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Fläche durch die Kraft geteilt; zudem muss in m² umgerechnet werden."
+        },
+        {
+          "text": "2 000 Pa",
+          "korrekt": false,
+          "erklaerung": "Fehler bei der Umrechnung: 25 cm² = 0,0025 m², also 50 N : 0,0025 m² = 20 000 Pa."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-008",
@@ -275,14 +367,25 @@
           "text": "Die Teilchen haben eine bevorzugte Bewegungsrichtung",
           "korrekt": false,
           "erklaerung": "Ohne äußere Kräfte gibt es weder eine bevorzugte Position noch eine bevorzugte Richtung."
+        },
+        {
+          "text": "Die Teilchen sind fest an ihre Plätze gebunden",
+          "korrekt": false,
+          "erklaerung": "Gasteilchen bewegen sich frei."
+        },
+        {
+          "text": "Die Stöße der Teilchen sind unelastisch",
+          "korrekt": false,
+          "erklaerung": "Im idealen Gas sind die Stöße elastisch."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-009",
@@ -309,14 +412,25 @@
           "text": "24,1 m³",
           "korrekt": false,
           "erklaerung": "Fehler: Liter und m³ verwechselt; das Ergebnis ist 0,0241 m³."
+        },
+        {
+          "text": "22,4 l",
+          "korrekt": false,
+          "erklaerung": "22,4 l gilt bei 0 °C; bei 20 °C sind es 24,1 l."
+        },
+        {
+          "text": "0,0241 l",
+          "korrekt": false,
+          "erklaerung": "Fehler bei der Umrechnung: 0,0241 m³ sind 24,1 l."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-010",
@@ -343,14 +457,25 @@
           "text": "Boyle-Mariotte: Bei konstantem Druck ist V proportional zu T",
           "korrekt": false,
           "erklaerung": "Das ist das Gesetz von Gay-Lussac."
+        },
+        {
+          "text": "Gay-Lussac: Bei konstantem Druck ist V proportional zu 1/T",
+          "korrekt": false,
+          "erklaerung": "Nach Gay-Lussac ist V proportional zu T."
+        },
+        {
+          "text": "Boyle-Mariotte: Bei konstanter Temperatur ist p proportional zu V",
+          "korrekt": false,
+          "erklaerung": "Nach Boyle-Mariotte ist p umgekehrt proportional zu V."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-011",
@@ -377,14 +502,25 @@
           "text": "3,0 l",
           "korrekt": false,
           "erklaerung": "Fehler: Bei konstantem Druck ändert sich das Volumen mit der Temperatur."
+        },
+        {
+          "text": "0,64 l",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit Celsius gerechnet und das Verhältnis vertauscht; richtig ist 3,0 l × 400 K : 300 K."
+        },
+        {
+          "text": "6,0 l",
+          "korrekt": false,
+          "erklaerung": "Das Volumen verdoppelt sich nicht; maßgeblich ist das Verhältnis 400 K : 300 K."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-012",
@@ -411,14 +547,30 @@
           "text": "rund 8,4 kJ",
           "korrekt": false,
           "erklaerung": "Fehler: Temperaturdifferenz vergessen."
+        },
+        {
+          "text": "rund 167 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 20 K statt mit 60 K gerechnet."
+        },
+        {
+          "text": "rund 502 J",
+          "korrekt": false,
+          "erklaerung": "Einheit falsch: 2 × 4182 × 60 = 501 840 J, also rund 502 kJ."
+        },
+        {
+          "text": "rund 1 004 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde die Masse doppelt berücksichtigt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-013",
@@ -445,14 +597,30 @@
           "text": "Energie, um 1 g Eis vollständig zu schmelzen",
           "korrekt": false,
           "erklaerung": "Das wäre eine Schmelzwärme, nicht die Kalorie."
+        },
+        {
+          "text": "Energie, um 1 l Wasser um 10 °C zu erwärmen",
+          "korrekt": false,
+          "erklaerung": "Eine Kalorie bezieht sich auf 1 g Wasser und 1 °C."
+        },
+        {
+          "text": "Energie, um 1 g Fett vollständig zu verbrennen",
+          "korrekt": false,
+          "erklaerung": "Die Kalorie ist über das Erwärmen von 1 g Wasser um 1 °C definiert."
+        },
+        {
+          "text": "Energie, um 1 g Wasser vollständig zu verdampfen",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist das Erwärmen von 1 g Wasser um 1 °C, nicht das Verdampfen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 34",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-014",
@@ -479,14 +647,30 @@
           "text": "Bei konstantem Volumen wird Wärme in Arbeit umgewandelt",
           "korrekt": false,
           "erklaerung": "Ohne Volumenänderung wird keine Volumenänderungsarbeit verrichtet."
+        },
+        {
+          "text": "Bei konstantem Druck sinkt die Temperatur des Gases",
+          "korrekt": false,
+          "erklaerung": "Der Grund ist die Volumenänderungsarbeit, die bei konstantem Druck zusätzlich nötig ist."
+        },
+        {
+          "text": "Bei konstantem Volumen wird Volumenänderungsarbeit verrichtet",
+          "korrekt": false,
+          "erklaerung": "Bei konstantem Volumen wird gerade keine Volumenänderungsarbeit verrichtet."
+        },
+        {
+          "text": "Bei konstantem Druck wird die Masse des Gases größer",
+          "korrekt": false,
+          "erklaerung": "Die Masse ändert sich nicht; zusätzlich wird Volumenänderungsarbeit verrichtet."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-015",
@@ -513,14 +697,30 @@
           "text": "60 °C",
           "korrekt": false,
           "erklaerung": "Fehler: nur die Differenz 80 °C − 20 °C berechnet."
+        },
+        {
+          "text": "100 °C",
+          "korrekt": false,
+          "erklaerung": "Temperaturen werden nicht addiert, sondern nach den Massen gemittelt."
+        },
+        {
+          "text": "70 °C",
+          "korrekt": false,
+          "erklaerung": "(3 × 80 + 1 × 20) : 4 = 65 °C."
+        },
+        {
+          "text": "80 °C",
+          "korrekt": false,
+          "erklaerung": "Das kalte Wasser kühlt die Mischung ab: (3 × 80 + 1 × 20) : 4 = 65 °C."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 37",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-016",
@@ -557,14 +757,25 @@
           "text": "innere Energie",
           "korrekt": false,
           "erklaerung": "Extensiv: hängt von der Stoffmenge ab."
+        },
+        {
+          "text": "Stoffmenge",
+          "korrekt": false,
+          "erklaerung": "Die Stoffmenge ist extensiv."
+        },
+        {
+          "text": "Wärmekapazität",
+          "korrekt": false,
+          "erklaerung": "Die Wärmekapazität eines Körpers wächst mit seiner Masse, sie ist extensiv."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 40",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v03-017",
@@ -591,14 +802,30 @@
           "text": "Das Produkt aus Temperatur und Masse eines Systems",
           "korrekt": false,
           "erklaerung": "Keine Definition von Wärme; ΔQ = c · m · ΔT braucht c und eine Temperaturänderung."
+        },
+        {
+          "text": "Die Temperatur eines Körpers, gemessen in Kelvin",
+          "korrekt": false,
+          "erklaerung": "Temperatur ist eine Zustandsgröße; Wärme ist übertragene Energie."
+        },
+        {
+          "text": "Die Energie, die ein Körper durch seine Lage im Schwerefeld besitzt",
+          "korrekt": false,
+          "erklaerung": "Das ist potenzielle Energie, keine Wärme."
+        },
+        {
+          "text": "Die Bewegungsenergie eines Körpers bei konstanter Geschwindigkeit",
+          "korrekt": false,
+          "erklaerung": "Das ist kinetische Energie, keine Wärme."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 42",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

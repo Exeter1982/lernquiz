@@ -37,14 +37,25 @@
           "text": "Landwirtschaftliche Erzeugung",
           "korrekt": false,
           "erklaerung": "Wird nicht genannt; Haushaltstechnik dient der Versorgung von Personen im Privathaushalt und in Dienstleistungsbetrieben personaler Versorgung."
+        },
+        {
+          "text": "Arzneimittelherstellung",
+          "korrekt": false,
+          "erklaerung": "Die Herstellung von Arzneimitteln ist Verfahrenstechnik, keine Haushaltstechnik."
+        },
+        {
+          "text": "Automobilbau",
+          "korrekt": false,
+          "erklaerung": "Der Automobilbau gehört nicht zur Haushaltstechnik."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-002",
@@ -71,14 +82,30 @@
           "text": "Stoffe ohne jede Veränderung lagern und transportieren",
           "korrekt": false,
           "erklaerung": "Gerade die Veränderung (Stoffwandlung) ist der Kern der Verfahrenstechnik."
+        },
+        {
+          "text": "Lebensmittel im Privathaushalt möglichst schonend und schnell zubereiten",
+          "korrekt": false,
+          "erklaerung": "Das ist Haushaltstechnik; Verfahrenstechnik verändert Stoffe im industriellen Maßstab."
+        },
+        {
+          "text": "Maschinen ausschließlich für die Landwirtschaft konstruieren",
+          "korrekt": false,
+          "erklaerung": "Verfahrenstechnik verändert Struktur oder Eigenschaften von Stoffen im industriellen Maßstab."
+        },
+        {
+          "text": "Gebäude mit möglichst wenig Energie beheizen, kühlen und belüften",
+          "korrekt": false,
+          "erklaerung": "Das ist Gebäudetechnik, nicht Verfahrenstechnik."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-003",
@@ -105,14 +132,25 @@
           "text": "wirtschaftlich",
           "korrekt": false,
           "erklaerung": "Diese Gliederung nennt die Folie nicht."
+        },
+        {
+          "text": "entwicklungsgeschichtlich",
+          "korrekt": false,
+          "erklaerung": "Hochdruck-, Tieftemperatur- und Vakuumtechnik unterscheiden sich nach den Apparaten."
+        },
+        {
+          "text": "standortbezogen",
+          "korrekt": false,
+          "erklaerung": "Die Gliederung nach Druck- und Temperaturbereichen ist apparatetechnisch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-004",
@@ -139,14 +177,30 @@
           "text": "Mechanisierung, Elektrifizierung, Digitalisierung, Elektronisierung",
           "korrekt": false,
           "erklaerung": "Die Digitalisierung (komplexe Regelung und Steuerung) folgt erst auf die Elektronisierung."
+        },
+        {
+          "text": "Elektrifizierung, Mechanisierung, Elektronisierung, Digitalisierung",
+          "korrekt": false,
+          "erklaerung": "Am Anfang stand die Mechanisierung, danach kam die Elektrifizierung."
+        },
+        {
+          "text": "Digitalisierung, Elektronisierung, Elektrifizierung, Mechanisierung",
+          "korrekt": false,
+          "erklaerung": "Umgekehrte Reihenfolge: Es begann mit der Mechanisierung und endet bei der Digitalisierung."
+        },
+        {
+          "text": "Mechanisierung, Digitalisierung, Elektrifizierung, Elektronisierung",
+          "korrekt": false,
+          "erklaerung": "Die Digitalisierung ist die jüngste Stufe, nicht die zweite."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-005",
@@ -173,14 +227,25 @@
           "text": "Hölzerne Eisschränke verschwanden schon in den 1930er Jahren",
           "korrekt": false,
           "erklaerung": "Sie wurden bis in die 1950er Jahre weiter verwendet."
+        },
+        {
+          "text": "Mikrowellengeräte gab es schon um 1900 in vielen Haushalten",
+          "korrekt": false,
+          "erklaerung": "Mikrowellengeräte kamen erst Jahrzehnte später in die Haushalte."
+        },
+        {
+          "text": "Kühlschränke verbreiteten sich erst nach dem Jahr 2000",
+          "korrekt": false,
+          "erklaerung": "Kühlschränke verbreiteten sich ab den 1930er Jahren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-006",
@@ -207,14 +272,30 @@
           "text": "Es ist eine Funktionskeramik aus dem Jahr 1989",
           "korrekt": false,
           "erklaerung": "Das beschreibt Silargan."
+        },
+        {
+          "text": "Es ist ein Metall, das Kochgeschirr besonders schwer macht",
+          "korrekt": false,
+          "erklaerung": "PTFE ist ein Kunststoff, kein Metall."
+        },
+        {
+          "text": "Es wurde 1990 als Ersatz für Gusseisen erfunden",
+          "korrekt": false,
+          "erklaerung": "Teflon wurde 1938 entdeckt."
+        },
+        {
+          "text": "Es ist ein Naturstoff aus dem Harz tropischer Bäume",
+          "korrekt": false,
+          "erklaerung": "PTFE ist ein synthetischer Kunststoff."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-007",
@@ -241,14 +322,30 @@
           "text": "Sie kommt ohne Einheit aus, eine Zahl genügt",
           "korrekt": false,
           "erklaerung": "Eine physikalische Größe besteht immer aus Zahl und Einheit."
+        },
+        {
+          "text": "Sie beruht allein auf dem Urteil der beobachtenden Person",
+          "korrekt": false,
+          "erklaerung": "Eine Messung vergleicht quantitativ mit einer Einheit."
+        },
+        {
+          "text": "Sie ist nur mit elektronischen Messgeräten möglich",
+          "korrekt": false,
+          "erklaerung": "Auch ein Lineal misst; entscheidend ist der Vergleich mit einer Einheit."
+        },
+        {
+          "text": "Sie liefert immer genau einen Wert ohne Messabweichung",
+          "korrekt": false,
+          "erklaerung": "Jede Messung hat Messabweichungen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 38",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-008",
@@ -275,14 +372,25 @@
           "text": "Temperatur",
           "korrekt": false,
           "erklaerung": "Temperatur ist laut Folie ein Skalar."
+        },
+        {
+          "text": "Masse",
+          "korrekt": false,
+          "erklaerung": "Die Masse hat keine Richtung, sie ist ein Skalar."
+        },
+        {
+          "text": "Energie",
+          "korrekt": false,
+          "erklaerung": "Energie ist ein Skalar."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 39",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-009",
@@ -309,14 +417,25 @@
           "text": "Vor dem Gradzeichen eines Winkels steht ein Leerzeichen",
           "korrekt": false,
           "erklaerung": "Winkelangaben sind die einzige Ausnahme: dort kein Leerzeichen."
+        },
+        {
+          "text": "Einheitenzeichen erhalten einen Punkt, z. B. „kg.“",
+          "korrekt": false,
+          "erklaerung": "Einheitenzeichen werden ohne Punkt geschrieben."
+        },
+        {
+          "text": "Größen werden immer in Großbuchstaben geschrieben",
+          "korrekt": false,
+          "erklaerung": "Viele Größenzeichen sind Kleinbuchstaben, z. B. m für die Masse."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 40",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-010",
@@ -353,14 +472,25 @@
           "text": "Pascal",
           "korrekt": false,
           "erklaerung": "Abgeleitete Einheit des Drucks (m⁻¹ · s⁻² · kg)."
+        },
+        {
+          "text": "Watt",
+          "korrekt": false,
+          "erklaerung": "Das Watt ist eine abgeleitete Einheit (J/s)."
+        },
+        {
+          "text": "Volt",
+          "korrekt": false,
+          "erklaerung": "Das Volt ist eine abgeleitete Einheit; Basiseinheit der Elektrizität ist das Ampere."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 44",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-011",
@@ -387,14 +517,30 @@
           "text": "Es ist ein eher selten genutztes Einheitensystem",
           "korrekt": false,
           "erklaerung": "Es ist das am weitesten verbreitete Einheitensystem."
+        },
+        {
+          "text": "Es gilt nur in Deutschland und ist sonst nicht anerkannt",
+          "korrekt": false,
+          "erklaerung": "Das SI ist international und weltweit verbreitet."
+        },
+        {
+          "text": "Es wird bis heute über das Urkilogramm in Paris definiert",
+          "korrekt": false,
+          "erklaerung": "Seit 2019 ist das SI vollständig über Naturkonstanten definiert."
+        },
+        {
+          "text": "Es verwendet Zoll, Fuß und Pfund als Basiseinheiten",
+          "korrekt": false,
+          "erklaerung": "Das sind angloamerikanische Einheiten; das SI ist metrisch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-012",
@@ -421,14 +567,30 @@
           "text": "Lange Zahlenkolonnen statt Potenzen ausschreiben",
           "korrekt": false,
           "erklaerung": "Schwer entzifferbare lange Zahlenkolonnen führen in der Klausur zu Punktabzug."
+        },
+        {
+          "text": "Vorsätze nur bei Ergebnissen über einer Million verwenden",
+          "korrekt": false,
+          "erklaerung": "Empfohlen wird, Vorsätze und Exponentialschreibweise nicht in einer Rechnung zu mischen."
+        },
+        {
+          "text": "Potenzen nur für Zahlen unter eins verwenden",
+          "korrekt": false,
+          "erklaerung": "Die Empfehlung lautet, Vorsätze und Potenzen nicht gemeinsam zu verwenden."
+        },
+        {
+          "text": "Exponenten in Rechnungen grundsätzlich weglassen",
+          "korrekt": false,
+          "erklaerung": "Exponenten dürfen nicht weggelassen werden; nur das Mischen mit Vorsätzen ist zu vermeiden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 46",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-013",
@@ -455,14 +617,30 @@
           "text": "Durch Rechnen mit signifikanten Stellen",
           "korrekt": false,
           "erklaerung": "Das ist ein Umgang mit Messungenauigkeit, keine Fehlerursache."
+        },
+        {
+          "text": "Durch mehrfaches Wiederholen der Messung",
+          "korrekt": false,
+          "erklaerung": "Wiederholen verringert zufällige Abweichungen; unrichtig wird das Ergebnis durch systematische."
+        },
+        {
+          "text": "Durch die Angabe der Einheit im Ergebnis",
+          "korrekt": false,
+          "erklaerung": "Die Einheit gehört zu jedem Messergebnis."
+        },
+        {
+          "text": "Durch das Runden auf zwei Nachkommastellen",
+          "korrekt": false,
+          "erklaerung": "Unrichtig wird ein Ergebnis durch systematische Messabweichungen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 51",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-014",
@@ -494,14 +672,25 @@
           "text": "Schätzen von Zwischenwerten auf Maßstäben",
           "korrekt": false,
           "erklaerung": "Ursache statistischer (zufälliger) Abweichungen."
+        },
+        {
+          "text": "Mehrfaches Wiederholen der Messung",
+          "korrekt": false,
+          "erklaerung": "Wiederholen ist ein Mittel gegen zufällige Abweichungen, keine Ursache systematischer."
+        },
+        {
+          "text": "Mittelwertbildung über viele Messungen",
+          "korrekt": false,
+          "erklaerung": "Mittelwertbildung verringert zufällige Abweichungen, sie verursacht keine systematischen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 51",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-015",
@@ -528,14 +717,30 @@
           "text": "Durch den Wechsel auf ein anderes Messverfahren",
           "korrekt": false,
           "erklaerung": "Auch das hilft gegen systematische Abweichungen."
+        },
+        {
+          "text": "Durch einmaliges Messen mit besonders großer Sorgfalt",
+          "korrekt": false,
+          "erklaerung": "Zufällige Abweichungen bleiben auch bei sorgfältigem Messen; sie entsprechen der Messgenauigkeit."
+        },
+        {
+          "text": "Durch Umrechnen des Ergebnisses in SI-Einheiten",
+          "korrekt": false,
+          "erklaerung": "Umrechnen ändert nichts an zufälligen Abweichungen."
+        },
+        {
+          "text": "Durch Abziehen eines festen Korrekturwerts von jedem Messwert",
+          "korrekt": false,
+          "erklaerung": "Ein fester Korrekturwert hilft nur bei systematischen Abweichungen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 51",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-016",
@@ -562,14 +767,30 @@
           "text": "5 Nachkommastellen, 6 signifikante Stellen",
           "korrekt": false,
           "erklaerung": "Führende Nullen, auch die vor dem Komma, sind nicht aussagekräftig."
+        },
+        {
+          "text": "6 Nachkommastellen, 3 signifikante Stellen",
+          "korrekt": false,
+          "erklaerung": "0,00352 hat 5 Nachkommastellen."
+        },
+        {
+          "text": "3 Nachkommastellen, 5 signifikante Stellen",
+          "korrekt": false,
+          "erklaerung": "Richtig sind 5 Nachkommastellen und 3 signifikante Stellen (3, 5, 2)."
+        },
+        {
+          "text": "5 Nachkommastellen, 2 signifikante Stellen",
+          "korrekt": false,
+          "erklaerung": "Signifikant sind 3, 5 und 2, also 3 Stellen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 54",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-017",
@@ -596,14 +817,25 @@
           "text": "10",
           "korrekt": false,
           "erklaerung": "Zu stark gerundet: Eine Nachkommastelle bleibt erhalten."
+        },
+        {
+          "text": "9,9",
+          "korrekt": false,
+          "erklaerung": "9,845 wird auf eine Nachkommastelle zu 9,8 gerundet, nicht aufgerundet."
+        },
+        {
+          "text": "9,84",
+          "korrekt": false,
+          "erklaerung": "Das Ergebnis darf nur so viele Nachkommastellen haben wie die ungenaueste Zahl, also eine."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 57",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-018",
@@ -630,14 +862,30 @@
           "text": "0,29 mg",
           "korrekt": false,
           "erklaerung": "Fehler: 1,5 g/cm³ als 1,5 kg/m³ statt 1500 kg/m³ eingesetzt."
+        },
+        {
+          "text": "29,4 g",
+          "korrekt": false,
+          "erklaerung": "Fehler bei der Umrechnung: 196 mm³ = 0,196 cm³, das ergibt 0,29 g."
+        },
+        {
+          "text": "0,029 g",
+          "korrekt": false,
+          "erklaerung": "Fehler bei der Umrechnung: Richtig sind 0,196 cm³ × 1,5 g/cm³ = 0,29 g."
+        },
+        {
+          "text": "0,13 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde das Volumen durch die Dichte geteilt statt mit ihr multipliziert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 41",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v01-019",
@@ -664,14 +912,30 @@
           "text": "70,1 g",
           "korrekt": false,
           "erklaerung": "Fehler: 100 m als 1 000 cm statt 10 000 cm eingesetzt."
+        },
+        {
+          "text": "701 kg",
+          "korrekt": false,
+          "erklaerung": "Das Volumen beträgt 78,5 cm³, also 701 g = 0,701 kg."
+        },
+        {
+          "text": "8,79 g",
+          "korrekt": false,
+          "erklaerung": "Hier wurde das Volumen durch die Dichte geteilt statt mit ihr multipliziert."
+        },
+        {
+          "text": "7,01 g",
+          "korrekt": false,
+          "erklaerung": "Fehler bei der Umrechnung: 78,5 cm³ × 8,93 g/cm³ = 701 g."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 66",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

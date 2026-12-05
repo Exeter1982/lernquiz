@@ -32,14 +32,30 @@
           "text": "100 °C",
           "korrekt": false,
           "erklaerung": "Heißhalten heißt nicht Kochen; der Mindestwert ist 65 °C."
+        },
+        {
+          "text": "37 °C",
+          "korrekt": false,
+          "erklaerung": "Bei 37 °C vermehren sich viele Keime besonders gut; die Mindesttemperatur ist 65 °C."
+        },
+        {
+          "text": "85 °C",
+          "korrekt": false,
+          "erklaerung": "Die Mindesttemperatur nach DIN 10508 liegt bei 65 °C."
+        },
+        {
+          "text": "45 °C",
+          "korrekt": false,
+          "erklaerung": "Die Mindesttemperatur nach DIN 10508 liegt bei 65 °C."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-002",
@@ -66,14 +82,30 @@
           "text": "Für die Leistung des Gargeräts",
           "korrekt": false,
           "erklaerung": "Sie beschreibt das Lebensmittel, nicht das Gerät."
+        },
+        {
+          "text": "Für den Fettgehalt des Lebensmittels",
+          "korrekt": false,
+          "erklaerung": "Die Kerntemperatur ist ein Maß für die deponierte Energie."
+        },
+        {
+          "text": "Für die Garzeit, die noch übrig ist",
+          "korrekt": false,
+          "erklaerung": "Die Kerntemperatur zeigt die im Lebensmittel deponierte Energie."
+        },
+        {
+          "text": "Für die Temperatur im Garraum des Ofens",
+          "korrekt": false,
+          "erklaerung": "Gemessen wird im Kern des Lebensmittels, nicht im Garraum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-003",
@@ -105,14 +137,25 @@
           "text": "Senkung des Energiegehalts",
           "korrekt": false,
           "erklaerung": "Nicht genannt; Garen führt dem Lebensmittel Energie (Wärme) zu."
+        },
+        {
+          "text": "Erhöhung des Mineralstoffgehalts",
+          "korrekt": false,
+          "erklaerung": "Garen erhöht den Mineralstoffgehalt nicht, durch Auslaugen kann er sinken."
+        },
+        {
+          "text": "Abbau aller Allergene",
+          "korrekt": false,
+          "erklaerung": "Viele Allergene sind hitzestabil; das ist kein Aspekt des Garens."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-004",
@@ -139,14 +182,30 @@
           "text": "Acrylamid, das bei hoher Hitze entsteht",
           "korrekt": false,
           "erklaerung": "Acrylamid wird ab ca. 200 °C gebildet, nicht zerstört."
+        },
+        {
+          "text": "Mineralstoffe wie Calcium und Eisen",
+          "korrekt": false,
+          "erklaerung": "Mineralstoffe sind Elemente und werden durch Hitze nicht zerstört."
+        },
+        {
+          "text": "Alle Proteine, die dadurch unverdaulich werden",
+          "korrekt": false,
+          "erklaerung": "Proteine denaturieren und werden oft sogar besser verdaulich."
+        },
+        {
+          "text": "Hitzestabile Schimmelpilzgifte wie Aflatoxine",
+          "korrekt": false,
+          "erklaerung": "Zerstört werden nur thermisch labile Toxine."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-005",
@@ -173,14 +232,25 @@
           "text": "Etwa um das Achtfache",
           "korrekt": false,
           "erklaerung": "Das wären 30 °C (2 · 2 · 2)."
+        },
+        {
+          "text": "Etwa um das Hundertfache",
+          "korrekt": false,
+          "erklaerung": "Nach der Faustregel verdoppelt sie sich etwa je 10 °C, bei 20 °C also etwa das Vierfache."
+        },
+        {
+          "text": "Etwa um die Hälfte",
+          "korrekt": false,
+          "erklaerung": "Bei höherer Temperatur steigt die Reaktionsgeschwindigkeit, sie sinkt nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-006",
@@ -207,14 +277,30 @@
           "text": "Die Energie, die für jeweils 10 °C Temperaturerhöhung nötig ist",
           "korrekt": false,
           "erklaerung": "Vermischt die Faustregel mit der Aktivierungsenergie."
+        },
+        {
+          "text": "Die Energie, die ein Elektrogerät beim Einschalten kurzzeitig zusätzlich aufnimmt",
+          "korrekt": false,
+          "erklaerung": "Die Aktivierungsenergie ist die Differenz zum energiereichsten Zwischenzustand einer Reaktion."
+        },
+        {
+          "text": "Die Energiedifferenz zwischen Endzustand und energieärmstem Zwischenzustand",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist der Abstand zwischen Anfangszustand und energiereichstem Zwischenzustand."
+        },
+        {
+          "text": "Die mittlere Bewegungsenergie, die alle Teilchen bei 0 °C besitzen",
+          "korrekt": false,
+          "erklaerung": "Die Aktivierungsenergie ist die Energiebarriere einer Reaktion."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-007",
@@ -241,14 +327,30 @@
           "text": "Die Geschwindigkeit wächst linear mit der Temperatur",
           "korrekt": false,
           "erklaerung": "Die Abhängigkeit ist exponentiell, nicht linear."
+        },
+        {
+          "text": "Bei höherer Aktivierungsenergie läuft die Reaktion schneller ab",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Je höher E_A, desto kleiner der Exponentialterm und desto langsamer die Reaktion."
+        },
+        {
+          "text": "Die Geschwindigkeit hängt nur von der Gaskonstante R ab",
+          "korrekt": false,
+          "erklaerung": "R ist eine Konstante; die Geschwindigkeit hängt von E_A und T ab."
+        },
+        {
+          "text": "Bei tieferer Temperatur läuft die Reaktion schneller ab",
+          "korrekt": false,
+          "erklaerung": "Bei tieferer Temperatur läuft sie langsamer ab."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-008",
@@ -275,14 +377,25 @@
           "text": "Das Knackige an rohem Gemüse entsteht durch Unterdruck in den Zellen",
           "korrekt": false,
           "erklaerung": "Der osmotische Druck sorgt für Überdruck in der Zelle und damit für das Knackige."
+        },
+        {
+          "text": "Gemüse wird beim Garen immer fester",
+          "korrekt": false,
+          "erklaerung": "Gemüse wird beim Garen weicher, weil die Zellmembranen zerstört werden."
+        },
+        {
+          "text": "Pektine verändern sich erst bei etwa 200 °C",
+          "korrekt": false,
+          "erklaerung": "Gemüse zerkocht schon beim Kochen in Wasser, wenn die Pektine ihre Wirkung verlieren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-009",
@@ -314,14 +427,25 @@
           "text": "Fleisch aus Muskelfasern wird beim Durchgaren immer zarter",
           "korrekt": false,
           "erklaerung": "Muskelproteine verfestigen sich beim Denaturieren, das Fleisch wird zäh."
+        },
+        {
+          "text": "Myoglobin färbt sich beim Erhitzen leuchtend rot",
+          "korrekt": false,
+          "erklaerung": "Denaturiertes Myoglobin macht das Fleisch grau."
+        },
+        {
+          "text": "Myosin denaturiert erst ab etwa 100 °C",
+          "korrekt": false,
+          "erklaerung": "Myosin beginnt schon bei etwa 40 °C zu denaturieren."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-010",
@@ -348,14 +472,30 @@
           "text": "Kollagen bricht erst bei etwa 140 °C auf",
           "korrekt": false,
           "erklaerung": "Kollagen wird schon durch längeres Erwärmen über 60–65 °C aufgebrochen."
+        },
+        {
+          "text": "Kollagen wird in feuchter Hitze zu Fett abgebaut",
+          "korrekt": false,
+          "erklaerung": "Kollagen ist ein Protein und wird nicht zu Fett."
+        },
+        {
+          "text": "Kollagen enthält viel Stärke, die Wasser zum Quellen braucht",
+          "korrekt": false,
+          "erklaerung": "Kollagen ist ein Protein und enthält keine Stärke."
+        },
+        {
+          "text": "Kollagen verdampft in trockener Hitze vollständig",
+          "korrekt": false,
+          "erklaerung": "Kollagen schrumpft beim Erwärmen um fast ein Drittel, es verdampft nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-011",
@@ -382,14 +522,25 @@
           "text": "Durch Einfrieren und anschließendes Auftauen",
           "korrekt": false,
           "erklaerung": "Nennt die Folie nicht als Möglichkeit."
+        },
+        {
+          "text": "Durch Zugabe von viel Zucker",
+          "korrekt": false,
+          "erklaerung": "Zucker bricht Kollagen nicht auf; das gelingt mit Säure oder langem Erwärmen."
+        },
+        {
+          "text": "Durch kurzes Blanchieren in Eiswasser",
+          "korrekt": false,
+          "erklaerung": "Kälte bricht Kollagen nicht auf."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-012",
@@ -416,14 +567,30 @@
           "text": "Sie bildet mit Aminosäuren neue Aromastoffe",
           "korrekt": false,
           "erklaerung": "Das ist die Maillard-Reaktion ab ca. 140 °C."
+        },
+        {
+          "text": "Sie verbrennt und bildet eine braune Kruste",
+          "korrekt": false,
+          "erklaerung": "Bei 70 °C quillt Stärke; Bräunung entsteht erst bei viel höheren Temperaturen."
+        },
+        {
+          "text": "Sie verliert ihr gesamtes Wasser und wird hart",
+          "korrekt": false,
+          "erklaerung": "Im Gegenteil: Wasser dringt ein und die Stärke quillt."
+        },
+        {
+          "text": "Sie wandelt sich in Cellulose um und wird unverdaulich",
+          "korrekt": false,
+          "erklaerung": "Stärke quillt beim Erwärmen, sie wird nicht zu Cellulose."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-013",
@@ -450,14 +617,30 @@
           "text": "Beim Abkühlen wird die Stärke vollständig wasserlöslich",
           "korrekt": false,
           "erklaerung": "Stärke ist im kalten Zustand kaum wasserlöslich."
+        },
+        {
+          "text": "Beim Abkühlen schmilzt das Eiweiß der Nudeln an der Oberfläche",
+          "korrekt": false,
+          "erklaerung": "Beim Abkühlen bilden sich wieder Bindungen zwischen Stärkemolekülen."
+        },
+        {
+          "text": "Beim Abkühlen kristallisiert das Salz aus dem Kochwasser aus",
+          "korrekt": false,
+          "erklaerung": "Ursache ist die Stärke, die beim Abkühlen wieder Bindungen bildet."
+        },
+        {
+          "text": "Beim Abkühlen zieht sich das Kollagen der Nudeln zusammen",
+          "korrekt": false,
+          "erklaerung": "Nudeln enthalten kein Kollagen; verantwortlich ist die Stärke."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-014",
@@ -484,14 +667,25 @@
           "text": "Sie findet beim Garen in feuchter Wärme bis 100 °C typischerweise statt",
           "korrekt": false,
           "erklaerung": "In feuchter Wärme gibt es keine Maillard-Reaktionen."
+        },
+        {
+          "text": "Sie läuft nur ab, wenn kein Zucker vorhanden ist",
+          "korrekt": false,
+          "erklaerung": "Für die Maillard-Reaktion braucht es Zucker und Aminosäuren."
+        },
+        {
+          "text": "Ab 200 °C entstehen keinerlei unerwünschte Stoffe mehr",
+          "korrekt": false,
+          "erklaerung": "Gerade ab etwa 200 °C entstehen vermehrt unerwünschte Stoffe wie Acrylamid."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v02-015",
@@ -518,14 +712,30 @@
           "text": "Garen unter Druck bei bis zu 120 °C im Dampf",
           "korrekt": false,
           "erklaerung": "Druckgaren gehört zum Garen in feuchter Wärme."
+        },
+        {
+          "text": "Garen in kaltem Wasser ohne jede Wärmezufuhr",
+          "korrekt": false,
+          "erklaerung": "Garen braucht Wärme; trockene Wärme heißt über 120 °C mit Bräunung."
+        },
+        {
+          "text": "Temperaturen unter 60 °C mit besonders langer Garzeit",
+          "korrekt": false,
+          "erklaerung": "Trockene Wärme heißt Temperaturen über 120 °C mit Bräunung und Kruste."
+        },
+        {
+          "text": "Wärmeübertragung ausschließlich durch Mikrowellenstrahlung",
+          "korrekt": false,
+          "erklaerung": "Kennzeichen sind Temperaturen über 120 °C mit Bräunung und Krustenbildung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

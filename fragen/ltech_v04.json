@@ -32,14 +32,25 @@
           "text": "Wasserdampf im Dampfgarer – Wärmestrahlung",
           "korrekt": false,
           "erklaerung": "Wasserdampf überträgt Wärme durch Strömung, wie warme Luft."
+        },
+        {
+          "text": "Heiße Herdplatte strahlt ins Gesicht – Wärmeleitung",
+          "korrekt": false,
+          "erklaerung": "Wärme, die ohne Kontakt ins Gesicht gelangt, ist Wärmestrahlung."
+        },
+        {
+          "text": "Kochendes Wasser im Topf – Wärmestrahlung",
+          "korrekt": false,
+          "erklaerung": "Im kochenden Wasser wird Wärme vor allem durch Strömung übertragen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-002",
@@ -66,14 +77,25 @@
           "text": "Erzwungene Konvektion",
           "korrekt": false,
           "erklaerung": "Auch hier wird Wärme mit einem strömenden Medium transportiert."
+        },
+        {
+          "text": "Verdunstungskühlung",
+          "korrekt": false,
+          "erklaerung": "Verdunstung braucht eine Flüssigkeit; im Vakuum funktioniert nur Wärmestrahlung."
+        },
+        {
+          "text": "Wärmeübergang durch Kondensation",
+          "korrekt": false,
+          "erklaerung": "Kondensation braucht Dampf als Medium; nur Strahlung funktioniert im Vakuum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-003",
@@ -100,14 +122,30 @@
           "text": "600 J",
           "korrekt": false,
           "erklaerung": "Fehler: Zeit vergessen; 600 W ist der Wärmestrom pro Sekunde."
+        },
+        {
+          "text": "2160 kJ",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 3600 s statt mit 60 s gerechnet."
+        },
+        {
+          "text": "3,6 kJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 15 × 0,02 × 10 : 0,005 = 600 W, mal 60 s = 36 kJ."
+        },
+        {
+          "text": "360 kJ",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 600 W × 60 s = 36 kJ."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-004",
@@ -134,14 +172,25 @@
           "text": "Er bleibt unverändert",
           "korrekt": false,
           "erklaerung": "Die Dicke der Wand geht direkt in die Gleichung ein."
+        },
+        {
+          "text": "Er vervierfacht sich",
+          "korrekt": false,
+          "erklaerung": "Der Wärmestrom ist umgekehrt proportional zur Dicke, er halbiert sich."
+        },
+        {
+          "text": "Er sinkt auf ein Achtel",
+          "korrekt": false,
+          "erklaerung": "Die Dicke geht linear ein: doppelte Dicke, halber Wärmestrom."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-005",
@@ -178,14 +227,25 @@
           "text": "Kesselstein",
           "korrekt": false,
           "erklaerung": "λ = 3 W/(m · K); steht bei den Isoliermaterialien, liegt aber über 1."
+        },
+        {
+          "text": "Aluminium",
+          "korrekt": false,
+          "erklaerung": "Aluminium ist ein guter Wärmeleiter mit λ weit über 1 W/(m · K)."
+        },
+        {
+          "text": "Silber",
+          "korrekt": false,
+          "erklaerung": "Silber leitet Wärme besonders gut."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-006",
@@ -212,14 +272,30 @@
           "text": "Er gilt nur für Gase und nicht für Flüssigkeiten",
           "korrekt": false,
           "erklaerung": "Die Tabelle nennt Werte für Luft, Wasser und Wasserdampf."
+        },
+        {
+          "text": "Er ist für jeden Stoff fest in einer Tabelle hinterlegt",
+          "korrekt": false,
+          "erklaerung": "α hängt vom Medium, seiner Bewegung und der Oberfläche ab, er ist kein fester Stoffwert."
+        },
+        {
+          "text": "Er hängt allein von der Temperatur der Wand ab",
+          "korrekt": false,
+          "erklaerung": "α hängt vom Medium, dessen Bewegung und der Oberfläche ab."
+        },
+        {
+          "text": "Er beschreibt nur die Wärmestrahlung einer Oberfläche",
+          "korrekt": false,
+          "erklaerung": "α beschreibt den Wärmeübergang zwischen Wand und Medium."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-007",
@@ -246,14 +322,25 @@
           "text": "Kräftig bewegte Luft an einer Metallwand",
           "korrekt": false,
           "erklaerung": "58–290 W/(m² · K); Luft überträgt Wärme schlecht."
+        },
+        {
+          "text": "Ruhende Luft an einer Wand",
+          "korrekt": false,
+          "erklaerung": "Ruhende Luft hat einen sehr niedrigen Wärmeübergangskoeffizienten."
+        },
+        {
+          "text": "Ruhendes Wasser im Behälter",
+          "korrekt": false,
+          "erklaerung": "Ruhendes Wasser liegt weit unter kondensierendem Dampf."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-008",
@@ -285,14 +372,25 @@
           "text": "Ein Ventilator kühlt den Raum",
           "korrekt": false,
           "erklaerung": "Ebenfalls erzwungene Konvektion."
+        },
+        {
+          "text": "Umluft im Backofen",
+          "korrekt": false,
+          "erklaerung": "Bei Umluft bewegt ein Gebläse die Luft: erzwungene Konvektion."
+        },
+        {
+          "text": "Ein Föhn trocknet die Haare",
+          "korrekt": false,
+          "erklaerung": "Ein Föhn bläst die Luft mit einem Gebläse: erzwungene Konvektion."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 19–20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-009",
@@ -319,14 +417,30 @@
           "text": "32 000 W",
           "korrekt": false,
           "erklaerung": "Fehler: Fläche von 0,1 m² vergessen."
+        },
+        {
+          "text": "400 W",
+          "korrekt": false,
+          "erklaerung": "Hier wurde mit 20 K statt mit der Temperaturdifferenz von 160 K gerechnet."
+        },
+        {
+          "text": "320 W",
+          "korrekt": false,
+          "erklaerung": "Zehnerpotenz falsch: 200 × 0,1 × 160 = 3200 W."
+        },
+        {
+          "text": "4000 W",
+          "korrekt": false,
+          "erklaerung": "Die Temperaturdifferenz beträgt 160 K: 200 × 0,1 × 160 = 3200 W."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-010",
@@ -353,14 +467,30 @@
           "text": "Bei Umluft ist die Luft deutlich dichter als ohne Gebläse",
           "korrekt": false,
           "erklaerung": "Entscheidend ist die Strömung, nicht eine höhere Dichte."
+        },
+        {
+          "text": "Bei Umluft sinkt der Siedepunkt des Wassers im Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Der Siedepunkt hängt vom Druck ab; entscheidend ist der höhere Wärmeübergangskoeffizient."
+        },
+        {
+          "text": "Umluft erhöht die Temperatur im Ofen weit über die eingestellte",
+          "korrekt": false,
+          "erklaerung": "Die Temperatur ist gleich; schneller geht es, weil h bei Zwangskonvektion höher ist."
+        },
+        {
+          "text": "Bei Umluft wird die Luft feuchter und leitet deshalb besser",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist der höhere Wärmeübergangskoeffizient durch die bewegte Luft."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-011",
@@ -387,14 +517,30 @@
           "text": "Nicht ionisierende Strahlung überträgt keinerlei Energie",
           "korrekt": false,
           "erklaerung": "Auch sie überträgt Energie, z. B. als Wärme."
+        },
+        {
+          "text": "Ionisierende Strahlung ist immer sichtbares Licht einer Lampe",
+          "korrekt": false,
+          "erklaerung": "Ionisierend sind z. B. Röntgen- und Gammastrahlung, nicht sichtbares Licht."
+        },
+        {
+          "text": "Nicht ionisierende Strahlung umfasst Röntgen- und Gammastrahlung",
+          "korrekt": false,
+          "erklaerung": "Röntgen- und Gammastrahlung sind ionisierend."
+        },
+        {
+          "text": "Ionisierende Strahlung entsteht nur in Mikrowellengeräten",
+          "korrekt": false,
+          "erklaerung": "Mikrowellen sind nicht ionisierend."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-012",
@@ -421,14 +567,30 @@
           "text": "130 W",
           "korrekt": false,
           "erklaerung": "Fehler: Anteile addiert statt abgezogen."
+        },
+        {
+          "text": "30 W",
+          "korrekt": false,
+          "erklaerung": "30 W sind reflektiert und transmittiert; absorbiert wird der Rest: 70 W."
+        },
+        {
+          "text": "100 W",
+          "korrekt": false,
+          "erklaerung": "Nur ein Teil wird absorbiert: 100 − 20 − 10 = 70 W."
+        },
+        {
+          "text": "60 W",
+          "korrekt": false,
+          "erklaerung": "100 − 20 − 10 = 70 W."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-013",
@@ -455,14 +617,25 @@
           "text": "Maximale Transmission ergibt einen schwarzen Körper",
           "korrekt": false,
           "erklaerung": "Ein schwarzer Körper absorbiert maximal."
+        },
+        {
+          "text": "Maximale Reflexion ergibt einen schwarzen Körper",
+          "korrekt": false,
+          "erklaerung": "Maximale Reflexion ergibt einen Spiegel bzw. weißen Körper."
+        },
+        {
+          "text": "Maximale Transmission ergibt einen Spiegel",
+          "korrekt": false,
+          "erklaerung": "Maximale Transmission ergibt einen transparenten Körper."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-014",
@@ -489,14 +662,25 @@
           "text": "8-fach",
           "korrekt": false,
           "erklaerung": "Das wäre T³, im Gesetz steht T⁴."
+        },
+        {
+          "text": "32-fach",
+          "korrekt": false,
+          "erklaerung": "Die Leistung wächst mit T⁴: 2⁴ = 16."
+        },
+        {
+          "text": "64-fach",
+          "korrekt": false,
+          "erklaerung": "Die Leistung wächst mit T⁴: 2⁴ = 16."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 37",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-015",
@@ -523,14 +707,25 @@
           "text": "Kirchhoff: Ein Körper, der gut absorbiert, strahlt nur schwach",
           "korrekt": false,
           "erklaerung": "Nach Kirchhoff strahlt ein guter Absorber auch gut."
+        },
+        {
+          "text": "Stefan-Boltzmann: Die Strahlungsleistung hängt nicht von der Temperatur ab",
+          "korrekt": false,
+          "erklaerung": "Nach Stefan-Boltzmann wächst sie mit der vierten Potenz der Temperatur."
+        },
+        {
+          "text": "Kirchhoff: Absorption und Emission hängen nicht zusammen",
+          "korrekt": false,
+          "erklaerung": "Nach Kirchhoff strahlt ein Körper umso stärker, je besser er absorbiert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 36, 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "ltech-v04-016",
@@ -557,14 +752,30 @@
           "text": "Der Streifen verstärkt die Wärmeleitung zum Messgerät",
           "korrekt": false,
           "erklaerung": "Die Messung läuft über Strahlung, nicht über Wärmeleitung."
+        },
+        {
+          "text": "Der Streifen färbt die Fläche ein, damit man sie besser sieht",
+          "korrekt": false,
+          "erklaerung": "Der Streifen strahlt gut ab; blankes Metall reflektiert stark und verfälscht die Messung."
+        },
+        {
+          "text": "Der Klebstoff erzeugt beim Erwärmen selbst zusätzliche Wärme",
+          "korrekt": false,
+          "erklaerung": "Der Streifen erzeugt keine Wärme, er hat nur einen hohen Emissionsgrad."
+        },
+        {
+          "text": "Der Streifen verhindert, dass die Fläche Strahlung absorbiert",
+          "korrekt": false,
+          "erklaerung": "Grund ist, dass blankes Metall kaum selbst abstrahlt und stark reflektiert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 43",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }
