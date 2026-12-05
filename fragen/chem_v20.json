@@ -32,14 +32,30 @@
           "text": "Aus Kationen und Anionen, die nur elektrostatisch angezogen werden",
           "korrekt": false,
           "erklaerung": "Das beschreibt die Ionenbindung."
+        },
+        {
+          "text": "Aus zwei Nichtmetallatomen, die eine Dreifachbindung bilden",
+          "korrekt": false,
+          "erklaerung": "Komplexe haben ein Zentralatom mit Liganden."
+        },
+        {
+          "text": "Aus Wassermolekülen, die über Wasserstoffbrücken verbunden sind",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt flüssiges Wasser."
+        },
+        {
+          "text": "Aus einem Edelgasatom, das von freien Elektronen umgeben ist",
+          "korrekt": false,
+          "erklaerung": "Das Zentralatom ist meist ein Metall mit Elektronenlücke."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-002",
@@ -66,14 +82,30 @@
           "text": "Trigonal planar",
           "korrekt": false,
           "erklaerung": "Diese Form nennt die Folie für Komplexe nicht."
+        },
+        {
+          "text": "Quadratisch planar",
+          "korrekt": false,
+          "erklaerung": "Quadratisch planar kommt bei Koordinationszahl 4 vor."
+        },
+        {
+          "text": "Trigonal bipyramidal",
+          "korrekt": false,
+          "erklaerung": "Das passt zu Koordinationszahl 5."
+        },
+        {
+          "text": "Gewinkelt",
+          "korrekt": false,
+          "erklaerung": "Sechs Liganden ordnen sich als Oktaeder an."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-003",
@@ -105,14 +137,25 @@
           "text": "Cu²⁺",
           "korrekt": false,
           "erklaerung": "Cu²⁺ ist ein typisches Zentralatom (Elektronenlücke)."
+        },
+        {
+          "text": "Fe³⁺",
+          "korrekt": false,
+          "erklaerung": "Fe³⁺ ist ein typisches Zentralatom."
+        },
+        {
+          "text": "Na⁺",
+          "korrekt": false,
+          "erklaerung": "Kationen haben kein freies Elektronenpaar zum Abgeben."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-004",
@@ -139,14 +182,30 @@
           "text": "Beide sind Lewis-Basen",
           "korrekt": false,
           "erklaerung": "Das Zentralatom nimmt ein Elektronenpaar auf."
+        },
+        {
+          "text": "Beide sind Lewis-Säuren",
+          "korrekt": false,
+          "erklaerung": "Liganden geben Elektronenpaare ab, sie sind Lewis-Basen."
+        },
+        {
+          "text": "Das Zentralatom ist ein Reduktionsmittel, die Liganden sind Oxidationsmittel",
+          "korrekt": false,
+          "erklaerung": "Komplexbildung ist keine Redoxreaktion."
+        },
+        {
+          "text": "Die Liganden sind Brønsted-Säuren, das Zentralatom ist neutral",
+          "korrekt": false,
+          "erklaerung": "Es geht um Elektronenpaare: Lewis-Säure und Lewis-Basen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-005",
@@ -173,14 +232,30 @@
           "text": "−9",
           "korrekt": false,
           "erklaerung": "Hier wurden die Beträge addiert statt die Ladungen."
+        },
+        {
+          "text": "−2",
+          "korrekt": false,
+          "erklaerung": "+3 + 6 · (−1) = −3."
+        },
+        {
+          "text": "+9",
+          "korrekt": false,
+          "erklaerung": "CN⁻ ist negativ: +3 − 6 = −3."
+        },
+        {
+          "text": "0",
+          "korrekt": false,
+          "erklaerung": "Die Ladungen gleichen sich nicht aus: −3."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-006",
@@ -212,14 +287,25 @@
           "text": "Chelatkomplexe zerfallen leichter als Komplexe mit einzähnigen Liganden",
           "korrekt": false,
           "erklaerung": "Chelatkomplexe sind besonders stabil."
+        },
+        {
+          "text": "EDTA ist ein einzähniger Ligand",
+          "korrekt": false,
+          "erklaerung": "EDTA ist sechszähnig."
+        },
+        {
+          "text": "Mehrzähnige Liganden binden nur mit einer Stelle",
+          "korrekt": false,
+          "erklaerung": "Sie binden mit mehreren Stellen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 9–10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-007",
@@ -251,14 +337,25 @@
           "text": "Bei salzartigen Komplexen wird das Anion zuerst genannt",
           "korrekt": false,
           "erklaerung": "Das Kation wird zuerst genannt."
+        },
+        {
+          "text": "Der Ligand Cl⁻ heißt im Komplex „Chlor“",
+          "korrekt": false,
+          "erklaerung": "Anionische Liganden enden auf -o, z. B. Chlorido."
+        },
+        {
+          "text": "Sechs gleiche Liganden werden mit „penta“ angegeben",
+          "korrekt": false,
+          "erklaerung": "Penta heißt fünf. Sechs heißt hexa."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-008",
@@ -285,14 +382,30 @@
           "text": "Nie, Liganden lassen sich grundsätzlich nicht austauschen",
           "korrekt": false,
           "erklaerung": "Ligandenaustausch heißt Substitutionsreaktion."
+        },
+        {
+          "text": "In stark basischer Lösung, weil dann Wasser protoniert wird",
+          "korrekt": false,
+          "erklaerung": "In saurer Lösung wird Ammoniak zu NH₄⁺ und verlässt den Komplex."
+        },
+        {
+          "text": "Nur, wenn das Cobalt vorher entfernt wird",
+          "korrekt": false,
+          "erklaerung": "Das Zentralatom bleibt. Nur der Ligand wird ausgetauscht."
+        },
+        {
+          "text": "Bei Zugabe von noch mehr Ammoniak",
+          "korrekt": false,
+          "erklaerung": "Mehr Ammoniak stabilisiert den Komplex."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-009",
@@ -319,14 +432,30 @@
           "text": "Komplexe, in denen das Zentralatom ausgetauscht ist",
           "korrekt": false,
           "erklaerung": "Das ergibt eine andere Verbindung, kein Isomer."
+        },
+        {
+          "text": "Komplexe, deren Liganden nur aus Wasser bestehen",
+          "korrekt": false,
+          "erklaerung": "Das sind Aquakomplexe."
+        },
+        {
+          "text": "Komplexe mit gleichem Ligand, aber anderer Ladung des Zentralatoms",
+          "korrekt": false,
+          "erklaerung": "Bindungsisomere unterscheiden sich im bindenden Atom des Liganden."
+        },
+        {
+          "text": "Komplexe, die sich wie Bild und Spiegelbild verhalten",
+          "korrekt": false,
+          "erklaerung": "Das sind Spiegelbildisomere."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v20-010",
@@ -353,14 +482,30 @@
           "text": "Zn²⁺",
           "korrekt": false,
           "erklaerung": "Zink ist nicht das Zentralion im Chlorophyll."
+        },
+        {
+          "text": "Co²⁺",
+          "korrekt": false,
+          "erklaerung": "Cobalt steckt in Vitamin B₁₂."
+        },
+        {
+          "text": "Mn²⁺",
+          "korrekt": false,
+          "erklaerung": "Mangan wirkt bei der Photosynthese im Mangan-Calcium-Cluster, nicht im Chlorophyll."
+        },
+        {
+          "text": "Ca²⁺",
+          "korrekt": false,
+          "erklaerung": "Im Chlorophyll sitzt Magnesium."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -19,7 +19,7 @@
           "erklaerung": "Er ähnelt aber keiner der beiden Gruppen; seine EN liegt dazwischen."
         },
         {
-          "text": "Er ist das einzige Element ohne Valenzelektronen",
+          "text": "Er ist das einzige Element, das überhaupt keine Valenzelektronen besitzt",
           "korrekt": false,
           "erklaerung": "Wasserstoff hat ein Valenzelektron."
         },
@@ -29,17 +29,33 @@
           "erklaerung": "Ihm fehlt ein Elektron zur Edelgaskonfiguration."
         },
         {
-          "text": "Er verhält sich chemisch genau wie die Alkalimetalle",
+          "text": "Er verhält sich chemisch in jeder Hinsicht genau wie die Alkalimetalle",
           "korrekt": false,
           "erklaerung": "Er weist keine Ähnlichkeiten zu diesen Gruppen auf."
+        },
+        {
+          "text": "Er gehört zu den Edelgasen und geht deshalb kaum Verbindungen mit anderen ein",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff ist sehr reaktiv. Er passt zu Gruppe 1 und 7."
+        },
+        {
+          "text": "Er ist das schwerste Element und steht deshalb ganz oben links im System",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff ist das leichteste Element."
+        },
+        {
+          "text": "Er hat zwei Valenzelektronen wie die Erdalkalimetalle",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff hat ein Valenzelektron."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-002",
@@ -66,14 +82,30 @@
           "text": "Edelgasähnliche, nicht reaktive Verbindungen",
           "korrekt": false,
           "erklaerung": "Wasserstoff ist reaktiv und bildet Hydride."
+        },
+        {
+          "text": "Halogenide",
+          "korrekt": false,
+          "erklaerung": "Halogenide entstehen mit Halogenen. Mit Alkali- und Erdalkalimetallen bildet H salzartige Hydride."
+        },
+        {
+          "text": "Peroxide",
+          "korrekt": false,
+          "erklaerung": "Peroxide enthalten O–O-Bindungen."
+        },
+        {
+          "text": "Carbide",
+          "korrekt": false,
+          "erklaerung": "Carbide sind Verbindungen mit Kohlenstoff."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-003",
@@ -105,14 +137,25 @@
           "text": "Sie werden meist durch Reduktion mit Wasserstoff gewonnen",
           "korrekt": false,
           "erklaerung": "Meist durch Schmelzflusselektrolyse von Salzen."
+        },
+        {
+          "text": "Sie kommen in der Natur elementar vor",
+          "korrekt": false,
+          "erklaerung": "Sie sind so reaktiv, dass sie nur in Verbindungen vorkommen."
+        },
+        {
+          "text": "Sie sind härter als Eisen",
+          "korrekt": false,
+          "erklaerung": "Sie sind weich und lassen sich schneiden."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-004",
@@ -139,14 +182,30 @@
           "text": "Sie bleibt gleich, weil alle ein Valenzelektron haben",
           "korrekt": false,
           "erklaerung": "Die Anziehung des Valenzelektrons ändert sich."
+        },
+        {
+          "text": "Sie nimmt ab, weil die Atome größer werden",
+          "korrekt": false,
+          "erklaerung": "Größere Atome halten das Valenzelektron schwächer, die Reaktivität steigt."
+        },
+        {
+          "text": "Sie nimmt zu, weil die Elektronegativität steigt",
+          "korrekt": false,
+          "erklaerung": "Die Elektronegativität sinkt nach unten."
+        },
+        {
+          "text": "Sie schwankt, weil die Neutronenzahl wechselt",
+          "korrekt": false,
+          "erklaerung": "Neutronen spielen für die Reaktivität keine Rolle."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-005",
@@ -173,14 +232,30 @@
           "text": "Katalysator, es geht unverändert aus der Reaktion hervor",
           "korrekt": false,
           "erklaerung": "Lithium wird zu Li⁺ umgesetzt."
+        },
+        {
+          "text": "Base, es nimmt ein Proton auf",
+          "korrekt": false,
+          "erklaerung": "Lithium gibt Elektronen ab, es ist ein Reduktionsmittel."
+        },
+        {
+          "text": "Oxidationsmittel, es nimmt Elektronen auf",
+          "korrekt": false,
+          "erklaerung": "Li wird zu Li⁺ und gibt dabei ein Elektron ab."
+        },
+        {
+          "text": "Reduktionsmittel, es wird selbst reduziert",
+          "korrekt": false,
+          "erklaerung": "Ein Reduktionsmittel wird selbst oxidiert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-006",
@@ -189,7 +264,7 @@
       "frage": "Wie entsteht die Flammenfärbung von Alkalimetallsalzen?",
       "optionen": [
         {
-          "text": "Angeregte Valenzelektronen fallen zurück und geben eine definierte Energie als Licht ab",
+          "text": "Angeregte Elektronen fallen zurück und geben definierte Energie als Licht ab",
           "korrekt": true,
           "erklaerung": "Grundgedanke des Bohr’schen Modells."
         },
@@ -207,14 +282,30 @@
           "text": "Die Chlorid-Ionen färben die Flamme je nach Menge unterschiedlich",
           "korrekt": false,
           "erklaerung": "Die Farbe ist für das Metall charakteristisch."
+        },
+        {
+          "text": "Das Salz schmilzt und spiegelt das Licht der Flamme farbig",
+          "korrekt": false,
+          "erklaerung": "Die Farbe kommt von angeregten Elektronen, die Licht abgeben."
+        },
+        {
+          "text": "Die Flamme wird durch die Salze heißer und ändert so die Farbe",
+          "korrekt": false,
+          "erklaerung": "Jedes Element gibt Licht einer bestimmten Energie ab."
+        },
+        {
+          "text": "Die Neutronen im Kern geben bei Hitze farbiges Licht ab",
+          "korrekt": false,
+          "erklaerung": "Das Licht stammt von den Valenzelektronen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-007",
@@ -246,14 +337,25 @@
           "text": "Mit Wasser reagiert Beryllium am stärksten",
           "korrekt": false,
           "erklaerung": "Beryllium reagiert nicht mit Wasser."
+        },
+        {
+          "text": "Sie bilden bevorzugt dreifach positive Ionen",
+          "korrekt": false,
+          "erklaerung": "Sie bilden zweifach positive Ionen (M²⁺)."
+        },
+        {
+          "text": "Calcium kommt in der Natur elementar vor",
+          "korrekt": false,
+          "erklaerung": "Calcium kommt nur in Verbindungen vor, z. B. in Kalk."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-008",
@@ -280,14 +382,30 @@
           "text": "Zweifach positive Ionen (M²⁺)",
           "korrekt": false,
           "erklaerung": "Das ist typisch für die 2. Hauptgruppe."
+        },
+        {
+          "text": "Vierfach positive Ionen (M⁴⁺)",
+          "korrekt": false,
+          "erklaerung": "Mit drei Valenzelektronen entstehen M³⁺-Ionen."
+        },
+        {
+          "text": "Gar keine Ionen, nur Moleküle",
+          "korrekt": false,
+          "erklaerung": "Aluminium bildet z. B. Al³⁺."
+        },
+        {
+          "text": "Einfach negative Ionen (M⁻)",
+          "korrekt": false,
+          "erklaerung": "Elemente der 3. Hauptgruppe geben Elektronen ab."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-009",
@@ -314,14 +432,30 @@
           "text": "Vorkommen in der Natur als einzelne, ungebundene Atome",
           "korrekt": false,
           "erklaerung": "Bor kommt in der Natur nur in Verbindungen vor."
+        },
+        {
+          "text": "Wasserstoffbrücken zwischen einzelnen Boratomen",
+          "korrekt": false,
+          "erklaerung": "Typisch sind 3-Zentren-2-Elektronen-Bindungen."
+        },
+        {
+          "text": "Doppelbindungen wie im Sauerstoffmolekül",
+          "korrekt": false,
+          "erklaerung": "Bor hat zu wenige Elektronen für klassische Bindungen und bildet Mehrzentrenbindungen."
+        },
+        {
+          "text": "Ausschließlich Bindungen zu Edelgasatomen",
+          "korrekt": false,
+          "erklaerung": "Bor bindet nicht an Edelgase."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-010",
@@ -348,14 +482,30 @@
           "text": "Für Getränke und Säfte",
           "korrekt": false,
           "erklaerung": "Die Zulassung ist auf Störrogen beschränkt."
+        },
+        {
+          "text": "Für Milch und Milchprodukte",
+          "korrekt": false,
+          "erklaerung": "Zugelassen ist Borsäure nur für Störrogen."
+        },
+        {
+          "text": "Für Backwaren und Brot",
+          "korrekt": false,
+          "erklaerung": "Nur Kaviar darf mit Borsäure konserviert werden."
+        },
+        {
+          "text": "Für Säuglingsnahrung",
+          "korrekt": false,
+          "erklaerung": "Dort ist Borsäure verboten. Erlaubt ist sie nur für Störrogen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-011",
@@ -379,17 +529,33 @@
           "erklaerung": "Ge ist Halbmetall, Sn ist Metall."
         },
         {
-          "text": "Alle Elemente der 4. Hauptgruppe sind Metalle",
+          "text": "Alle Elemente der 4. Hauptgruppe sind Metalle, von C bis Pb",
           "korrekt": false,
           "erklaerung": "C und Si sind Nichtmetalle."
+        },
+        {
+          "text": "C ist ein Metall, Si, Ge, Sn und Pb sind dagegen Nichtmetalle",
+          "korrekt": false,
+          "erklaerung": "Kohlenstoff ist ein Nichtmetall, nach unten nimmt der Metallcharakter zu."
+        },
+        {
+          "text": "C und Pb sind Halbmetalle, Si, Ge und Sn sind Metalle",
+          "korrekt": false,
+          "erklaerung": "Der Metallcharakter nimmt von oben nach unten zu."
+        },
+        {
+          "text": "Alle Elemente der 4. Hauptgruppe sind Nichtmetalle",
+          "korrekt": false,
+          "erklaerung": "Zinn und Blei sind Metalle."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-012",
@@ -421,14 +587,25 @@
           "text": "Diamant ist schwarz und leicht glänzend",
           "korrekt": false,
           "erklaerung": "Das beschreibt Graphit; Diamant ist farblos."
+        },
+        {
+          "text": "Im Graphit ist jedes C-Atom mit vier anderen in einer Ebene verknüpft",
+          "korrekt": false,
+          "erklaerung": "Im Graphit hat jedes C-Atom drei Bindungspartner in der Schicht."
+        },
+        {
+          "text": "Graphit leitet keinen elektrischen Strom",
+          "korrekt": false,
+          "erklaerung": "Graphit leitet in den Schichten, Diamant nicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 19–20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-013",
@@ -455,14 +632,30 @@
           "text": "Es ist für den Menschen ohne Bedeutung",
           "korrekt": false,
           "erklaerung": "Es ist wichtig für Knochenbildung und -reifung."
+        },
+        {
+          "text": "Es ist ein reaktionsträges Edelgas aus der 8. Hauptgruppe",
+          "korrekt": false,
+          "erklaerung": "Silicium ist ein Element der 4. Hauptgruppe."
+        },
+        {
+          "text": "Es kommt in der Natur vor allem elementar und ungebunden vor",
+          "korrekt": false,
+          "erklaerung": "Silicium kommt gebunden vor, z. B. in Quarz und Silikaten."
+        },
+        {
+          "text": "Es ist das leichteste Element der 4. Hauptgruppe",
+          "korrekt": false,
+          "erklaerung": "Das leichteste ist Kohlenstoff."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v17-014",
@@ -489,14 +682,30 @@
           "text": "Als Schmiermittel in Maschinen und als Bleistiftmine",
           "korrekt": false,
           "erklaerung": "Das ist eine Anwendung von Graphit."
+        },
+        {
+          "text": "Als Süßstoff in zuckerfreien Getränken",
+          "korrekt": false,
+          "erklaerung": "Zeolithe sind Ionenaustauscher, keine Süßstoffe."
+        },
+        {
+          "text": "Als Brennstoff in Kraftwerken",
+          "korrekt": false,
+          "erklaerung": "Zeolithe sind mineralisch und brennen nicht."
+        },
+        {
+          "text": "Als Farbstoff für Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Zeolithe dienen dem Ionenaustausch."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -32,14 +32,30 @@
           "text": "Zweifach negative Ionen",
           "korrekt": false,
           "erklaerung": "Das ist typisch für die 6. Hauptgruppe."
+        },
+        {
+          "text": "Vierfach negative Ionen",
+          "korrekt": false,
+          "erklaerung": "Ihnen fehlen 3 Elektronen zum Oktett: 3−."
+        },
+        {
+          "text": "Einfach negative Ionen",
+          "korrekt": false,
+          "erklaerung": "Einfach negativ sind die Halogenid-Ionen."
+        },
+        {
+          "text": "Gar keine Ionen",
+          "korrekt": false,
+          "erklaerung": "Sie können Ionen wie N³⁻ und P³⁻ bilden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-002",
@@ -71,14 +87,25 @@
           "text": "N₂ ist sehr reaktiv und wirkt als starkes Oxidationsmittel",
           "korrekt": false,
           "erklaerung": "N₂ ist reaktionsträge."
+        },
+        {
+          "text": "Stickstoff ist ein Edelgas",
+          "korrekt": false,
+          "erklaerung": "Stickstoff steht in der 5. Hauptgruppe."
+        },
+        {
+          "text": "N₂ brennt an der Luft mit heller Flamme",
+          "korrekt": false,
+          "erklaerung": "N₂ ist reaktionsträge und brennt nicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-003",
@@ -105,14 +132,30 @@
           "text": "+VI",
           "korrekt": false,
           "erklaerung": "Hier wurde der Wasserstoff vergessen."
+        },
+        {
+          "text": "+I",
+          "korrekt": false,
+          "erklaerung": "+1 + x + 3 · (−2) = 0 → x = +5."
+        },
+        {
+          "text": "−V",
+          "korrekt": false,
+          "erklaerung": "Stickstoff ist hier positiv: +V."
+        },
+        {
+          "text": "+VII",
+          "korrekt": false,
+          "erklaerung": "1 + x − 6 = 0 → x = +5."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-004",
@@ -144,14 +187,25 @@
           "text": "Als Narkosemittel",
           "korrekt": false,
           "erklaerung": "Das ist eine Anwendung von Xenon."
+        },
+        {
+          "text": "Als Bleichmittel für Mehl",
+          "korrekt": false,
+          "erklaerung": "Das nennt die Vorlesung nicht."
+        },
+        {
+          "text": "Als Treibgas in Sprühsahne",
+          "korrekt": false,
+          "erklaerung": "Treibgas ist Distickstoffmonoxid, kein Phosphat."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-005",
@@ -178,14 +232,30 @@
           "text": "Ihr metallischer Charakter nimmt nach unten ab",
           "korrekt": false,
           "erklaerung": "Er nimmt mit der Ordnungszahl zu."
+        },
+        {
+          "text": "Sie sind Edelgase mit voll besetzter Außenschale und reagieren kaum",
+          "korrekt": false,
+          "erklaerung": "Chalkogene haben 6 Valenzelektronen, ihnen fehlen zwei."
+        },
+        {
+          "text": "Ihnen fehlen drei Elektronen; sie bilden dreifach negative Ionen",
+          "korrekt": false,
+          "erklaerung": "Das trifft auf die 5. Hauptgruppe zu."
+        },
+        {
+          "text": "Sie bilden bevorzugt zweifach positive Ionen",
+          "korrekt": false,
+          "erklaerung": "Sie nehmen Elektronen auf und bilden X²⁻."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-006",
@@ -212,14 +282,30 @@
           "text": "O₂ hat eine Dreifachbindung wie N₂",
           "korrekt": false,
           "erklaerung": "O₂ hat eine Doppelbindung (Bindungsordnung 2)."
+        },
+        {
+          "text": "Die O=O-Bindung ist besonders schwach und bricht deshalb nur selten",
+          "korrekt": false,
+          "erklaerung": "Die Bindung ist stark (494 kJ/mol), deshalb ist O₂ träge."
+        },
+        {
+          "text": "Sauerstoff zählt zu den Edelgasen und reagiert deshalb kaum",
+          "korrekt": false,
+          "erklaerung": "Sauerstoff ist ein Chalkogen, kein Edelgas."
+        },
+        {
+          "text": "O₂ liegt bei Raumtemperatur als Feststoff vor und reagiert schlecht",
+          "korrekt": false,
+          "erklaerung": "O₂ ist ein Gas."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-007",
@@ -251,14 +337,25 @@
           "text": "Sauerstoff wird gegen Wasserstoff ausgetauscht, um Verderb zu verhindern",
           "korrekt": false,
           "erklaerung": "Ausgetauscht wird gegen Stickstoff."
+        },
+        {
+          "text": "Sauerstoff verhindert das Ranzigwerden von Fetten",
+          "korrekt": false,
+          "erklaerung": "Sauerstoff fördert das Ranzigwerden durch Oxidation."
+        },
+        {
+          "text": "Unter Sauerstoff wachsen keine Schimmelpilze",
+          "korrekt": false,
+          "erklaerung": "Schimmelpilze brauchen Sauerstoff."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-008",
@@ -285,14 +382,30 @@
           "text": "Methionin und Lysin",
           "korrekt": false,
           "erklaerung": "Lysin enthält keinen Schwefel."
+        },
+        {
+          "text": "Leucin und Valin",
+          "korrekt": false,
+          "erklaerung": "Leucin und Valin enthalten keinen Schwefel."
+        },
+        {
+          "text": "Serin und Threonin",
+          "korrekt": false,
+          "erklaerung": "Sie haben eine OH-Gruppe, keinen Schwefel."
+        },
+        {
+          "text": "Lysin und Arginin",
+          "korrekt": false,
+          "erklaerung": "Das sind basische Aminosäuren ohne Schwefel."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-009",
@@ -319,14 +432,30 @@
           "text": "F₂ und Cl₂ flüssig, Br₂ und I₂ fest",
           "korrekt": false,
           "erklaerung": "F₂ und Cl₂ sind Gase, Br₂ ist flüssig."
+        },
+        {
+          "text": "F₂ fest, Cl₂ flüssig, Br₂ und I₂ gasförmig",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Mit steigender Masse werden die Halogene fester."
+        },
+        {
+          "text": "Alle Halogene sind fest",
+          "korrekt": false,
+          "erklaerung": "Nur Iod ist fest."
+        },
+        {
+          "text": "F₂ und Cl₂ gasförmig, Br₂ und I₂ flüssig",
+          "korrekt": false,
+          "erklaerung": "Iod ist bei Raumtemperatur fest."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-010",
@@ -353,14 +482,30 @@
           "text": "Beide bleiben gleich, weil allen ein Elektron fehlt",
           "korrekt": false,
           "erklaerung": "Mit größerem Atom nehmen beide ab."
+        },
+        {
+          "text": "Die Oxidationswirkung bleibt gleich, die Elektronegativität nimmt ab",
+          "korrekt": false,
+          "erklaerung": "Beide nehmen von Fluor zu Iod ab."
+        },
+        {
+          "text": "Die Elektronegativität nimmt zu, die Oxidationswirkung ab",
+          "korrekt": false,
+          "erklaerung": "Fluor ist am elektronegativsten, nach unten sinkt sie."
+        },
+        {
+          "text": "Beide schwanken ohne erkennbaren Trend",
+          "korrekt": false,
+          "erklaerung": "Es gibt einen klaren Trend: Beide nehmen ab."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 13–14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-011",
@@ -387,14 +532,30 @@
           "text": "0,015 %",
           "korrekt": false,
           "erklaerung": "Hier wurde eine Zehnerpotenz zu viel geteilt."
+        },
+        {
+          "text": "0,0015 %",
+          "korrekt": false,
+          "erklaerung": "1 ppm = 0,0001 %, also 1500 ppm = 0,15 %."
+        },
+        {
+          "text": "0,5 %",
+          "korrekt": false,
+          "erklaerung": "1500 / 1.000.000 = 0,0015 = 0,15 %."
+        },
+        {
+          "text": "3 %",
+          "korrekt": false,
+          "erklaerung": "1500 ppm = 0,15 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-012",
@@ -421,14 +582,30 @@
           "text": "Als Baustein von DNA und RNA",
           "korrekt": false,
           "erklaerung": "Das ist Phosphor (Phosphat)."
+        },
+        {
+          "text": "Für die Blutgerinnung als Teil der Gerinnungsfaktoren",
+          "korrekt": false,
+          "erklaerung": "Iod ist für die Schilddrüsenhormone wichtig."
+        },
+        {
+          "text": "Als Bestandteil des roten Blutfarbstoffs Hämoglobin",
+          "korrekt": false,
+          "erklaerung": "Im Hämoglobin steckt Eisen."
+        },
+        {
+          "text": "Für die Mineralisierung der Knochen",
+          "korrekt": false,
+          "erklaerung": "Dafür sind Calcium und Phosphat wichtig."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v18-013",
@@ -460,14 +637,25 @@
           "text": "Helium wird wegen seiner hohen Dichte als Schutzgas genutzt",
           "korrekt": false,
           "erklaerung": "Helium hat eine geringe Dichte und dient als Ballongas."
+        },
+        {
+          "text": "Edelgase bilden zweiatomige Moleküle wie O₂",
+          "korrekt": false,
+          "erklaerung": "Edelgase liegen atomar vor."
+        },
+        {
+          "text": "Argon ist hochreaktiv und brennbar",
+          "korrekt": false,
+          "erklaerung": "Argon ist reaktionsträge und deshalb Schutzgas."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 18–21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

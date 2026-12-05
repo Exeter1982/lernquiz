@@ -32,14 +32,30 @@
           "text": "Das Mol-Verhältnis der Elemente",
           "korrekt": false,
           "erklaerung": "Die Indizes geben auch das Mol-Verhältnis an."
+        },
+        {
+          "text": "Das Verhältnis der Atome zueinander",
+          "korrekt": false,
+          "erklaerung": "Das zeigt die Summenformel: 2 H auf 1 O."
+        },
+        {
+          "text": "Die Gesamtzahl der Atome im Molekül",
+          "korrekt": false,
+          "erklaerung": "Die lässt sich ablesen: 3 Atome."
+        },
+        {
+          "text": "Die Symbole der enthaltenen Elemente",
+          "korrekt": false,
+          "erklaerung": "Die Symbole H und O stehen in der Formel."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-002",
@@ -66,14 +82,25 @@
           "text": "H₄O₄",
           "korrekt": false,
           "erklaerung": "Das ist ein Vielfaches, nicht das einfachste Verhältnis."
+        },
+        {
+          "text": "HO₂",
+          "korrekt": false,
+          "erklaerung": "Das Verhältnis H : O ist 1 : 1, also HO."
+        },
+        {
+          "text": "H₄O₂",
+          "korrekt": false,
+          "erklaerung": "Die empirische Formel ist das einfachste ganzzahlige Verhältnis: HO."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-003",
@@ -105,14 +132,25 @@
           "text": "H₄O₂",
           "korrekt": false,
           "erklaerung": "Das ist keine gültige Molekularformel; vereinfacht wäre es H₂O."
+        },
+        {
+          "text": "C₆H₁₂O₆",
+          "korrekt": false,
+          "erklaerung": "Die empirische Formel von Glucose ist CH₂O."
+        },
+        {
+          "text": "C₂H₆",
+          "korrekt": false,
+          "erklaerung": "Die empirische Formel von Ethan ist CH₃."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-004",
@@ -139,14 +177,30 @@
           "text": "Beide zur Anode",
           "korrekt": false,
           "erklaerung": "Kationen wandern zur Kathode."
+        },
+        {
+          "text": "Kationen zur Kathode, Anionen bleiben stehen",
+          "korrekt": false,
+          "erklaerung": "Anionen wandern zur Anode."
+        },
+        {
+          "text": "Kationen bleiben stehen, Anionen zur Anode",
+          "korrekt": false,
+          "erklaerung": "Kationen wandern zur negativen Kathode."
+        },
+        {
+          "text": "Ionen wandern nicht, nur Elektronen",
+          "korrekt": false,
+          "erklaerung": "In Lösungen und Schmelzen wandern die Ionen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-005",
@@ -178,14 +232,25 @@
           "text": "Das Mol ist eine Masseneinheit wie das Gramm",
           "korrekt": false,
           "erklaerung": "Das Mol ist eine Mengeneinheit."
+        },
+        {
+          "text": "1 mol jedes Stoffes wiegt genau 1 g",
+          "korrekt": false,
+          "erklaerung": "Die Masse von 1 mol ist die molare Masse und je Stoff verschieden."
+        },
+        {
+          "text": "Die Stoffmenge ergibt sich aus n = M · m",
+          "korrekt": false,
+          "erklaerung": "n = m / M."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 6–10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-006",
@@ -212,14 +277,30 @@
           "text": "Masse eines Wasserstoffatoms mal 1836",
           "korrekt": false,
           "erklaerung": "Das ist ungefähr die Protonenmasse in Elektronenmassen."
+        },
+        {
+          "text": "Zahl der Protonen in 12 g Kohlenstoff",
+          "korrekt": false,
+          "erklaerung": "Das wäre 6 · N_A. N_A = 1 g / u."
+        },
+        {
+          "text": "1 kg geteilt durch die Masse eines Elektrons",
+          "korrekt": false,
+          "erklaerung": "N_A = 1 g / u."
+        },
+        {
+          "text": "1 g multipliziert mit der atomaren Masseneinheit u",
+          "korrekt": false,
+          "erklaerung": "Es wird geteilt: 1 g / u."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-007",
@@ -246,14 +327,30 @@
           "text": "40 g/mol",
           "korrekt": false,
           "erklaerung": "Hier wurde Kohlenstoff doppelt gezählt: 2 · 12 + 16."
+        },
+        {
+          "text": "60 g/mol",
+          "korrekt": false,
+          "erklaerung": "Das wären drei O-Atome. CO₂: 12 + 2 · 16 = 44 g/mol."
+        },
+        {
+          "text": "32 g/mol",
+          "korrekt": false,
+          "erklaerung": "Das ist O₂. Mit Kohlenstoff: 44 g/mol."
+        },
+        {
+          "text": "22 g/mol",
+          "korrekt": false,
+          "erklaerung": "12 + 2 · 16 = 44 g/mol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-008",
@@ -280,14 +377,30 @@
           "text": "54 mol",
           "korrekt": false,
           "erklaerung": "Hier wurde nicht durch die molare Masse geteilt."
+        },
+        {
+          "text": "1 mol",
+          "korrekt": false,
+          "erklaerung": "54,045 / 18,015 = 3 mol."
+        },
+        {
+          "text": "6 mol",
+          "korrekt": false,
+          "erklaerung": "n = m / M = 3 mol."
+        },
+        {
+          "text": "0,3 mol",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 3 mol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 9–11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-009",
@@ -314,14 +427,30 @@
           "text": "0,028 g",
           "korrekt": false,
           "erklaerung": "Hier wurde n / M statt n · M gerechnet."
+        },
+        {
+          "text": "4,5 g",
+          "korrekt": false,
+          "erklaerung": "m = n · M = 0,5 · 18,015 ≈ 9,0 g."
+        },
+        {
+          "text": "90 g",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 9,0 g."
+        },
+        {
+          "text": "0,9 g",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 9,0 g."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-010",
@@ -348,14 +477,30 @@
           "text": "66,7 %",
           "korrekt": false,
           "erklaerung": "Das ist der Anteil an der Stoffmenge (2 von 3 Atomen), nicht an der Masse."
+        },
+        {
+          "text": "88,9 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Massenanteil von Sauerstoff: 16 / 18."
+        },
+        {
+          "text": "2 %",
+          "korrekt": false,
+          "erklaerung": "2 g H in 18 g Wasser: 11,1 %."
+        },
+        {
+          "text": "33,3 %",
+          "korrekt": false,
+          "erklaerung": "Das ist der Anteil der O-Atome an allen Atomen, nicht der Massenanteil von H."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-011",
@@ -387,14 +532,25 @@
           "text": "Die Massenanteile ergeben ohne Umrechnung das Atomverhältnis",
           "korrekt": false,
           "erklaerung": "Erst die Umrechnung in Stoffmengen ergibt das Verhältnis."
+        },
+        {
+          "text": "Die Molekularformel lässt sich allein aus den Massenanteilen ablesen",
+          "korrekt": false,
+          "erklaerung": "Massenanteile ergeben nur die empirische Formel. Für die Molekularformel braucht man die molare Masse."
+        },
+        {
+          "text": "Die Analyse liefert direkt die räumliche Struktur des Moleküls",
+          "korrekt": false,
+          "erklaerung": "Die Analyse liefert relative Massenanteile."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v07-012",
@@ -421,14 +577,30 @@
           "text": "C₄H",
           "korrekt": false,
           "erklaerung": "Das Verhältnis ist umgekehrt: viermal so viel H wie C."
+        },
+        {
+          "text": "C₂H₆",
+          "korrekt": false,
+          "erklaerung": "C : H wäre 1 : 3. Aus 75/12 und 25/1 folgt 1 : 4."
+        },
+        {
+          "text": "CH₂",
+          "korrekt": false,
+          "erklaerung": "75/12 = 6,25 mol C und 25 mol H: Verhältnis 1 : 4."
+        },
+        {
+          "text": "C₃H₈",
+          "korrekt": false,
+          "erklaerung": "Das Verhältnis ist 1 : 4, also CH₄."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

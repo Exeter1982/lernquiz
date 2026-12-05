@@ -32,14 +32,30 @@
           "text": "Die Fähigkeit einer Flüssigkeit, andere Stoffe zu lösen",
           "korrekt": false,
           "erklaerung": "Eine solche Flüssigkeit heißt Lösungsmittel."
+        },
+        {
+          "text": "Die Temperatur, bei der sich ein Stoff vollständig löst",
+          "korrekt": false,
+          "erklaerung": "Die Löslichkeit ist eine Menge, keine Temperatur."
+        },
+        {
+          "text": "Die Menge Lösungsmittel, die ein Stoff aufnehmen kann",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die maximale Menge Stoff, die sich im Lösungsmittel löst."
+        },
+        {
+          "text": "Der Anteil des Stoffs, der beim Lösen verdampft",
+          "korrekt": false,
+          "erklaerung": "Beim Lösen verdampft nichts."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-002",
@@ -66,14 +82,30 @@
           "text": "Eine Lösung, in der sich polare und unpolare Stoffe mischen",
           "korrekt": false,
           "erklaerung": "Polare und unpolare Stoffe bilden keine Lösung."
+        },
+        {
+          "text": "Eine Lösung, die bei hoher Temperatur entsteht und dauerhaft stabil ist",
+          "korrekt": false,
+          "erklaerung": "Übersättigte Lösungen sind metastabil und kristallisieren leicht aus."
+        },
+        {
+          "text": "Eine Lösung, aus der sich der gelöste Stoff sofort am Boden absetzt",
+          "korrekt": false,
+          "erklaerung": "Sie bleibt zunächst gelöst, obwohl sie mehr enthält als möglich."
+        },
+        {
+          "text": "Eine Lösung, die mehr Lösungsmittel als gelösten Stoff enthält",
+          "korrekt": false,
+          "erklaerung": "Das gilt für fast jede Lösung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-003",
@@ -100,14 +132,30 @@
           "text": "Beide sind polar und stoßen sich deshalb gegenseitig ab",
           "korrekt": false,
           "erklaerung": "Polare Stoffe lösen sich gerade ineinander."
+        },
+        {
+          "text": "Öl ist leichter als Wasser und reagiert deshalb nicht mit ihm",
+          "korrekt": false,
+          "erklaerung": "Die Dichte ist nicht der Grund. Polares und unpolares mischen sich nicht."
+        },
+        {
+          "text": "Wasser und Öl reagieren chemisch zu einer festen Schicht",
+          "korrekt": false,
+          "erklaerung": "Es findet keine Reaktion statt."
+        },
+        {
+          "text": "Öl enthält zu viel Salz, um sich in Wasser zu lösen",
+          "korrekt": false,
+          "erklaerung": "Öl enthält kein Salz. Es ist unpolar."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-004",
@@ -139,14 +187,25 @@
           "text": "Die Ionen bilden mit Wasser kovalente Bindungen",
           "korrekt": false,
           "erklaerung": "Es handelt sich um Ion-Dipol-Wechselwirkungen."
+        },
+        {
+          "text": "Die Ionen werden beim Lösen zu Natrium- und Chloratomen",
+          "korrekt": false,
+          "erklaerung": "Die Ionen bleiben Ionen."
+        },
+        {
+          "text": "Das Wasser zersetzt sich dabei in Wasserstoff und Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Das Wasser bleibt erhalten und umhüllt die Ionen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-005",
@@ -173,14 +232,30 @@
           "text": "Beide gleich, die Ladung spielt keine Rolle",
           "korrekt": false,
           "erklaerung": "Die Ladung bestimmt die Stärke der Hydratisierung."
+        },
+        {
+          "text": "Das Ion mit dem größeren Radius",
+          "korrekt": false,
+          "erklaerung": "Größere Ionen werden schwächer hydratisiert."
+        },
+        {
+          "text": "Das Ion mit der größeren Masse",
+          "korrekt": false,
+          "erklaerung": "Die Masse spielt keine Rolle. Entscheidend ist die Ladung."
+        },
+        {
+          "text": "Das Ion mit mehr Neutronen",
+          "korrekt": false,
+          "erklaerung": "Neutronen beeinflussen die Hydratation nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-006",
@@ -207,14 +282,30 @@
           "text": "Wenn die Ionen beim Lösen nicht hydratisiert werden",
           "korrekt": false,
           "erklaerung": "Gelöste Ionen sind immer hydratisiert."
+        },
+        {
+          "text": "Wenn Kristallaufbruch und Hydratation gleich viel Energie umsetzen",
+          "korrekt": false,
+          "erklaerung": "Dann wäre das Lösen insgesamt weder endo- noch exotherm."
+        },
+        {
+          "text": "Wenn das Wasser vor dem Lösen stark erhitzt wurde und deshalb mehr Energie enthält",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Energiebilanz von Gitter und Hydratation."
+        },
+        {
+          "text": "Wenn sich das Salz nur teilweise löst und ein Bodensatz zurückbleibt",
+          "korrekt": false,
+          "erklaerung": "Endotherm heißt: Aufbrechen kostet mehr, als die Hydratation liefert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-007",
@@ -241,14 +332,30 @@
           "text": "Das Wasser verdampft schneller",
           "korrekt": false,
           "erklaerung": "Beim Abkühlen verdampft weniger."
+        },
+        {
+          "text": "Das restliche Salz löst sich vollständig",
+          "korrekt": false,
+          "erklaerung": "Kälter heißt meist weniger löslich: Salz fällt aus."
+        },
+        {
+          "text": "Es bildet sich ein Azeotrop",
+          "korrekt": false,
+          "erklaerung": "Ein Azeotrop ist ein Flüssigkeitsgemisch beim Sieden."
+        },
+        {
+          "text": "Die Lösung beginnt zu sieden",
+          "korrekt": false,
+          "erklaerung": "Beim Abkühlen siedet nichts."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-008",
@@ -275,14 +382,30 @@
           "text": "40 g",
           "korrekt": false,
           "erklaerung": "Hier wurde 200 / 5 gerechnet."
+        },
+        {
+          "text": "20 g",
+          "korrekt": false,
+          "erklaerung": "5 % von 200 g sind 10 g."
+        },
+        {
+          "text": "1 g",
+          "korrekt": false,
+          "erklaerung": "0,05 · 200 g = 10 g."
+        },
+        {
+          "text": "100 g",
+          "korrekt": false,
+          "erklaerung": "Das wäre 50 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-009",
@@ -309,14 +432,30 @@
           "text": "Natriumhydroxid",
           "korrekt": false,
           "erklaerung": "NaOH liegt in Wasser als Na⁺ und OH⁻ vor."
+        },
+        {
+          "text": "Calciumchlorid",
+          "korrekt": false,
+          "erklaerung": "Calciumchlorid ist ein Salz und zerfällt in Ionen."
+        },
+        {
+          "text": "Salzsäure",
+          "korrekt": false,
+          "erklaerung": "Salzsäure bildet in Wasser Ionen und leitet den Strom."
+        },
+        {
+          "text": "Kaliumnitrat",
+          "korrekt": false,
+          "erklaerung": "Kaliumnitrat ist ein Salz, also ein Elektrolyt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-010",
@@ -348,14 +487,25 @@
           "text": "Ethanol erhöht den Gefrierpunkt von Wasser",
           "korrekt": false,
           "erklaerung": "Ethanol senkt den Gefrierpunkt."
+        },
+        {
+          "text": "Zucker erhöht den Gefrierpunkt von Wasser",
+          "korrekt": false,
+          "erklaerung": "Gelöste Stoffe senken den Gefrierpunkt."
+        },
+        {
+          "text": "Streusalz erhöht den Gefrierpunkt von Wasser",
+          "korrekt": false,
+          "erklaerung": "Streusalz senkt den Gefrierpunkt, deshalb taut das Eis."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 15–16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-011",
@@ -382,14 +532,30 @@
           "text": "Ein Kristall, in den Restwasser fest eingebaut ist",
           "korrekt": false,
           "erklaerung": "Das ist ein Kristallhydrat."
+        },
+        {
+          "text": "Ein Gemisch aus Öl und Wasser, das sich durch Schütteln nicht verbindet",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eine Mischungslücke. Ein Azeotrop siedet gemeinsam."
+        },
+        {
+          "text": "Ein Stoff, der beim Erhitzen direkt vom festen in den gasförmigen Zustand geht",
+          "korrekt": false,
+          "erklaerung": "Das ist Sublimation."
+        },
+        {
+          "text": "Eine Lösung, deren Siedepunkt genau bei 100 °C liegt",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist der gemeinsame Siedepunkt, der eine Trennung verhindert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-012",
@@ -421,14 +587,25 @@
           "text": "Umkehrosmose dient dazu, Säfte zu verdünnen",
           "korrekt": false,
           "erklaerung": "Sie dient zum Konzentrieren von Säften."
+        },
+        {
+          "text": "Osmose findet nur bei Temperaturen über 100 °C statt",
+          "korrekt": false,
+          "erklaerung": "Osmose findet auch bei Raumtemperatur statt, z. B. in Zellen."
+        },
+        {
+          "text": "Semipermeable Membranen lassen nur große Moleküle durch",
+          "korrekt": false,
+          "erklaerung": "Sie lassen kleine Moleküle wie Wasser durch, größere nicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 18–19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-013",
@@ -455,14 +632,30 @@
           "text": "Sie nehmen Salz auf, bis sie platzen",
           "korrekt": false,
           "erklaerung": "Die Zellwand ist semipermeabel; Wasser wird abgegeben."
+        },
+        {
+          "text": "Sie werden größer, weil sie Salz einlagern",
+          "korrekt": false,
+          "erklaerung": "Sie verlieren Wasser und schrumpfen."
+        },
+        {
+          "text": "Sie lösen sich vollständig auf",
+          "korrekt": false,
+          "erklaerung": "Sie schrumpfen, weil Wasser austritt."
+        },
+        {
+          "text": "Sie teilen sich schneller",
+          "korrekt": false,
+          "erklaerung": "Die Außenlösung entzieht ihnen Wasser, sie schrumpfen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-014",
@@ -489,14 +682,30 @@
           "text": "Sie geben zusätzliches Wasser an das Lebensmittel ab",
           "korrekt": false,
           "erklaerung": "Sie entziehen dem Lebensmittel Wasser."
+        },
+        {
+          "text": "Sie erhöhen den Sauerstoffgehalt im Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Sie binden Wasser, das Mikroorganismen brauchen."
+        },
+        {
+          "text": "Sie färben das Lebensmittel und schützen es vor Licht",
+          "korrekt": false,
+          "erklaerung": "Die Wirkung beruht auf der Bindung von Wasser."
+        },
+        {
+          "text": "Sie heben den pH-Wert stark an",
+          "korrekt": false,
+          "erklaerung": "Salz und Zucker ändern den pH-Wert kaum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v11-015",
@@ -528,14 +737,25 @@
           "text": "In einer Mizelle zeigen die polaren Gruppen nach innen",
           "korrekt": false,
           "erklaerung": "Die polaren Gruppen zeigen nach außen ins Wasser."
+        },
+        {
+          "text": "Tenside bestehen nur aus polaren Gruppen",
+          "korrekt": false,
+          "erklaerung": "Sie haben einen unpolaren Teil und einen polaren Kopf."
+        },
+        {
+          "text": "Lecithin ist ein künstlicher Emulgator aus Erdöl",
+          "korrekt": false,
+          "erklaerung": "Lecithin ist natürlich, z. B. aus Soja oder Eigelb."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 23–24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

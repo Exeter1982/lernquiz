@@ -32,14 +32,30 @@
           "text": "57 pm",
           "korrekt": false,
           "erklaerung": "Hier wurde zweimal halbiert."
+        },
+        {
+          "text": "128 pm",
+          "korrekt": false,
+          "erklaerung": "Der Kovalenzradius ist der halbe Kernabstand: 228 / 2 = 114 pm."
+        },
+        {
+          "text": "100 pm",
+          "korrekt": false,
+          "erklaerung": "228 pm / 2 = 114 pm."
+        },
+        {
+          "text": "76 pm",
+          "korrekt": false,
+          "erklaerung": "Halbiert wird, nicht gedrittelt: 114 pm."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-002",
@@ -66,14 +82,30 @@
           "text": "Er ist größer und unabhängig von der Umgebung des Atoms",
           "korrekt": false,
           "erklaerung": "Atomradien hängen immer von der Umgebung ab."
+        },
+        {
+          "text": "Er ist kleiner und gilt nur für Ionen im Salzkristall",
+          "korrekt": false,
+          "erklaerung": "Das wäre eher der Ionenradius. Der van-der-Waals-Radius ist größer."
+        },
+        {
+          "text": "Er beschreibt den Abstand zwischen Kern und innerster Schale",
+          "korrekt": false,
+          "erklaerung": "Er ergibt sich aus Abständen zwischen nicht gebundenen Atomen benachbarter Moleküle."
+        },
+        {
+          "text": "Er ist größer und wird über die Bindungslänge im Molekül gemessen",
+          "korrekt": false,
+          "erklaerung": "Über die Bindungslänge bestimmt man den Kovalenzradius."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-003",
@@ -100,14 +132,25 @@
           "text": "In einer Gruppe bleibt er gleich, weil die Valenzelektronen gleich sind",
           "korrekt": false,
           "erklaerung": "Die Zahl der Schalen nimmt zu, damit auch der Radius."
+        },
+        {
+          "text": "Er ist bei allen Elementen einer Periode gleich",
+          "korrekt": false,
+          "erklaerung": "In einer Periode nimmt er ab, weil die Kernladung steigt."
+        },
+        {
+          "text": "In einer Gruppe nimmt er mit steigender Ordnungszahl ab",
+          "korrekt": false,
+          "erklaerung": "Nach unten kommen Schalen hinzu, der Radius nimmt zu."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-004",
@@ -134,14 +177,30 @@
           "text": "Die Energie, um einem Kation ein weiteres Elektron zu entfernen",
           "korrekt": false,
           "erklaerung": "Das ist die zweite Ionisierungsenergie."
+        },
+        {
+          "text": "Die Energie, die bei der Bildung einer Ionenbindung frei wird",
+          "korrekt": false,
+          "erklaerung": "Die Ionisierungsenergie wird gebraucht, um ein Elektron zu entfernen."
+        },
+        {
+          "text": "Die Energie, die nötig ist, um den Atomkern zu spalten",
+          "korrekt": false,
+          "erklaerung": "Kernspaltung hat mit Ionisierung nichts zu tun."
+        },
+        {
+          "text": "Die Energie, die nötig ist, um ein Proton aus dem Kern zu lösen",
+          "korrekt": false,
+          "erklaerung": "Bei der Ionisierung wird ein Elektron entfernt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-005",
@@ -168,14 +227,30 @@
           "text": "Sie nimmt zu, weil die Elektronen näher am Kern liegen",
           "korrekt": false,
           "erklaerung": "Innerhalb einer Gruppe liegen die Außenelektronen nach unten weiter außen."
+        },
+        {
+          "text": "Sie nimmt ab, weil die Kernladung kleiner wird",
+          "korrekt": false,
+          "erklaerung": "Die Kernladung steigt. Sie nimmt ab, weil die Elektronen weiter außen liegen."
+        },
+        {
+          "text": "Sie nimmt zu, weil die Atome größer werden",
+          "korrekt": false,
+          "erklaerung": "Größere Atome halten ihre Außenelektronen schwächer, die Energie sinkt."
+        },
+        {
+          "text": "Sie schwankt zufällig von Element zu Element",
+          "korrekt": false,
+          "erklaerung": "Es gibt einen klaren Trend: Sie nimmt nach unten ab."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-006",
@@ -194,7 +269,7 @@
           "erklaerung": "Das ist die Ionisierungsenergie."
         },
         {
-          "text": "Die Anziehung zwischen zwei Ionen im Kristallgitter",
+          "text": "Die Anziehungskraft zwischen zwei entgegengesetzt geladenen Ionen im Kristallgitter",
           "korrekt": false,
           "erklaerung": "Das ist die Grundlage der Ionenbindung."
         },
@@ -202,14 +277,30 @@
           "text": "Die Zahl der Elektronen, die ein Atom höchstens aufnehmen kann",
           "korrekt": false,
           "erklaerung": "Die Elektronenaffinität ist eine Energie, keine Anzahl."
+        },
+        {
+          "text": "Die Energie, um ein Atom in seine Elementarteilchen zu zerlegen",
+          "korrekt": false,
+          "erklaerung": "Es geht um die Aufnahme eines Elektrons."
+        },
+        {
+          "text": "Die Fähigkeit eines Atoms, in einer Bindung Elektronen an sich zu ziehen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Elektronegativität."
+        },
+        {
+          "text": "Die Zahl der Elektronen, die sich auf der äußersten Schale befinden",
+          "korrekt": false,
+          "erklaerung": "Das sind die Valenzelektronen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-007",
@@ -241,14 +332,25 @@
           "text": "Edelgase nehmen besonders leicht ein zusätzliches Elektron auf",
           "korrekt": false,
           "erklaerung": "Edelgase sind ein Sonderfall: Ihre Schale ist voll besetzt und sehr stabil."
+        },
+        {
+          "text": "Größere Atome sind elektronenaffiner",
+          "korrekt": false,
+          "erklaerung": "Kleinere Atome sind elektronenaffiner."
+        },
+        {
+          "text": "Bei der Elektronenaufnahme wird immer Energie frei",
+          "korrekt": false,
+          "erklaerung": "Je nach Elektronenkonfiguration kann auch Energie nötig sein."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-008",
@@ -275,14 +377,25 @@
           "text": "Helium",
           "korrekt": false,
           "erklaerung": "Helium hat nur 2 Elektronen."
+        },
+        {
+          "text": "Xenon",
+          "korrekt": false,
+          "erklaerung": "Cl⁻ hat 18 Elektronen wie Argon. Xenon hat 54."
+        },
+        {
+          "text": "Radon",
+          "korrekt": false,
+          "erklaerung": "Radon hat 86 Elektronen, Cl⁻ hat 18."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-009",
@@ -314,14 +427,25 @@
           "text": "S²⁻",
           "korrekt": false,
           "erklaerung": "Schwefel ist ein Nichtmetall und bildet ein Anion."
+        },
+        {
+          "text": "O²⁻",
+          "korrekt": false,
+          "erklaerung": "Sauerstoff ist ein Nichtmetall und bildet Anionen."
+        },
+        {
+          "text": "N³⁻",
+          "korrekt": false,
+          "erklaerung": "Stickstoff ist ein Nichtmetall der 5. Hauptgruppe."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-010",
@@ -348,14 +472,30 @@
           "text": "Edelgasbindung",
           "korrekt": false,
           "erklaerung": "Edelgase sind reaktionsträge (inert) und gehen kaum Bindungen ein."
+        },
+        {
+          "text": "Wasserstoffbrückenbindung",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Wechselwirkung zwischen Molekülen, kein Elektronenübergang."
+        },
+        {
+          "text": "Van-der-Waals-Bindung",
+          "korrekt": false,
+          "erklaerung": "Schwache zwischenmolekulare Kräfte, keine Salzbildung."
+        },
+        {
+          "text": "Peptidbindung",
+          "korrekt": false,
+          "erklaerung": "Die Peptidbindung ist eine kovalente Bindung zwischen Aminosäuren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-011",
@@ -382,14 +522,30 @@
           "text": "2",
           "korrekt": false,
           "erklaerung": "Ein Ion hat im Kristall mehr als zwei Nachbarn."
+        },
+        {
+          "text": "12",
+          "korrekt": false,
+          "erklaerung": "Jedes Ion ist im NaCl-Gitter von 6 Gegenionen umgeben."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "Die Koordinationszahl im Kochsalzgitter ist 6."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "Im Gitter hat jedes Ion mehrere Nachbarn, nämlich 6."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-012",
@@ -416,14 +572,30 @@
           "text": "Kationen und Anionen sind gleich groß wie das Atom",
           "korrekt": false,
           "erklaerung": "Die Zahl der Elektronen verändert den Radius."
+        },
+        {
+          "text": "Kationen und Anionen sind stets größer",
+          "korrekt": false,
+          "erklaerung": "Kationen verlieren Elektronen und werden kleiner."
+        },
+        {
+          "text": "Kationen sind gleich groß, Anionen kleiner",
+          "korrekt": false,
+          "erklaerung": "Anionen nehmen Elektronen auf und werden größer."
+        },
+        {
+          "text": "Der Radius hängt nur von der Neutronenzahl ab",
+          "korrekt": false,
+          "erklaerung": "Neutronen beeinflussen den Ionenradius praktisch nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 21–22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-013",
@@ -450,14 +622,30 @@
           "text": "Eisenium-Ion",
           "korrekt": false,
           "erklaerung": "Die Endung -onium steht für protonierte Ionen wie NH₄⁺."
+        },
+        {
+          "text": "Eisen(VI)-Ion",
+          "korrekt": false,
+          "erklaerung": "Die römische Zahl gibt die Ladung an: 3+ → Eisen(III)."
+        },
+        {
+          "text": "Ferrat-Ion",
+          "korrekt": false,
+          "erklaerung": "Ferrat ist ein Anion mit Sauerstoff. Fe³⁺ heißt Eisen(III)-Ion."
+        },
+        {
+          "text": "Trieisen-Ion",
+          "korrekt": false,
+          "erklaerung": "Es ist ein einzelnes Eisen-Ion mit Ladung 3+."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-014",
@@ -489,14 +677,25 @@
           "text": "PH₄⁺: Phosphid",
           "korrekt": false,
           "erklaerung": "PH₄⁺ heißt Phosphonium-Ion."
+        },
+        {
+          "text": "NO₃⁻: Nitrid",
+          "korrekt": false,
+          "erklaerung": "NO₃⁻ ist Nitrat. Nitrid ist N³⁻."
+        },
+        {
+          "text": "SO₄²⁻: Sulfid",
+          "korrekt": false,
+          "erklaerung": "SO₄²⁻ ist Sulfat. Sulfid ist S²⁻."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 24–25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v04-015",
@@ -523,14 +722,30 @@
           "text": "Eisen(III)-hydroxid",
           "korrekt": false,
           "erklaerung": "Ein Hydroxid enthält OH⁻-Ionen, Fe₂O₃ enthält O²⁻."
+        },
+        {
+          "text": "Eisen(II,III)-oxid",
+          "korrekt": false,
+          "erklaerung": "Das ist Fe₃O₄. In Fe₂O₃ hat Eisen die Oxidationszahl +3."
+        },
+        {
+          "text": "Eisen(I)-oxid",
+          "korrekt": false,
+          "erklaerung": "2 · (+3) + 3 · (−2) = 0: Eisen ist dreiwertig."
+        },
+        {
+          "text": "Eisen(III)-sulfid",
+          "korrekt": false,
+          "erklaerung": "O steht für Sauerstoff, also Oxid."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -32,14 +32,30 @@
           "text": "Beiden Atomen zu gleichen Teilen, auch bei verschiedenen Elementen",
           "korrekt": false,
           "erklaerung": "Geteilt wird nur bei gleichen Atomen."
+        },
+        {
+          "text": "Dem Atom mit der größeren Masse",
+          "korrekt": false,
+          "erklaerung": "Maßgeblich ist die Elektronegativität."
+        },
+        {
+          "text": "Dem Atom, das in der Formel zuerst steht",
+          "korrekt": false,
+          "erklaerung": "Die Reihenfolge in der Formel spielt keine Rolle."
+        },
+        {
+          "text": "Immer dem Wasserstoffatom",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff ist oft weniger elektronegativ als sein Partner."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-002",
@@ -71,14 +87,25 @@
           "text": "Bei einatomigen Ionen ist die Oxidationszahl immer 0",
           "korrekt": false,
           "erklaerung": "Sie entspricht der Ionenladung."
+        },
+        {
+          "text": "Wasserstoff hat in Verbindungen immer die Oxidationszahl −I",
+          "korrekt": false,
+          "erklaerung": "Meist hat Wasserstoff +I, nur in Metallhydriden −I."
+        },
+        {
+          "text": "Die Summe der Oxidationszahlen eines neutralen Moleküls ist +1",
+          "korrekt": false,
+          "erklaerung": "Bei neutralen Molekülen ist die Summe 0."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 5–6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-003",
@@ -105,14 +132,30 @@
           "text": "+IV",
           "korrekt": false,
           "erklaerung": "Hier wurden nur drei Sauerstoffatome gezählt."
+        },
+        {
+          "text": "+II",
+          "korrekt": false,
+          "erklaerung": "2 · (+1) + x + 4 · (−2) = 0 → x = +6."
+        },
+        {
+          "text": "−II",
+          "korrekt": false,
+          "erklaerung": "−II hat Schwefel in H₂S. In H₂SO₄ ist es +VI."
+        },
+        {
+          "text": "+III",
+          "korrekt": false,
+          "erklaerung": "2 + x − 8 = 0 → x = +6."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-004",
@@ -139,14 +182,30 @@
           "text": "−III",
           "korrekt": false,
           "erklaerung": "Die Ionenladung gilt für das ganze Ion, nicht für den Phosphor."
+        },
+        {
+          "text": "+III",
+          "korrekt": false,
+          "erklaerung": "x + 4 · (−2) = −3 → x = +5."
+        },
+        {
+          "text": "−V",
+          "korrekt": false,
+          "erklaerung": "x − 8 = −3 → x = +5."
+        },
+        {
+          "text": "+IV",
+          "korrekt": false,
+          "erklaerung": "Die Ladung −3 muss berücksichtigt werden: +5."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-005",
@@ -173,14 +232,30 @@
           "text": "+I",
           "korrekt": false,
           "erklaerung": "Das ist die Oxidationszahl des Wasserstoffs."
+        },
+        {
+          "text": "−IV",
+          "korrekt": false,
+          "erklaerung": "2 · (+1) + 2x = 0 → x = −1."
+        },
+        {
+          "text": "+II",
+          "korrekt": false,
+          "erklaerung": "Sauerstoff hat hier −I."
+        },
+        {
+          "text": "−III",
+          "korrekt": false,
+          "erklaerung": "In Peroxiden hat Sauerstoff −I."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-006",
@@ -207,14 +282,30 @@
           "text": "Ein Stoff, der immer Sauerstoff an den Partner abgibt",
           "korrekt": false,
           "erklaerung": "Redox-Reaktionen brauchen keinen Sauerstoff."
+        },
+        {
+          "text": "Ein Stoff, der dem Partner Protonen übergibt",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Säure nach Brønsted."
+        },
+        {
+          "text": "Ein Stoff, der die Reaktion beschleunigt und unverändert bleibt",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Katalysator."
+        },
+        {
+          "text": "Ein Stoff, der beim Erhitzen sofort verdampft",
+          "korrekt": false,
+          "erklaerung": "Oxidationsmittel nehmen Elektronen auf."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-007",
@@ -246,14 +337,25 @@
           "text": "Eine Oxidation setzt immer Sauerstoff voraus",
           "korrekt": false,
           "erklaerung": "So war die ursprüngliche Bedeutung; heute zählt der Elektronenübergang."
+        },
+        {
+          "text": "Bei jeder Redoxreaktion entsteht Wasser",
+          "korrekt": false,
+          "erklaerung": "Viele Redoxreaktionen laufen ohne Wasser ab, z. B. Zn + Cu²⁺."
+        },
+        {
+          "text": "Das Oxidationsmittel gibt Elektronen ab",
+          "korrekt": false,
+          "erklaerung": "Das Oxidationsmittel nimmt Elektronen auf."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 8–9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-008",
@@ -280,14 +382,30 @@
           "text": "Elektrolyse",
           "korrekt": false,
           "erklaerung": "Die Reaktion läuft ohne angelegte Spannung ab."
+        },
+        {
+          "text": "Fällungsreaktion",
+          "korrekt": false,
+          "erklaerung": "Brom wird gleichzeitig oxidiert und reduziert: Disproportionierung."
+        },
+        {
+          "text": "Säure-Base-Reaktion",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist, dass ein Element zu zwei Oxidationsstufen reagiert."
+        },
+        {
+          "text": "Veresterung",
+          "korrekt": false,
+          "erklaerung": "Eine Veresterung ist eine organische Reaktion von Säure und Alkohol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-009",
@@ -314,14 +432,30 @@
           "text": "−IV",
           "korrekt": false,
           "erklaerung": "Das Vorzeichen stimmt nicht: Mangan ist weniger elektronegativ als Sauerstoff."
+        },
+        {
+          "text": "+VI",
+          "korrekt": false,
+          "erklaerung": "x + 2 · (−2) = 0 → x = +4."
+        },
+        {
+          "text": "+III",
+          "korrekt": false,
+          "erklaerung": "Zwei O-Atome mit je −2: Mn hat +4."
+        },
+        {
+          "text": "0",
+          "korrekt": false,
+          "erklaerung": "0 hätte elementares Mangan."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-010",
@@ -353,14 +487,25 @@
           "text": "An der Anode werden Cu²⁺-Ionen reduziert",
           "korrekt": false,
           "erklaerung": "An der Anode findet die Oxidation des Zinks statt."
+        },
+        {
+          "text": "Zink wird an der Kathode abgeschieden",
+          "korrekt": false,
+          "erklaerung": "Zink geht an der Anode in Lösung, Kupfer scheidet sich an der Kathode ab."
+        },
+        {
+          "text": "Die Zelle braucht eine äußere Stromquelle",
+          "korrekt": false,
+          "erklaerung": "Eine galvanische Zelle liefert selbst Strom."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-011",
@@ -387,14 +532,30 @@
           "text": "−0,42 V",
           "korrekt": false,
           "erklaerung": "Hier wurden die Potentiale addiert statt subtrahiert."
+        },
+        {
+          "text": "0,76 V",
+          "korrekt": false,
+          "erklaerung": "EMK = 0,34 − (−0,76) = 1,10 V."
+        },
+        {
+          "text": "0,34 V",
+          "korrekt": false,
+          "erklaerung": "Das ist nur das Kupferpotential."
+        },
+        {
+          "text": "2,20 V",
+          "korrekt": false,
+          "erklaerung": "EMK = 0,34 + 0,76 = 1,10 V."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-012",
@@ -421,14 +582,30 @@
           "text": "Eine Platinelektrode in reinem Wasser",
           "korrekt": false,
           "erklaerung": "Die Referenz enthält Wasserstoffgas."
+        },
+        {
+          "text": "Eine Eisenelektrode in Eisen(II)-sulfat-Lösung",
+          "korrekt": false,
+          "erklaerung": "Bezug ist die Norm-Wasserstoff-Elektrode mit E⁰ = 0 V."
+        },
+        {
+          "text": "Eine Goldelektrode in Salzsäure",
+          "korrekt": false,
+          "erklaerung": "Der Nullpunkt ist die Norm-Wasserstoff-Elektrode."
+        },
+        {
+          "text": "Eine Natriumelektrode in Natronlauge",
+          "korrekt": false,
+          "erklaerung": "Natrium reagiert heftig mit Wasser und eignet sich nicht als Bezug."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v16-013",
@@ -455,14 +632,30 @@
           "text": "Sie ist positiv geladen; dort findet die Reduktion statt",
           "korrekt": false,
           "erklaerung": "Die Kathode ist bei der Elektrolyse negativ."
+        },
+        {
+          "text": "Sie ist ungeladen; dort sammeln sich nur die Ionen",
+          "korrekt": false,
+          "erklaerung": "Bei der Elektrolyse ist die Kathode der Minuspol."
+        },
+        {
+          "text": "Sie ist negativ geladen; dort geben Kationen Elektronen ab",
+          "korrekt": false,
+          "erklaerung": "An der Kathode nehmen Kationen Elektronen auf (Reduktion)."
+        },
+        {
+          "text": "Sie ist positiv geladen; dort scheiden sich Metalle ab",
+          "korrekt": false,
+          "erklaerung": "Die Kathode ist bei der Elektrolyse negativ."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

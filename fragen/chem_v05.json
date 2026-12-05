@@ -32,14 +32,30 @@
           "text": "Gar keine Bindung",
           "korrekt": false,
           "erklaerung": "Nichtmetalle verbinden sich sehr wohl, z. B. zu HCl."
+        },
+        {
+          "text": "Wasserstoffbrückenbindung",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Wechselwirkung zwischen Molekülen. Nichtmetalle verbinden sich kovalent."
+        },
+        {
+          "text": "Van-der-Waals-Bindung",
+          "korrekt": false,
+          "erklaerung": "Das sind schwache zwischenmolekulare Kräfte."
+        },
+        {
+          "text": "Edelgasbindung",
+          "korrekt": false,
+          "erklaerung": "Diesen Bindungstyp gibt es nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-002",
@@ -66,14 +82,30 @@
           "text": "Eine Ladung von +1 oder −1",
           "korrekt": false,
           "erklaerung": "Ladungen werden mit + und − angegeben."
+        },
+        {
+          "text": "Ein Neutron zwischen den Atomen",
+          "korrekt": false,
+          "erklaerung": "Neutronen sitzen im Kern. Ein Strich steht für ein Elektronenpaar."
+        },
+        {
+          "text": "Vier Elektronen, also zwei Elektronenpaare",
+          "korrekt": false,
+          "erklaerung": "Das wäre ein Doppelstrich (Doppelbindung)."
+        },
+        {
+          "text": "Eine Wasserstoffbrückenbindung",
+          "korrekt": false,
+          "erklaerung": "Wasserstoffbrücken zeichnet man gestrichelt. Ein Strich ist ein bindendes Elektronenpaar."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-003",
@@ -100,14 +132,30 @@
           "text": "8",
           "korrekt": false,
           "erklaerung": "Das ist die Elektronenzahl des Oktetts."
+        },
+        {
+          "text": "2",
+          "korrekt": false,
+          "erklaerung": "8 − 7 = 1."
+        },
+        {
+          "text": "6",
+          "korrekt": false,
+          "erklaerung": "6 Elektronen bilden 3 freie Elektronenpaare, aber keine Bindungen. Es ist 8 − 7 = 1 Bindung."
+        },
+        {
+          "text": "0",
+          "korrekt": false,
+          "erklaerung": "Chlor fehlt ein Elektron zum Oktett, es bildet 1 Bindung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-004",
@@ -139,14 +187,25 @@
           "text": "NaCl gilt als klassisches Beispiel einer kovalenten Bindung",
           "korrekt": false,
           "erklaerung": "NaCl ist eine Ionenverbindung."
+        },
+        {
+          "text": "Im Cl₂-Molekül liegt eine Ionenbindung vor",
+          "korrekt": false,
+          "erklaerung": "Gleiche Atome, keine EN-Differenz: rein kovalent."
+        },
+        {
+          "text": "Je größer die EN-Differenz, desto kovalenter die Bindung",
+          "korrekt": false,
+          "erklaerung": "Je größer die Differenz, desto ionischer."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-005",
@@ -173,14 +232,30 @@
           "text": "CsF, da Fluor das kleinste Kation bildet",
           "korrekt": false,
           "erklaerung": "Fluor bildet ein Anion, kein Kation."
+        },
+        {
+          "text": "CsF, da Fluor das größte Anion bildet und leicht polarisierbar ist",
+          "korrekt": false,
+          "erklaerung": "Fluorid ist klein und kaum polarisierbar. Iodid ist groß und gut polarisierbar."
+        },
+        {
+          "text": "NaI, da Natrium elektronegativer ist als Iod",
+          "korrekt": false,
+          "erklaerung": "Iod ist elektronegativer. Entscheidend ist die Polarisierbarkeit des großen Iodids."
+        },
+        {
+          "text": "Beide gleich, da die Ionen jeweils einfach geladen sind",
+          "korrekt": false,
+          "erklaerung": "Die Ionengröße entscheidet: Kleines Na⁺ polarisiert großes I⁻ stärker."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-006",
@@ -207,14 +282,30 @@
           "text": "Keines, die Bindung ist völlig unpolar",
           "korrekt": false,
           "erklaerung": "Die Bindung ist leicht polarisiert, das Molekül ist ein Dipol."
+        },
+        {
+          "text": "Das Bromatom, weil es mehr Elektronen hat",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Elektronegativität. Chlor ist elektronegativer als Brom."
+        },
+        {
+          "text": "Das Bromatom, weil es größer ist",
+          "korrekt": false,
+          "erklaerung": "Das kleinere, elektronegativere Chlor zieht die Elektronen an."
+        },
+        {
+          "text": "Abwechselnd, je nach Temperatur",
+          "korrekt": false,
+          "erklaerung": "Die Partialladungen sind fest verteilt: δ− am Chlor."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-007",
@@ -241,14 +332,30 @@
           "text": "Francium",
           "korrekt": false,
           "erklaerung": "Francium hat die geringste Elektronegativität."
+        },
+        {
+          "text": "Neon",
+          "korrekt": false,
+          "erklaerung": "Edelgase haben bei Pauling keinen EN-Wert. Den Höchstwert 4 hat Fluor."
+        },
+        {
+          "text": "Wasserstoff",
+          "korrekt": false,
+          "erklaerung": "Wasserstoff hat etwa 2,1."
+        },
+        {
+          "text": "Caesium",
+          "korrekt": false,
+          "erklaerung": "Caesium gehört zu den am wenigsten elektronegativen Elementen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-008",
@@ -280,14 +387,25 @@
           "text": "Die EN-Werte sind physikalisch exakt gemessene Größen",
           "korrekt": false,
           "erklaerung": "Sie sind relativ und wurden zum Vergleich festgelegt."
+        },
+        {
+          "text": "Innerhalb einer Gruppe nimmt sie nach unten zu",
+          "korrekt": false,
+          "erklaerung": "Sie nimmt nach unten ab."
+        },
+        {
+          "text": "Die Edelgase haben die höchsten EN-Werte",
+          "korrekt": false,
+          "erklaerung": "Den höchsten Wert hat Fluor."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-009",
@@ -314,14 +432,30 @@
           "text": "3,3 – überwiegend ionisch",
           "korrekt": false,
           "erklaerung": "Hier wurde dividiert statt subtrahiert."
+        },
+        {
+          "text": "2,1 – unpolar kovalent",
+          "korrekt": false,
+          "erklaerung": "Bei 2,1 ist die Bindung überwiegend ionisch."
+        },
+        {
+          "text": "1,2 – polar kovalent",
+          "korrekt": false,
+          "erklaerung": "Rechenfehler: 3,0 − 0,9 = 2,1."
+        },
+        {
+          "text": "2,7 – überwiegend ionisch",
+          "korrekt": false,
+          "erklaerung": "Die Differenz ist 3,0 − 0,9 = 2,1."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-010",
@@ -348,14 +482,30 @@
           "text": "+4",
           "korrekt": false,
           "erklaerung": "Die Formalladung gibt nur die eine zusätzliche Bindung wieder."
+        },
+        {
+          "text": "+3",
+          "korrekt": false,
+          "erklaerung": "N hat 5 Valenzelektronen, im NH₄⁺ formal 4: Formalladung +1."
+        },
+        {
+          "text": "−3",
+          "korrekt": false,
+          "erklaerung": "−3 ist die Oxidationszahl von N in NH₄⁺, nicht die Formalladung."
+        },
+        {
+          "text": "+2",
+          "korrekt": false,
+          "erklaerung": "Formalladung = 5 − 4 = +1."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 14–15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-011",
@@ -387,14 +537,25 @@
           "text": "Formalladungen sollen in einer Lewis-Formel möglichst häufig auftreten",
           "korrekt": false,
           "erklaerung": "Sie sollen möglichst reduziert werden."
+        },
+        {
+          "text": "Formalladungen entsprechen immer der tatsächlichen Ladung am Atom",
+          "korrekt": false,
+          "erklaerung": "Formalladungen sind eine Rechengröße und zeigen nicht die tatsächliche Ladungsverteilung."
+        },
+        {
+          "text": "Ionenladungen gelten immer nur für ein einzelnes Atom im Ion",
+          "korrekt": false,
+          "erklaerung": "Bei Molekülionen wie CO₃²⁻ gilt die Ladung für das ganze Teilchen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-012",
@@ -421,14 +582,30 @@
           "text": "44",
           "korrekt": false,
           "erklaerung": "Das ist die Elektronenzahl für die Edelgaskonfiguration aller Atome."
+        },
+        {
+          "text": "26",
+          "korrekt": false,
+          "erklaerung": "2 · 1 + 6 + 4 · 6 = 32."
+        },
+        {
+          "text": "24",
+          "korrekt": false,
+          "erklaerung": "Das sind nur die Elektronen der O-Atome. Gesamt: 32."
+        },
+        {
+          "text": "40",
+          "korrekt": false,
+          "erklaerung": "2 · 1 + 6 + 4 · 6 = 32."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-013",
@@ -455,14 +632,30 @@
           "text": "38",
           "korrekt": false,
           "erklaerung": "Hier wurde addiert und dann halbiert: (44 + 32) / 2."
+        },
+        {
+          "text": "16",
+          "korrekt": false,
+          "erklaerung": "Bindungen = (44 − 32) / 2 = 6."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "Die Differenz 12 wird durch 2 geteilt, nicht durch 4: 6 Bindungen."
+        },
+        {
+          "text": "8",
+          "korrekt": false,
+          "erklaerung": "(44 − 32) / 2 = 6."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-014",
@@ -494,14 +687,25 @@
           "text": "Atome mit hoher Elektronegativität tragen bevorzugt eine positive Formalladung",
           "korrekt": false,
           "erklaerung": "Sie sollten keine positive Formalladung tragen."
+        },
+        {
+          "text": "Das Molekül wechselt schnell zwischen den Grenzformeln hin und her",
+          "korrekt": false,
+          "erklaerung": "Es gibt nur eine Struktur, die zwischen den Grenzformeln liegt."
+        },
+        {
+          "text": "Zwischen den Grenzformeln werden Atome umgelagert",
+          "korrekt": false,
+          "erklaerung": "Nur Elektronen werden umverteilt, die Atome bleiben an ihrem Platz."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 20–21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v05-015",
@@ -528,14 +732,30 @@
           "text": "Immer mit dem Trivialnamen, systematische Namen gibt es nicht",
           "korrekt": false,
           "erklaerung": "Systematische Namen gibt es; Trivialnamen sind Kurzformen."
+        },
+        {
+          "text": "Zuerst das Element mit der kleineren Ordnungszahl, dann das andere mit -it",
+          "korrekt": false,
+          "erklaerung": "Maßgeblich ist die Elektronegativität, die Endung ist -id."
+        },
+        {
+          "text": "Zuerst das Nichtmetall, dann das Metall mit der Endung -at",
+          "korrekt": false,
+          "erklaerung": "Das Metall (weniger elektronegativ) steht vorn, z. B. Natriumchlorid."
+        },
+        {
+          "text": "In alphabetischer Reihenfolge der Elementnamen, ohne Endung",
+          "korrekt": false,
+          "erklaerung": "Die Reihenfolge folgt der Elektronegativität, das zweite Element endet auf -id."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

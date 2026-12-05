@@ -37,14 +37,25 @@
           "text": "Die Edukte stehen hinter dem Reaktionspfeil",
           "korrekt": false,
           "erklaerung": "Edukte stehen vor, Produkte hinter dem Pfeil."
+        },
+        {
+          "text": "Der Index 2 in H₂O bedeutet zwei Wassermoleküle",
+          "korrekt": false,
+          "erklaerung": "Der Index gilt für das Atom davor: zwei H-Atome in einem Molekül."
+        },
+        {
+          "text": "Auf der Produktseite stehen mehr Atome als auf der Eduktseite",
+          "korrekt": false,
+          "erklaerung": "Die Atomzahlen sind auf beiden Seiten gleich."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folien 4–7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-002",
@@ -71,14 +82,30 @@
           "text": "1 mol",
           "korrekt": false,
           "erklaerung": "Das reicht nur für 2 mol H₂."
+        },
+        {
+          "text": "3 mol",
+          "korrekt": false,
+          "erklaerung": "H₂ : O₂ = 2 : 1, also 2 mol O₂."
+        },
+        {
+          "text": "0,5 mol",
+          "korrekt": false,
+          "erklaerung": "Für 4 mol H₂ braucht man die Hälfte: 2 mol."
+        },
+        {
+          "text": "6 mol",
+          "korrekt": false,
+          "erklaerung": "Das Verhältnis ist 2 : 1, also 2 mol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-003",
@@ -105,14 +132,30 @@
           "text": "2 N₂ + 3 H₂ → 2 NH₃",
           "korrekt": false,
           "erklaerung": "Links 4 N, rechts nur 2 N."
+        },
+        {
+          "text": "N₂ + 6 H₂ → 2 NH₃",
+          "korrekt": false,
+          "erklaerung": "Links stehen 12 H, rechts 6. Richtig ist 3 H₂."
+        },
+        {
+          "text": "N₂ + 2 H₂ → 2 NH₃",
+          "korrekt": false,
+          "erklaerung": "Links 4 H, rechts 6."
+        },
+        {
+          "text": "2 N₂ + 6 H₂ → 2 NH₃",
+          "korrekt": false,
+          "erklaerung": "Links 4 N, rechts 2."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-004",
@@ -139,14 +182,30 @@
           "text": "18",
           "korrekt": false,
           "erklaerung": "Das ist die Zahl aller O-Atome auf der Produktseite."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O."
+        },
+        {
+          "text": "24",
+          "korrekt": false,
+          "erklaerung": "Rechts stehen 18 O-Atome, 6 davon liefert die Glucose: 12 O-Atome = 6 O₂."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "Man braucht 6 O₂ je Glucose."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-005",
@@ -173,14 +232,30 @@
           "text": "Die räumliche Anordnung der Atome in den Produkten",
           "korrekt": false,
           "erklaerung": "Summenformeln enthalten keine räumliche Information."
+        },
+        {
+          "text": "Die Geschwindigkeit der Reaktion",
+          "korrekt": false,
+          "erklaerung": "Die Geschwindigkeit steht nicht in der Gleichung."
+        },
+        {
+          "text": "Die Temperatur, bei der die Reaktion abläuft",
+          "korrekt": false,
+          "erklaerung": "Bedingungen stehen höchstens über dem Pfeil, die Gleichung selbst zeigt Stoffmengen."
+        },
+        {
+          "text": "Die Farbe der entstehenden Produkte",
+          "korrekt": false,
+          "erklaerung": "Eigenschaften der Stoffe zeigt die Gleichung nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-006",
@@ -207,14 +282,30 @@
           "text": "4 g",
           "korrekt": false,
           "erklaerung": "Die Masse des Sauerstoffs kommt hinzu."
+        },
+        {
+          "text": "9 g",
+          "korrekt": false,
+          "erklaerung": "4 g H₂ sind 2 mol, daraus entstehen 2 mol H₂O = 36 g."
+        },
+        {
+          "text": "40 g",
+          "korrekt": false,
+          "erklaerung": "2 mol H₂O · 18 g/mol = 36 g."
+        },
+        {
+          "text": "2 g",
+          "korrekt": false,
+          "erklaerung": "Das ist die molare Masse von H₂. Es entstehen 36 g Wasser."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 6, 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-007",
@@ -241,14 +332,30 @@
           "text": "0,75 %",
           "korrekt": false,
           "erklaerung": "Hier wurde der Faktor 100 % vergessen bzw. doppelt geteilt."
+        },
+        {
+          "text": "15 %",
+          "korrekt": false,
+          "erklaerung": "Ausbeute = 15 / 20 = 75 %."
+        },
+        {
+          "text": "5 %",
+          "korrekt": false,
+          "erklaerung": "5 g fehlen, das sind 25 % Verlust. Die Ausbeute ist 75 %."
+        },
+        {
+          "text": "7,5 %",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 75 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-008",
@@ -280,14 +387,25 @@
           "text": "Die Koeffizienten der Reaktionsgleichung ändern sich",
           "korrekt": false,
           "erklaerung": "Die Koeffizienten sind festgelegt."
+        },
+        {
+          "text": "Die Atome werden bei der Reaktion teilweise zerstört",
+          "korrekt": false,
+          "erklaerung": "Atome bleiben erhalten. Verluste entstehen z. B. beim Aufreinigen."
+        },
+        {
+          "text": "Die Edukte werden zu schnell gewogen",
+          "korrekt": false,
+          "erklaerung": "Das Tempo ist kein Grund. Genannt werden ungenaue Einwaagen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-009",
@@ -314,14 +432,30 @@
           "text": "0,5 mol/L",
           "korrekt": false,
           "erklaerung": "Hier wurde das Volumen nicht berücksichtigt."
+        },
+        {
+          "text": "1 mol/L",
+          "korrekt": false,
+          "erklaerung": "c = 0,5 mol / 0,25 L = 2 mol/L."
+        },
+        {
+          "text": "4 mol/L",
+          "korrekt": false,
+          "erklaerung": "c = n / V = 0,5 / 0,25 = 2 mol/L."
+        },
+        {
+          "text": "125 mol/L",
+          "korrekt": false,
+          "erklaerung": "Das Volumen muss in Liter: 0,25 L."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-010",
@@ -348,14 +482,30 @@
           "text": "Stoff in Lösungsmittel lösen und das Volumen danach nur abschätzen",
           "korrekt": false,
           "erklaerung": "Das Endvolumen muss genau eingestellt werden."
+        },
+        {
+          "text": "Stoff einwiegen, in heißem Lösungsmittel lösen und sofort weit über die Eichmarke füllen",
+          "korrekt": false,
+          "erklaerung": "Aufgefüllt wird genau bis zur Eichmarke, bei der angegebenen Temperatur."
+        },
+        {
+          "text": "Lösungsmittel abmessen, den Stoff nach Gefühl zugeben und gut schütteln",
+          "korrekt": false,
+          "erklaerung": "Der Stoff wird genau eingewogen."
+        },
+        {
+          "text": "Stoff einwiegen, bis zur Eichmarke auffüllen und den Rückstand abfiltrieren",
+          "korrekt": false,
+          "erklaerung": "Der Stoff muss sich vollständig lösen, sonst stimmt die Konzentration nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-011",
@@ -382,14 +532,30 @@
           "text": "1 mol/L",
           "korrekt": false,
           "erklaerung": "Beim Verdünnen bleibt die Stoffmenge gleich, nicht die Konzentration."
+        },
+        {
+          "text": "2 mol/L",
+          "korrekt": false,
+          "erklaerung": "Beim Verdünnen sinkt die Konzentration: 1 · 100 / 500 = 0,2 mol/L."
+        },
+        {
+          "text": "0,5 mol/L",
+          "korrekt": false,
+          "erklaerung": "c₂ = c₁ · V₁ / V₂ = 0,2 mol/L."
+        },
+        {
+          "text": "0,1 mol/L",
+          "korrekt": false,
+          "erklaerung": "100 / 500 = 0,2, nicht 0,1."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 16–17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v08-012",
@@ -421,14 +587,25 @@
           "text": "Stammlösungen sind nur ungefähr abgemessene Lösungen",
           "korrekt": false,
           "erklaerung": "Stammlösungen sind genau abgemessen."
+        },
+        {
+          "text": "Die Konzentration steigt beim Verdünnen",
+          "korrekt": false,
+          "erklaerung": "Sie sinkt, weil das Volumen größer wird."
+        },
+        {
+          "text": "Der gelöste Stoff vermehrt sich mit dem Volumen",
+          "korrekt": false,
+          "erklaerung": "Die Stoffmenge bleibt gleich."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

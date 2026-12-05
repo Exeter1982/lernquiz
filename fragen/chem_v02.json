@@ -37,14 +37,25 @@
           "text": "Bei einer chemischen Reaktion werden Atome ineinander umgewandelt",
           "korrekt": false,
           "erklaerung": "Nach Dalton werden Atome gerade nicht ineinander umgewandelt."
+        },
+        {
+          "text": "Atome eines Elements können unterschiedliche Massen haben",
+          "korrekt": false,
+          "erklaerung": "Isotope waren Dalton unbekannt. Nach ihm sind alle Atome eines Elements gleich."
+        },
+        {
+          "text": "Elektronen umkreisen den Kern auf festen Bahnen",
+          "korrekt": false,
+          "erklaerung": "Das ist das Bohr’sche Modell. Dalton kannte noch keine Elektronen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-002",
@@ -71,14 +82,25 @@
           "text": "Gesetz der Atommasseneinheit",
           "korrekt": false,
           "erklaerung": "Ein solches Gesetz gibt es nicht; u ist eine Einheit (1/12 der Masse von ¹²C)."
+        },
+        {
+          "text": "Gesetz der Erhaltung der Energie",
+          "korrekt": false,
+          "erklaerung": "Es geht um Massenverhältnisse, nicht um Energie."
+        },
+        {
+          "text": "Massenwirkungsgesetz",
+          "korrekt": false,
+          "erklaerung": "Das Massenwirkungsgesetz beschreibt chemische Gleichgewichte."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-003",
@@ -105,14 +127,30 @@
           "text": "12 g",
           "korrekt": false,
           "erklaerung": "Hier fehlt die Masse des Sauerstoffs."
+        },
+        {
+          "text": "88 g",
+          "korrekt": false,
+          "erklaerung": "Die Masse bleibt erhalten: 12 g + 32 g = 44 g."
+        },
+        {
+          "text": "22 g",
+          "korrekt": false,
+          "erklaerung": "Es geht keine Masse verloren: 12 g + 32 g = 44 g."
+        },
+        {
+          "text": "384 g",
+          "korrekt": false,
+          "erklaerung": "Die Massen werden addiert, nicht multipliziert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-004",
@@ -139,14 +177,25 @@
           "text": "Das Modell von Dalton",
           "korrekt": false,
           "erklaerung": "Bei Dalton sind Atome unteilbar und haben keine innere Struktur."
+        },
+        {
+          "text": "Das Modell von Schrödinger",
+          "korrekt": false,
+          "erklaerung": "Schrödinger beschreibt Elektronen mit Wellenfunktionen (Orbitalmodell)."
+        },
+        {
+          "text": "Das Modell von Demokrit",
+          "korrekt": false,
+          "erklaerung": "Demokrit sah Atome als unteilbare Teilchen, ohne Elektronen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 5, 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-005",
@@ -173,14 +222,30 @@
           "text": "Dalton → Thomson → Bohr → Rutherford → Schrödinger",
           "korrekt": false,
           "erklaerung": "Bohr entwickelte das Modell von Rutherford weiter."
+        },
+        {
+          "text": "Dalton → Thomson → Rutherford → Schrödinger → Bohr",
+          "korrekt": false,
+          "erklaerung": "Bohr (1913) kam vor Schrödinger (1926)."
+        },
+        {
+          "text": "Bohr → Dalton → Thomson → Rutherford → Schrödinger",
+          "korrekt": false,
+          "erklaerung": "Dalton (1803) steht am Anfang."
+        },
+        {
+          "text": "Rutherford → Thomson → Dalton → Bohr → Schrödinger",
+          "korrekt": false,
+          "erklaerung": "Die ersten drei sind vertauscht: Dalton, dann Thomson, dann Rutherford."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-006",
@@ -207,14 +272,30 @@
           "text": "Kern und Hülle enthalten jeweils etwa die Hälfte der Masse",
           "korrekt": false,
           "erklaerung": "Die Nukleonen im Kern machen nahezu die gesamte Atommasse aus."
+        },
+        {
+          "text": "Der Kern beansprucht fast das gesamte Volumen und enthält fast die gesamte Masse",
+          "korrekt": false,
+          "erklaerung": "Der Kern ist winzig. Das Volumen beanspruchen die Elektronen."
+        },
+        {
+          "text": "Die Elektronen enthalten fast die gesamte Masse und beanspruchen fast das ganze Volumen",
+          "korrekt": false,
+          "erklaerung": "Die Masse steckt im Kern."
+        },
+        {
+          "text": "Die Masse sitzt in einer dünnen Hülle, das Innere des Atoms ist leer",
+          "korrekt": false,
+          "erklaerung": "Die Masse sitzt im winzigen Kern in der Mitte."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 10–11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-007",
@@ -241,14 +322,30 @@
           "text": "34",
           "korrekt": false,
           "erklaerung": "Hier wurden A und Z addiert statt subtrahiert."
+        },
+        {
+          "text": "13",
+          "korrekt": false,
+          "erklaerung": "N = A − Z = 23 − 11 = 12."
+        },
+        {
+          "text": "10",
+          "korrekt": false,
+          "erklaerung": "Neutronen = Massenzahl − Ordnungszahl = 12."
+        },
+        {
+          "text": "22",
+          "korrekt": false,
+          "erklaerung": "N = 23 − 11 = 12."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 12–13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-008",
@@ -275,14 +372,30 @@
           "text": "16",
           "korrekt": false,
           "erklaerung": "Das ist die Massenzahl, also Protonen plus Neutronen."
+        },
+        {
+          "text": "2",
+          "korrekt": false,
+          "erklaerung": "Die 2 ist nur die Ladung. Das Ion hat 8 + 2 = 10 Elektronen."
+        },
+        {
+          "text": "18",
+          "korrekt": false,
+          "erklaerung": "18 Elektronen hätte Argon. O²⁻ hat 8 + 2 = 10."
+        },
+        {
+          "text": "9",
+          "korrekt": false,
+          "erklaerung": "Das Ion hat zwei zusätzliche Elektronen: 10."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-009",
@@ -314,14 +427,25 @@
           "text": "Isotope unterscheiden sich in der Zahl der Elektronen im neutralen Atom",
           "korrekt": false,
           "erklaerung": "Im neutralen Atom gilt Elektronen = Protonen, also gleich."
+        },
+        {
+          "text": "Alle Elemente kommen in der Natur isotopenrein vor",
+          "korrekt": false,
+          "erklaerung": "Nur wenige Elemente sind isotopenrein, z. B. Fluor und Natrium."
+        },
+        {
+          "text": "Isotope eines Elements verhalten sich chemisch völlig verschieden",
+          "korrekt": false,
+          "erklaerung": "Gleiche Protonen- und Elektronenzahl: Sie verhalten sich chemisch fast gleich."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-010",
@@ -348,14 +472,30 @@
           "text": "Als Masse eines Elektrons",
           "korrekt": false,
           "erklaerung": "Elektronen haben nur eine sehr geringe Masse und sind nicht die Referenz."
+        },
+        {
+          "text": "Als 1/12 der Masse eines ¹⁴C-Atoms",
+          "korrekt": false,
+          "erklaerung": "Bezug ist das Isotop ¹²C."
+        },
+        {
+          "text": "Als Masse eines Neutrons",
+          "korrekt": false,
+          "erklaerung": "Bezug ist 1/12 der Masse eines ¹²C-Atoms."
+        },
+        {
+          "text": "Als 1/6 der Masse eines ¹²C-Atoms",
+          "korrekt": false,
+          "erklaerung": "Es ist 1/12, nicht 1/6."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-011",
@@ -387,14 +527,25 @@
           "text": "Für Elektronen lassen sich nur Aufenthaltsbereiche angeben",
           "korrekt": false,
           "erklaerung": "Das ist das Modell von Schrödinger."
+        },
+        {
+          "text": "Elektronen sind in eine gleichmäßig positive Masse eingebettet",
+          "korrekt": false,
+          "erklaerung": "Das ist das Modell von Thomson."
+        },
+        {
+          "text": "Elektronen können sich auf Bahnen mit beliebiger Energie bewegen",
+          "korrekt": false,
+          "erklaerung": "Bei Bohr sind nur bestimmte Bahnen mit festen Energien erlaubt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 19, 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v02-012",
@@ -421,14 +572,30 @@
           "text": "Sie vervierfacht sich",
           "korrekt": false,
           "erklaerung": "Der Zusammenhang ist linear umgekehrt, nicht quadratisch."
+        },
+        {
+          "text": "Sie viertelt sich",
+          "korrekt": false,
+          "erklaerung": "c = λ · f: Halbe Wellenlänge bedeutet doppelte Frequenz."
+        },
+        {
+          "text": "Sie wird null",
+          "korrekt": false,
+          "erklaerung": "Wellenlänge und Frequenz sind umgekehrt proportional: Die Frequenz verdoppelt sich."
+        },
+        {
+          "text": "Sie verdreifacht sich",
+          "korrekt": false,
+          "erklaerung": "Bei halber Wellenlänge verdoppelt sich die Frequenz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -32,14 +32,30 @@
           "text": "Naturwissenschaft von der Bestimmung von Stoffen und ihrer Konzentration",
           "korrekt": false,
           "erklaerung": "Das beschreibt das Teilgebiet analytische Chemie."
+        },
+        {
+          "text": "Naturwissenschaft von den Himmelskörpern und ihrer Bewegung im Weltall",
+          "korrekt": false,
+          "erklaerung": "Das ist die Astronomie."
+        },
+        {
+          "text": "Naturwissenschaft von der Entstehung und dem Aufbau der Erdkruste",
+          "korrekt": false,
+          "erklaerung": "Das ist die Geologie."
+        },
+        {
+          "text": "Naturwissenschaft von der Verarbeitung von Lebensmitteln im Betrieb",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Lebensmitteltechnologie."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-002",
@@ -71,14 +87,25 @@
           "text": "Milch",
           "korrekt": false,
           "erklaerung": "Ein kolloidales Gemisch (Emulsion)."
+        },
+        {
+          "text": "Leitungswasser",
+          "korrekt": false,
+          "erklaerung": "Leitungswasser enthält gelöste Salze und Gase, es ist ein Gemisch."
+        },
+        {
+          "text": "Stahl",
+          "korrekt": false,
+          "erklaerung": "Stahl ist eine Legierung, also ein Gemisch, vor allem aus Eisen und Kohlenstoff."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 27–28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-003",
@@ -105,14 +132,30 @@
           "text": "Grobes heterogenes Gemisch",
           "korrekt": false,
           "erklaerung": "Die Phasen sind nicht optisch erkennbar wie bei Müsli oder Kräutersalz."
+        },
+        {
+          "text": "Suspension",
+          "korrekt": false,
+          "erklaerung": "In einer Suspension sind feste Teilchen verteilt. Milch ist laut Vorlesung eine Emulsion."
+        },
+        {
+          "text": "Schaum",
+          "korrekt": false,
+          "erklaerung": "Ein Schaum enthält Gasblasen in einer Flüssigkeit."
+        },
+        {
+          "text": "Aerosol",
+          "korrekt": false,
+          "erklaerung": "Ein Aerosol sind Tröpfchen oder Teilchen in einem Gas."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-004",
@@ -139,14 +182,30 @@
           "text": "Aerosol",
           "korrekt": false,
           "erklaerung": "Ein Aerosol besteht aus festen oder flüssigen Teilchen in einem Gas."
+        },
+        {
+          "text": "Lösung",
+          "korrekt": false,
+          "erklaerung": "Eine Lösung ist homogen. Das Mehl löst sich nicht, es setzt sich ab."
+        },
+        {
+          "text": "Schaum",
+          "korrekt": false,
+          "erklaerung": "Ein Schaum enthält Gas in einer Flüssigkeit."
+        },
+        {
+          "text": "Legierung",
+          "korrekt": false,
+          "erklaerung": "Legierungen sind Gemische von Metallen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-005",
@@ -173,14 +232,30 @@
           "text": "Homogenes Gemisch",
           "korrekt": false,
           "erklaerung": "Öl und Essig mischen sich nicht, die Phasen trennen sich wieder."
+        },
+        {
+          "text": "Aerosol",
+          "korrekt": false,
+          "erklaerung": "Ein Aerosol ist fein verteilt in Gas. Öl in Essig ist flüssig in flüssig: Emulsion."
+        },
+        {
+          "text": "Gemenge",
+          "korrekt": false,
+          "erklaerung": "Ein Gemenge besteht aus festen Stoffen."
+        },
+        {
+          "text": "Legierung",
+          "korrekt": false,
+          "erklaerung": "Legierungen sind Metallgemische."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-006",
@@ -207,14 +282,30 @@
           "text": "Durch Sieben: Salzkörner und Sandkörner sind verschieden groß",
           "korrekt": false,
           "erklaerung": "Die Korngrößen sind ähnlich. Die Folie nennt hier das Extrahieren."
+        },
+        {
+          "text": "Durch Dekantieren: Das Salz schwimmt oben, der Sand sinkt zu Boden",
+          "korrekt": false,
+          "erklaerung": "Salz schwimmt nicht. Es löst sich in Wasser, der Sand bleibt zurück."
+        },
+        {
+          "text": "Durch Magnetscheiden: Salzkörner sind magnetisch, Sandkörner nicht",
+          "korrekt": false,
+          "erklaerung": "Kochsalz ist nicht magnetisch."
+        },
+        {
+          "text": "Durch Zentrifugieren: Salzkörner sind viel schwerer als Sandkörner",
+          "korrekt": false,
+          "erklaerung": "Getrennt wird über die Löslichkeit in Wasser."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-007",
@@ -241,14 +332,30 @@
           "text": "Extraktion, die nicht mischbare Lösungsmittel nutzt",
           "korrekt": false,
           "erklaerung": "Bei der Weinbrandherstellung wird kein zweites Lösungsmittel eingesetzt."
+        },
+        {
+          "text": "Filtration, die unterschiedliche Teilchengrößen nutzt",
+          "korrekt": false,
+          "erklaerung": "Alkohol und Wasser lassen sich nicht filtrieren. Sie werden über ihre Siedepunkte getrennt."
+        },
+        {
+          "text": "Zentrifugation, die unterschiedliche Dichten nutzt",
+          "korrekt": false,
+          "erklaerung": "Wein ist ein homogenes Gemisch. Getrennt wird durch Destillation."
+        },
+        {
+          "text": "Sedimentation, die die Schwerkraft nutzt",
+          "korrekt": false,
+          "erklaerung": "Alkohol setzt sich nicht ab. Weinbrand entsteht durch Destillation."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-008",
@@ -280,14 +387,25 @@
           "text": "Dekantieren",
           "korrekt": false,
           "erklaerung": "Das ist ein Verfahren für heterogene Gemische (Folie 31)."
+        },
+        {
+          "text": "Filtrieren",
+          "korrekt": false,
+          "erklaerung": "Filtrieren trennt heterogene Gemische, z. B. Feststoffe aus Flüssigkeiten."
+        },
+        {
+          "text": "Sieben",
+          "korrekt": false,
+          "erklaerung": "Sieben trennt Feststoffe unterschiedlicher Größe, also heterogene Gemische."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-009",
@@ -314,14 +432,30 @@
           "text": "Das Salz kristallisiert aus und bindet das Öl",
           "korrekt": false,
           "erklaerung": "Davon ist auf der Folie nicht die Rede."
+        },
+        {
+          "text": "Sie wird so kalt gelagert, dass das Öl fest wird",
+          "korrekt": false,
+          "erklaerung": "Die Stabilität kommt vom Emulgator (Lecithin aus dem Eigelb), nicht von der Kälte."
+        },
+        {
+          "text": "Der Essig hebt die Abstoßung von Öl und Wasser auf",
+          "korrekt": false,
+          "erklaerung": "Ohne Emulgator würden sich Öl und Wasser auch mit Essig trennen."
+        },
+        {
+          "text": "Das Öl reagiert beim Rühren chemisch mit dem Wasser",
+          "korrekt": false,
+          "erklaerung": "Öl und Wasser reagieren nicht. Ein Emulgator verbindet sie."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-010",
@@ -348,14 +482,30 @@
           "text": "Die Luft löst sich beim Schlagen vollständig im Eiweiß",
           "korrekt": false,
           "erklaerung": "Die Luft bleibt als Blasen erhalten, es entsteht ein Schaum."
+        },
+        {
+          "text": "Das Eiweiß kühlt beim Schlagen ab und schließt die Luft ein",
+          "korrekt": false,
+          "erklaerung": "Entscheidend sind die entfalteten Proteine an der Grenzfläche."
+        },
+        {
+          "text": "Zucker bildet eine feste Kristallhülle um die Luftblasen",
+          "korrekt": false,
+          "erklaerung": "Eischnee entsteht auch ohne Zucker. Die Proteine halten die Luft."
+        },
+        {
+          "text": "Das Fett im Eiweiß umhüllt die Luftblasen wie ein Emulgator",
+          "korrekt": false,
+          "erklaerung": "Eiklar ist fast fettfrei. Fett würde den Schaum sogar stören."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v01-011",
@@ -387,14 +537,25 @@
           "text": "Ein gutes Modell bildet die Wirklichkeit vollständig ab",
           "korrekt": false,
           "erklaerung": "Modelle sind immer Vereinfachungen."
+        },
+        {
+          "text": "Modelle bleiben gleich, auch wenn neue Erkenntnisse vorliegen",
+          "korrekt": false,
+          "erklaerung": "Modelle werden angepasst, z. B. die Atommodelle von Dalton bis Schrödinger."
+        },
+        {
+          "text": "Materielle Modelle sind zum Beispiel mathematische Gleichungen",
+          "korrekt": false,
+          "erklaerung": "Gleichungen sind ideelle Modelle. Materielle Modelle kann man anfassen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

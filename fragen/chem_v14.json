@@ -37,14 +37,25 @@
           "text": "Die Reaktion einer Säure mit einer Base heißt Hydratisierung",
           "korrekt": false,
           "erklaerung": "Sie heißt Neutralisation."
+        },
+        {
+          "text": "Sie schmecken bitter und fühlen sich seifig an",
+          "korrekt": false,
+          "erklaerung": "Das sind Eigenschaften von Basen."
+        },
+        {
+          "text": "Sie färben Phenolphthalein rosa",
+          "korrekt": false,
+          "erklaerung": "Phenolphthalein wird im basischen Bereich rosa."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-002",
@@ -71,14 +82,30 @@
           "text": "Ein Teilchen mit einer Elektronenpaarlücke",
           "korrekt": false,
           "erklaerung": "Das ist eine Lewis-Säure."
+        },
+        {
+          "text": "Ein Stoff, der in Wasser H₃O⁺-Ionen bildet",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Säure."
+        },
+        {
+          "text": "Ein Stoff, der Elektronen abgibt",
+          "korrekt": false,
+          "erklaerung": "Das ist ein Reduktionsmittel."
+        },
+        {
+          "text": "Ein Stoff mit einem pH-Wert unter 7",
+          "korrekt": false,
+          "erklaerung": "Basen haben einen pH-Wert über 7."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 5, 6, 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-003",
@@ -105,14 +132,30 @@
           "text": "Keine, Wasser ist nur Lösungsmittel",
           "korrekt": false,
           "erklaerung": "Wasser reagiert hier zu H₃O⁺."
+        },
+        {
+          "text": "Base, denn es gibt ein Elektron ab",
+          "korrekt": false,
+          "erklaerung": "Nach Brønsted geht es um Protonen, nicht um Elektronen."
+        },
+        {
+          "text": "Oxidationsmittel, denn es nimmt Elektronen auf",
+          "korrekt": false,
+          "erklaerung": "Das ist keine Redoxreaktion. Wasser nimmt ein Proton auf."
+        },
+        {
+          "text": "Säure und Base zugleich in dieser Reaktion",
+          "korrekt": false,
+          "erklaerung": "Wasser ist ein Ampholyt, hier aber nur Base."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-004",
@@ -139,14 +182,30 @@
           "text": "OH⁻",
           "korrekt": false,
           "erklaerung": "OH⁻ entsteht hier nicht."
+        },
+        {
+          "text": "H⁺",
+          "korrekt": false,
+          "erklaerung": "H⁺ ist das abgegebene Proton. Die konjugierte Base ist Cl⁻."
+        },
+        {
+          "text": "Cl₂",
+          "korrekt": false,
+          "erklaerung": "Cl₂ ist elementares Chlor."
+        },
+        {
+          "text": "HClO",
+          "korrekt": false,
+          "erklaerung": "HClO ist hypochlorige Säure."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-005",
@@ -173,14 +232,30 @@
           "text": "7",
           "korrekt": false,
           "erklaerung": "7 gilt nur für neutrale Lösungen."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "pH = 14 − pOH = 11."
+        },
+        {
+          "text": "10",
+          "korrekt": false,
+          "erklaerung": "14 − 3 = 11."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "pH + pOH = 14, also pH = 11."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-006",
@@ -207,14 +282,30 @@
           "text": "0,001",
           "korrekt": false,
           "erklaerung": "Das ist die Konzentration, nicht der pH-Wert."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "pH = −lg(0,001) = 3."
+        },
+        {
+          "text": "0,3",
+          "korrekt": false,
+          "erklaerung": "−lg(10⁻³) = 3."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "0,001 = 10⁻³, also pH 3."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 9–10",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Die Formel pH = −lg c(H₃O⁺) steht in V14 nur in der Grafik; ausdrücklich erst in V15 (Säuren & Basen II), Folie 6."
     },
     {
@@ -242,14 +333,30 @@
           "text": "Sie bildet ein sehr instabiles Anion",
           "korrekt": false,
           "erklaerung": "Starke Säure bedeutet stabiles Anion."
+        },
+        {
+          "text": "Sie gibt Protonen nur bei hoher Temperatur ab",
+          "korrekt": false,
+          "erklaerung": "Eine starke Säure gibt Protonen bereitwillig ab."
+        },
+        {
+          "text": "Sie liegt in Wasser kaum dissoziiert vor",
+          "korrekt": false,
+          "erklaerung": "Starke Säuren dissoziieren fast vollständig."
+        },
+        {
+          "text": "Sie hat einen besonders hohen pKs-Wert",
+          "korrekt": false,
+          "erklaerung": "Starke Säuren haben einen niedrigen pKs-Wert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-008",
@@ -281,14 +388,25 @@
           "text": "HBr",
           "korrekt": false,
           "erklaerung": "Bromwasserstoffsäure ist eine Wasserstoffsäure."
+        },
+        {
+          "text": "HF",
+          "korrekt": false,
+          "erklaerung": "Flusssäure enthält keinen Sauerstoff."
+        },
+        {
+          "text": "H₂S",
+          "korrekt": false,
+          "erklaerung": "Schwefelwasserstoff ist eine sauerstofffreie Säure."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-009",
@@ -315,14 +433,30 @@
           "text": "Anorganische Salze, die bei jedem pH-Wert farblos bleiben",
           "korrekt": false,
           "erklaerung": "Indikatoren ändern ihre Farbe."
+        },
+        {
+          "text": "Metallsalze, die bei Kontakt mit Säure Gas bilden und schäumen",
+          "korrekt": false,
+          "erklaerung": "Indikatoren sind Farbstoffe, die ihre Farbe ändern."
+        },
+        {
+          "text": "Enzyme, die Säuren und Basen spalten und dabei Wärme abgeben",
+          "korrekt": false,
+          "erklaerung": "Indikatoren sind schwache organische Säuren."
+        },
+        {
+          "text": "Starke Basen, die eine saure Lösung sofort neutralisieren",
+          "korrekt": false,
+          "erklaerung": "Indikatoren zeigen den pH-Wert an, sie verändern ihn kaum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-010",
@@ -354,14 +488,25 @@
           "text": "H₂O",
           "korrekt": false,
           "erklaerung": "Wasser hat freie Elektronenpaare und wirkt als Lewis-Base."
+        },
+        {
+          "text": "NH₃",
+          "korrekt": false,
+          "erklaerung": "NH₃ hat ein freies Elektronenpaar und ist eine Lewis-Base."
+        },
+        {
+          "text": "OH⁻",
+          "korrekt": false,
+          "erklaerung": "OH⁻ gibt Elektronenpaare ab, es ist eine Lewis-Base."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 16–17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-011",
@@ -388,14 +533,30 @@
           "text": "Groß und wenig polarisierbar",
           "korrekt": false,
           "erklaerung": "Große Teilchen sind leicht polarisierbar."
+        },
+        {
+          "text": "Klein und stets negativ geladen",
+          "korrekt": false,
+          "erklaerung": "Hart heißt klein und wenig polarisierbar, die Ladung kann positiv oder negativ sein."
+        },
+        {
+          "text": "Groß und ohne freie Elektronenpaare",
+          "korrekt": false,
+          "erklaerung": "Harte Teilchen sind klein."
+        },
+        {
+          "text": "Weich und gut verformbar",
+          "korrekt": false,
+          "erklaerung": "Hart und weich beziehen sich auf die Polarisierbarkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-012",
@@ -422,14 +583,30 @@
           "text": "Säureregulatoren kommen nur in Softdrinks vor, Säuerungsmittel nur in Backwaren",
           "korrekt": false,
           "erklaerung": "Beide sind in vielen Lebensmitteln enthalten."
+        },
+        {
+          "text": "Säureregulatoren färben Lebensmittel, Säuerungsmittel konservieren sie",
+          "korrekt": false,
+          "erklaerung": "Säureregulatoren halten den pH-Wert, Säuerungsmittel sorgen für sauren Geschmack."
+        },
+        {
+          "text": "Beide Begriffe meinen dasselbe und sind beliebig austauschbar",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung unterscheidet die beiden nach ihrer Aufgabe."
+        },
+        {
+          "text": "Säureregulatoren senken den Zuckergehalt, Säuerungsmittel den Fettgehalt",
+          "korrekt": false,
+          "erklaerung": "Beide beeinflussen den Säuregrad, nicht Zucker oder Fett."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 18–20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v14-013",
@@ -456,14 +633,30 @@
           "text": "6,5",
           "korrekt": false,
           "erklaerung": "Die Grenze liegt niedriger."
+        },
+        {
+          "text": "5,0",
+          "korrekt": false,
+          "erklaerung": "Die Grenze liegt bei pH 4,5."
+        },
+        {
+          "text": "8,0",
+          "korrekt": false,
+          "erklaerung": "Bei pH 8 kann C. botulinum wachsen. Die Grenze liegt bei 4,5."
+        },
+        {
+          "text": "9,5",
+          "korrekt": false,
+          "erklaerung": "Unterhalb von pH 4,5 wächst er nicht mehr."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

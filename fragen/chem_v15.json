@@ -32,14 +32,30 @@
           "text": "Sie gibt in Wasser OH⁻-Ionen ab",
           "korrekt": false,
           "erklaerung": "Essigsäure ist eine Säure und gibt Protonen ab."
+        },
+        {
+          "text": "Sie ist ein starker Elektrolyt mit hoher Leitfähigkeit",
+          "korrekt": false,
+          "erklaerung": "Essigsäure ist ein schwacher Elektrolyt."
+        },
+        {
+          "text": "Sie bildet in Wasser ein unlösliches Salz",
+          "korrekt": false,
+          "erklaerung": "Essigsäure löst sich gut, dissoziiert aber nur teilweise."
+        },
+        {
+          "text": "Sie zerfällt in Wasser in Kohlenstoff und Sauerstoff",
+          "korrekt": false,
+          "erklaerung": "Sie dissoziiert teilweise in H₃O⁺ und Acetat."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-002",
@@ -66,14 +82,30 @@
           "text": "7,46 mol/L",
           "korrekt": false,
           "erklaerung": "Hier wurde 0,1 durch 0,0134 geteilt."
+        },
+        {
+          "text": "1,34 mol/L",
+          "korrekt": false,
+          "erklaerung": "0,1 mol/L · 0,0134 = 1,34 · 10⁻³ mol/L."
+        },
+        {
+          "text": "1,34 · 10⁻⁵ mol/L",
+          "korrekt": false,
+          "erklaerung": "0,1 · 0,0134 = 1,34 · 10⁻³."
+        },
+        {
+          "text": "1,34 · 10⁻⁴ mol/L",
+          "korrekt": false,
+          "erklaerung": "Eine Zehnerpotenz zu klein: 1,34 · 10⁻³ mol/L."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-003",
@@ -105,14 +137,25 @@
           "text": "HCN",
           "korrekt": false,
           "erklaerung": "Blausäure ist eine schwache Säure."
+        },
+        {
+          "text": "Kohlensäure (H₂CO₃)",
+          "korrekt": false,
+          "erklaerung": "Kohlensäure ist eine schwache Säure."
+        },
+        {
+          "text": "Flusssäure (HF)",
+          "korrekt": false,
+          "erklaerung": "Flusssäure ist eine schwache Säure."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-004",
@@ -139,14 +182,30 @@
           "text": "Die Lösung ist neutral",
           "korrekt": false,
           "erklaerung": "Ein Teil von HA dissoziiert; die Lösung ist sauer."
+        },
+        {
+          "text": "HA ist vollständig dissoziiert",
+          "korrekt": false,
+          "erklaerung": "Liegt das Gleichgewicht links, ist HA kaum dissoziiert."
+        },
+        {
+          "text": "Die Lösung ist stark basisch",
+          "korrekt": false,
+          "erklaerung": "Eine schwache Säure ergibt eine schwach saure Lösung."
+        },
+        {
+          "text": "HA ist ein starker Elektrolyt",
+          "korrekt": false,
+          "erklaerung": "Wenig Dissoziation heißt schwacher Elektrolyt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-005",
@@ -173,14 +232,30 @@
           "text": "1,9",
           "korrekt": false,
           "erklaerung": "Hier wurde lg 0,1 = −1 mit falschem Vorzeichen eingesetzt: ½ · (4,75 − 1)."
+        },
+        {
+          "text": "4,75",
+          "korrekt": false,
+          "erklaerung": "Das ist der pKs. pH = ½ · (4,75 + 1) ≈ 2,9."
+        },
+        {
+          "text": "2,4",
+          "korrekt": false,
+          "erklaerung": "Der Term −lg c(HA) = +1 fehlt: ½ · (4,75 + 1) ≈ 2,9."
+        },
+        {
+          "text": "3,9",
+          "korrekt": false,
+          "erklaerung": "½ · (4,75 − lg 0,1) = ½ · 5,75 ≈ 2,9."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-006",
@@ -207,14 +282,30 @@
           "text": "Sie beschleunigen Säure-Base-Reaktionen",
           "korrekt": false,
           "erklaerung": "Puffer halten den pH-Wert, sie katalysieren nicht."
+        },
+        {
+          "text": "Sie erhöhen die Löslichkeit von Salzen",
+          "korrekt": false,
+          "erklaerung": "Puffer halten den pH-Wert konstant."
+        },
+        {
+          "text": "Sie entfernen Säuren vollständig aus der Lösung",
+          "korrekt": false,
+          "erklaerung": "Puffer fangen zugegebene Säure oder Base ab, sie entfernen nichts."
+        },
+        {
+          "text": "Sie senken den pH-Wert dauerhaft auf 0",
+          "korrekt": false,
+          "erklaerung": "Puffer halten den pH-Wert in ihrem Pufferbereich."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-007",
@@ -241,14 +332,30 @@
           "text": "Zwischen pH 1 und 2",
           "korrekt": false,
           "erklaerung": "So sauer sind Essigsäure-Lösungen nicht."
+        },
+        {
+          "text": "Zwischen pH 2,5 und 3,5",
+          "korrekt": false,
+          "erklaerung": "Der Pufferbereich liegt um den pKs (4,75), also etwa 4,5 bis 5,5."
+        },
+        {
+          "text": "Zwischen pH 10 und 11",
+          "korrekt": false,
+          "erklaerung": "Essigsäure puffert um ihren pKs von 4,75."
+        },
+        {
+          "text": "Zwischen pH 12 und 13",
+          "korrekt": false,
+          "erklaerung": "Der Pufferbereich liegt bei pH 4,5 bis 5,5."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-008",
@@ -280,14 +387,25 @@
           "text": "Alle Protonen werden in einem einzigen Schritt abgegeben",
           "korrekt": false,
           "erklaerung": "Die Dissoziation verläuft schrittweise."
+        },
+        {
+          "text": "Phosphorsäure gibt in Wasser alle drei Protonen sofort vollständig ab",
+          "korrekt": false,
+          "erklaerung": "Die Protonen werden schrittweise und nicht vollständig abgegeben."
+        },
+        {
+          "text": "Mehrprotonige Säuren enthalten kein Wasserstoffatom",
+          "korrekt": false,
+          "erklaerung": "Sie haben mehrere abspaltbare Wasserstoffatome."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 13–14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-009",
@@ -319,14 +437,25 @@
           "text": "Natriumacetat (NaAcO): sauer",
           "korrekt": false,
           "erklaerung": "Acetat reagiert mit Wasser zu AcOH und OH⁻, also basisch."
+        },
+        {
+          "text": "NH₄Cl: basisch",
+          "korrekt": false,
+          "erklaerung": "NH₄⁺ ist eine schwache Säure, die Lösung reagiert sauer."
+        },
+        {
+          "text": "NaCl: sauer",
+          "korrekt": false,
+          "erklaerung": "NaCl reagiert neutral."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 16, 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-010",
@@ -353,14 +482,30 @@
           "text": "Im pH-Meter",
           "korrekt": false,
           "erklaerung": "Das pH-Meter misst nur."
+        },
+        {
+          "text": "Im Becherglas zusammen mit der Probe",
+          "korrekt": false,
+          "erklaerung": "Die Maßlösung kommt aus der Bürette."
+        },
+        {
+          "text": "In der Pipette mit dem Indikator",
+          "korrekt": false,
+          "erklaerung": "Mit der Pipette wird die Probe abgemessen. Die Maßlösung ist in der Bürette."
+        },
+        {
+          "text": "Im Tropftrichter neben der Waage",
+          "korrekt": false,
+          "erklaerung": "Titriert wird aus der Bürette."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-011",
@@ -387,14 +532,30 @@
           "text": "0,5 mol/L",
           "korrekt": false,
           "erklaerung": "Hier wurde nur das Volumenverhältnis 10 / 20 genommen."
+        },
+        {
+          "text": "0,02 mol/L",
+          "korrekt": false,
+          "erklaerung": "c(HCl) = 0,1 · 10 / 20 = 0,05 mol/L."
+        },
+        {
+          "text": "0,005 mol/L",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 0,05 mol/L."
+        },
+        {
+          "text": "2 mol/L",
+          "korrekt": false,
+          "erklaerung": "Bei weniger verbrauchter Lauge ist die Säure verdünnter: 0,05 mol/L."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-012",
@@ -421,14 +582,30 @@
           "text": "Bei pH 4,75",
           "korrekt": false,
           "erklaerung": "Das ist der pKs-Wert, nicht der Äquivalenzpunkt."
+        },
+        {
+          "text": "Bei pH 10,5",
+          "korrekt": false,
+          "erklaerung": "Er liegt bei pH 8,5, weil Acetat schwach basisch reagiert."
+        },
+        {
+          "text": "Bei pH 3",
+          "korrekt": false,
+          "erklaerung": "Am Äquivalenzpunkt liegt Acetat vor, die Lösung ist schwach basisch."
+        },
+        {
+          "text": "Bei pH 12",
+          "korrekt": false,
+          "erklaerung": "Er liegt bei pH 8,5."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v15-013",
@@ -455,14 +632,25 @@
           "text": "Lackmus",
           "korrekt": false,
           "erklaerung": "Lackmus wird in der Vorlesung nicht genannt."
+        },
+        {
+          "text": "Thymolphthalein",
+          "korrekt": false,
+          "erklaerung": "Es schlägt im basischen Bereich um. Der Äquivalenzpunkt liegt im Sauren."
+        },
+        {
+          "text": "Universalindikator",
+          "korrekt": false,
+          "erklaerung": "Er zeigt den pH-Bereich, aber keinen scharfen Umschlag. Geeignet ist Methylrot."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 21–24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

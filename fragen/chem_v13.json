@@ -37,14 +37,25 @@
           "text": "Im Gleichgewicht sind die Konzentrationen von Edukten und Produkten gleich",
           "korrekt": false,
           "erklaerung": "Konstant heißt nicht gleich groß."
+        },
+        {
+          "text": "Im Gleichgewicht liegen nur noch Produkte vor",
+          "korrekt": false,
+          "erklaerung": "Edukte und Produkte liegen nebeneinander vor."
+        },
+        {
+          "text": "Ein Katalysator verschiebt das Gleichgewicht zu den Produkten",
+          "korrekt": false,
+          "erklaerung": "Ein Katalysator beschleunigt nur die Einstellung des Gleichgewichts."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 5–6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-002",
@@ -71,14 +82,30 @@
           "text": "K = 2 · c(AX) / (c(A₂) + c(X₂))",
           "korrekt": false,
           "erklaerung": "Konzentrationen werden multipliziert, Koeffizienten werden Exponenten."
+        },
+        {
+          "text": "K = c²(AX) − c(A₂) · c(X₂)",
+          "korrekt": false,
+          "erklaerung": "Im MWG wird geteilt, nicht subtrahiert."
+        },
+        {
+          "text": "K = (c(A₂) + c(X₂)) / c²(AX)",
+          "korrekt": false,
+          "erklaerung": "Produkte stehen im Zähler, und Konzentrationen werden multipliziert."
+        },
+        {
+          "text": "K = c²(AX) · c(A₂) · c(X₂)",
+          "korrekt": false,
+          "erklaerung": "Die Edukte stehen im Nenner."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 9–10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-003",
@@ -105,14 +132,30 @@
           "text": "K = k_h − k_r",
           "korrekt": false,
           "erklaerung": "Die Konstanten werden dividiert, nicht subtrahiert."
+        },
+        {
+          "text": "K = k_h + k_r",
+          "korrekt": false,
+          "erklaerung": "Im Gleichgewicht sind die Geschwindigkeiten gleich, daraus folgt K = k_h / k_r."
+        },
+        {
+          "text": "K = k_h²",
+          "korrekt": false,
+          "erklaerung": "K ist das Verhältnis der beiden Konstanten."
+        },
+        {
+          "text": "K = 1 / (k_h · k_r)",
+          "korrekt": false,
+          "erklaerung": "K = k_h / k_r."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-004",
@@ -139,14 +182,30 @@
           "text": "40",
           "korrekt": false,
           "erklaerung": "Hier wurde der Koeffizient 2 als Faktor statt als Exponent genommen."
+        },
+        {
+          "text": "4",
+          "korrekt": false,
+          "erklaerung": "c(AX) wird quadriert: 0,16 / 0,02 = 8."
+        },
+        {
+          "text": "0,8",
+          "korrekt": false,
+          "erklaerung": "0,4² / (0,1 · 0,2) = 0,16 / 0,02 = 8."
+        },
+        {
+          "text": "80",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: K = 8."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 9–10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-005",
@@ -178,14 +237,25 @@
           "text": "Sie gilt nur für Feststoffe, nicht für Gase",
           "korrekt": false,
           "erklaerung": "Sie gilt für Gase und Lösungen."
+        },
+        {
+          "text": "Sie hängt vom verwendeten Katalysator ab",
+          "korrekt": false,
+          "erklaerung": "Ein Katalysator ändert K nicht."
+        },
+        {
+          "text": "Sie ändert sich, wenn man mehr Edukt zugibt",
+          "korrekt": false,
+          "erklaerung": "Bei gleicher Temperatur bleibt K konstant, nur die Konzentrationen passen sich an."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 10–11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-006",
@@ -212,14 +282,30 @@
           "text": "Ihre Konzentration ist so groß, dass sie K_c unendlich machen würde",
           "korrekt": false,
           "erklaerung": "Ihre Konzentration ist konstant und wird in K_c einbezogen."
+        },
+        {
+          "text": "Feststoffe haben keine Masse und zählen deshalb nicht",
+          "korrekt": false,
+          "erklaerung": "Feststoffe haben Masse, ihre Konzentration ist aber konstant."
+        },
+        {
+          "text": "Feststoffe stehen immer auf beiden Seiten und kürzen sich heraus",
+          "korrekt": false,
+          "erklaerung": "Ihre konstante Konzentration wird in K_c einbezogen."
+        },
+        {
+          "text": "Feststoffe werden im Gleichgewicht vollständig zu Gas",
+          "korrekt": false,
+          "erklaerung": "Sie bleiben als Bodenkörper erhalten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-007",
@@ -246,14 +332,30 @@
           "text": "Glycerin aus dem Gemisch entfernen",
           "korrekt": false,
           "erklaerung": "Weniger Edukt verschiebt das Gleichgewicht nach links."
+        },
+        {
+          "text": "Einen Katalysator zugeben",
+          "korrekt": false,
+          "erklaerung": "Ein Katalysator ändert die Lage des Gleichgewichts nicht."
+        },
+        {
+          "text": "Fettsäure aus dem Gemisch entfernen",
+          "korrekt": false,
+          "erklaerung": "Weniger Edukt verschiebt das Gleichgewicht nach links."
+        },
+        {
+          "text": "Das Gemisch mit Wasser verdünnen",
+          "korrekt": false,
+          "erklaerung": "Wasser ist Produkt, es verschiebt das Gleichgewicht zurück."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-008",
@@ -280,14 +382,30 @@
           "text": "Es stellt sich gar kein Gleichgewicht mehr ein",
           "korrekt": false,
           "erklaerung": "Es stellt sich ein neues Gleichgewicht ein."
+        },
+        {
+          "text": "Zu den Edukten, weil dort weniger Teilchen stehen",
+          "korrekt": false,
+          "erklaerung": "Links stehen 3 Teilchen, rechts 2. Höherer Druck begünstigt die Seite mit weniger Teilchen: SO₃."
+        },
+        {
+          "text": "Abwechselnd in beide Richtungen",
+          "korrekt": false,
+          "erklaerung": "Das Gleichgewicht verschiebt sich eindeutig zur Seite mit weniger Gasteilchen."
+        },
+        {
+          "text": "Zum Sauerstoff, weil O₂ das leichteste Gas ist",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Zahl der Gasteilchen, nicht ihre Masse."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-009",
@@ -314,14 +432,30 @@
           "text": "Die Reaktion wird endotherm",
           "korrekt": false,
           "erklaerung": "ΔH der Hinreaktion bleibt negativ."
+        },
+        {
+          "text": "Die Ausbeute an NH₃ steigt",
+          "korrekt": false,
+          "erklaerung": "Bei exothermen Reaktionen sinkt die Ausbeute mit steigender Temperatur."
+        },
+        {
+          "text": "Das Gleichgewicht verschiebt sich nur bei höherem Druck",
+          "korrekt": false,
+          "erklaerung": "Auch die Temperatur verschiebt das Gleichgewicht, hier nach links."
+        },
+        {
+          "text": "Ammoniak zerfällt vollständig in die Elemente",
+          "korrekt": false,
+          "erklaerung": "Es verschiebt sich nach links, ein Gleichgewicht bleibt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-010",
@@ -348,14 +482,30 @@
           "text": "L = c²(Ca²⁺) · c(F⁻)",
           "korrekt": false,
           "erklaerung": "Der Exponent gehört zu F⁻, nicht zu Ca²⁺."
+        },
+        {
+          "text": "L = c(Ca²⁺) + c²(F⁻)",
+          "korrekt": false,
+          "erklaerung": "Die Konzentrationen werden multipliziert."
+        },
+        {
+          "text": "L = c²(F⁻) / c(Ca²⁺)",
+          "korrekt": false,
+          "erklaerung": "Beide Ionen stehen im Produkt: c(Ca²⁺) · c²(F⁻)."
+        },
+        {
+          "text": "L = c(CaF₂) / (c(Ca²⁺) · c²(F⁻))",
+          "korrekt": false,
+          "erklaerung": "Das Löslichkeitsprodukt enthält nur die Ionen, nicht den Feststoff."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-011",
@@ -382,14 +532,30 @@
           "text": "2,6 · 10⁻²⁰ mol/L",
           "korrekt": false,
           "erklaerung": "Hier wurde L quadriert statt die Wurzel gezogen."
+        },
+        {
+          "text": "1,3 · 10⁻¹⁰ mol/L",
+          "korrekt": false,
+          "erklaerung": "Aus L wird die Wurzel gezogen: √(1,6 · 10⁻¹⁰) ≈ 1,3 · 10⁻⁵."
+        },
+        {
+          "text": "4 · 10⁻⁵ mol/L",
+          "korrekt": false,
+          "erklaerung": "√1,6 ≈ 1,26, nicht 4."
+        },
+        {
+          "text": "1,3 · 10⁻³ mol/L",
+          "korrekt": false,
+          "erklaerung": "Der Exponent halbiert sich: 10⁻¹⁰ → 10⁻⁵."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 20–22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v13-012",
@@ -421,14 +587,25 @@
           "text": "Ionenprodukt < L: Die Substanz fällt aus",
           "korrekt": false,
           "erklaerung": "Bei kleinerem Ionenprodukt kann sich mehr lösen."
+        },
+        {
+          "text": "Ionenprodukt = L: Die Lösung ist übersättigt",
+          "korrekt": false,
+          "erklaerung": "Bei Gleichheit ist die Lösung gesättigt."
+        },
+        {
+          "text": "Ionenprodukt < L: Die Lösung ist übersättigt",
+          "korrekt": false,
+          "erklaerung": "Ein kleineres Ionenprodukt heißt ungesättigt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -32,14 +32,30 @@
           "text": "Nur die Gruppe 12",
           "korrekt": false,
           "erklaerung": "Die 12. Gruppe ist nur die letzte Nebengruppe."
+        },
+        {
+          "text": "Die Gruppen 1 bis 18",
+          "korrekt": false,
+          "erklaerung": "Das ist das ganze Periodensystem. Übergangsmetalle: 3 bis 12."
+        },
+        {
+          "text": "Die Gruppen 13 bis 16",
+          "korrekt": false,
+          "erklaerung": "Das sind Hauptgruppen."
+        },
+        {
+          "text": "Nur die Gruppen 1 bis 3",
+          "korrekt": false,
+          "erklaerung": "Gruppe 1 und 2 sind Hauptgruppen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-002",
@@ -71,14 +87,25 @@
           "text": "Kupfer: Glühbirnen",
           "korrekt": false,
           "erklaerung": "Das nennt die Folie für Wolfram."
+        },
+        {
+          "text": "Gold: Leuchtstoffröhren",
+          "korrekt": false,
+          "erklaerung": "In Leuchtstoffröhren steckt Quecksilber."
+        },
+        {
+          "text": "Zink: Glühbirnen",
+          "korrekt": false,
+          "erklaerung": "Glühfäden bestehen aus Wolfram."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-003",
@@ -105,14 +132,30 @@
           "text": "Ihre Elektronen werden vollständig an Nachbaratome abgegeben",
           "korrekt": false,
           "erklaerung": "Das erklärt die Radien der Atome nicht."
+        },
+        {
+          "text": "Übergangsmetalle haben keine Elektronen auf der äußersten Schale",
+          "korrekt": false,
+          "erklaerung": "Sie haben äußere s-Elektronen. Besetzt werden innere d-Orbitale."
+        },
+        {
+          "text": "Die Atomkerne der Übergangsmetalle enthalten keine Neutronen",
+          "korrekt": false,
+          "erklaerung": "Ihre Kerne enthalten Neutronen. Entscheidend ist die stärkere Kernanziehung."
+        },
+        {
+          "text": "Die äußeren s-Orbitale werden zuerst entleert und schrumpfen",
+          "korrekt": false,
+          "erklaerung": "Im neutralen Atom bleiben sie besetzt, es kommen d-Elektronen innen hinzu."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-004",
@@ -144,14 +187,25 @@
           "text": "Scandium bildet vor allem die Oxidationsstufe +VII",
           "korrekt": false,
           "erklaerung": "Scandium gibt alle drei Valenzelektronen ab: +III."
+        },
+        {
+          "text": "Übergangsmetalle kommen nur in der Oxidationsstufe 0 vor",
+          "korrekt": false,
+          "erklaerung": "Sie bilden viele Oxidationsstufen, am häufigsten +II."
+        },
+        {
+          "text": "Eisen kann nur die Oxidationsstufe +III bilden",
+          "korrekt": false,
+          "erklaerung": "Eisen kommt als +II und +III vor."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 5–6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-005",
@@ -178,14 +232,30 @@
           "text": "Als leuchtende Füllung in Leuchtstoffröhren",
           "korrekt": false,
           "erklaerung": "Dafür wird Quecksilber verwendet."
+        },
+        {
+          "text": "Als Konservierungsstoff in Fleisch",
+          "korrekt": false,
+          "erklaerung": "TiO₂ ist ein Weißpigment."
+        },
+        {
+          "text": "Als Süßungsmittel in Kaugummi",
+          "korrekt": false,
+          "erklaerung": "In Kaugummi diente TiO₂ höchstens als weißer Farbstoff."
+        },
+        {
+          "text": "Als Treibmittel in Backwaren",
+          "korrekt": false,
+          "erklaerung": "TiO₂ treibt nichts, es färbt weiß."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-006",
@@ -212,14 +282,30 @@
           "text": "Spurenelement, 0,02 mg/kg",
           "korrekt": false,
           "erklaerung": "Hier wurden Gramm nicht in Milligramm umgerechnet."
+        },
+        {
+          "text": "Spurenelement, 200 mg/kg",
+          "korrekt": false,
+          "erklaerung": "1,2 g / 60 kg = 20 mg/kg."
+        },
+        {
+          "text": "Mengenelement, 2 mg/kg",
+          "korrekt": false,
+          "erklaerung": "Es sind 20 mg/kg, und das ist ein Spurenelement."
+        },
+        {
+          "text": "Spurenelement, 72 mg/kg",
+          "korrekt": false,
+          "erklaerung": "Geteilt wird, nicht multipliziert: 20 mg/kg."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-007",
@@ -246,14 +332,30 @@
           "text": "Chrom ist Zentralatom im Hämoglobin",
           "korrekt": false,
           "erklaerung": "Das ist Eisen."
+        },
+        {
+          "text": "Chrom ist in jeder Oxidationsstufe völlig ungiftig",
+          "korrekt": false,
+          "erklaerung": "Cr⁶⁺ ist stark toxisch."
+        },
+        {
+          "text": "Cr³⁺ und Cr⁶⁺ sind beide stark krebsauslösend",
+          "korrekt": false,
+          "erklaerung": "Nur Cr⁶⁺ ist krebsauslösend, Cr³⁺ ist essentiell."
+        },
+        {
+          "text": "Chrom ist das Zentralatom im Vitamin B₁₂ (Cobalamin)",
+          "korrekt": false,
+          "erklaerung": "In Vitamin B₁₂ steckt Cobalt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-008",
@@ -267,7 +369,7 @@
           "erklaerung": "Mn₄CaO₅-Cluster; außerdem Lewis-Säure und Elektronenüberträger."
         },
         {
-          "text": "Als Bestandteil von Vitamin B₁₂",
+          "text": "Als Bestandteil von Vitamin B₁₂, das für die Blutbildung nötig ist",
           "korrekt": false,
           "erklaerung": "Das ist Cobalt."
         },
@@ -280,14 +382,30 @@
           "text": "Als Stabilisator des Insulins im Zuckerstoffwechsel",
           "korrekt": false,
           "erklaerung": "Das ist Zink."
+        },
+        {
+          "text": "Als Bestandteil der Schilddrüsenhormone im Energiestoffwechsel",
+          "korrekt": false,
+          "erklaerung": "Das ist Iod."
+        },
+        {
+          "text": "Als Zentralatom des Chlorophylls in den Blättern grüner Pflanzen",
+          "korrekt": false,
+          "erklaerung": "Im Chlorophyll steckt Magnesium."
+        },
+        {
+          "text": "Als Baustein der Knochen neben Calcium und Phosphat",
+          "korrekt": false,
+          "erklaerung": "Die Vorlesung nennt den Mangan-Calcium-Cluster der Photosynthese."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-009",
@@ -314,14 +432,30 @@
           "text": "Durch Eisen-Schwefel-Komplexe in Enzymen",
           "korrekt": false,
           "erklaerung": "Sie kommen in Enzymen vor, nicht als Geruch."
+        },
+        {
+          "text": "Durch Eisen-Ionen, die an der Luft direkt verdampfen",
+          "korrekt": false,
+          "erklaerung": "Eisen-Ionen verdampfen nicht. Es riechen organische Verbindungen mit Hautfett."
+        },
+        {
+          "text": "Durch Rost, der beim Anfassen von der Oberfläche abgeht",
+          "korrekt": false,
+          "erklaerung": "Der Geruch entsteht aus Eisen, Hautfett und Speichel."
+        },
+        {
+          "text": "Durch Hämoglobin, das durch die Haut austritt",
+          "korrekt": false,
+          "erklaerung": "Hämoglobin tritt nicht durch die Haut aus."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-010",
@@ -353,14 +487,25 @@
           "text": "Mangan: Zentralatom im Hämoglobin",
           "korrekt": false,
           "erklaerung": "Das ist Eisen."
+        },
+        {
+          "text": "Kupfer: Zentralatom im Chlorophyll",
+          "korrekt": false,
+          "erklaerung": "Im Chlorophyll steckt Magnesium."
+        },
+        {
+          "text": "Cobalt: Zentralatom im Hämoglobin",
+          "korrekt": false,
+          "erklaerung": "Im Hämoglobin steckt Eisen, Cobalt im Vitamin B₁₂."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 11–13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v19-011",
@@ -392,14 +537,25 @@
           "text": "Zink ist Bestandteil von Vitamin B₁₂",
           "korrekt": false,
           "erklaerung": "Das ist Cobalt."
+        },
+        {
+          "text": "Zink tritt bevorzugt als Zn⁶⁺ auf",
+          "korrekt": false,
+          "erklaerung": "Zink tritt fast nur als Zn²⁺ auf."
+        },
+        {
+          "text": "Zinkmangel senkt das Infektionsrisiko",
+          "korrekt": false,
+          "erklaerung": "Ein Mangel erhöht das Infektionsrisiko."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

@@ -32,14 +32,30 @@
           "text": "36",
           "korrekt": false,
           "erklaerung": "Hier wurde (2 · n)² statt 2 · n² gerechnet."
+        },
+        {
+          "text": "3",
+          "korrekt": false,
+          "erklaerung": "2 · 3² = 18."
+        },
+        {
+          "text": "12",
+          "korrekt": false,
+          "erklaerung": "Das wäre 2 · 2 · 3. Richtig ist 2 · 3² = 18."
+        },
+        {
+          "text": "8",
+          "korrekt": false,
+          "erklaerung": "8 ist die Oktettregel für die Außenschale. Die M-Schale fasst 18."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-002",
@@ -66,14 +82,30 @@
           "text": "Nach der Zahl ihrer Außenelektronen",
           "korrekt": false,
           "erklaerung": "Die Außenelektronen bestimmen die Gruppe, nicht die Reihenfolge."
+        },
+        {
+          "text": "Nach dem Jahr, in dem sie entdeckt wurden",
+          "korrekt": false,
+          "erklaerung": "Ordnungsprinzip ist die Ordnungszahl."
+        },
+        {
+          "text": "Nach ihrer Dichte bei Raumtemperatur",
+          "korrekt": false,
+          "erklaerung": "Die Dichte ist kein Ordnungsprinzip des Periodensystems."
+        },
+        {
+          "text": "Nach dem Alphabet ihrer chemischen Symbole",
+          "korrekt": false,
+          "erklaerung": "Geordnet wird nach der Protonenzahl."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 5, 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-003",
@@ -105,14 +137,25 @@
           "text": "Elemente einer Periode haben gleich viele Außenelektronen",
           "korrekt": false,
           "erklaerung": "Das gilt für Elemente einer Gruppe."
+        },
+        {
+          "text": "Elemente einer Gruppe haben dieselbe Ordnungszahl",
+          "korrekt": false,
+          "erklaerung": "Jedes Element hat eine eigene Ordnungszahl."
+        },
+        {
+          "text": "Das Periodensystem hat genau acht Perioden",
+          "korrekt": false,
+          "erklaerung": "Es hat sieben Perioden."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-004",
@@ -139,14 +182,30 @@
           "text": "Mit den Buchstaben K, L, M usw.",
           "korrekt": false,
           "erklaerung": "So werden die Schalen bezeichnet, nicht die Gruppen."
+        },
+        {
+          "text": "Von 1 bis 7, entsprechend den Perioden",
+          "korrekt": false,
+          "erklaerung": "1 bis 7 sind die Perioden. Die Gruppen laufen von 1 bis 18."
+        },
+        {
+          "text": "Mit den Buchstaben s, p, d und f",
+          "korrekt": false,
+          "erklaerung": "Das sind die Unterschalen bzw. Blöcke."
+        },
+        {
+          "text": "Von 1 bis 32, je Element einer Periode",
+          "korrekt": false,
+          "erklaerung": "Nach IUPAC gibt es 18 Gruppen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-005",
@@ -173,14 +232,30 @@
           "text": "Das Gesetz der Erhaltung der Masse",
           "korrekt": false,
           "erklaerung": "Es beschreibt Reaktionen, nicht den Bau der Atomhülle."
+        },
+        {
+          "text": "Das Kugelmodell der Atome nach Demokrit",
+          "korrekt": false,
+          "erklaerung": "Das ist älter als Bohr. Die Erweiterung kommt aus der Quantentheorie."
+        },
+        {
+          "text": "Die Massenzahl als Ordnungsprinzip",
+          "korrekt": false,
+          "erklaerung": "Das hat mit dem Atommodell nichts zu tun."
+        },
+        {
+          "text": "Das Gesetz der multiplen Proportionen",
+          "korrekt": false,
+          "erklaerung": "Das stammt von Dalton. Gebraucht wird der Welle-Teilchen-Dualismus."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 9–10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-006",
@@ -207,14 +282,25 @@
           "text": "Sie bleibt gleich",
           "korrekt": false,
           "erklaerung": "λ hängt von der Geschwindigkeit ab."
+        },
+        {
+          "text": "Sie vervierfacht sich",
+          "korrekt": false,
+          "erklaerung": "λ ist umgekehrt proportional zu v: doppelte Geschwindigkeit, halbe Wellenlänge."
+        },
+        {
+          "text": "Sie wird null",
+          "korrekt": false,
+          "erklaerung": "λ = h / (m · v) wird nur kleiner, nicht null: Sie halbiert sich."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-007",
@@ -241,14 +327,30 @@
           "text": "Der positiv geladene Kern des Atoms",
           "korrekt": false,
           "erklaerung": "Das Orbital beschreibt ein Elektron, nicht den Kern."
+        },
+        {
+          "text": "Der Aufenthaltsort eines Neutrons im Kern",
+          "korrekt": false,
+          "erklaerung": "Ein Orbital beschreibt ein Elektron in der Hülle."
+        },
+        {
+          "text": "Die Energie, um ein Elektron zu entfernen",
+          "korrekt": false,
+          "erklaerung": "Das ist die Ionisierungsenergie."
+        },
+        {
+          "text": "Die Zahl der Elektronen auf der Außenschale",
+          "korrekt": false,
+          "erklaerung": "Ein Orbital ist die Wellenfunktion eines Elektrons."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-008",
@@ -275,14 +377,30 @@
           "text": "Die Spinquantenzahl s",
           "korrekt": false,
           "erklaerung": "Sie beschreibt den Spin des Elektrons."
+        },
+        {
+          "text": "Die Massenzahl A",
+          "korrekt": false,
+          "erklaerung": "Die Massenzahl ist keine Quantenzahl."
+        },
+        {
+          "text": "Die Ordnungszahl Z",
+          "korrekt": false,
+          "erklaerung": "Z gibt die Protonenzahl an, keine Orbitalorientierung."
+        },
+        {
+          "text": "Die Oxidationszahl",
+          "korrekt": false,
+          "erklaerung": "Die Oxidationszahl ist keine Quantenzahl."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-009",
@@ -309,14 +427,30 @@
           "text": "−1, 0 und +1",
           "korrekt": false,
           "erklaerung": "Das sind Werte der Magnetquantenzahl für l = 1."
+        },
+        {
+          "text": "nur 0 und 1",
+          "korrekt": false,
+          "erklaerung": "l läuft von 0 bis n − 1, also 0, 1 und 2."
+        },
+        {
+          "text": "nur 1 und 2",
+          "korrekt": false,
+          "erklaerung": "l beginnt bei 0."
+        },
+        {
+          "text": "0, 1, 2, 3 und 4",
+          "korrekt": false,
+          "erklaerung": "Der höchste Wert ist n − 1 = 2."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-010",
@@ -343,14 +477,30 @@
           "text": "10",
           "korrekt": false,
           "erklaerung": "So viele Elektronen fasst die d-Unterschale."
+        },
+        {
+          "text": "7",
+          "korrekt": false,
+          "erklaerung": "7 Orbitale hat eine f-Unterschale. Für l = 2 gibt es 2 · 2 + 1 = 5."
+        },
+        {
+          "text": "1",
+          "korrekt": false,
+          "erklaerung": "1 Orbital hat eine s-Unterschale."
+        },
+        {
+          "text": "6",
+          "korrekt": false,
+          "erklaerung": "m läuft von −2 bis +2: 5 Orbitale."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 15–16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-011",
@@ -382,14 +532,25 @@
           "text": "Die Magnetquantenzahl m beschreibt den Spin des Elektrons",
           "korrekt": false,
           "erklaerung": "Den Spin beschreibt die Spinquantenzahl s."
+        },
+        {
+          "text": "Die Hauptquantenzahl n kann auch den Wert 0 annehmen",
+          "korrekt": false,
+          "erklaerung": "n beginnt bei 1."
+        },
+        {
+          "text": "Die Spinquantenzahl kann jeden Wert zwischen −1 und +1 annehmen",
+          "korrekt": false,
+          "erklaerung": "Sie kann nur +1/2 oder −1/2 sein."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 14–19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-012",
@@ -416,14 +577,30 @@
           "text": "Elektronen bewegen sich auf festen Bahnen um den Kern",
           "korrekt": false,
           "erklaerung": "Das ist das Bohr’sche Atommodell."
+        },
+        {
+          "text": "Elektronen besetzen immer zuerst die äußerste Schale eines Atoms",
+          "korrekt": false,
+          "erklaerung": "Besetzt wird nach steigender Energie. Das Pauli-Prinzip betrifft die Quantenzahlen."
+        },
+        {
+          "text": "Ein Orbital fasst höchstens drei Elektronen mit beliebigem Spin",
+          "korrekt": false,
+          "erklaerung": "Ein Orbital fasst höchstens zwei Elektronen mit entgegengesetztem Spin."
+        },
+        {
+          "text": "Die Elektronen eines Orbitals haben immer genau denselben Spin",
+          "korrekt": false,
+          "erklaerung": "Sie müssen sich im Spin unterscheiden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-013",
@@ -450,14 +627,30 @@
           "text": "Die Orbitale werden von außen nach innen befüllt",
           "korrekt": false,
           "erklaerung": "Sie werden vom Kern aus befüllt."
+        },
+        {
+          "text": "Zuerst werden die Orbitale mit der höchsten Energie besetzt",
+          "korrekt": false,
+          "erklaerung": "Besetzt wird nach steigender Energie. Hund regelt die Spins gleichwertiger Orbitale."
+        },
+        {
+          "text": "Jedes Orbital wird zuerst mit antiparallelen Spins gefüllt",
+          "korrekt": false,
+          "erklaerung": "Zuerst wird jedes Orbital einfach mit parallelen Spins besetzt."
+        },
+        {
+          "text": "Ein Orbital fasst höchstens ein Elektron",
+          "korrekt": false,
+          "erklaerung": "Ein Orbital fasst zwei Elektronen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-014",
@@ -489,14 +682,25 @@
           "text": "d-Unterschale: 5 Elektronen",
           "korrekt": false,
           "erklaerung": "5 ist die Zahl der Orbitale, nicht der Elektronen."
+        },
+        {
+          "text": "s-Unterschale: 1 Elektron",
+          "korrekt": false,
+          "erklaerung": "Das s-Orbital fasst 2 Elektronen."
+        },
+        {
+          "text": "f-Unterschale: 7 Elektronen",
+          "korrekt": false,
+          "erklaerung": "Sieben Orbitale mit je 2 Elektronen: 14."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v03-015",
@@ -523,14 +727,30 @@
           "text": "1s² 2s⁴ 2p⁶",
           "korrekt": false,
           "erklaerung": "Eine s-Unterschale fasst höchstens 2 Elektronen."
+        },
+        {
+          "text": "1s² 2s² 2p⁶ 3s¹",
+          "korrekt": false,
+          "erklaerung": "Das sind 11 Elektronen (Natrium)."
+        },
+        {
+          "text": "1s² 2s² 2p⁶ 3d²",
+          "korrekt": false,
+          "erklaerung": "3s wird vor 3d besetzt."
+        },
+        {
+          "text": "1s² 2s² 2p⁶ 3s² 3p¹",
+          "korrekt": false,
+          "erklaerung": "Das sind 13 Elektronen (Aluminium)."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

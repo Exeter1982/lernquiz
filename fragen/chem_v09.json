@@ -37,14 +37,25 @@
           "text": "Energie kann bei einer Reaktion aus dem Nichts entstehen",
           "korrekt": false,
           "erklaerung": "Das widerspricht der Energieerhaltung."
+        },
+        {
+          "text": "Kraft wird in Joule gemessen",
+          "korrekt": false,
+          "erklaerung": "Kraft wird in Newton gemessen, Arbeit und Energie in Joule."
+        },
+        {
+          "text": "Arbeit ist W = m · a",
+          "korrekt": false,
+          "erklaerung": "m · a ist die Kraft. Arbeit ist Kraft mal Weg."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 4–5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-002",
@@ -71,14 +82,30 @@
           "text": "6 J",
           "korrekt": false,
           "erklaerung": "Hier wurde nur m · v gerechnet."
+        },
+        {
+          "text": "36 J",
+          "korrekt": false,
+          "erklaerung": "E = ½ · m · v² = ½ · 2 · 9 = 9 J."
+        },
+        {
+          "text": "12 J",
+          "korrekt": false,
+          "erklaerung": "v wird quadriert: ½ · 2 · 3² = 9 J."
+        },
+        {
+          "text": "4,5 J",
+          "korrekt": false,
+          "erklaerung": "½ · 2 kg · (3 m/s)² = 9 J."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-003",
@@ -105,14 +132,30 @@
           "text": "−248,15 K",
           "korrekt": false,
           "erklaerung": "Kelvin-Werte sind nie negativ; 0 K ist der absolute Nullpunkt."
+        },
+        {
+          "text": "273,15 K",
+          "korrekt": false,
+          "erklaerung": "Das sind 0 °C. 25 °C = 298,15 K."
+        },
+        {
+          "text": "−298,15 K",
+          "korrekt": false,
+          "erklaerung": "Kelvin-Werte sind nie negativ."
+        },
+        {
+          "text": "2,98 K",
+          "korrekt": false,
+          "erklaerung": "T = 25 + 273,15 = 298,15 K."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-004",
@@ -139,14 +182,30 @@
           "text": "2000 J",
           "korrekt": false,
           "erklaerung": "Hier wurden Kalorien mit Joule gleichgesetzt."
+        },
+        {
+          "text": "4186,8 J",
+          "korrekt": false,
+          "erklaerung": "Das ist 1 kcal. 2 kcal = 8373,6 J."
+        },
+        {
+          "text": "0,48 J",
+          "korrekt": false,
+          "erklaerung": "Es wird mit 4186,8 multipliziert, nicht geteilt."
+        },
+        {
+          "text": "83.736 J",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 8373,6 J."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-005",
@@ -173,14 +232,30 @@
           "text": "0,3 kJ",
           "korrekt": false,
           "erklaerung": "Hier wurde ΔT durch C geteilt."
+        },
+        {
+          "text": "3 kJ",
+          "korrekt": false,
+          "erklaerung": "Q = C · ΔT = 10 kJ/K · 3 K = 30 kJ."
+        },
+        {
+          "text": "13 kJ",
+          "korrekt": false,
+          "erklaerung": "C und ΔT werden multipliziert: 30 kJ."
+        },
+        {
+          "text": "300 kJ",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 30 kJ."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-006",
@@ -207,14 +282,30 @@
           "text": "390 kcal",
           "korrekt": false,
           "erklaerung": "Hier wurden 30 g mit 13 kcal/g gerechnet."
+        },
+        {
+          "text": "90 kcal",
+          "korrekt": false,
+          "erklaerung": "Das ist nur das Fett. Dazu kommen 80 kcal aus Zucker."
+        },
+        {
+          "text": "80 kcal",
+          "korrekt": false,
+          "erklaerung": "Das ist nur der Zucker. Dazu kommen 90 kcal aus Fett."
+        },
+        {
+          "text": "17 kcal",
+          "korrekt": false,
+          "erklaerung": "10 · 9 + 20 · 4 = 170 kcal."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-007",
@@ -241,14 +332,30 @@
           "text": "ΔH = ΔU / ΔV",
           "korrekt": false,
           "erklaerung": "ΔH und ΔU sind Energien, kein Quotient."
+        },
+        {
+          "text": "ΔH = ΔU · p · ΔV",
+          "korrekt": false,
+          "erklaerung": "Die Volumenarbeit wird addiert: ΔH = ΔU + p · ΔV."
+        },
+        {
+          "text": "ΔH = ΔU − p · ΔV",
+          "korrekt": false,
+          "erklaerung": "Das Vorzeichen ist plus."
+        },
+        {
+          "text": "ΔH = p · ΔV",
+          "korrekt": false,
+          "erklaerung": "Das ist nur die Volumenarbeit. ΔU fehlt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 11–12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-008",
@@ -275,14 +382,30 @@
           "text": "Die Reaktion ist endotherm, das System gibt Wärme ab",
           "korrekt": false,
           "erklaerung": "Bei negativem ΔH ist sie exotherm."
+        },
+        {
+          "text": "Die Reaktion ist thermoneutral, es fließt keine Wärme",
+          "korrekt": false,
+          "erklaerung": "ΔH ist negativ: Wärme wird abgegeben."
+        },
+        {
+          "text": "Das Minuszeichen heißt, dass Wärme zugeführt werden muss",
+          "korrekt": false,
+          "erklaerung": "Negatives ΔH heißt: Das System gibt Wärme ab."
+        },
+        {
+          "text": "Die Reaktion ist exotherm, weil Energie neu entsteht",
+          "korrekt": false,
+          "erklaerung": "Energie entsteht nicht, sie wird aus Bindungen freigesetzt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-009",
@@ -314,14 +437,25 @@
           "text": "Sie werden pro Gramm Edukt angegeben",
           "korrekt": false,
           "erklaerung": "Sie werden pro mol angegeben (kJ/mol)."
+        },
+        {
+          "text": "Sie werden pro Liter Edukt angegeben",
+          "korrekt": false,
+          "erklaerung": "Bezugsgröße ist 1 mol."
+        },
+        {
+          "text": "Sie sind für alle Reaktionen gleich groß",
+          "korrekt": false,
+          "erklaerung": "Jede Reaktion hat ihre eigene Enthalpie."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 13, 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-010",
@@ -348,14 +482,30 @@
           "text": "−283,0 kJ/mol",
           "korrekt": false,
           "erklaerung": "Hier fehlt die erste Teilreaktion."
+        },
+        {
+          "text": "+172,5 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Nach Hess werden beide Werte addiert: −110,5 + (−283,0) = −393,5."
+        },
+        {
+          "text": "−110,5 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Das ist nur der erste Schritt."
+        },
+        {
+          "text": "−676,5 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "−110,5 + (−283,0) = −393,5 kJ/mol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-011",
@@ -382,14 +532,30 @@
           "text": "+566 kJ",
           "korrekt": false,
           "erklaerung": "Hier wurde Edukte minus Produkte gerechnet."
+        },
+        {
+          "text": "−787 kJ",
+          "korrekt": false,
+          "erklaerung": "Das sind nur die Produkte. Die Edukte (2 · −110,5) werden abgezogen: −566 kJ."
+        },
+        {
+          "text": "−221 kJ",
+          "korrekt": false,
+          "erklaerung": "Das sind nur die Edukte. ΔH = −787 − (−221) = −566 kJ."
+        },
+        {
+          "text": "−504 kJ",
+          "korrekt": false,
+          "erklaerung": "Die Koeffizienten 2 wurden vergessen. Richtig: 2 · (−393,5) − 2 · (−110,5) = −566 kJ."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folien 15–17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-012",
@@ -416,14 +582,30 @@
           "text": "1852 kJ/mol",
           "korrekt": false,
           "erklaerung": "Hier wurde verdoppelt statt halbiert."
+        },
+        {
+          "text": "231,5 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "H₂O hat zwei O–H-Bindungen: 926 / 2 = 463."
+        },
+        {
+          "text": "463 J/mol",
+          "korrekt": false,
+          "erklaerung": "Die Einheit ist kJ/mol."
+        },
+        {
+          "text": "618 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "926 / 2 = 463 kJ/mol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v09-013",
@@ -455,14 +637,25 @@
           "text": "Eine Doppelbindung ist schwächer als eine Einfachbindung",
           "korrekt": false,
           "erklaerung": "Die Bindungsenergie steigt mit der Zahl der Bindungen."
+        },
+        {
+          "text": "Alle Einfachbindungen sind gleich stark",
+          "korrekt": false,
+          "erklaerung": "Die Stärke hängt von den Atomen und der Molekülstruktur ab."
+        },
+        {
+          "text": "Bindungsenergien hängen nicht von den beteiligten Atomen ab",
+          "korrekt": false,
+          "erklaerung": "Eine C–H-Bindung ist anders stark als eine O–H-Bindung."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 18–20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

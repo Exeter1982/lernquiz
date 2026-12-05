@@ -37,14 +37,25 @@
           "text": "Luft besteht zu etwa 78 % aus Sauerstoff",
           "korrekt": false,
           "erklaerung": "Etwa 78 % sind Stickstoff, etwa 21 % Sauerstoff."
+        },
+        {
+          "text": "Gasteilchen sitzen in einem festen Gitter",
+          "korrekt": false,
+          "erklaerung": "Das gilt für kristalline Feststoffe."
+        },
+        {
+          "text": "Gase haben eine feste Form",
+          "korrekt": false,
+          "erklaerung": "Gase nehmen die Form des Gefäßes an und füllen es aus."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-002",
@@ -71,14 +82,30 @@
           "text": "0,09 L",
           "korrekt": false,
           "erklaerung": "Hier wurde n / V_m gerechnet."
+        },
+        {
+          "text": "4,48 L",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 2 · 22,414 ≈ 44,8 L."
+        },
+        {
+          "text": "448 L",
+          "korrekt": false,
+          "erklaerung": "Kommafehler: 44,8 L."
+        },
+        {
+          "text": "89,6 L",
+          "korrekt": false,
+          "erklaerung": "Das wären 4 mol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-003",
@@ -105,14 +132,30 @@
           "text": "9 L",
           "korrekt": false,
           "erklaerung": "Hier wurde 3 L · 3 gerechnet."
+        },
+        {
+          "text": "12 L",
+          "korrekt": false,
+          "erklaerung": "1 Volumen H₂ ergibt 2 Volumen HCl: 3 L · 2 = 6 L."
+        },
+        {
+          "text": "2 L",
+          "korrekt": false,
+          "erklaerung": "Aus 3 L H₂ entstehen 6 L HCl."
+        },
+        {
+          "text": "4,5 L",
+          "korrekt": false,
+          "erklaerung": "Das Verhältnis ist 1 : 2, also 6 L."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-004",
@@ -139,14 +182,30 @@
           "text": "p · V = n / (R · T)",
           "korrekt": false,
           "erklaerung": "n, R und T stehen als Produkt auf der rechten Seite."
+        },
+        {
+          "text": "p · n = V · R · T",
+          "korrekt": false,
+          "erklaerung": "Richtig ist p · V = n · R · T."
+        },
+        {
+          "text": "p · V = R · T / n",
+          "korrekt": false,
+          "erklaerung": "n steht im Zähler: p · V = n · R · T."
+        },
+        {
+          "text": "V / p = n · R · T",
+          "korrekt": false,
+          "erklaerung": "Druck und Volumen werden multipliziert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-005",
@@ -173,14 +232,30 @@
           "text": "6 L",
           "korrekt": false,
           "erklaerung": "Bei höherem Druck wird das Volumen kleiner."
+        },
+        {
+          "text": "3 L",
+          "korrekt": false,
+          "erklaerung": "p₁ · V₁ = p₂ · V₂: 100 · 6 / 300 = 2 L."
+        },
+        {
+          "text": "1 L",
+          "korrekt": false,
+          "erklaerung": "600 / 300 = 2 L."
+        },
+        {
+          "text": "12 L",
+          "korrekt": false,
+          "erklaerung": "Höherer Druck verkleinert das Volumen: 2 L."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-006",
@@ -212,14 +287,25 @@
           "text": "Bei den Stößen geht Energie verloren",
           "korrekt": false,
           "erklaerung": "Die Energie bleibt erhalten (Postulat 2)."
+        },
+        {
+          "text": "Die Teilchen stehen still, solange die Temperatur gleich bleibt",
+          "korrekt": false,
+          "erklaerung": "Die Teilchen bewegen sich ständig."
+        },
+        {
+          "text": "Bei höherer Temperatur bewegen sich die Teilchen langsamer",
+          "korrekt": false,
+          "erklaerung": "Höhere Temperatur bedeutet höhere kinetische Energie."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-007",
@@ -246,14 +332,30 @@
           "text": "Bei Normdruck und Raumtemperatur",
           "korrekt": false,
           "erklaerung": "Unter normalen Bedingungen gilt das Gasgesetz sehr gut."
+        },
+        {
+          "text": "Bei niedriger Dichte und hoher Temperatur",
+          "korrekt": false,
+          "erklaerung": "Dann verhält sich ein Gas fast ideal."
+        },
+        {
+          "text": "Bei sehr niedrigem Druck im Vakuum",
+          "korrekt": false,
+          "erklaerung": "Bei niedrigem Druck sind die Teilchen weit entfernt, das Gas ist fast ideal."
+        },
+        {
+          "text": "Bei hoher Temperatur und Unterdruck",
+          "korrekt": false,
+          "erklaerung": "Abweichungen entstehen bei hohem Druck und niedriger Temperatur."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-008",
@@ -285,14 +387,25 @@
           "text": "Dipol-Dipol-Kräfte sind schwächer als van-der-Waals-Kräfte",
           "korrekt": false,
           "erklaerung": "Dipol-Dipol-Kräfte sind die starke Kraft."
+        },
+        {
+          "text": "Dipol-Dipol-Kräfte wirken nur zwischen Ionen",
+          "korrekt": false,
+          "erklaerung": "Sie wirken zwischen polaren Molekülen."
+        },
+        {
+          "text": "Van-der-Waals-Kräfte sind stärker als kovalente Bindungen",
+          "korrekt": false,
+          "erklaerung": "Sie sind viel schwächer."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 13–14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-009",
@@ -319,14 +432,30 @@
           "text": "Zwei unpolare Moleküle bilden kurzzeitig induzierte Dipole und ziehen sich an",
           "korrekt": false,
           "erklaerung": "Das sind van-der-Waals-Kräfte."
+        },
+        {
+          "text": "Ein Wasserstoffatom gibt sein Elektron ganz an ein Sauerstoffatom ab und wird zum Ion",
+          "korrekt": false,
+          "erklaerung": "Das wäre ein Elektronenübergang. Bei der Wasserstoffbrücke bleibt H kovalent gebunden."
+        },
+        {
+          "text": "Zwei Wassermoleküle verbinden sich über eine gemeinsame kovalente O–O-Bindung",
+          "korrekt": false,
+          "erklaerung": "Wasserstoffbrücken sind keine kovalenten Bindungen."
+        },
+        {
+          "text": "Ein Wasserstoffatom lagert sich an ein unpolares Kohlenstoffatom mit leerem Orbital an",
+          "korrekt": false,
+          "erklaerung": "Partner ist ein freies Elektronenpaar eines elektronegativen Atoms wie O oder N."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-010",
@@ -353,14 +482,30 @@
           "text": "Wasser hat dort eine andere Verdampfungsenthalpie",
           "korrekt": false,
           "erklaerung": "Entscheidend ist der Umgebungsdruck."
+        },
+        {
+          "text": "Die Kälte auf dem Gipfel lässt das Wasser früher kochen",
+          "korrekt": false,
+          "erklaerung": "Kälte senkt nicht den Siedepunkt. Entscheidend ist der niedrigere Luftdruck."
+        },
+        {
+          "text": "Die Schwerkraft ist dort geringer, das Wasser verdampft leichter",
+          "korrekt": false,
+          "erklaerung": "Der Unterschied der Schwerkraft ist vernachlässigbar."
+        },
+        {
+          "text": "Der Dampfdruck des Wassers ist in der Höhe größer",
+          "korrekt": false,
+          "erklaerung": "Der Dampfdruck hängt von der Temperatur ab. Kleiner ist der Umgebungsdruck."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-011",
@@ -387,14 +532,30 @@
           "text": "Kondensation",
           "korrekt": false,
           "erklaerung": "Das ist der Übergang von gasförmig zu flüssig."
+        },
+        {
+          "text": "Schmelzen",
+          "korrekt": false,
+          "erklaerung": "Schmelzen ist fest → flüssig."
+        },
+        {
+          "text": "Erstarren",
+          "korrekt": false,
+          "erklaerung": "Erstarren ist flüssig → fest."
+        },
+        {
+          "text": "Destillation",
+          "korrekt": false,
+          "erklaerung": "Destillation ist ein Trennverfahren."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-012",
@@ -421,14 +582,30 @@
           "text": "Der Feststoff geht direkt in die Gasphase über",
           "korrekt": false,
           "erklaerung": "Das ist die Sublimation."
+        },
+        {
+          "text": "Der Punkt, an dem Wasser bei Normdruck siedet",
+          "korrekt": false,
+          "erklaerung": "Am Tripelpunkt liegen fest, flüssig und gasförmig zugleich im Gleichgewicht vor."
+        },
+        {
+          "text": "Der Punkt höchster Dichte einer Flüssigkeit",
+          "korrekt": false,
+          "erklaerung": "Der Tripelpunkt beschreibt das Gleichgewicht aller drei Phasen."
+        },
+        {
+          "text": "Der Punkt, an dem eine Flüssigkeit ihr Volumen verdreifacht",
+          "korrekt": false,
+          "erklaerung": "Tripel bezieht sich auf die drei Phasen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-013",
@@ -460,14 +637,25 @@
           "text": "Ihre Atome sitzen in einem symmetrischen Kristallgitter",
           "korrekt": false,
           "erklaerung": "Das beschreibt kristalline Feststoffe."
+        },
+        {
+          "text": "Sie schmelzen bei einer genau festgelegten Temperatur",
+          "korrekt": false,
+          "erklaerung": "Amorphe Stoffe erweichen über einen Temperaturbereich."
+        },
+        {
+          "text": "Diamant ist ein typischer amorpher Feststoff",
+          "korrekt": false,
+          "erklaerung": "Diamant ist kristallin (Gerüststruktur)."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-014",
@@ -499,14 +687,25 @@
           "text": "Unpolare Molekülkristalle haben höhere Schmelzpunkte als polare",
           "korrekt": false,
           "erklaerung": "Polare Moleküle haben den höheren Schmelzpunkt."
+        },
+        {
+          "text": "Molekülkristalle leiten im festen Zustand den Strom gut",
+          "korrekt": false,
+          "erklaerung": "Sie haben keine frei beweglichen Ladungsträger."
+        },
+        {
+          "text": "Ionenkristalle leiten im festen Zustand besonders gut",
+          "korrekt": false,
+          "erklaerung": "Im festen Zustand sind die Ionen nicht beweglich."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 26–27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-015",
@@ -533,14 +732,30 @@
           "text": "Ionenkristall",
           "korrekt": false,
           "erklaerung": "Graphit besteht aus kovalent gebundenen Kohlenstoffatomen."
+        },
+        {
+          "text": "Molekülkristall",
+          "korrekt": false,
+          "erklaerung": "Graphit besteht aus kovalent verknüpften Schichten."
+        },
+        {
+          "text": "Metallgitter",
+          "korrekt": false,
+          "erklaerung": "Graphit ist kein Metall, es hat eine Schichtstruktur."
+        },
+        {
+          "text": "Amorpher Feststoff",
+          "korrekt": false,
+          "erklaerung": "Graphit ist kristallin."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v10-016",
@@ -567,14 +782,30 @@
           "text": "12",
           "korrekt": false,
           "erklaerung": "Diese Koordinationszahl kommt in der Vorlesung nicht vor."
+        },
+        {
+          "text": "2",
+          "korrekt": false,
+          "erklaerung": "Im CsCl-Typ sitzt jedes Ion in einem Würfel aus 8 Gegenionen."
+        },
+        {
+          "text": "10",
+          "korrekt": false,
+          "erklaerung": "Die Koordinationszahl ist 8."
+        },
+        {
+          "text": "16",
+          "korrekt": false,
+          "erklaerung": "Jedes Ion hat 8 Nachbarn."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

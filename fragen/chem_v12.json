@@ -37,14 +37,25 @@
           "text": "Bei einer spontanen Zustandsänderung sinkt die Entropie",
           "korrekt": false,
           "erklaerung": "Spontane Prozesse erhöhen die Entropie."
+        },
+        {
+          "text": "Energie kann bei Reaktionen aus dem Nichts entstehen",
+          "korrekt": false,
+          "erklaerung": "Nach dem 1. Hauptsatz wird Energie nur umgewandelt."
+        },
+        {
+          "text": "Beim absoluten Nullpunkt ist die Entropie maximal",
+          "korrekt": false,
+          "erklaerung": "Sie ist dort für einen perfekten Kristall null."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 3–7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-002",
@@ -71,14 +82,30 @@
           "text": "Feststoff < Gas < Flüssigkeit",
           "korrekt": false,
           "erklaerung": "Gase haben die höchste Entropie."
+        },
+        {
+          "text": "Gas < Feststoff < Flüssigkeit",
+          "korrekt": false,
+          "erklaerung": "Gase haben die höchste Entropie."
+        },
+        {
+          "text": "Flüssigkeit < Gas < Feststoff",
+          "korrekt": false,
+          "erklaerung": "Feststoffe sind am geordnetsten und haben die geringste Entropie."
+        },
+        {
+          "text": "Alle drei Zustände haben die gleiche Entropie",
+          "korrekt": false,
+          "erklaerung": "Die Unordnung steigt von fest über flüssig zu gasförmig."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "verstehen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-003",
@@ -105,14 +132,30 @@
           "text": "Die Reaktion ist auf jeden Fall endotherm",
           "korrekt": false,
           "erklaerung": "ΔG sagt nichts direkt über ΔH aus."
+        },
+        {
+          "text": "Die Reaktion ist auf jeden Fall exotherm",
+          "korrekt": false,
+          "erklaerung": "Auch endotherme Reaktionen können freiwillig ablaufen, wenn TΔS groß genug ist."
+        },
+        {
+          "text": "Die Reaktion läuft besonders schnell ab",
+          "korrekt": false,
+          "erklaerung": "ΔG sagt nichts über die Geschwindigkeit."
+        },
+        {
+          "text": "Die Entropie des Systems sinkt auf jeden Fall",
+          "korrekt": false,
+          "erklaerung": "ΔG < 0 sagt nichts darüber aus, in welche Richtung sich ΔS ändert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-004",
@@ -139,14 +182,30 @@
           "text": "+20 kJ/mol",
           "korrekt": false,
           "erklaerung": "Das Vorzeichen stimmt nicht."
+        },
+        {
+          "text": "−50 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Der Entropieterm fehlt: ΔG = −50 − 300 · (−0,1) = −20."
+        },
+        {
+          "text": "+30 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "Das ist nur −TΔS. Mit ΔH: −50 + 30 = −20."
+        },
+        {
+          "text": "−30 kJ/mol",
+          "korrekt": false,
+          "erklaerung": "ΔG = ΔH − TΔS = −50 + 30 = −20 kJ/mol."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-005",
@@ -173,14 +232,30 @@
           "text": "Die Zeit, bis die Hälfte der eingesetzten Edukte umgesetzt ist",
           "korrekt": false,
           "erklaerung": "Das ist die Halbwertszeit."
+        },
+        {
+          "text": "Die Temperaturerhöhung des Gemischs pro Minute",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die Konzentrationsänderung pro Zeit."
+        },
+        {
+          "text": "Die Zahl der Moleküle, die insgesamt reagieren",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Menge, keine Geschwindigkeit."
+        },
+        {
+          "text": "Die Strecke, die ein Molekül pro Sekunde zurücklegt",
+          "korrekt": false,
+          "erklaerung": "Das ist die Teilchengeschwindigkeit, nicht die Reaktionsgeschwindigkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-006",
@@ -212,14 +287,25 @@
           "text": "Reaktionsordnungen sind immer ganzzahlig",
           "korrekt": false,
           "erklaerung": "Sie müssen nicht ganzzahlig sein."
+        },
+        {
+          "text": "Sie bleibt während der ganzen Reaktion konstant",
+          "korrekt": false,
+          "erklaerung": "Sie ändert sich, weil sich die Konzentrationen ändern."
+        },
+        {
+          "text": "Die Temperatur hat keinen Einfluss auf sie",
+          "korrekt": false,
+          "erklaerung": "k hängt von der Temperatur ab."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 10–12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-007",
@@ -246,14 +332,30 @@
           "text": "Aus dem Zahlenwert der Geschwindigkeitskonstante k",
           "korrekt": false,
           "erklaerung": "k ist eine Konstante, die Ordnung folgt aus den Exponenten."
+        },
+        {
+          "text": "Aus der Zahl der Reaktionsschritte",
+          "korrekt": false,
+          "erklaerung": "Die Ordnung ist die Summe der Exponenten im Geschwindigkeitsgesetz."
+        },
+        {
+          "text": "Aus der Temperatur, bei der die Reaktion abläuft",
+          "korrekt": false,
+          "erklaerung": "Die Temperatur beeinflusst k, nicht die Ordnung."
+        },
+        {
+          "text": "Aus der molaren Masse des Edukts",
+          "korrekt": false,
+          "erklaerung": "Die molare Masse hat damit nichts zu tun."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-008",
@@ -280,14 +382,30 @@
           "text": "Sie ist die Zeit bis zum vollständigen Umsatz",
           "korrekt": false,
           "erklaerung": "Sie ist die Zeit bis zum halben Umsatz."
+        },
+        {
+          "text": "Sie halbiert sich nach jeder Halbwertszeit",
+          "korrekt": false,
+          "erklaerung": "Bei erster Ordnung bleibt die Halbwertszeit gleich."
+        },
+        {
+          "text": "Sie hängt nur vom Volumen des Gefäßes ab",
+          "korrekt": false,
+          "erklaerung": "Sie hängt von k ab, nicht vom Gefäß."
+        },
+        {
+          "text": "Sie ist bei allen Reaktionen gleich lang",
+          "korrekt": false,
+          "erklaerung": "Jede Reaktion hat ihre eigene Halbwertszeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-009",
@@ -314,14 +432,30 @@
           "text": "33,3 %",
           "korrekt": false,
           "erklaerung": "Die Menge halbiert sich je Halbwertszeit; sie sinkt nicht um ein Drittel."
+        },
+        {
+          "text": "50,0 %",
+          "korrekt": false,
+          "erklaerung": "Das ist nach 10 min. Nach 30 min (3 Halbwertszeiten): 12,5 %."
+        },
+        {
+          "text": "0 %",
+          "korrekt": false,
+          "erklaerung": "Bei erster Ordnung bleibt immer ein Rest: ½ · ½ · ½ = 12,5 %."
+        },
+        {
+          "text": "10,0 %",
+          "korrekt": false,
+          "erklaerung": "Drei Halbwertszeiten: 100 → 50 → 25 → 12,5 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-010",
@@ -348,14 +482,30 @@
           "text": "Die Reaktion läuft überhaupt nicht ab",
           "korrekt": false,
           "erklaerung": "Sie läuft mit konstanter Geschwindigkeit ab."
+        },
+        {
+          "text": "Die Geschwindigkeit ist proportional zum Quadrat der Konzentration",
+          "korrekt": false,
+          "erklaerung": "Das ist zweite Ordnung."
+        },
+        {
+          "text": "Die Reaktion ist nach null Sekunden beendet",
+          "korrekt": false,
+          "erklaerung": "Nullte Ordnung heißt konstante Geschwindigkeit, unabhängig von der Konzentration."
+        },
+        {
+          "text": "Die Halbwertszeit ist unabhängig von der Anfangskonzentration",
+          "korrekt": false,
+          "erklaerung": "Das gilt für erste Ordnung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-011",
@@ -382,14 +532,30 @@
           "text": "Eine stabile Zwischenstufe in einem lokalen Minimum des Energiediagramms",
           "korrekt": false,
           "erklaerung": "Er liegt auf dem „Berg“, nicht im Tal."
+        },
+        {
+          "text": "Ein Edukt, das vor Beginn der Reaktion besonders stabil ist",
+          "korrekt": false,
+          "erklaerung": "Der aktivierte Komplex ist instabil und liegt am Energiemaximum."
+        },
+        {
+          "text": "Der Zustand des Systems, wenn die Reaktion im Gleichgewicht ist",
+          "korrekt": false,
+          "erklaerung": "Der Übergangszustand liegt auf dem Weg, am höchsten Punkt."
+        },
+        {
+          "text": "Ein Komplex aus Metall-Ion und Wassermolekülen in Lösung",
+          "korrekt": false,
+          "erklaerung": "Das wäre ein Aquakomplex. Gemeint ist der Übergangszustand."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-012",
@@ -416,14 +582,30 @@
           "text": "Immer der letzte Reaktionsschritt",
           "korrekt": false,
           "erklaerung": "Entscheidend ist die Höhe der Aktivierungsenergie."
+        },
+        {
+          "text": "Der Schritt mit der größten Reaktionsenthalpie",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist die Aktivierungsenergie."
+        },
+        {
+          "text": "Der Schritt mit den meisten beteiligten Molekülen",
+          "korrekt": false,
+          "erklaerung": "Bestimmend ist der langsamste Schritt mit der höchsten Aktivierungsenergie."
+        },
+        {
+          "text": "Der schnellste Schritt der Reaktion",
+          "korrekt": false,
+          "erklaerung": "Der langsamste Schritt bestimmt das Tempo."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-013",
@@ -450,14 +632,30 @@
           "text": "Um das 20- bis 30-Fache",
           "korrekt": false,
           "erklaerung": "Hier wurde die Temperaturdifferenz mit dem Faktor multipliziert."
+        },
+        {
+          "text": "Um das 40- bis 60-Fache",
+          "korrekt": false,
+          "erklaerung": "Pro 10 °C das 2- bis 3-Fache, bei 20 °C also 4- bis 9-fach."
+        },
+        {
+          "text": "Um das 1,5- bis 2-Fache",
+          "korrekt": false,
+          "erklaerung": "Schon 10 °C verdoppeln bis verdreifachen die Geschwindigkeit."
+        },
+        {
+          "text": "Gar nicht, die Temperatur spielt keine Rolle",
+          "korrekt": false,
+          "erklaerung": "Nach der RGT-Regel steigt die Geschwindigkeit deutlich."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "chem-v12-014",
@@ -489,14 +687,25 @@
           "text": "Sie werden bei der Reaktion verbraucht",
           "korrekt": false,
           "erklaerung": "Sie gehen unverändert aus der Reaktion hervor."
+        },
+        {
+          "text": "Sie verschieben das Gleichgewicht zu den Produkten",
+          "korrekt": false,
+          "erklaerung": "Katalysatoren beschleunigen Hin- und Rückreaktion gleich, das Gleichgewicht bleibt."
+        },
+        {
+          "text": "Sie erhöhen die Aktivierungsenergie",
+          "korrekt": false,
+          "erklaerung": "Sie senken sie."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }
