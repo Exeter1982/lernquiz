@@ -151,6 +151,7 @@ lq_kopf('Fragen', $admin, 'admin/fragen.php', ['breit' => true]);
         <?php if (isset($meldZahl[$q['id']])): ?><a class="badge bad" href="meldungen.php?frage=<?= urlencode($q['id']) ?>"><?= $meldZahl[$q['id']] ?> Meldung<?= $meldZahl[$q['id']] > 1 ? 'en' : '' ?></a><?php endif; ?>
       </div>
       <p class="frage"><?= h($q['frage']) ?></p>
+      <?php if (!empty($q['zeigen']) && $q['zeigen'] < count($q['optionen'])): ?><p class="kleintext" style="margin:0">Im Quiz erscheinen <?= (int)$q['zeigen'] ?> von <?= count($q['optionen']) ?> Optionen: alle richtigen und jedes Mal andere falsche.</p><?php endif; ?>
       <ul class="aopts">
         <?php foreach ($q['optionen'] as $o): ?>
           <li class="<?= $o['korrekt'] ? 'ja' : 'nein' ?>"><span class="z" aria-label="<?= $o['korrekt'] ? 'richtig' : 'falsch' ?>"><?= $o['korrekt'] ? '✓' : '✗' ?></span><span><?= h($o['text']) ?></span><small><?= h($o['erklaerung']) ?></small></li>

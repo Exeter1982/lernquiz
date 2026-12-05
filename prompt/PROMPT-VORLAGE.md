@@ -44,7 +44,8 @@ INHALTLICHE REGELN
 8. Der Fragenkatalog legt fest, was prüfungsrelevant ist. Decke möglichst viele Katalogfragen ab. Trage die Katalognummern im Feld "katalog" ein, z. B. "katalog": ["27", "28"]; in "quelle" steht weiter die Folie. Die richtigen Antworten müssen aus den Folien bzw. dem Skript stammen. Steht eine Antwort dort nicht, setze "beleg": "fachwissen". Aufzählungsfragen ("Nennen Sie vier …") eignen sich gut für "multi".
 
 REGELN FÜR DIE ANTWORTOPTIONEN
-- "single": 3–4 Optionen, genau eine richtig. "multi": 4–5 Optionen, mindestens eine richtig und mindestens eine falsch.
+- "single": genau eine richtige und 6 falsche Optionen, dazu "zeigen": 4. Die App zeigt jedes Mal die richtige und 3 zufällig gewählte falsche, so sieht man nicht immer dieselben.
+- "multi": 4–5 Optionen pro Durchgang, mindestens eine richtig und mindestens eine falsch. Schreibe 2 falsche Optionen zusätzlich und setze "zeigen" auf die Zahl pro Durchgang (die App zeigt immer alle richtigen).
 - Falsche Optionen müssen plausibel sein: typische Verwechslungen, vertauschte Begriffe, Rechenfehler, Begriffe aus benachbarten Folien.
 - Alle Optionen etwa gleich lang und im gleichen Stil. Die richtige darf NICHT die längste oder genaueste sein.
 - Verboten: "Alle genannten", "Keine der genannten", "A und B", doppelte Verneinungen, Verweise auf andere Optionen (die App mischt die Reihenfolge).
@@ -87,8 +88,24 @@ Gib ausschließlich gültiges JSON aus, ohne Text davor oder danach. Das Beispie
           "text": "Sie beträgt 12.000 €, das entspricht dem Monatsgewinn.",
           "korrekt": false,
           "erklaerung": "12.000 € ist der absolute Gewinn. Die Wirtschaftlichkeit ist eine Verhältniszahl."
+        },
+        {
+          "text": "Sie beträgt 0,2, der Betrieb arbeitet also mit Gewinn.",
+          "korrekt": false,
+          "erklaerung": "0,2 ist der Gewinn im Verhältnis zum Ertrag (12.000 / 60.000). Gefragt ist Ertrag/Aufwand."
+        },
+        {
+          "text": "Sie beträgt 1,25, das ist zugleich die Rentabilität.",
+          "korrekt": false,
+          "erklaerung": "Die Rentabilität setzt den Gewinn ins Verhältnis zum Kapital, nicht den Ertrag zum Aufwand."
+        },
+        {
+          "text": "Sie lässt sich ohne Angabe des Kapitals nicht berechnen.",
+          "korrekt": false,
+          "erklaerung": "Für die Wirtschaftlichkeit genügen Ertrag und Aufwand. Das Kapital braucht man für die Rentabilität."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 42",
@@ -99,7 +116,7 @@ Gib ausschließlich gültiges JSON aus, ohne Text davor oder danach. Das Beispie
   ]
 }
 
-Pflichtfelder jeder Frage: id, einheit, typ (single|multi), frage, optionen (je Option: text, korrekt, erklaerung), schwierigkeit (1|2|3), niveau (wissen|verstehen|anwenden), quelle, beleg (material|fachwissen), status (immer "entwurf"), version (immer 1). Optional: anmerkung.
+Pflichtfelder jeder Frage: id, einheit, typ (single|multi), frage, optionen (je Option: text, korrekt, erklaerung), schwierigkeit (1|2|3), niveau (wissen|verstehen|anwenden), quelle, beleg (material|fachwissen), status (immer "entwurf"), version (immer 1), zeigen. Optional: anmerkung.
 
 SELBSTKONTROLLE VOR DER AUSGABE
 Prüfe jede Frage: Ist die als richtig markierte Option laut Material eindeutig richtig? Ist bei "single" genau eine Option richtig? Stimmen alle Rechnungen? Ist die richtige Option nicht auffällig länger als die anderen? Korrigiere Fehler vor der Ausgabe.

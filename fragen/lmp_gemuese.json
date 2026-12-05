@@ -32,14 +32,30 @@
           "text": "Körnerfrüchte von Süßgräsern",
           "korrekt": false,
           "erklaerung": "Das ist Getreide."
+        },
+        {
+          "text": "Essbare Teile verholzter, überwiegend mehrjähriger Pflanzen",
+          "korrekt": false,
+          "erklaerung": "Gemüse stammt von krautigen, überwiegend einjährigen Pflanzen. Verholzte, mehrjährige Pflanzen liefern eher Obst."
+        },
+        {
+          "text": "Essbare, meist süße Früchte mehrjähriger Gehölze",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eher Obst."
+        },
+        {
+          "text": "Ölhaltige Samen und Früchte mit harter Schale",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt Nüsse, nicht Gemüse."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "62"
       ]
@@ -69,14 +85,25 @@
           "text": "Beide gelten als eigenständiges Handelsgut, nicht als Gemüse",
           "korrekt": false,
           "erklaerung": "Kartoffeln sind laut Definition Gemüse; Pilze sind Fungi."
+        },
+        {
+          "text": "Kartoffeln gelten als Getreide, Pilze als Gemüse",
+          "korrekt": false,
+          "erklaerung": "Kartoffeln zählen zum Gemüse, Pilze sind Fungi und zählen nicht dazu."
+        },
+        {
+          "text": "Kartoffeln gelten als Obst, Pilze als Gemüse",
+          "korrekt": false,
+          "erklaerung": "Kartoffeln gelten laut Definition als Gemüse, Pilze nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "62"
       ]
@@ -116,14 +143,25 @@
           "text": "Paprika – Cucurbitaceae (Kürbisgewächse)",
           "korrekt": false,
           "erklaerung": "Paprika ist ein Nachtschattengewächs (Solanaceae)."
+        },
+        {
+          "text": "Zwiebel – Solanaceae (Nachtschattengewächse)",
+          "korrekt": false,
+          "erklaerung": "Die Zwiebel ist ein Lauchgewächs. Zu den Solanaceae gehören Tomate, Aubergine und Paprika."
+        },
+        {
+          "text": "Kürbis – Apiaceae (Doldengewächse)",
+          "korrekt": false,
+          "erklaerung": "Kürbis gehört zu den Cucurbitaceae. Zu den Apiaceae zählen z. B. Möhre und Pastinake."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 4–5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "63"
       ]
@@ -153,14 +191,30 @@
           "text": "Sie verlieren im Lager kaum Gewicht, weil sie nicht atmen",
           "korrekt": false,
           "erklaerung": "Gemüse verliert durch Atmung und Transpiration 2–10 % Gewicht."
+        },
+        {
+          "text": "Sie bilden nach der Ernte kein Ethylen mehr",
+          "korrekt": false,
+          "erklaerung": "Klimakterisches Gemüse bildet beim Nachreifen gerade viel Ethylen."
+        },
+        {
+          "text": "Sie müssen gleich nach der Ernte tiefgekühlt werden",
+          "korrekt": false,
+          "erklaerung": "Sie werden pflückreif geerntet und reifen im Lager nach."
+        },
+        {
+          "text": "Sie reifen nur an der Pflanze und nie nach der Ernte",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt nicht-klimakterische Sorten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "64",
         "65"
@@ -196,14 +250,25 @@
           "text": "Hell und bei Zimmertemperatur, damit es nachreift",
           "korrekt": false,
           "erklaerung": "Empfohlen ist dunkel und kühl."
+        },
+        {
+          "text": "Gemeinsam mit reifen Äpfeln, damit es schneller reift",
+          "korrekt": false,
+          "erklaerung": "Reife Äpfel geben Ethylen ab. Das beschleunigt Reifung und Verderb von Gemüse."
+        },
+        {
+          "text": "In luftdicht verschlossenen Beuteln, damit es nicht atmet",
+          "korrekt": false,
+          "erklaerung": "Gemüse atmet weiter. Luftdicht verschlossen bildet sich Kondenswasser, und es verdirbt schneller."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "66"
       ]
@@ -238,14 +303,25 @@
           "text": "Sortentypisch in Form, Entwicklung und Farbe",
           "korrekt": false,
           "erklaerung": "Das wird erst für die Klassen „Extra“ und „I“ verlangt."
+        },
+        {
+          "text": "Herkunft aus ökologischem Anbau",
+          "korrekt": false,
+          "erklaerung": "Bio-Anbau ist keine Mindestanforderung der Vermarktungsnorm."
+        },
+        {
+          "text": "Verpackung in Mehrwegkisten",
+          "korrekt": false,
+          "erklaerung": "Die Art der Verpackung gehört nicht zu den Mindestanforderungen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "67"
       ]
@@ -275,14 +351,30 @@
           "text": "30 min bei 60–70 °C",
           "korrekt": false,
           "erklaerung": "Laut Schema 1–8 min bei 80–100 °C."
+        },
+        {
+          "text": "10–20 min bei 120 °C",
+          "korrekt": false,
+          "erklaerung": "Das entspricht eher einer Sterilisation. Blanchiert wird 1–8 min bei 80–100 °C."
+        },
+        {
+          "text": "1–8 s bei 135–140 °C",
+          "korrekt": false,
+          "erklaerung": "Das sind Bedingungen der Ultrahocherhitzung, nicht des Blanchierens."
+        },
+        {
+          "text": "1–8 min bei 40–50 °C",
+          "korrekt": false,
+          "erklaerung": "Zu kalt: Bei 40–50 °C werden die Enzyme nicht inaktiviert."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "68"
       ]
@@ -317,14 +409,25 @@
           "text": "Es erhöht den Vitamin-C-Gehalt",
           "korrekt": false,
           "erklaerung": "Beim Blanchieren gehen eher wasserlösliche Vitamine verloren."
+        },
+        {
+          "text": "Es erhöht den Gehalt an Ballaststoffen",
+          "korrekt": false,
+          "erklaerung": "Blanchieren verändert die Ballaststoffmenge nicht nennenswert."
+        },
+        {
+          "text": "Es aktiviert Enzyme, die das Aroma verstärken",
+          "korrekt": false,
+          "erklaerung": "Blanchieren inaktiviert Enzyme, es aktiviert sie nicht."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Im Fragenkatalog (Nr. 68) gefragt. Die Folie nennt nur Dauer und Temperatur; die Effekte sind allgemeines Fachwissen, bitte prüfen.",
       "katalog": [
         "68"
@@ -355,14 +458,30 @@
           "text": "Durch Trocknung auf ein Zehntel des Wassergehalts",
           "korrekt": false,
           "erklaerung": "So entsteht Trockengemüse."
+        },
+        {
+          "text": "Durch Einlegen in Zuckersirup mit mindestens 60 % Zucker",
+          "korrekt": false,
+          "erklaerung": "Zucker konserviert z. B. Konfitüre. Sauerkonserven werden durch Säure haltbar."
+        },
+        {
+          "text": "Durch Räuchern und anschließendes Vakuumverpacken",
+          "korrekt": false,
+          "erklaerung": "Räuchern gehört nicht zur Herstellung von Sauerkonserven."
+        },
+        {
+          "text": "Durch Bestrahlen mit ionisierender Strahlung",
+          "korrekt": false,
+          "erklaerung": "Sauerkonserven werden durch organische Säuren oder Milchsäuregärung haltbar."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "69"
       ]
@@ -392,14 +511,30 @@
           "text": "100 %",
           "korrekt": false,
           "erklaerung": "Das wäre unverdünnter Gemüsesaft."
+        },
+        {
+          "text": "30 %",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig. Gemüsenektar braucht mindestens 40 %, nur bei Rhabarber reichen 25 %."
+        },
+        {
+          "text": "45 %",
+          "korrekt": false,
+          "erklaerung": "Die Mindestmenge liegt bei 40 %."
+        },
+        {
+          "text": "60 %",
+          "korrekt": false,
+          "erklaerung": "Zu hoch. Vorgeschrieben sind mindestens 40 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "71"
       ]
@@ -429,14 +564,30 @@
           "text": "Durch Milchsäuregärung haltbar gemachtes Gemüse",
           "korrekt": false,
           "erklaerung": "Das ist Sauergemüse, z. B. Sauerkraut."
+        },
+        {
+          "text": "Der aus Gemüse gepresste, klare Saft ohne Fruchtfleisch",
+          "korrekt": false,
+          "erklaerung": "Beim Gemüsemark wird der Saft gerade nicht abgetrennt."
+        },
+        {
+          "text": "Getrocknetes und fein vermahlenes Gemüsepulver",
+          "korrekt": false,
+          "erklaerung": "Gemüsemark ist passiertes, nicht getrocknetes Gemüse."
+        },
+        {
+          "text": "Das weiche Innere von Gemüse wie Kürbis oder Zucchini",
+          "korrekt": false,
+          "erklaerung": "Gemüsemark ist ein Erzeugnis aus passiertem Gemüse, kein Pflanzenteil."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "72"
       ]
@@ -471,14 +622,25 @@
           "text": "Wasser: 50–60 %",
           "korrekt": false,
           "erklaerung": "Zu niedrig; laut Folie 80–95 %."
+        },
+        {
+          "text": "Fett: 5–10 %",
+          "korrekt": false,
+          "erklaerung": "Gemüse ist sehr fettarm, meist unter 1 %."
+        },
+        {
+          "text": "Ballaststoffe: 10–15 %",
+          "korrekt": false,
+          "erklaerung": "Zu hoch. Laut Folie enthält Gemüse 0,3–3 % Ballaststoffe."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "73"
       ]
@@ -508,14 +670,30 @@
           "text": "Möhre und Kürbis",
           "korrekt": false,
           "erklaerung": "25–39 kcal/100 g."
+        },
+        {
+          "text": "Paprika und Zucchini",
+          "korrekt": false,
+          "erklaerung": "Beide sind sehr energiearm, deutlich unter 75 kcal/100 g."
+        },
+        {
+          "text": "Kopfsalat und Radieschen",
+          "korrekt": false,
+          "erklaerung": "Beide enthalten viel Wasser und wenig Energie."
+        },
+        {
+          "text": "Spargel und Brokkoli",
+          "korrekt": false,
+          "erklaerung": "Beide liegen weit unter 75 kcal/100 g."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "73"
       ]
@@ -550,14 +728,25 @@
           "text": "Anthocyane – Avocado und Nüsse",
           "korrekt": false,
           "erklaerung": "Anthocyane stecken z. B. in Rotkohl und roter Zwiebel."
+        },
+        {
+          "text": "Sulfide – Möhren und Pastinaken",
+          "korrekt": false,
+          "erklaerung": "Sulfide stecken in Lauchgewächsen wie Zwiebel und Knoblauch. Möhren liefern Carotinoide."
+        },
+        {
+          "text": "Glucosinolate – Tomaten und Paprika",
+          "korrekt": false,
+          "erklaerung": "Glucosinolate kommen in Kohlgemüse und Rettich vor, nicht in Nachtschattengewächsen."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "74"
       ]
@@ -587,14 +776,30 @@
           "text": "α-Carotin",
           "korrekt": false,
           "erklaerung": "Sauerstofffreies Carotinoid."
+        },
+        {
+          "text": "γ-Carotin",
+          "korrekt": false,
+          "erklaerung": "γ-Carotin ist ein sauerstofffreies Carotin, kein Xanthophyll."
+        },
+        {
+          "text": "Betanin",
+          "korrekt": false,
+          "erklaerung": "Betanin ist ein Betalain aus der Roten Bete, kein Carotinoid."
+        },
+        {
+          "text": "Chlorophyll a",
+          "korrekt": false,
+          "erklaerung": "Chlorophyll ist ein grüner Porphyrin-Farbstoff, kein Carotinoid."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "76"
       ]
@@ -624,14 +829,30 @@
           "text": "Die Säure löst das Chlorophyll aus dem Gemüse heraus",
           "korrekt": false,
           "erklaerung": "Der Farbstoff wird umgewandelt, nicht herausgelöst."
+        },
+        {
+          "text": "Das Chlorophyll bildet mit der Säure grüne Kupferkomplexe",
+          "korrekt": false,
+          "erklaerung": "Kupferkomplexe bleiben grün. Olivbraun wird das Gemüse, weil Magnesium verloren geht."
+        },
+        {
+          "text": "Polyphenoloxidasen bilden beim Kochen braune Melanine",
+          "korrekt": false,
+          "erklaerung": "Beim Erhitzen werden diese Enzyme inaktiviert. Die Farbe ändert sich durch Phäophytin."
+        },
+        {
+          "text": "Der Zucker der Erbsen karamellisiert in der Säure",
+          "korrekt": false,
+          "erklaerung": "Für Karamellisierung ist es viel zu kalt. Ursache ist der Magnesiumverlust des Chlorophylls."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folien 27–28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "77"
       ]
@@ -661,14 +882,30 @@
           "text": "Sie sind hitzestabil und färben gegarte Möhren orange",
           "korrekt": false,
           "erklaerung": "Betalaine sind hitzeunbeständig; Möhren färben Carotinoide."
+        },
+        {
+          "text": "Sie sind Carotinoide und gelten als Provitamin A",
+          "korrekt": false,
+          "erklaerung": "Betalaine sind keine Carotinoide und haben keine Provitamin-A-Wirkung."
+        },
+        {
+          "text": "Sie sind fettlösliche, sehr hitzestabile Farbstoffe",
+          "korrekt": false,
+          "erklaerung": "Betalaine sind wasserlöslich und hitzeunbeständig."
+        },
+        {
+          "text": "Sie kommen vor allem in Kohlgemüse als Senföle vor",
+          "korrekt": false,
+          "erklaerung": "Senföle entstehen aus Glucosinolaten. Betalaine färben z. B. die Rote Bete."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "74"
       ]
@@ -703,14 +940,25 @@
           "text": "Sie sind auch für Gesunde mit abwechslungsreicher Kost bedenklich",
           "korrekt": false,
           "erklaerung": "Laut Folie bei Gesunden unbedenklich."
+        },
+        {
+          "text": "Kochen aktiviert das Enzym Myrosinase",
+          "korrekt": false,
+          "erklaerung": "Kochen hemmt die Myrosinase. Deshalb wird weniger goitrogenes Thiocyanat gebildet."
+        },
+        {
+          "text": "Sie fördern die Jodaufnahme der Schilddrüse",
+          "korrekt": false,
+          "erklaerung": "Sie hemmen die Jodaufnahme bzw. die Jodierung von Tyrosin."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "78"
       ]
@@ -740,14 +988,30 @@
           "text": "Oxalsäure wird im Darm zu Nitrosaminen umgewandelt",
           "korrekt": false,
           "erklaerung": "Nitrosamine entstehen aus Nitrit und Aminen."
+        },
+        {
+          "text": "Oxalsäure zerstört im Darm das Vitamin C",
+          "korrekt": false,
+          "erklaerung": "Das Problem ist die Bindung von Calcium zu unlöslichem Calciumoxalat."
+        },
+        {
+          "text": "Oxalsäure fördert die Bildung von Acrylamid im Körper",
+          "korrekt": false,
+          "erklaerung": "Acrylamid entsteht beim starken Erhitzen von Lebensmitteln, nicht durch Oxalsäure."
+        },
+        {
+          "text": "Oxalsäure wird im Körper zu Blausäure abgebaut",
+          "korrekt": false,
+          "erklaerung": "Blausäure stammt aus cyanogenen Glykosiden. Oxalsäure bindet Calcium."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "78"
       ]
@@ -777,14 +1041,30 @@
           "text": "Mit Zucker abschmecken, die Bitterkeit ist harmlos",
           "korrekt": false,
           "erklaerung": "Bitterkeit ist ein Warnzeichen für Cucurbitacine."
+        },
+        {
+          "text": "Einfrieren, weil Kälte die Bitterstoffe sicher abbaut",
+          "korrekt": false,
+          "erklaerung": "Cucurbitacine werden weder durch Kälte noch durch Hitze zerstört. Bittere Zucchini nicht essen."
+        },
+        {
+          "text": "Mit Essig marinieren, die Säure neutralisiert sie",
+          "korrekt": false,
+          "erklaerung": "Säure macht Cucurbitacine nicht unschädlich."
+        },
+        {
+          "text": "In kleinen Mengen essen, es ist nur ein Geschmacksfehler",
+          "korrekt": false,
+          "erklaerung": "Schon kleine Mengen können Erbrechen und Durchfall auslösen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folien 32–33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "78"
       ]
@@ -824,14 +1104,25 @@
           "text": "Hauptrisikogruppe für die Blausucht sind ältere Menschen",
           "korrekt": false,
           "erklaerung": "Risikogruppe sind Säuglinge (0–3 Monate)."
+        },
+        {
+          "text": "Nitrat wirkt schon in kleinen Mengen stark toxisch",
+          "korrekt": false,
+          "erklaerung": "Nitrat selbst ist primär nicht toxisch. Problematisch ist das daraus gebildete Nitrit."
+        },
+        {
+          "text": "Im Darm wird Nitrit zu Nitrat reduziert",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Bakterien reduzieren Nitrat zu Nitrit."
         }
       ],
+      "zeigen": 6,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folien 34–35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "78"
       ]
@@ -861,14 +1152,30 @@
           "text": "Zwiebel",
           "korrekt": false,
           "erklaerung": "Niedriger Nitratgehalt (unter 500 mg/kg)."
+        },
+        {
+          "text": "Paprika",
+          "korrekt": false,
+          "erklaerung": "Paprika ist nitratarm. Viel Nitrat enthalten z. B. Rucola, Spinat und Feldsalat."
+        },
+        {
+          "text": "Spargel",
+          "korrekt": false,
+          "erklaerung": "Spargel enthält wenig Nitrat."
+        },
+        {
+          "text": "Erbse",
+          "korrekt": false,
+          "erklaerung": "Erbsen sind nitratarm. Hohe Gehalte haben vor allem Blattgemüse."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 38",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "78"
       ]
@@ -898,14 +1205,30 @@
           "text": "ca. 400 g, mindestens 3 Portionen",
           "korrekt": false,
           "erklaerung": "Die DGE nennt ca. 550 g bzw. 5 Portionen."
+        },
+        {
+          "text": "ca. 750 g, mindestens 7 Portionen",
+          "korrekt": false,
+          "erklaerung": "Die DGE empfiehlt ca. 550 g, mindestens 5 Portionen am Tag."
+        },
+        {
+          "text": "ca. 300 g, mindestens 3 Portionen",
+          "korrekt": false,
+          "erklaerung": "Zu wenig. Empfohlen sind ca. 550 g in mindestens 5 Portionen."
+        },
+        {
+          "text": "ca. 650 g, mindestens 6 Portionen",
+          "korrekt": false,
+          "erklaerung": "Die Empfehlung lautet ca. 550 g, mindestens 5 Portionen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 39",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "79"
       ]

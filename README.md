@@ -16,6 +16,7 @@ Multiple-Choice-Training nach Teilbereichen, erzeugt aus Vorlesungsmaterial. All
 | `quellen.json` | Welche Materialien schon verarbeitet wurden |
 | `werkzeuge/pruefe_fragen.py` | Prüft alle Fragendateien |
 | `werkzeuge/baue_app.py` | Prüft die Fragen, baut Prototyp und Webversion, erneuert die Prompt-Vorlage |
+| `werkzeuge/ergaenze_optionen.py` | Ergänzt bestehende Fragen um zusätzliche falsche Optionen (Feld `zeigen`) |
 | `werkzeuge/uebernehme_freigaben.py` | Übernimmt die Freigaben aus dem Admin-Bereich ins Repository |
 | `.github/workflows/deploy.yml` | Lädt `web/` nach jedem Push automatisch auf den Webspace |
 | `werkzeuge/einstellungen.json` | OneDrive-Ordner, Zuordnung Ordner → Teilbereich, Artefakt, ID-Kürzel |
@@ -53,12 +54,20 @@ Katalognummern und eigenen Kurztiteln. Jede Frage nennt im Feld `katalog` die Nu
 - Pflichtfelder jeder Frage:
   - `id`: bleibt für immer gleich, nie wiederverwenden
   - `einheit`, `frage`
-  - `optionen`: 2–6, jede mit `text`, `korrekt` und `erklaerung`
+  - `optionen`: 2–6 (mit `zeigen` bis 10), jede mit `text`, `korrekt` und `erklaerung`
   - `schwierigkeit` (1–3), `niveau` (wissen/verstehen/anwenden)
   - `quelle`: aufgedruckte Foliennummer
   - `beleg` (material/fachwissen), `status` (entwurf/geprueft/verworfen), `version`
-- Optional: `katalog` (Nummern im Lernkatalog des Fachs), `vorschlag` (Nummer eines Nutzervorschlags), `anmerkung`.
-- Die App mischt die Reihenfolge der Optionen. Optionen dürfen sich deshalb nicht aufeinander beziehen.
+- Optional: `katalog` (Nummern im Lernkatalog des Fachs), `vorschlag` (Nummer eines Nutzervorschlags), `anmerkung`,
+  `zeigen` (siehe unten).
+- Die App mischt die Reihenfolge der Optionen bei jedem Durchgang neu. Die richtige Antwort steht dabei nie an derselben
+  Stelle wie beim letzten Mal. Optionen dürfen sich deshalb nicht aufeinander beziehen.
+- **Wechselnde falsche Antworten:** Hat eine Frage mehr Optionen als `zeigen`, zeigt die App jedes Mal alle richtigen
+  und zufällig gewählte falsche, bevorzugt solche, die beim letzten Mal nicht dran waren. Neue Fragen bekommen bei
+  `single` 6 falsche Optionen und `zeigen: 4`, bei `multi` 2 falsche zusätzlich. Bestehende Fragen ergänzt
+  `werkzeuge/ergaenze_optionen.py` (Eingabe: `{"<ID>": [{"text": …, "erklaerung": …}, …]}`; setzt `zeigen`,
+  `version` + 1 und `status: "entwurf"`). Die Auswertung auf dem Server bleibt gleich, weil alle richtigen
+  Optionen immer angezeigt werden.
 - Korrektur einer Frage: `version` + 1. Entfallene Fragen: `status: "verworfen"`, nicht löschen.
 
 ## Befehle
@@ -67,6 +76,7 @@ Katalognummern und eigenen Kurztiteln. Jede Frage nennt im Feld `katalog` die Nu
 python3 werkzeuge/pruefe_fragen.py   # nur prüfen
 python3 werkzeuge/pruefe_fragen.py --abdeckung   # welche Lernkatalog-Nummern haben Fragen?
 python3 werkzeuge/baue_app.py        # prüfen, Prototyp und Webversion bauen, Prompt-Vorlage erneuern
+python3 werkzeuge/ergaenze_optionen.py ergaenzung.json --trocken   # zusätzliche falsche Optionen (Probelauf)
 python3 werkzeuge/uebernehme_freigaben.py lernquiz-freigaben-JJJJ-MM-TT.json   # Freigaben ins Repository
 ```
 

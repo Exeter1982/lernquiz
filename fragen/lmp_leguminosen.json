@@ -32,14 +32,30 @@
           "text": "Körnerfrüchte von Nicht-Süßgräsern wie Quinoa",
           "korrekt": false,
           "erklaerung": "Das ist Pseudogetreide."
+        },
+        {
+          "text": "Ölreiche Samen von Kreuzblütlern wie Raps",
+          "korrekt": false,
+          "erklaerung": "Raps ist ein Kreuzblütler. Leguminosen sind Schmetterlingsblütler."
+        },
+        {
+          "text": "Stärkereiche Knollen von Nachtschattengewächsen",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Kartoffel."
+        },
+        {
+          "text": "Reife, getrocknete Früchte von Doldenblütlern",
+          "korrekt": false,
+          "erklaerung": "Doldenblütler sind z. B. Kümmel und Fenchel. Leguminosen sind Schmetterlingsblütler."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "50"
       ]
@@ -74,14 +90,25 @@
           "text": "Die Knöllchenbakterien leben auf den Blättern der Pflanze",
           "korrekt": false,
           "erklaerung": "Sie bilden Knöllchen an den Wurzeln."
+        },
+        {
+          "text": "Sie entziehen dem Boden besonders viel Stickstoff",
+          "korrekt": false,
+          "erklaerung": "Leguminosen reichern den Boden mit Stickstoff an, weil Knöllchenbakterien N₂ binden."
+        },
+        {
+          "text": "Die Knöllchenbakterien binden Kohlendioxid aus der Luft",
+          "korrekt": false,
+          "erklaerung": "Die Knöllchenbakterien binden Luftstickstoff (N₂), nicht CO₂."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 4",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "51"
       ]
@@ -111,14 +138,25 @@
           "text": "Puy-Linsen",
           "korrekt": false,
           "erklaerung": "Grüne Linsen, auch französische Linsen genannt."
+        },
+        {
+          "text": "Berglinsen",
+          "korrekt": false,
+          "erklaerung": "Berglinsen werden mit Schale angeboten."
+        },
+        {
+          "text": "Grüne Linsen",
+          "korrekt": false,
+          "erklaerung": "Grüne Linsen kommen meist ungeschält in den Handel."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "50"
       ]
@@ -148,14 +186,30 @@
           "text": "Frische Erbsen wachsen nicht in Hülsen, sondern frei",
           "korrekt": false,
           "erklaerung": "Auch frische Erbsen wachsen in Hülsen."
+        },
+        {
+          "text": "Frische Erbsen werden schon vor der Blüte geerntet",
+          "korrekt": false,
+          "erklaerung": "Auch frische Erbsen sind Samen und entstehen nach der Blüte. Sie sind nur noch unreif."
+        },
+        {
+          "text": "Frische Erbsen enthalten kein Protein, nur Zucker",
+          "korrekt": false,
+          "erklaerung": "Auch frische Erbsen enthalten Protein. Der Unterschied ist die Reife."
+        },
+        {
+          "text": "Nur Leguminosen aus Übersee zählen zu den Hülsenfrüchten",
+          "korrekt": false,
+          "erklaerung": "Die Herkunft spielt keine Rolle. Entscheidend ist: reif und getrocknet."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 3, 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "50"
       ]
@@ -185,14 +239,30 @@
           "text": "Sie enthalten Solanin wie grüne Kartoffeln",
           "korrekt": false,
           "erklaerung": "Solanin ist ein Glykoalkaloid der Kartoffel, nicht der Bohne."
+        },
+        {
+          "text": "Sie enthalten Mutterkornalkaloide aus dem Feld",
+          "korrekt": false,
+          "erklaerung": "Mutterkorn befällt Getreide, vor allem Roggen, nicht Bohnen."
+        },
+        {
+          "text": "Roh enthalten sie viel Nitrit, das beim Kochen entweicht",
+          "korrekt": false,
+          "erklaerung": "Das Problem ist das Lectin Phasin, das durch Hitze zerstört wird."
+        },
+        {
+          "text": "Sie enthalten Glykoalkaloide wie unreife Tomaten",
+          "korrekt": false,
+          "erklaerung": "Glykoalkaloide gibt es bei Nachtschattengewächsen. Bohnen enthalten Phasin."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 8–9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "60"
       ]
@@ -222,14 +292,30 @@
           "text": "Kurz blanchieren und danach einfrieren genügt",
           "korrekt": false,
           "erklaerung": "Das zerstört das Phasin nicht sicher; empfohlen sind 10 Minuten Kochzeit."
+        },
+        {
+          "text": "In der Mikrowelle kurz erwärmen genügt gegen Phasin",
+          "korrekt": false,
+          "erklaerung": "Kurzes Erwärmen reicht nicht. Das BfR rät zu etwa 10 Minuten Kochen."
+        },
+        {
+          "text": "Dämpfen ist sicher, wenn die Bohnen vorher gesalzen werden",
+          "korrekt": false,
+          "erklaerung": "Salz zerstört Phasin nicht. Entscheidend ist ausreichendes Kochen."
+        },
+        {
+          "text": "Roh in Essig einlegen zerstört Phasin ebenso gut",
+          "korrekt": false,
+          "erklaerung": "Säure zerstört Phasin nicht sicher. Nötig ist ausreichendes Erhitzen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "61"
       ]
@@ -259,14 +345,30 @@
           "text": "Ihre Hülsen enthalten jeweils 4–10 Samen",
           "korrekt": false,
           "erklaerung": "Das gilt für die Erbse; die Erdnuss hat 2 Samen pro Hülse."
+        },
+        {
+          "text": "Ihre Hülsen reifen an langen Ranken über dem Boden",
+          "korrekt": false,
+          "erklaerung": "Die Erdnuss schiebt ihre Fruchtknoten in den Boden, die Hülsen reifen unter der Erde."
+        },
+        {
+          "text": "Sie gehört botanisch zu den Nachtschattengewächsen",
+          "korrekt": false,
+          "erklaerung": "Die Erdnuss ist eine Leguminose (Schmetterlingsblütler)."
+        },
+        {
+          "text": "Sie ist ein Baum, dessen Früchte Steinfrüchte sind",
+          "korrekt": false,
+          "erklaerung": "Die Erdnuss ist eine krautige Pflanze, ihre Früchte sind Hülsen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "50"
       ]
@@ -296,14 +398,30 @@
           "text": "Kichererbse",
           "korrekt": false,
           "erklaerung": "Etwa 20 % Protein."
+        },
+        {
+          "text": "Erbse",
+          "korrekt": false,
+          "erklaerung": "Die Erbse hat deutlich weniger Protein als die Sojabohne."
+        },
+        {
+          "text": "Weiße Bohne",
+          "korrekt": false,
+          "erklaerung": "Die Sojabohne hat mehr Protein."
+        },
+        {
+          "text": "Mungbohne",
+          "korrekt": false,
+          "erklaerung": "Die Mungbohne liegt im Proteingehalt unter der Sojabohne."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 11, 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "50"
       ]
@@ -338,14 +456,25 @@
           "text": "Weiße Bohne",
           "korrekt": false,
           "erklaerung": "1,6 g Fett/100 g."
+        },
+        {
+          "text": "Mungbohne",
+          "korrekt": false,
+          "erklaerung": "Die Mungbohne hat wenig Fett, wie die meisten Leguminosen."
+        },
+        {
+          "text": "Ackerbohne",
+          "korrekt": false,
+          "erklaerung": "Die Ackerbohne ist fettarm."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "53"
       ]
@@ -380,14 +509,25 @@
           "text": "Sojadrink – Fällen mit Magnesiumchlorid",
           "korrekt": false,
           "erklaerung": "Für Sojadrink werden gemahlene Sojabohnen mit Wasser vermischt und pasteurisiert; gefällt wird beim Tofu."
+        },
+        {
+          "text": "Tofu – Fermentation mit Aspergillus oryzae",
+          "korrekt": false,
+          "erklaerung": "Tofu entsteht durch Fällen von Sojamilch. Aspergillus oryzae dient der Sojasauce."
+        },
+        {
+          "text": "Sojasauce – Fällen mit Calciumsulfat",
+          "korrekt": false,
+          "erklaerung": "Mit Calciumsulfat wird Tofu gefällt. Sojasauce wird fermentiert."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 13–15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "52"
       ]
@@ -417,14 +557,30 @@
           "text": "etwa 20 %",
           "korrekt": false,
           "erklaerung": "So viel enthält etwa die Kichererbse."
+        },
+        {
+          "text": "etwa 80 %",
+          "korrekt": false,
+          "erklaerung": "Sojaprotein-Isolat hat über 90 % Protein."
+        },
+        {
+          "text": "etwa 70 %",
+          "korrekt": false,
+          "erklaerung": "Das passt eher zu einem Konzentrat. Das Isolat hat über 90 %."
+        },
+        {
+          "text": "etwa 10 %",
+          "korrekt": false,
+          "erklaerung": "Viel zu niedrig, schon die ganze Sojabohne hat deutlich mehr Protein."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "52"
       ]
@@ -454,14 +610,30 @@
           "text": "Threonin",
           "korrekt": false,
           "erklaerung": "Threonin ist bei Weizen, Roggen und Gerste zusätzlich limitierend."
+        },
+        {
+          "text": "Leucin",
+          "korrekt": false,
+          "erklaerung": "Leucin ist in Leguminosen reichlich vorhanden."
+        },
+        {
+          "text": "Phenylalanin",
+          "korrekt": false,
+          "erklaerung": "Phenylalanin ist nicht limitierend. Limitierend ist Methionin."
+        },
+        {
+          "text": "Valin",
+          "korrekt": false,
+          "erklaerung": "Valin begrenzt die biologische Wertigkeit der Leguminosen nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "54"
       ]
@@ -491,14 +663,30 @@
           "text": "Getreide hemmt die Proteinase-Inhibitoren der Leguminosen",
           "korrekt": false,
           "erklaerung": "Davon steht nichts auf der Folie; Inhibitoren werden durch Hitze inaktiviert."
+        },
+        {
+          "text": "Leguminosen liefern das Gluten, das dem Getreide fehlt",
+          "korrekt": false,
+          "erklaerung": "Leguminosen enthalten kein Gluten. Es geht um die Aminosäuren."
+        },
+        {
+          "text": "Getreide baut das Phasin der Bohnen bei der Verdauung ab",
+          "korrekt": false,
+          "erklaerung": "Phasin wird durch Erhitzen zerstört. Die Kombination verbessert die Aminosäurebilanz."
+        },
+        {
+          "text": "Die Kombination senkt den Proteingehalt und schont die Nieren",
+          "korrekt": false,
+          "erklaerung": "Es geht um die Proteinqualität. Lysin und Methionin ergänzen sich."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "54"
       ]
@@ -528,14 +716,25 @@
           "text": "Gliadine und Glutenine sind die wichtigsten Fraktionen",
           "korrekt": false,
           "erklaerung": "Das sind die Klebereiweiße des Weizens."
+        },
+        {
+          "text": "Die Prolamine bilden mit etwa 70 % die Hauptfraktion",
+          "korrekt": false,
+          "erklaerung": "Hauptfraktion sind die Globuline Vicilin und Legumin."
+        },
+        {
+          "text": "Zu den Globulinen zählen Lectine und Enzyminhibitoren",
+          "korrekt": false,
+          "erklaerung": "Lectine und Enzyminhibitoren gehören zu den Albuminen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "55"
       ]
@@ -570,14 +769,25 @@
           "text": "Weiße Bohne",
           "korrekt": false,
           "erklaerung": "36,0 g Stärke, 1,2 g Saccharose/100 g."
+        },
+        {
+          "text": "Mungbohne",
+          "korrekt": false,
+          "erklaerung": "Die Mungbohne ist stärkereich."
+        },
+        {
+          "text": "Ackerbohne",
+          "korrekt": false,
+          "erklaerung": "Die Ackerbohne enthält viel Stärke."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "56"
       ]
@@ -607,14 +817,30 @@
           "text": "Lactose und Galactose",
           "korrekt": false,
           "erklaerung": "Lactose ist der Milchzucker, Galactose ein Einfachzucker."
+        },
+        {
+          "text": "Saccharose und Fructose",
+          "korrekt": false,
+          "erklaerung": "Das sind ein Disaccharid und ein Einfachzucker, keine Oligosaccharide."
+        },
+        {
+          "text": "Inulin und Oligofructose",
+          "korrekt": false,
+          "erklaerung": "Diese Fructane kommen z. B. in Chicorée vor. In Leguminosen sind es Raffinose und Stachyose."
+        },
+        {
+          "text": "Trehalose und Cellobiose",
+          "korrekt": false,
+          "erklaerung": "Das sind Disaccharide. Typisch für Leguminosen sind Raffinose und Stachyose."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "53"
       ]
@@ -649,14 +875,25 @@
           "text": "Sie hemmen als Antinutritiva das Enzym Trypsin",
           "korrekt": false,
           "erklaerung": "Das tun die Proteinase-Inhibitoren."
+        },
+        {
+          "text": "Sie kommen vor allem in Linsen und Erbsen vor",
+          "korrekt": false,
+          "erklaerung": "Isoflavone stecken vor allem in der Sojabohne."
+        },
+        {
+          "text": "Wichtige Wirkformen sind Lycopin und β-Carotin",
+          "korrekt": false,
+          "erklaerung": "Lycopin und β-Carotin sind Carotinoide. Isoflavone sind Genistein und Daidzein."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "59"
       ]
@@ -686,14 +923,30 @@
           "text": "Sie setzen beim Zerkleinern Blausäure frei",
           "korrekt": false,
           "erklaerung": "Das tun cyanogene Glykoside."
+        },
+        {
+          "text": "Sie spalten Proteine schon im Lebensmittel",
+          "korrekt": false,
+          "erklaerung": "Sie hemmen eiweißspaltende Enzyme, statt selbst Proteine zu spalten."
+        },
+        {
+          "text": "Sie hemmen die Aufnahme von Jod in die Schilddrüse",
+          "korrekt": false,
+          "erklaerung": "Das tut Thiocyanat, z. B. aus Blausäure."
+        },
+        {
+          "text": "Sie bilden mit Glucose beim Erhitzen Acrylamid",
+          "korrekt": false,
+          "erklaerung": "Acrylamid entsteht aus Asparagin und reduzierenden Zuckern."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "60"
       ]
@@ -723,14 +976,30 @@
           "text": "Er ist ein Isoflavon mit östrogenartiger Wirkung",
           "korrekt": false,
           "erklaerung": "Isoflavone sind Polyphenole, keine Proteine."
+        },
+        {
+          "text": "Er hat drei inhibitorische Zentren und wird beim Kochen zerstört",
+          "korrekt": false,
+          "erklaerung": "Er hat zwei Zentren und ist relativ hitzestabil."
+        },
+        {
+          "text": "Er ist ein cyanogenes Glykosid aus der Limabohne",
+          "korrekt": false,
+          "erklaerung": "Er ist ein Proteinase-Inhibitor, kein Glykosid."
+        },
+        {
+          "text": "Er hemmt nur Amylasen und ist sehr hitzeempfindlich",
+          "korrekt": false,
+          "erklaerung": "Er hemmt Trypsin und Chymotrypsin und ist relativ hitzestabil."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "wissen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "60"
       ]
@@ -765,14 +1034,25 @@
           "text": "Sie sind hitzestabil und überstehen auch langes Kochen",
           "korrekt": false,
           "erklaerung": "Erhitzen (10 min bei 70–100 °C) inaktiviert sie."
+        },
+        {
+          "text": "Sie sind reine Kohlenhydrate ohne Proteinanteil",
+          "korrekt": false,
+          "erklaerung": "Lectine sind Glykoproteine."
+        },
+        {
+          "text": "Erbse und Linse sind giftiger als die Gartenbohne",
+          "korrekt": false,
+          "erklaerung": "Umgekehrt: Gartenbohne und Sojabohne sind giftiger."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 31",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "60"
       ]
@@ -807,14 +1087,25 @@
           "text": "Kurzes Ansäuern inaktiviert den Bowman-Birk-Inhibitor",
           "korrekt": false,
           "erklaerung": "Er ist relativ hitze- und säurestabil."
+        },
+        {
+          "text": "Einfrieren inaktiviert die Lectine zuverlässig",
+          "korrekt": false,
+          "erklaerung": "Kälte zerstört Lectine nicht. Nötig ist ausreichendes Erhitzen."
+        },
+        {
+          "text": "Kurzes Blanchieren bei 60 °C zerstört Phasin sicher",
+          "korrekt": false,
+          "erklaerung": "60 °C reichen nicht. Phasin wird erst durch ausreichendes Kochen zerstört."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 30–33",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "61"
       ]
@@ -844,14 +1135,30 @@
           "text": "Blutige Durchfälle durch Schäden am Dünndarmepithel",
           "korrekt": false,
           "erklaerung": "Das ist eine Folge von Lectinen wie Phasin."
+        },
+        {
+          "text": "Nierensteine durch Bildung von Calciumoxalat",
+          "korrekt": false,
+          "erklaerung": "Das hängt mit Oxalsäure zusammen, nicht mit Blausäure."
+        },
+        {
+          "text": "Gicht durch erhöhte Harnsäure im Blut",
+          "korrekt": false,
+          "erklaerung": "Gicht hängt mit Purinen zusammen, nicht mit Blausäure."
+        },
+        {
+          "text": "Ein Vitamin-B₁-Mangel durch Spaltung von Thiamin",
+          "korrekt": false,
+          "erklaerung": "Thiamin spalten Thiaminasen. Chronische Blausäure stört über Thiocyanat die Jodaufnahme."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 34",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "60"
       ]
@@ -881,14 +1188,30 @@
           "text": "Kichererbse",
           "korrekt": false,
           "erklaerung": "Die Folie nennt bei Kichererbsen keine Allergene."
+        },
+        {
+          "text": "Erbse",
+          "korrekt": false,
+          "erklaerung": "„Ara“ steht für Arachis, die Erdnuss."
+        },
+        {
+          "text": "Lupine",
+          "korrekt": false,
+          "erklaerung": "Lupinenallergene heißen anders. Ara h1 und h2 stammen aus der Erdnuss (Arachis hypogaea)."
+        },
+        {
+          "text": "Weiße Bohne",
+          "korrekt": false,
+          "erklaerung": "Ara h1 und Ara h2 sind Erdnussallergene."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 35",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-leguminosen-024",
@@ -915,14 +1238,30 @@
           "text": "Nur bei vegetarischer Ernährung",
           "korrekt": false,
           "erklaerung": "Die Empfehlung gilt für alle."
+        },
+        {
+          "text": "Höchstens zweimal pro Jahr",
+          "korrekt": false,
+          "erklaerung": "Die DGE empfiehlt Hülsenfrüchte mindestens einmal pro Woche."
+        },
+        {
+          "text": "Dreimal täglich zu jeder Mahlzeit",
+          "korrekt": false,
+          "erklaerung": "So viel empfiehlt die DGE nicht. Ziel ist mindestens einmal pro Woche."
+        },
+        {
+          "text": "Nur im Winter als Ersatz für Gemüse",
+          "korrekt": false,
+          "erklaerung": "Hülsenfrüchte sollen das ganze Jahr regelmäßig gegessen werden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

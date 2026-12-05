@@ -32,14 +32,30 @@
           "text": "Das Bundessortenamt, das neue Sorten prüft und zulässt",
           "korrekt": false,
           "erklaerung": "Das Bundessortenamt lässt Sorten zu; mit der Herkunft der Art hat das nichts zu tun."
+        },
+        {
+          "text": "Das Land, in dem die meisten Sorten zugelassen sind",
+          "korrekt": false,
+          "erklaerung": "Die Sortenzulassung hat mit dem Genzentrum nichts zu tun. Gemeint ist das Herkunftsgebiet."
+        },
+        {
+          "text": "Der Teil des Samens, in dem die Erbanlagen liegen",
+          "korrekt": false,
+          "erklaerung": "Das Genzentrum ist ein geografisches Gebiet, kein Teil des Samens."
+        },
+        {
+          "text": "Ein Labor, in dem Pflanzen gentechnisch verändert werden",
+          "korrekt": false,
+          "erklaerung": "Mit Gentechnik hat der Begriff nichts zu tun. Gemeint ist das Herkunftsgebiet der Kulturpflanze."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "5"
       ]
@@ -69,14 +85,30 @@
           "text": "In Westeuropa, z. B. in Frankreich und in Spanien",
           "korrekt": false,
           "erklaerung": "Westeuropa ist ein Anbaugebiet, kein Genzentrum der Gerste."
+        },
+        {
+          "text": "In Nordamerika, z. B. in Kanada und in den USA",
+          "korrekt": false,
+          "erklaerung": "Dort wird Gerste angebaut, ihre Genzentren liegen aber in Vorderasien."
+        },
+        {
+          "text": "In Australien, z. B. in Queensland und Victoria",
+          "korrekt": false,
+          "erklaerung": "Australien ist ein Anbau-, kein Ursprungsgebiet der Gerste."
+        },
+        {
+          "text": "In Skandinavien, z. B. in Schweden und Norwegen",
+          "korrekt": false,
+          "erklaerung": "Gerste stammt aus Vorderasien und kam erst später nach Nordeuropa."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "5"
       ]
@@ -106,14 +138,30 @@
           "text": "Für Grieß und Couscous",
           "korrekt": false,
           "erklaerung": "Grieß, Bulgur und Couscous stammen aus Weizen."
+        },
+        {
+          "text": "Zur Herstellung von Polenta",
+          "korrekt": false,
+          "erklaerung": "Polenta wird aus Mais hergestellt."
+        },
+        {
+          "text": "Zur Gewinnung von Speiseöl",
+          "korrekt": false,
+          "erklaerung": "Triticale ist kein Ölsaatgetreide. Es dient vor allem als Futtermittel."
+        },
+        {
+          "text": "Für Sake und Arrak",
+          "korrekt": false,
+          "erklaerung": "Sake und Arrak werden aus Reis hergestellt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "24"
       ]
@@ -148,14 +196,25 @@
           "text": "Roggen – Polenta und Popcorn",
           "korrekt": false,
           "erklaerung": "Polenta und Popcorn werden aus Mais hergestellt."
+        },
+        {
+          "text": "Hafer – Sake und Arrak",
+          "korrekt": false,
+          "erklaerung": "Sake und Arrak stammen vom Reis."
+        },
+        {
+          "text": "Weizen – Polenta und Popcorn",
+          "korrekt": false,
+          "erklaerung": "Polenta und Popcorn stammen vom Mais."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 8, 10, 14, 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "24"
       ]
@@ -185,14 +244,30 @@
           "text": "Er ist das wichtigste Brotgetreide Europas",
           "korrekt": false,
           "erklaerung": "Brot wird in Europa vor allem aus Weizen und Roggen gebacken."
+        },
+        {
+          "text": "Er enthält viel Kleber und ist gut backfähig",
+          "korrekt": false,
+          "erklaerung": "Reis bildet keinen Kleber und ist allein nicht backfähig."
+        },
+        {
+          "text": "Man macht aus ihm vor allem Bulgur und Couscous",
+          "korrekt": false,
+          "erklaerung": "Bulgur und Couscous werden aus Weizen hergestellt."
+        },
+        {
+          "text": "Aus ihm wird vor allem Kornbrand gebrannt",
+          "korrekt": false,
+          "erklaerung": "Kornbrand ordnet die Vorlesung dem Roggen zu. Aus Reis entstehen Sake und Arrak."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "24"
       ]
@@ -227,14 +302,25 @@
           "text": "Buchweizen ist besonders reich an Gluten",
           "korrekt": false,
           "erklaerung": "Buchweizen ist glutenfrei und gehört zu den Knöterichgewächsen."
+        },
+        {
+          "text": "Sie enthalten kaum Mineralstoffe",
+          "korrekt": false,
+          "erklaerung": "Pseudogetreide ist gerade reich an Mineralstoffen."
+        },
+        {
+          "text": "Ihr Fett besteht überwiegend aus gesättigten Fettsäuren",
+          "korrekt": false,
+          "erklaerung": "Ihr Fett hat viele mehrfach ungesättigte Fettsäuren."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 17–19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "29"
       ]
@@ -264,14 +350,30 @@
           "text": "Buchweizen",
           "korrekt": false,
           "erklaerung": "Buchweizen hat mit 1,4–2,9 g Fett pro 100 g am wenigsten."
+        },
+        {
+          "text": "Hafer",
+          "korrekt": false,
+          "erklaerung": "Hafer ist ein echtes Getreide (Süßgras) und hat deutlich weniger Fett als Chia."
+        },
+        {
+          "text": "Hirse",
+          "korrekt": false,
+          "erklaerung": "Hirse ist ein echtes Getreide mit wenig Fett."
+        },
+        {
+          "text": "Mais",
+          "korrekt": false,
+          "erklaerung": "Mais ist ein echtes Getreide. Sein Fettgehalt liegt weit unter dem von Chia."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 18–19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "29"
       ]
@@ -301,14 +403,30 @@
           "text": "etwa 50 %",
           "korrekt": false,
           "erklaerung": "Das ist der Wassergehalt in der Milchreife."
+        },
+        {
+          "text": "etwa 65 %",
+          "korrekt": false,
+          "erklaerung": "So viel Wasser hat das Korn nur ganz am Anfang der Reife. In der Totreife sind es 14–16 %."
+        },
+        {
+          "text": "etwa 40 %",
+          "korrekt": false,
+          "erklaerung": "Zu hoch. In der Totreife ist das Korn hart und hat nur 14–16 % Wasser."
+        },
+        {
+          "text": "8–10 %",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig. In der Totreife hat das Korn 14–16 % Wasser."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "31"
       ]
@@ -338,14 +456,30 @@
           "text": "Vollreife – Milchreife – Gelbreife – Totreife",
           "korrekt": false,
           "erklaerung": "Die Vollreife folgt erst auf Milch- und Gelbreife."
+        },
+        {
+          "text": "Totreife – Vollreife – Gelbreife – Milchreife",
+          "korrekt": false,
+          "erklaerung": "Das ist die umgekehrte Reihenfolge. Die Reife beginnt mit der Milchreife."
+        },
+        {
+          "text": "Milchreife – Gelbreife – Totreife – Vollreife",
+          "korrekt": false,
+          "erklaerung": "Die Totreife ist das letzte Stadium, nach der Vollreife."
+        },
+        {
+          "text": "Gelbreife – Vollreife – Milchreife – Totreife",
+          "korrekt": false,
+          "erklaerung": "Die Milchreife ist das erste Stadium."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "31"
       ]
@@ -375,14 +509,30 @@
           "text": "Roggen",
           "korrekt": false,
           "erklaerung": "Roggen gehört mit 13,2 g pro 100 g zu den ballaststoffreichsten Getreiden."
+        },
+        {
+          "text": "Hafer",
+          "korrekt": false,
+          "erklaerung": "Hafer hat deutlich mehr Ballaststoffe als Reis."
+        },
+        {
+          "text": "Gerste",
+          "korrekt": false,
+          "erklaerung": "Gerste ist ballaststoffreich. Am wenigsten Ballaststoffe hat laut Tabelle Reis."
+        },
+        {
+          "text": "Weizen",
+          "korrekt": false,
+          "erklaerung": "Weizen hat mehr Ballaststoffe als Reis."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 42",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "40"
       ]
@@ -417,14 +567,25 @@
           "text": "Der Wassergehalt liegt bei etwa 25–30 g pro 100 g",
           "korrekt": false,
           "erklaerung": "Der Wassergehalt liegt bei 11–14 g pro 100 g."
+        },
+        {
+          "text": "Fett ist mit über 20 g/100 g der Hauptbestandteil",
+          "korrekt": false,
+          "erklaerung": "Getreide enthält wenig Fett. Hauptbestandteil sind die Kohlenhydrate."
+        },
+        {
+          "text": "Reis hat mit 2,9 g/100 g die meisten Mineralstoffe",
+          "korrekt": false,
+          "erklaerung": "2,9 g Mineralstoffe hat laut Tabelle der Hafer."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 42",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "40"
       ]
@@ -454,14 +615,30 @@
           "text": "nur Amylopektin, ohne Anteil an Amylose",
           "korrekt": false,
           "erklaerung": "Getreidestärke enthält 20–40 % Amylose."
+        },
+        {
+          "text": "nur Amylose, ohne Anteil an Amylopektin",
+          "korrekt": false,
+          "erklaerung": "Getreidestärke enthält 60–80 % Amylopektin."
+        },
+        {
+          "text": "20–40 % Amylose und 60–80 % Glykogen",
+          "korrekt": false,
+          "erklaerung": "Glykogen ist ein tierisches Speicherkohlenhydrat und kein Bestandteil der Getreidestärke."
+        },
+        {
+          "text": "20–40 % Amylopektin und 60–80 % Cellulose",
+          "korrekt": false,
+          "erklaerung": "Cellulose ist ein Ballaststoff, kein Bestandteil der Stärke."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 44",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "41"
       ]
@@ -496,14 +673,25 @@
           "text": "Der Mehlkörper ist besonders reich an Cellulose",
           "korrekt": false,
           "erklaerung": "Der Mehlkörper enthält nur 0,3 % Cellulose; sie steckt vor allem in der Kleie."
+        },
+        {
+          "text": "Der Keimling besteht überwiegend aus Cellulose",
+          "korrekt": false,
+          "erklaerung": "Im Keimling ist Saccharose das häufigste Kohlenhydrat. Cellulose steckt vor allem in der Kleie."
+        },
+        {
+          "text": "Im Mehlkörper ist Saccharose das häufigste Kohlenhydrat",
+          "korrekt": false,
+          "erklaerung": "Im Mehlkörper sind rund 96 % der Kohlenhydrate Stärke."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 45",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "41",
         "42"
@@ -529,14 +717,30 @@
           "text": "Im Keimling",
           "korrekt": false,
           "erklaerung": "Der Keimling enthält vor allem Saccharose und Stärke."
+        },
+        {
+          "text": "In den Stärkekörnern",
+          "korrekt": false,
+          "erklaerung": "Stärkekörner bestehen aus Stärke, nicht aus Gerüstsubstanzen."
+        },
+        {
+          "text": "Im Klebereiweiß",
+          "korrekt": false,
+          "erklaerung": "Kleber ist Protein. Cellulose und Hemicellulosen stecken vor allem in der Kleie."
+        },
+        {
+          "text": "Im Schildchen des Keimlings",
+          "korrekt": false,
+          "erklaerung": "Das Schildchen gehört zum Keimling. Gerüstsubstanzen liegen vor allem in der Kleie."
         }
       ],
+      "zeigen": 3,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 45",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "42"
       ]
@@ -571,14 +775,25 @@
           "text": "Saccharose",
           "korrekt": false,
           "erklaerung": "Saccharose ist ein verdaulicher Zucker, kein Ballaststoff."
+        },
+        {
+          "text": "Glucose",
+          "korrekt": false,
+          "erklaerung": "Glucose ist ein verdaulicher Einfachzucker, kein Ballaststoff."
+        },
+        {
+          "text": "Gliadin",
+          "korrekt": false,
+          "erklaerung": "Gliadin ist ein Klebereiweiß, kein Ballaststoff."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folien 45–46",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "42"
       ]
@@ -608,14 +823,30 @@
           "text": "Im Mittel 12 g/100 g, am meisten haben Hirse und Gerste",
           "korrekt": false,
           "erklaerung": "Getreide ist fettarm; 12 g wäre etwa der Wassergehalt."
+        },
+        {
+          "text": "Im Mittel 2 g/100 g, mehr haben Weizen (4 g) und Gerste (7 g)",
+          "korrekt": false,
+          "erklaerung": "Weizen und Gerste liegen im Mittel. Mehr Fett haben Mais und Hafer."
+        },
+        {
+          "text": "Im Mittel 0,2 g/100 g, Getreide ist praktisch fettfrei",
+          "korrekt": false,
+          "erklaerung": "Getreide enthält im Mittel 2 g Fett pro 100 g."
+        },
+        {
+          "text": "Im Mittel 5 g/100 g, am meisten hat Reis mit 9 g",
+          "korrekt": false,
+          "erklaerung": "Im Mittel sind es 2 g. Reis gehört nicht zu den fettreichen Getreiden."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 54",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "46"
       ]
@@ -645,14 +876,30 @@
           "text": "In der Fruchtschale",
           "korrekt": false,
           "erklaerung": "Die Folie nennt Keimling, Aleuronschicht und Mehlkörper; der Keimling liegt vorn."
+        },
+        {
+          "text": "In der Samenschale",
+          "korrekt": false,
+          "erklaerung": "Die Samenschale enthält vor allem Gerüstsubstanzen. Am fettreichsten ist der Keimling."
+        },
+        {
+          "text": "In den Spelzen",
+          "korrekt": false,
+          "erklaerung": "Spelzen sind fast fettfrei."
+        },
+        {
+          "text": "In den Stärkekörnern",
+          "korrekt": false,
+          "erklaerung": "Stärkekörner bestehen aus Stärke. Fett steckt vor allem im Keimling."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 54",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "46"
       ]
@@ -682,14 +929,30 @@
           "text": "Kichererbse",
           "korrekt": false,
           "erklaerung": "Kichererbsen enthalten 1,6 mg Niacin und 2,9 mg Vitamin E pro 100 g."
+        },
+        {
+          "text": "Weiße Bohne",
+          "korrekt": false,
+          "erklaerung": "Die Weiße Bohne hat deutlich weniger Niacin und Vitamin E als die Erdnuss."
+        },
+        {
+          "text": "Erbse",
+          "korrekt": false,
+          "erklaerung": "Die Erbse ist keine besondere Quelle für Niacin oder Vitamin E."
+        },
+        {
+          "text": "Mungbohne",
+          "korrekt": false,
+          "erklaerung": "Die Mungbohne liefert weit weniger Niacin und Vitamin E als die Erdnuss."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "57"
       ]
@@ -719,14 +982,25 @@
           "text": "Erdnuss",
           "korrekt": false,
           "erklaerung": "Erdnüsse enthalten mit 1,9 mg Eisen pro 100 g am wenigsten."
+        },
+        {
+          "text": "Kichererbse",
+          "korrekt": false,
+          "erklaerung": "Laut Tabelle hat die Sojabohne mehr Eisen."
+        },
+        {
+          "text": "Weiße Bohne",
+          "korrekt": false,
+          "erklaerung": "Laut Tabelle liegt die Sojabohne vorn."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "57"
       ]
@@ -756,14 +1030,30 @@
           "text": "Cyanogene Glykoside",
           "korrekt": false,
           "erklaerung": "Cyanogene Glykoside stehen nur bei den Antinutritiva."
+        },
+        {
+          "text": "Stärke",
+          "korrekt": false,
+          "erklaerung": "Stärke ist ein Hauptnährstoff, kein Antinutritivum."
+        },
+        {
+          "text": "Globuline",
+          "korrekt": false,
+          "erklaerung": "Globuline sind Speicherproteine der Leguminosen."
+        },
+        {
+          "text": "Lysin",
+          "korrekt": false,
+          "erklaerung": "Lysin ist eine unentbehrliche Aminosäure, kein Antinutritivum."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 25, 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "58"
       ]
@@ -798,14 +1088,25 @@
           "text": "Globuline",
           "korrekt": false,
           "erklaerung": "Globuline sind Speicherproteine der Leguminosen, keine Antinutritiva."
+        },
+        {
+          "text": "Carotinoide",
+          "korrekt": false,
+          "erklaerung": "Carotinoide sind sekundäre Pflanzenstoffe mit antioxidativer Wirkung, keine Antinutritiva."
+        },
+        {
+          "text": "Saccharose",
+          "korrekt": false,
+          "erklaerung": "Saccharose ist ein Zucker und liefert Energie."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "58"
       ]
@@ -835,15 +1136,31 @@
           "text": "Pflanzenstoffe, die nur eine schützende Wirkung haben",
           "korrekt": false,
           "erklaerung": "Antinutritiva wirken ungünstig; manche, wie Phytinsäure, haben auch positive Effekte."
+        },
+        {
+          "text": "Stoffe, die den Geschmack von Lebensmitteln verschlechtern",
+          "korrekt": false,
+          "erklaerung": "Antinutritiva sind über ihre Wirkung auf Nährstoffe definiert, nicht über den Geschmack."
+        },
+        {
+          "text": "Stoffe, die erst bei der Verarbeitung entstehen",
+          "korrekt": false,
+          "erklaerung": "Antinutritiva kommen natürlich in Pflanzen vor, z. B. Lectine und Phytinsäure."
+        },
+        {
+          "text": "Mikroorganismen, die Nährstoffe im Lebensmittel abbauen",
+          "korrekt": false,
+          "erklaerung": "Antinutritiva sind Inhaltsstoffe, keine Mikroorganismen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 25",
       "beleg": "fachwissen",
       "anmerkung": "Folie 25 nennt Beispiele für Antinutritiva, aber keine Definition. Definition aus allgemeinem Fachwissen.",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "58"
       ]
@@ -873,14 +1190,30 @@
           "text": "Die Überreife, bei der sich Früchte leicht vom Stiel lösen",
           "korrekt": false,
           "erklaerung": "Gemeint ist eine Ernte vor der Vollreife, nicht nach ihr."
+        },
+        {
+          "text": "Der Zeitpunkt, an dem die Pflanze die meisten Früchte trägt",
+          "korrekt": false,
+          "erklaerung": "Pflückreife bezieht sich auf den Reifezustand der Früchte, nicht auf die Menge."
+        },
+        {
+          "text": "Die Reife, bei der Gemüse nur noch zu Saft verarbeitet wird",
+          "korrekt": false,
+          "erklaerung": "Pflückreife liegt vor der Genussreife, das Gemüse reift im Lager nach."
+        },
+        {
+          "text": "Das Stadium, in dem die Samen der Pflanze keimfähig werden",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Samenreife, nicht die Pflückreife."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "65"
       ]
@@ -910,14 +1243,30 @@
           "text": "Mischungen aus Gemüse und mindestens 40 % Gemüsesaft",
           "korrekt": false,
           "erklaerung": "Der Anteil von 40 % betrifft Gemüsenektar."
+        },
+        {
+          "text": "Gemüse, das ohne Pflanzenschutzmittel angebaut wurde",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eine Anbauweise. Gemüseerzeugnisse sind haltbar gemachtes Gemüse."
+        },
+        {
+          "text": "Getränke, die zu mindestens 90 % aus Gemüsesaft bestehen",
+          "korrekt": false,
+          "erklaerung": "Gemeint sind haltbar gemachte Erzeugnisse aus Gemüse, nicht nur Säfte."
+        },
+        {
+          "text": "Gemüse, das unverarbeitet im Großhandel verkauft wird",
+          "korrekt": false,
+          "erklaerung": "Unverarbeitetes Gemüse ist Frischgemüse, kein Gemüseerzeugnis."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "70"
       ]
@@ -952,14 +1301,25 @@
           "text": "Bestrahlen mit UV-Licht",
           "korrekt": false,
           "erklaerung": "Bestrahlung gehört nicht zu den genannten Verfahren."
+        },
+        {
+          "text": "Begasen mit Ethylenoxid",
+          "korrekt": false,
+          "erklaerung": "Ethylenoxid ist in der EU für Lebensmittel nicht zugelassen."
+        },
+        {
+          "text": "Behandeln mit Antibiotika",
+          "korrekt": false,
+          "erklaerung": "Antibiotika sind kein Haltbarmachungsverfahren für Gemüse."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "70"
       ]
@@ -989,14 +1349,30 @@
           "text": "Sie hemmen die Verdauung von Eiweiß",
           "korrekt": false,
           "erklaerung": "Das tun Proteaseinhibitoren wie Trypsin-Inhibitoren."
+        },
+        {
+          "text": "Sie setzen beim Kauen Blausäure frei",
+          "korrekt": false,
+          "erklaerung": "Das tun cyanogene Glykoside, nicht Phytosterine."
+        },
+        {
+          "text": "Sie verklumpen rote Blutkörperchen",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Wirkung von Lectinen."
+        },
+        {
+          "text": "Sie erhöhen den Blutzuckerspiegel",
+          "korrekt": false,
+          "erklaerung": "Phytosterine wirken vor allem dem Cholesterol entgegen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "75"
       ]
@@ -1031,14 +1407,25 @@
           "text": "Phytosterine – eisenbindend",
           "korrekt": false,
           "erklaerung": "Mineralstoffe binden Phytinsäure und Oxalsäure, nicht Phytosterine."
+        },
+        {
+          "text": "Phytosterine – antimikrobiell",
+          "korrekt": false,
+          "erklaerung": "Phytosterinen wird vor allem eine cholesterinsenkende Wirkung zugeschrieben."
+        },
+        {
+          "text": "Sulfide wie Allicin – östrogenartig",
+          "korrekt": false,
+          "erklaerung": "Östrogenartig wirken Phytoöstrogene wie Isoflavone. Sulfide wirken u. a. antimikrobiell."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "75"
       ]

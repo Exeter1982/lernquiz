@@ -14,7 +14,7 @@
       "frage": "Wie definiert die Vorlesung den Begriff „Nutzpflanzen“?",
       "optionen": [
         {
-          "text": "Pflanzen, die der Mensch gezielt für seine Ziele einsetzt und weiterentwickelt",
+          "text": "Pflanzen, die der Mensch gezielt nutzt und weiterentwickelt",
           "korrekt": true,
           "erklaerung": "Definition der Folie (nach Lieberei et al.)."
         },
@@ -32,14 +32,30 @@
           "text": "Nur Pflanzen, die im großen Maßstab auf Feldern wachsen",
           "korrekt": false,
           "erklaerung": "Zu eng: Feldmäßig angebaut werden nur ca. 660 der rund 20 000 genutzten Arten."
+        },
+        {
+          "text": "Pflanzen, die ausschließlich der menschlichen Ernährung dienen",
+          "korrekt": false,
+          "erklaerung": "Zu den Nutzpflanzen zählen auch Futter-, Arznei- und technisch genutzte Pflanzen."
+        },
+        {
+          "text": "Alle Pflanzen, die in einer Region natürlich vorkommen",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist der gezielte Einsatz durch den Menschen, nicht das natürliche Vorkommen."
+        },
+        {
+          "text": "Pflanzen, die aus dem Genzentrum ihrer Art stammen",
+          "korrekt": false,
+          "erklaerung": "Das Genzentrum beschreibt die Herkunft einer Art, nicht ihre Nutzung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "2"
       ]
@@ -69,14 +85,25 @@
           "text": "Gemüse und Obst – Nicht-Nahrungspflanzen",
           "korrekt": false,
           "erklaerung": "Gemüse, Salat und Obst zählen zu den Nahrungspflanzen."
+        },
+        {
+          "text": "Getreide – sekundärstoffhaltige Nutzpflanzen",
+          "korrekt": false,
+          "erklaerung": "Getreide gehört zu den Nahrungspflanzen."
+        },
+        {
+          "text": "Bodendecker – Nahrungspflanzen",
+          "korrekt": false,
+          "erklaerung": "Bodendecker zählen zu den Nicht-Nahrungspflanzen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "3"
       ]
@@ -111,14 +138,25 @@
           "text": "Geringe Erträge bei minderer Qualität",
           "korrekt": false,
           "erklaerung": "Das kennzeichnet Wildpflanzen."
+        },
+        {
+          "text": "Ungleichmäßige Keimung über einen langen Zeitraum",
+          "korrekt": false,
+          "erklaerung": "Das ist typisch für Wildpflanzen. Kulturpflanzen keimen gleichmäßig."
+        },
+        {
+          "text": "Verbreitung ganz ohne Zutun des Menschen",
+          "korrekt": false,
+          "erklaerung": "Kulturpflanzen werden gezielt angebaut und gezüchtet."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "4"
       ]
@@ -148,14 +186,30 @@
           "text": "Hafer",
           "korrekt": false,
           "erklaerung": "Gehört nicht zu den sechs genannten Arten."
+        },
+        {
+          "text": "Hirse",
+          "korrekt": false,
+          "erklaerung": "Hirse ist wichtig, gehört aber nicht zu den sechs Arten. Diese sind Weizen, Reis, Mais, Kartoffel, Süßkartoffel und Maniok."
+        },
+        {
+          "text": "Roggen",
+          "korrekt": false,
+          "erklaerung": "Roggen gehört nicht zu den sechs Arten mit über 60 % der Kalorienversorgung."
+        },
+        {
+          "text": "Erdnuss",
+          "korrekt": false,
+          "erklaerung": "Die Erdnuss gehört nicht zu den sechs Arten. Dazu zählen Weizen, Reis, Mais, Kartoffel, Süßkartoffel und Maniok."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "1"
       ]
@@ -185,14 +239,30 @@
           "text": "Monokotyledonae (Einkeimblättrige)",
           "korrekt": false,
           "erklaerung": "Das ist die Klasse der Gerste, nicht ihre Familie."
+        },
+        {
+          "text": "Solanaceae (Nachtschattengewächse)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Kartoffel und Tomate, nicht die Gerste."
+        },
+        {
+          "text": "Polygonaceae (Knöterichgewächse)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehört der Buchweizen. Gerste ist ein Süßgras."
+        },
+        {
+          "text": "Amaranthaceae (Fuchsschwanzgewächse)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Amaranth und Quinoa. Gerste gehört zu den Poaceae."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "22"
       ]
@@ -222,14 +292,30 @@
           "text": "Herkunft aus ökologischem Anbau",
           "korrekt": false,
           "erklaerung": "Nicht unter den Voraussetzungen auf der Folie."
+        },
+        {
+          "text": "Eine Mindestanbaufläche in Deutschland",
+          "korrekt": false,
+          "erklaerung": "Keine Zulassungsvoraussetzung. Gefordert sind Unterscheidbarkeit, Homogenität, Beständigkeit, landeskultureller Wert und Sortenbezeichnung."
+        },
+        {
+          "text": "Ein besonders hoher Proteingehalt",
+          "korrekt": false,
+          "erklaerung": "Kein allgemeines Zulassungskriterium. Es zählen Unterscheidbarkeit, Homogenität, Beständigkeit und landeskultureller Wert."
+        },
+        {
+          "text": "Die Herkunft aus einer Genbank",
+          "korrekt": false,
+          "erklaerung": "Die Herkunft des Ausgangsmaterials ist keine Voraussetzung für die Zulassung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "6"
       ]
@@ -264,14 +350,25 @@
           "text": "Verlängerung der Vegetationszeit",
           "korrekt": false,
           "erklaerung": "Ziel ist eine Verkürzung."
+        },
+        {
+          "text": "Höhere Empfindlichkeit gegenüber Witterung",
+          "korrekt": false,
+          "erklaerung": "Ziel ist das Gegenteil: Unempfindlichkeit gegen Witterung."
+        },
+        {
+          "text": "Ungleichmäßige Abreife für eine gestaffelte Ernte",
+          "korrekt": false,
+          "erklaerung": "Gezüchtet wird auf gleichmäßige Abreife, damit sich die Ernte gut planen lässt."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "7"
       ]
@@ -301,14 +398,30 @@
           "text": "Erhöhung des Sinapin-Gehalts",
           "korrekt": false,
           "erklaerung": "Sinapin zählt zu den unerwünschten Phenolen, die reduziert werden sollen."
+        },
+        {
+          "text": "Erhöhung der Erucasäure-Konzentration",
+          "korrekt": false,
+          "erklaerung": "Erucasäure soll im Speiseraps gerade reduziert werden."
+        },
+        {
+          "text": "Senkung des Resveratrol-Gehalts",
+          "korrekt": false,
+          "erklaerung": "Resveratrol soll steigen, nicht sinken."
+        },
+        {
+          "text": "Erhöhung des Phenol-Gehalts",
+          "korrekt": false,
+          "erklaerung": "Phenole sollen sinken, ebenso Glucosinolate."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 27",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "7"
       ]
@@ -338,14 +451,30 @@
           "text": "Gezielte Mutation an einer definierten Stelle im Genom",
           "korrekt": false,
           "erklaerung": "Das ist Genome Editing."
+        },
+        {
+          "text": "Einführen von Genen der eigenen Art ohne artfremde Gene",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Cis-Gentechnologie."
+        },
+        {
+          "text": "Auslese der besten Einzelpflanzen aus einem Bestand",
+          "korrekt": false,
+          "erklaerung": "Das ist Auslesezüchtung. Bei der Hybridzüchtung werden reinerbige Linien gekreuzt."
+        },
+        {
+          "text": "Vermehrung von Pflanzen aus einzelnen Zellen im Labor",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt die Gewebekultur, nicht die Hybridzüchtung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "8"
       ]
@@ -380,14 +509,25 @@
           "text": "Gewebekultur: Einführung artfremder Gene in das Genom der Pflanze",
           "korrekt": false,
           "erklaerung": "Gewebekultur ist die In-vitro-Vermehrung; artfremde Gene bringt die Gentechnologie ein."
+        },
+        {
+          "text": "Hybridzüchtung: Mutationen werden gezielt durch Strahlung ausgelöst",
+          "korrekt": false,
+          "erklaerung": "Das ist Mutationszüchtung. Hybridzüchtung kreuzt reinerbige Linien."
+        },
+        {
+          "text": "Cis-Gentechnologie: Es werden Gene fremder Arten eingeführt",
+          "korrekt": false,
+          "erklaerung": "Bei der Cis-Gentechnologie stammen die Gene aus der eigenen Art."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folie 28",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "8"
       ]
@@ -417,14 +557,30 @@
           "text": "Sie sank, weil die gesamte Ackerfläche schrumpfte",
           "korrekt": false,
           "erklaerung": "Die Ackerfläche wuchs leicht (1,29 auf 1,42 Mrd. ha); die Bevölkerung wuchs stärker."
+        },
+        {
+          "text": "Sie sank von 0,19 ha (1961) auf 0,16 ha (2014)",
+          "korrekt": false,
+          "erklaerung": "0,16 ha ist die Schätzung für 2050. 1961 waren es 0,42 ha, 2014 noch 0,19 ha."
+        },
+        {
+          "text": "Sie sank von 4,2 ha (1961) auf 1,9 ha (2014)",
+          "korrekt": false,
+          "erklaerung": "Die Werte sind zehnfach zu hoch: 0,42 ha und 0,19 ha."
+        },
+        {
+          "text": "Sie stieg leicht, weil weltweit neue Flächen erschlossen wurden",
+          "korrekt": false,
+          "erklaerung": "Die Fläche pro Einwohner sank deutlich, vor allem weil die Bevölkerung wuchs."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-einf-012",
@@ -451,14 +607,30 @@
           "text": "Die drei Hauptanbaugebiete für Getreide weltweit",
           "korrekt": false,
           "erklaerung": "Es geht um Verwendungen, nicht um Regionen."
+        },
+        {
+          "text": "Die drei Stufen der Lagerung von Getreide nach der Ernte",
+          "korrekt": false,
+          "erklaerung": "Gemeint ist die Konkurrenz um Flächen für Nahrung, Futter und Bioenergie."
+        },
+        {
+          "text": "Die Verwertung von Speiseresten als Tierfutter und Biogas",
+          "korrekt": false,
+          "erklaerung": "Es geht nicht um Resteverwertung, sondern um Flächen, die für Nahrung, Futter oder Energiepflanzen genutzt werden."
+        },
+        {
+          "text": "Die drei Handelsklassen für Getreide in der EU",
+          "korrekt": false,
+          "erklaerung": "Mit Handelsklassen hat das Schlagwort nichts zu tun. Es beschreibt die Flächenkonkurrenz."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 34",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

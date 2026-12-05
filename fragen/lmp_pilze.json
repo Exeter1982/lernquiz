@@ -32,14 +32,30 @@
           "text": "Das essbare Pilzmycel ohne Fruchtkörper",
           "korrekt": false,
           "erklaerung": "Speisepilze sind die Fruchtkörper."
+        },
+        {
+          "text": "Nur wild gesammelte Pilze aus heimischen Wäldern",
+          "korrekt": false,
+          "erklaerung": "Auch Kulturpilze sind Speisepilze."
+        },
+        {
+          "text": "Essbare Pilze und Flechten, auch in getrockneter Form",
+          "korrekt": false,
+          "erklaerung": "Flechten gehören nicht dazu. Speisepilze sind essbare Fruchtkörper von Pilzen."
+        },
+        {
+          "text": "Alle Pilze, die als Hefe oder Schimmel Lebensmittel veredeln",
+          "korrekt": false,
+          "erklaerung": "Hefen und Edelschimmel sind keine Speisepilze im Sinne der Leitsätze."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-002",
@@ -71,14 +87,25 @@
           "text": "Butterpilz – Blätterpilz",
           "korrekt": false,
           "erklaerung": "Der Butterpilz (Suillus luteus) ist ein Röhrenpilz."
+        },
+        {
+          "text": "Steinpilz – Blätterpilz",
+          "korrekt": false,
+          "erklaerung": "Der Steinpilz ist ein Röhrenpilz."
+        },
+        {
+          "text": "Champignon – Röhrenpilz",
+          "korrekt": false,
+          "erklaerung": "Der Champignon ist ein Blätterpilz."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-003",
@@ -105,14 +132,30 @@
           "text": "Lentinus edodes",
           "korrekt": false,
           "erklaerung": "Das ist der Shiitake."
+        },
+        {
+          "text": "Boletus edulis",
+          "korrekt": false,
+          "erklaerung": "Das ist der Steinpilz."
+        },
+        {
+          "text": "Cantharellus cibarius",
+          "korrekt": false,
+          "erklaerung": "Das ist der Pfifferling."
+        },
+        {
+          "text": "Pleurotus eryngii",
+          "korrekt": false,
+          "erklaerung": "Das ist der Kräuterseitling."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-004",
@@ -139,14 +182,30 @@
           "text": "Shiitake",
           "korrekt": false,
           "erklaerung": "2024 rund 250 t."
+        },
+        {
+          "text": "Steinpilz",
+          "korrekt": false,
+          "erklaerung": "Steinpilze lassen sich nicht wirtschaftlich züchten und werden wild gesammelt."
+        },
+        {
+          "text": "Pfifferling",
+          "korrekt": false,
+          "erklaerung": "Pfifferlinge werden wild gesammelt, nicht in großem Maßstab erzeugt."
+        },
+        {
+          "text": "Enoki",
+          "korrekt": false,
+          "erklaerung": "Enoki spielt in Deutschland mengenmäßig kaum eine Rolle."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 9",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-005",
@@ -178,14 +237,25 @@
           "text": "Die erste Ernte erfolgt bereits 2–3 Tage nach dem Abdecken",
           "korrekt": false,
           "erklaerung": "Die erste Erntewelle folgt nach etwa 2–3 Wochen."
+        },
+        {
+          "text": "Champignons wachsen auf Baumstämmen im Wald",
+          "korrekt": false,
+          "erklaerung": "Kulturchampignons wachsen auf pasteurisiertem Substrat in Anlagen."
+        },
+        {
+          "text": "Die Brut besteht aus Sporen in einer Nährlösung",
+          "korrekt": false,
+          "erklaerung": "Die Brut besteht aus Weizenkörnern, die mit Champignonmycel bewachsen sind."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 10",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-006",
@@ -194,7 +264,7 @@
       "frage": "Was ist ein „gevliester“ Champignon?",
       "optionen": [
         {
-          "text": "Ein Champignon, dessen Hut über die Lamellenhaut mit dem Stiel verbunden ist",
+          "text": "Ein Champignon mit Lamellenhaut zwischen Hut und Stiel",
           "korrekt": true,
           "erklaerung": "Mittleres Entwicklungsstadium zwischen geschlossen und offen."
         },
@@ -212,14 +282,30 @@
           "text": "Ein Champignon mit glatt abgeschnittenem Stiel",
           "korrekt": false,
           "erklaerung": "Das ist ein Handelstyp (abgeschnitten), kein Entwicklungsstadium."
+        },
+        {
+          "text": "Ein Champignon mit weißem Flaum auf dem Hut",
+          "korrekt": false,
+          "erklaerung": "„Gevliest“ meint die Lamellenhaut zwischen Hut und Stiel, keinen Flaum."
+        },
+        {
+          "text": "Ein Champignon mit bereits sichtbaren Lamellen",
+          "korrekt": false,
+          "erklaerung": "Sichtbare Lamellen hat ein offener Champignon. Beim gevliesten verdeckt die Haut sie noch."
+        },
+        {
+          "text": "Ein Champignon, der in Vlies verpackt verkauft wird",
+          "korrekt": false,
+          "erklaerung": "Der Begriff beschreibt den Hut, nicht die Verpackung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-007",
@@ -246,14 +332,30 @@
           "text": "Er gehört automatisch in die Klasse II",
           "korrekt": false,
           "erklaerung": "Die Klasse richtet sich nach Form, Farbe, Schnitt und Fehlern."
+        },
+        {
+          "text": "Er muss als Industrieware gekennzeichnet werden",
+          "korrekt": false,
+          "erklaerung": "Dunkle Lamellen allein machen ihn nicht zur Industrieware."
+        },
+        {
+          "text": "Er darf nur getrocknet verkauft werden",
+          "korrekt": false,
+          "erklaerung": "Dunkle Lamellen zeigen nicht immer mangelnde Frische an. Er darf frisch verkauft werden."
+        },
+        {
+          "text": "Er darf nur noch zu Konserven verarbeitet werden",
+          "korrekt": false,
+          "erklaerung": "Laut Norm sind dunkle Lamellen kein sicheres Zeichen mangelnder Frische."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-008",
@@ -280,14 +382,30 @@
           "text": "Champignons mit Kopfdurchmesser bis 80 mm",
           "korrekt": false,
           "erklaerung": "80 mm gilt für mittelgroße Steinpilze; erste Wahl: bis 35 mm."
+        },
+        {
+          "text": "Geschlossene Champignons mit Kopf über 50 mm",
+          "korrekt": false,
+          "erklaerung": "Erste Wahl verlangt kleine Köpfe bis 35 mm."
+        },
+        {
+          "text": "Nur in Scheiben geschnittene, geschlossene Champignons",
+          "korrekt": false,
+          "erklaerung": "Erste Wahl sind ganze, unbeschädigte Köpfe."
+        },
+        {
+          "text": "Champignons mit Stiel, unabhängig von der Hutform",
+          "korrekt": false,
+          "erklaerung": "Erste Wahl verlangt geschlossene Köpfe bis 35 mm."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-009",
@@ -314,14 +432,30 @@
           "text": "20 Gewichtsprozent",
           "korrekt": false,
           "erklaerung": "Zu hoch; erlaubt sind bis 12 %."
+        },
+        {
+          "text": "15 Gewichtsprozent",
+          "korrekt": false,
+          "erklaerung": "Zu hoch. Die Leitsätze erlauben höchstens 12 %."
+        },
+        {
+          "text": "5 Gewichtsprozent",
+          "korrekt": false,
+          "erklaerung": "So trocken müssen sie nicht sein. Die Grenze liegt bei 12 %."
+        },
+        {
+          "text": "25 Gewichtsprozent",
+          "korrekt": false,
+          "erklaerung": "Viel zu hoch, die Grenze liegt bei 12 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-010",
@@ -353,14 +487,25 @@
           "text": "Champignons haben mehr Ballaststoffe als Steinpilze",
           "korrekt": false,
           "erklaerung": "Champignon 1,8 g, Steinpilz 6,6 g/100 g."
+        },
+        {
+          "text": "Ihr Energiegehalt liegt bei über 150 kcal/100 g",
+          "korrekt": false,
+          "erklaerung": "Frische Pilze haben nur 11–42 kcal/100 g."
+        },
+        {
+          "text": "Sie enthalten mindestens 5 g Fett pro 100 g",
+          "korrekt": false,
+          "erklaerung": "Frische Pilze haben höchstens 0,5 g Fett pro 100 g."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "anwenden",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-011",
@@ -387,14 +532,30 @@
           "text": "Pfifferling",
           "korrekt": false,
           "erklaerung": "0,6 µg/100 g."
+        },
+        {
+          "text": "Shiitake",
+          "korrekt": false,
+          "erklaerung": "Laut Tabelle hat der Steinpilz deutlich mehr Selen."
+        },
+        {
+          "text": "Kräuterseitling",
+          "korrekt": false,
+          "erklaerung": "Besonders selenreich ist laut Tabelle der Steinpilz."
+        },
+        {
+          "text": "Morchel",
+          "korrekt": false,
+          "erklaerung": "Laut Tabelle sticht der Steinpilz beim Selen hervor."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-012",
@@ -426,14 +587,25 @@
           "text": "Bindung an Östrogenrezeptoren",
           "korrekt": false,
           "erklaerung": "So wirken Isoflavone."
+        },
+        {
+          "text": "Bildung von Blausäure im Darm",
+          "korrekt": false,
+          "erklaerung": "Blausäure stammt aus cyanogenen Glykosiden, nicht aus β-Glucanen."
+        },
+        {
+          "text": "Hemmung des Verdauungsenzyms Trypsin",
+          "korrekt": false,
+          "erklaerung": "Trypsin hemmen Proteinase-Inhibitoren, nicht β-Glucane."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 20",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-013",
@@ -460,14 +632,30 @@
           "text": "Ein Flavonoid mit Bindungsstellen für Kationen",
           "korrekt": false,
           "erklaerung": "Das beschreibt Polyphenole wie Quercetin."
+        },
+        {
+          "text": "Ein Schwermetall, das Pilze aus dem Boden anreichern",
+          "korrekt": false,
+          "erklaerung": "Ergothionein ist eine Aminosäure, kein Metall."
+        },
+        {
+          "text": "Ein Vitamin-D-Vorläufer, der unter UV-Licht entsteht",
+          "korrekt": false,
+          "erklaerung": "Das ist Ergosterol. Ergothionein ist eine schwefelhaltige Aminosäure."
+        },
+        {
+          "text": "Ein Gift des Mutterkorns, das Krämpfe auslöst",
+          "korrekt": false,
+          "erklaerung": "Mutterkorn enthält Ergotalkaloide. Ergothionein ist eine Aminosäure."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-014",
@@ -499,14 +687,25 @@
           "text": "Kulturpilze dürfen höchstens 0,3 mg Cadmium/kg enthalten",
           "korrekt": false,
           "erklaerung": "0,3 mg/kg gilt für Blei, für Cadmium 0,2 mg/kg."
+        },
+        {
+          "text": "Pilze bauen Schwermetalle aus dem Boden vollständig ab",
+          "korrekt": false,
+          "erklaerung": "Metalle lassen sich nicht abbauen. Pilze reichern sie an."
+        },
+        {
+          "text": "Für Wildpilze gilt über 1 kg pro Woche als unbedenklich",
+          "korrekt": false,
+          "erklaerung": "Empfohlen wird weniger als 250 g Wildpilze pro Woche."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-015",
@@ -533,14 +732,30 @@
           "text": "Am stärksten belastet sind Zuchtpilze aus Substrat",
           "korrekt": false,
           "erklaerung": "Die Messwerte betreffen wildwachsende Pilze."
+        },
+        {
+          "text": "Es stammt aus Kunstdünger auf den Feldern",
+          "korrekt": false,
+          "erklaerung": "Cäsium-137 stammt vor allem aus dem Reaktorunfall von Tschernobyl."
+        },
+        {
+          "text": "Norddeutschland ist stärker belastet als Süddeutschland",
+          "korrekt": false,
+          "erklaerung": "Süddeutschland ist stärker belastet."
+        },
+        {
+          "text": "Es wird beim Kochen vollständig zerstört",
+          "korrekt": false,
+          "erklaerung": "Radioaktive Stoffe werden durch Hitze nicht zerstört."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     },
     {
       "id": "lmp-pilze-016",
@@ -567,14 +782,30 @@
           "text": "Pilze ganz meiden wegen der Schwermetalle",
           "korrekt": false,
           "erklaerung": "Die DGE rät nicht davon ab; Vorsicht gilt bei Wildpilzen."
+        },
+        {
+          "text": "Täglich eine Portion Pilze als Ersatz für Fleisch",
+          "korrekt": false,
+          "erklaerung": "Die DGE nennt keine eigene Pilzmenge. Pilze zählen zu Obst und Gemüse."
+        },
+        {
+          "text": "Pilze zählen zur Gruppe Getreide und Kartoffeln",
+          "korrekt": false,
+          "erklaerung": "Pilze ordnet die DGE der Gruppe Obst und Gemüse zu."
+        },
+        {
+          "text": "Nur Zuchtpilze; Wildpilze sind ganz verboten",
+          "korrekt": false,
+          "erklaerung": "Wildpilze sind nicht verboten. Empfohlen wird ein maßvoller Verzehr."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 23, 25",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

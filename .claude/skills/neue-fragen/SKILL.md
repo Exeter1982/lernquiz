@@ -62,6 +62,8 @@ Ein Argument wie `/neue-fragen BWL` schränkt auf diesen Teilbereich ein.
   - nur abfragen, was im Material steht
   - Rechenwege als `single`, mit typischen Rechenfehlern als falschen Optionen
   - falsche Optionen plausibel; alle Optionen gleich lang, die richtige nicht die längste
+  - `single`: 1 richtige und 6 falsche Optionen, `zeigen: 4`. `multi`: 2 falsche zusätzlich und `zeigen`
+    = Zahl pro Durchgang. So wechseln die falschen Antworten bei jedem Durchgang.
   - jede Option mit eigener `erklaerung`
   - `status` immer `"entwurf"`, `version` 1
 - **Ergänzungen:**

@@ -38,14 +38,25 @@
           "text": "Dinkel",
           "korrekt": false,
           "erklaerung": "Dinkel ist eine Weizenart und damit echtes Getreide."
+        },
+        {
+          "text": "Teff",
+          "korrekt": false,
+          "erklaerung": "Teff (Zwerghirse) ist ein Süßgras und damit echtes Getreide."
+        },
+        {
+          "text": "Triticale",
+          "korrekt": false,
+          "erklaerung": "Triticale ist eine Kreuzung aus Weizen und Roggen, also ein Süßgras und echtes Getreide."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Fragenkatalog Nr. 27–28",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Familienzuordnung von Quinoa mit dem Skript abgleichen (Amaranthaceae vs. Chenopodiaceae).",
       "katalog": [
         "27",
@@ -77,14 +88,30 @@
           "text": "Valin",
           "korrekt": false,
           "erklaerung": "Valin ist in Getreide nicht limitierend."
+        },
+        {
+          "text": "Tryptophan",
+          "korrekt": false,
+          "erklaerung": "Tryptophan ist beim Mais zweitlimitierend. Erstlimitierend ist in allen Getreiden Lysin."
+        },
+        {
+          "text": "Threonin",
+          "korrekt": false,
+          "erklaerung": "Threonin ist bei manchen Getreiden zweitlimitierend, nicht erstlimitierend."
+        },
+        {
+          "text": "Phenylalanin",
+          "korrekt": false,
+          "erklaerung": "Phenylalanin ist in Getreideprotein ausreichend enthalten. Es fehlt vor allem Lysin."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Fragenkatalog Nr. 43",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
       "katalog": [
         "43"
@@ -115,14 +142,30 @@
           "text": "Zein, bestehend aus Gliadinen und Hordeinen",
           "korrekt": false,
           "erklaerung": "Zein ist das Prolamin des Maises, Hordein das der Gerste."
+        },
+        {
+          "text": "Gluten (Kleber), bestehend aus Gliadinen und Hordeinen",
+          "korrekt": false,
+          "erklaerung": "Hordeine sind die Prolamine der Gerste. Zum Weizenkleber gehören Gliadine und Glutenine."
+        },
+        {
+          "text": "Avenin, bestehend aus Gliadinen und Gluteninen",
+          "korrekt": false,
+          "erklaerung": "Avenin ist das Prolamin des Hafers. Das Speicherprotein des Weizens heißt Gluten."
+        },
+        {
+          "text": "Gluten (Kleber), bestehend aus Stärke und Pentosanen",
+          "korrekt": false,
+          "erklaerung": "Kleber ist ein Proteingemisch. Stärke und Pentosane sind Kohlenhydrate."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Fragenkatalog Nr. 44–45",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
       "katalog": [
         "44",
@@ -154,14 +197,30 @@
           "text": "Lipoxygenasen; es entstehen Carotinoide",
           "korrekt": false,
           "erklaerung": "Lipoxygenasen oxidieren Fettsäuren und bauen Carotinoide eher ab, statt sie zu bilden."
+        },
+        {
+          "text": "Pektinasen; es entstehen Melanine",
+          "korrekt": false,
+          "erklaerung": "Pektinasen bauen Pektin ab und lassen Gewebe weich werden. Die Bräunung kommt von Polyphenoloxidasen."
+        },
+        {
+          "text": "Polyphenoloxidasen; es entstehen Anthocyane",
+          "korrekt": false,
+          "erklaerung": "Anthocyane sind natürliche rote bis blaue Pflanzenfarbstoffe, keine Bräunungsprodukte. Es entstehen Melanine."
+        },
+        {
+          "text": "Chlorophyllasen; es entstehen Phäophytine",
+          "korrekt": false,
+          "erklaerung": "Das betrifft den Abbau von Chlorophyll in grünem Gemüse, nicht die Bräunung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Fragenkatalog Nr. 20",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
       "katalog": [
         "20"
@@ -197,14 +256,25 @@
           "text": "Einen möglichst dunklen Bräunungsgrad anstreben",
           "korrekt": false,
           "erklaerung": "Je dunkler die Bräunung, desto mehr Acrylamid ist in der Regel entstanden."
+        },
+        {
+          "text": "Pommes frites möglichst lange bei hoher Hitze frittieren",
+          "korrekt": false,
+          "erklaerung": "Hohe Temperatur und lange Garzeit fördern die Acrylamidbildung."
+        },
+        {
+          "text": "Kartoffelsorten mit hohem Zuckergehalt bevorzugen",
+          "korrekt": false,
+          "erklaerung": "Reduzierende Zucker sind ein Ausgangsstoff der Acrylamidbildung. Besser sind zuckerarme Sorten."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Fragenkatalog Nr. 19",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Temperatur- und Lagerwerte mit dem Skript abgleichen.",
       "katalog": [
         "19"
@@ -235,14 +305,30 @@
           "text": "Eine durch Insektenfraß verkümmerte Ähre, deren Körner viele Bitterstoffe enthalten",
           "korrekt": false,
           "erklaerung": "Mutterkorn wird durch einen Pilz verursacht, nicht durch Insekten."
+        },
+        {
+          "text": "Der Keimling des Roggenkorns, der beim Mahlen abgetrennt und als Futter genutzt wird",
+          "korrekt": false,
+          "erklaerung": "Der Keimling ist ein normaler Teil des Korns. Mutterkorn ist eine Pilz-Dauerform."
+        },
+        {
+          "text": "Ein Unkrautsamen, der beim Dreschen ins Getreide gerät und dort Bitterstoffe abgibt",
+          "korrekt": false,
+          "erklaerung": "Mutterkorn ist kein Samen, sondern das Sklerotium des Pilzes Claviceps purpurea."
+        },
+        {
+          "text": "Ein Befall durch Fusarium-Pilze auf dem Feld, bei dem sich vor allem Fumonisine bilden",
+          "korrekt": false,
+          "erklaerung": "Fusarium bildet andere Mykotoxine. Mutterkorn stammt von Claviceps purpurea und enthält Ergotalkaloide."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Fragenkatalog Nr. 33",
       "beleg": "fachwissen",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "anmerkung": "Fragenkatalog enthält keine Antwort. Mit Vorlesungsskript bzw. Lösungsfolien abgleichen.",
       "katalog": [
         "33"

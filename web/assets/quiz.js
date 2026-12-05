@@ -537,11 +537,36 @@ function ladeVorschlaege() {
 }
 
 /* ---------- Quiz ---------- */
+// Welche Antwortoptionen in welcher Reihenfolge erscheinen.
+// - Hat die Frage "zeigen", erscheinen alle richtigen und zufällig gewählte falsche,
+//   bevorzugt solche, die beim letzten Mal nicht dabei waren.
+// - Die richtigen stehen möglichst nicht an denselben Stellen wie beim letzten Mal.
+// zuletzt: Fragen-ID → zuletzt gezeigte Reihenfolge (Indizes), wird im Browser gemerkt.
+function ordnung(q, zuletzt) {
+  const alle = q.optionen.map((_, k) => k);
+  const vorher = Array.isArray(zuletzt[q.id]) ? zuletzt[q.id].filter(k => k < alle.length) : null;
+  let auswahl = alle;
+  if (q.zeigen && q.zeigen < alle.length) {
+    const richtige = alle.filter(k => q.optionen[k].korrekt);
+    const warDa = new Set(vorher || []);
+    const falsche = mischen(alle.filter(k => !q.optionen[k].korrekt)).sort((a, b) => warDa.has(a) - warDa.has(b));
+    auswahl = richtige.concat(falsche.slice(0, Math.max(1, q.zeigen - richtige.length)));
+  }
+  const stellen = o => o.map((k, i) => q.optionen[k].korrekt ? i : -1).filter(i => i >= 0).join(",");
+  const alt = vorher && vorher.length === auswahl.length ? stellen(vorher) : null;
+  let o = mischen(auswahl);
+  for (let i = 0; i < 30 && alt !== null && stellen(o) === alt; i++) o = mischen(auswahl);
+  zuletzt[q.id] = o;
+  return o;
+}
+
 // tb: Fach, oder "" für eine gemischte Runde aus mehreren Fächern
 function starteSitzung(tb, liste, modus) {
   if (!liste.length) { hinweis = "Keine passenden Fragen gefunden."; zeigeStart(); return; }
   sitzung = { tb, titel: tb || "Tagesmix", sym: tb ? symbol(tb) : "🔀", modus, liste, i: 0, antworten: [], reihenfolge: new Map(), ausstehend: [], runde: { punkte: 0, bonus: 0, team: 0, level: 0, abzeichen: [] } };
-  liste.forEach(q => sitzung.reihenfolge.set(q.id, mischen(q.optionen.map((_, k) => k))));
+  const zuletzt = speicher.get("zuletzt", {});
+  liste.forEach(q => sitzung.reihenfolge.set(q.id, ordnung(q, zuletzt)));
+  speicher.set("zuletzt", zuletzt);
   zeigeFrage();
 }
 

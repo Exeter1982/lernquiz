@@ -12,7 +12,7 @@ Fehler (Abbruch, Exit-Code 1):
   - "katalog" nennt eine Nummer, die es im Lernkatalog des Teilbereichs (kataloge/*.json) nicht gibt
   - Lernkatalog-Datei fehlerhaft (doppelte Nummern, unbekannter Teilbereich)
 Warnungen (kein Abbruch):
-  - richtige Option bei "single" deutlich länger als alle falschen
+  - richtige Option bei "single" deutlich länger als alle falschen (mit "zeigen": als die meisten falschen)
   - "quelle" nennt eine PDF-Seite statt einer Folie
   - "beleg": "fachwissen" ohne "anmerkung"
 """
@@ -114,6 +114,28 @@ def pruefe(dateien):
                 lf = max(len(o.get("text", "")) for o in falsch)
                 if lf and lr > lf * LAENGE_FAKTOR:
                     warnungen.append(f"{wo}: richtige Option ist auffällig länger ({lr} vs. max. {lf} Zeichen)")
+            # "zeigen": nur ein Teil der falschen Optionen erscheint pro Durchgang
+            zeigen = q.get("zeigen")
+            if zeigen is not None:
+                if not isinstance(zeigen, int) or isinstance(zeigen, bool) or zeigen > 6 or zeigen >= len(opts):
+                    fehler.append(f"{wo}: \"zeigen\" muss eine Zahl bis 6 sein und kleiner als die Zahl der Optionen ({len(opts)})")
+                elif zeigen < len(richtig) + (2 if q.get("typ") == "single" else 1):
+                    fehler.append(f"{wo}: \"zeigen\" ist zu klein: alle richtigen Optionen plus mindestens {2 if q.get('typ') == 'single' else 1} falsche")
+                elif q.get("typ") == "single" and len(richtig) == 1 and falsch:
+                    # Aus den falschen wird zufällig gewählt: Die richtige darf auch nicht länger sein als die meisten falschen
+                    lr = len(richtig[0].get("text", ""))
+                    laengen = sorted(len(o.get("text", "")) for o in falsch)
+                    median = laengen[len(laengen) // 2]
+                    if median and lr > median * LAENGE_FAKTOR:
+                        warnungen.append(f"{wo}: richtige Option ist länger als die meisten falschen ({lr} vs. Median {median} Zeichen)")
+            elif len(opts) > 6:
+                fehler.append(f"{wo}: mehr als 6 Optionen gehen nur mit \"zeigen\"")
+            gesehen = set()
+            for o in opts:
+                t = re.sub(r"\s+", " ", o.get("text", "")).strip().lower()
+                if t in gesehen:
+                    fehler.append(f"{wo}: Option doppelt: {o.get('text', '')[:60]}")
+                gesehen.add(t)
             if re.search(r"\b(PDF|Seite|S\.)\s*\d", q.get("quelle", "")):
                 warnungen.append(f"{wo}: \"quelle\" nennt eine Seite, bitte aufgedruckte Foliennummer prüfen")
             if q.get("beleg") == "fachwissen" and not q.get("anmerkung"):

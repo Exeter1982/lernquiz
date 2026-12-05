@@ -32,14 +32,30 @@
           "text": "Crucifereae (Kreuzblütler)",
           "korrekt": false,
           "erklaerung": "Dazu gehören z. B. Kohl und Raps."
+        },
+        {
+          "text": "Apiaceae (Doldengewächse)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Möhre und Sellerie, nicht die Kartoffel."
+        },
+        {
+          "text": "Cucurbitaceae (Kürbisgewächse)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören Kürbis und Gurke."
+        },
+        {
+          "text": "Convolvulaceae (Windengewächse)",
+          "korrekt": false,
+          "erklaerung": "Dazu gehört die Süßkartoffel, nicht die Kartoffel."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "10"
       ]
@@ -69,14 +85,30 @@
           "text": "Sie stammen aus Gewächshäusern statt vom Feld",
           "korrekt": false,
           "erklaerung": "Entscheidend ist laut Folie der Erntetermin."
+        },
+        {
+          "text": "Sie werden vor dem 10. Juli des Erntejahres geerntet",
+          "korrekt": false,
+          "erklaerung": "Der Stichtag ist der 10. August."
+        },
+        {
+          "text": "Sie müssen bei der Ernte schalenfest sein",
+          "korrekt": false,
+          "erklaerung": "Frühkartoffeln werden vor dem 10. August geerntet und sind oft noch nicht schalenfest."
+        },
+        {
+          "text": "Sie stammen ausschließlich aus Importen",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist der Erntezeitpunkt vor dem 10. August, nicht die Herkunft."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "11"
       ]
@@ -111,14 +143,25 @@
           "text": "Sie wird etwa zwei Monate nach der Aussaat geerntet",
           "korrekt": false,
           "erklaerung": "Geerntet wird im Herbst, nach ca. fünf Monaten."
+        },
+        {
+          "text": "Sie ist eine mehrjährige, verholzende Pflanze",
+          "korrekt": false,
+          "erklaerung": "Die Kartoffel ist einjährig und krautig."
+        },
+        {
+          "text": "Sie bildet ihre Knollen oberirdisch an den Trieben",
+          "korrekt": false,
+          "erklaerung": "Die Sprossknollen wachsen unterirdisch."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 3",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "10"
       ]
@@ -153,14 +196,25 @@
           "text": "Schwierigere Ernte mit Maschinen",
           "korrekt": false,
           "erklaerung": "Dammkulturen erleichtern die Ernte mit modernen Erntemaschinen."
+        },
+        {
+          "text": "Mehr Staunässe und damit bessere Wasserversorgung",
+          "korrekt": false,
+          "erklaerung": "Im Damm trocknet der Boden schneller ab, Staunässe wird vermieden."
+        },
+        {
+          "text": "Mehr Licht an den Knollen für eine schnellere Reife",
+          "korrekt": false,
+          "erklaerung": "Licht lässt Knollen ergrünen. Der Damm schützt gerade davor."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 5",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "12"
       ]
@@ -190,14 +244,30 @@
           "text": "Sie dürfen deutlich ergrünt sein, wenn sie fest sind",
           "korrekt": false,
           "erklaerung": "Sie müssen frei von deutlich ergrünten Knollen sein."
+        },
+        {
+          "text": "Sie dürfen leicht faulig sein, wenn sie sortiert sind",
+          "korrekt": false,
+          "erklaerung": "Faule Kartoffeln erfüllen die Mindesteigenschaften nicht."
+        },
+        {
+          "text": "Sie müssen aus ökologischem Anbau stammen",
+          "korrekt": false,
+          "erklaerung": "Bio-Anbau ist keine Mindesteigenschaft."
+        },
+        {
+          "text": "Sie dürfen Frostschäden haben, wenn sie fest sind",
+          "korrekt": false,
+          "erklaerung": "Frostgeschädigte Kartoffeln erfüllen die Mindesteigenschaften nicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 7",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "13"
       ]
@@ -259,14 +329,30 @@
           "text": "Kartoffelknödel-Erzeugnisse",
           "korrekt": false,
           "erklaerung": "Dazu zählen Klöße und Knödel."
+        },
+        {
+          "text": "Kartoffelsalat-Erzeugnisse",
+          "korrekt": false,
+          "erklaerung": "Kroketten gehören zu den Erzeugnissen aus vorgeformten Teigen."
+        },
+        {
+          "text": "Getrocknete Kartoffelerzeugnisse",
+          "korrekt": false,
+          "erklaerung": "Kroketten sind kein Trockenprodukt, sondern ein Erzeugnis aus vorgeformtem Teig."
+        },
+        {
+          "text": "Kartoffelchips-Erzeugnisse",
+          "korrekt": false,
+          "erklaerung": "Chips sind dünne Scheiben. Kroketten werden aus Teig geformt."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 8",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "14"
       ]
@@ -296,14 +382,30 @@
           "text": "Fast nur Amylose, kaum Amylopektin",
           "korrekt": false,
           "erklaerung": "Amylopektin macht den Hauptanteil aus."
+        },
+        {
+          "text": "Etwa 99 % Amylopektin, wie bei Wachsmais",
+          "korrekt": false,
+          "erklaerung": "Kartoffelstärke enthält etwa 20 % Amylose."
+        },
+        {
+          "text": "Etwa 80 % Amylose und 20 % Glykogen",
+          "korrekt": false,
+          "erklaerung": "Glykogen ist ein tierisches Speicherkohlenhydrat. Kartoffelstärke besteht aus Amylopektin und Amylose."
+        },
+        {
+          "text": "Etwa 80 % Amylopektin und 20 % Cellulose",
+          "korrekt": false,
+          "erklaerung": "Cellulose ist ein Ballaststoff, kein Bestandteil der Stärke."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "15"
       ]
@@ -333,14 +435,30 @@
           "text": "Eisen",
           "korrekt": false,
           "erklaerung": "0,3 mg/100 g."
+        },
+        {
+          "text": "Calcium",
+          "korrekt": false,
+          "erklaerung": "Kartoffeln enthalten nur wenig Calcium. Am meisten enthalten sie Kalium."
+        },
+        {
+          "text": "Phosphor",
+          "korrekt": false,
+          "erklaerung": "Phosphor ist enthalten, aber deutlich weniger als Kalium (411 mg/100 g)."
+        },
+        {
+          "text": "Zink",
+          "korrekt": false,
+          "erklaerung": "Zink kommt nur in Spuren vor."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 12",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "15"
       ]
@@ -370,14 +488,30 @@
           "text": "Die Aminosäure, die den Abbau von Protein im Darm hemmt",
           "korrekt": false,
           "erklaerung": "Es geht um die Proteinsynthese, nicht um eine Hemmung der Verdauung."
+        },
+        {
+          "text": "Die Aminosäure, die im Körper am schnellsten abgebaut wird",
+          "korrekt": false,
+          "erklaerung": "Limitierend ist die unentbehrliche Aminosäure, die im Verhältnis zum Bedarf am knappsten ist."
+        },
+        {
+          "text": "Die Aminosäure mit dem höchsten Anteil an Stickstoff",
+          "korrekt": false,
+          "erklaerung": "Der Stickstoffgehalt spielt dafür keine Rolle."
+        },
+        {
+          "text": "Eine Aminosäure, die nur in tierischem Protein vorkommt",
+          "korrekt": false,
+          "erklaerung": "Die limitierende Aminosäure ist im Protein vorhanden, nur zu knapp."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "16"
       ]
@@ -407,14 +541,25 @@
           "text": "Der Aminosäuren-Score bezieht sich auf das N-Bilanzminimum",
           "korrekt": false,
           "erklaerung": "Der AAS vergleicht mit dem Aminosäuremuster eines Referenzproteins (WHO)."
+        },
+        {
+          "text": "Die Biologische Wertigkeit nimmt Kuhmilchprotein als Referenz",
+          "korrekt": false,
+          "erklaerung": "Referenz ist das Volleiprotein."
+        },
+        {
+          "text": "PDCAAS = Aminosäuren-Score × Biologische Wertigkeit",
+          "korrekt": false,
+          "erklaerung": "Der Score wird mit der wahren Verdaulichkeit multipliziert, nicht mit der Biologischen Wertigkeit."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "verstehen",
       "quelle": "Folien 14–15",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "16"
       ]
@@ -449,14 +594,25 @@
           "text": "Akut toxisch sind erst rund 200 mg/kg Körpergewicht",
           "korrekt": false,
           "erklaerung": "Akut toxisch sind bereits 2–5 mg/kg Körpergewicht."
+        },
+        {
+          "text": "Sie werden beim Kochen vollständig zerstört",
+          "korrekt": false,
+          "erklaerung": "Glykoalkaloide sind hitzestabil und bleiben beim Kochen weitgehend erhalten."
+        },
+        {
+          "text": "Sie kommen vor allem in reifen, dunkel gelagerten Knollen vor",
+          "korrekt": false,
+          "erklaerung": "Vermehrt kommen sie in unreifen, belichteten und verletzten Knollen vor."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 16–17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "17"
       ]
@@ -486,14 +642,30 @@
           "text": "Aus Solanin und Glucose",
           "korrekt": false,
           "erklaerung": "Solanin ist ein Glykoalkaloid und kein Ausgangsstoff für Acrylamid."
+        },
+        {
+          "text": "Aus Nitrat und Aminen",
+          "korrekt": false,
+          "erklaerung": "Daraus können Nitrosamine entstehen, kein Acrylamid."
+        },
+        {
+          "text": "Aus Phytinsäure und Zink",
+          "korrekt": false,
+          "erklaerung": "Phytinsäure bildet mit Zink unlösliche Komplexe, kein Acrylamid."
+        },
+        {
+          "text": "Aus Fructose und Lysin",
+          "korrekt": false,
+          "erklaerung": "Ohne Asparagin entsteht kein Acrylamid. Ausgangsstoffe sind Glucose und Asparagin."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "18",
         "19"
@@ -506,7 +678,7 @@
       "frage": "Unter welchen Bedingungen entsteht Acrylamid vor allem?",
       "optionen": [
         {
-          "text": "Bei starker Erhitzung über 120 °C mit wenig Feuchtigkeit",
+          "text": "Bei über 120 °C und geringer Feuchtigkeit",
           "korrekt": true,
           "erklaerung": "Also beim Backen, Braten, Frittieren und Rösten."
         },
@@ -524,14 +696,30 @@
           "text": "Beim Blanchieren bei etwa 85 °C",
           "korrekt": false,
           "erklaerung": "Blanchieren dient z. B. gegen enzymatische Bräunung."
+        },
+        {
+          "text": "Beim Dämpfen bei etwa 100 °C",
+          "korrekt": false,
+          "erklaerung": "Dämpfen ist zu kühl und zu feucht. Acrylamid entsteht vor allem über 120 °C bei wenig Feuchtigkeit."
+        },
+        {
+          "text": "Beim Einfrieren roher Kartoffeln",
+          "korrekt": false,
+          "erklaerung": "Acrylamid entsteht nur beim starken Erhitzen."
+        },
+        {
+          "text": "Bei langsamem Garen unter 80 °C mit viel Wasser",
+          "korrekt": false,
+          "erklaerung": "Niedrige Temperatur und viel Wasser verhindern die Bildung."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 19",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "18",
         "19"
@@ -567,14 +755,25 @@
           "text": "Zugabe von Kupfer",
           "korrekt": false,
           "erklaerung": "Kupfer ist Teil des Enzyms; es wird gerade komplexiert."
+        },
+        {
+          "text": "Lagerung an der Luft bei Zimmertemperatur",
+          "korrekt": false,
+          "erklaerung": "Sauerstoff und Wärme fördern die enzymatische Bräunung."
+        },
+        {
+          "text": "Zerkleinern und an der Luft stehen lassen",
+          "korrekt": false,
+          "erklaerung": "Zerkleinern setzt Enzyme frei, Luft liefert den Sauerstoff: Die Bräunung nimmt zu."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "20"
       ]
@@ -604,14 +803,30 @@
           "text": "Durch den Abbau von Solanin beim Kochen",
           "korrekt": false,
           "erklaerung": "Die Folie nennt Phenole und Metalle als Ursache."
+        },
+        {
+          "text": "Durch Karamellisierung der Stärke beim Kochen",
+          "korrekt": false,
+          "erklaerung": "Beim Kochen in Wasser karamellisiert nichts. Ursache ist ein Komplex aus Chlorogensäure und Eisen."
+        },
+        {
+          "text": "Durch Bildung von Chlorophyll in belichteten Knollen",
+          "korrekt": false,
+          "erklaerung": "Das ist das Ergrünen, nicht die Kochdunkelung."
+        },
+        {
+          "text": "Nicht-enzymatisch: Ascorbinsäure reagiert mit Kalium",
+          "korrekt": false,
+          "erklaerung": "Ascorbinsäure und Kalium mindern die Verfärbung gerade."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 22",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "21"
       ]
@@ -628,12 +843,12 @@
           "erklaerung": "„Vielfalt aus Korn und Knolle“; die DGE empfiehlt 250 g Kartoffeln pro Woche, fettarm zubereitet."
         },
         {
-          "text": "Gemüse",
+          "text": "Gemüse und Salat",
           "korrekt": false,
           "erklaerung": "Die DGE ordnet Kartoffeln nicht dem Gemüse zu."
         },
         {
-          "text": "Hülsenfrüchte",
+          "text": "Hülsenfrüchte und Nüsse",
           "korrekt": false,
           "erklaerung": "Kartoffeln sind Nachtschattengewächse, keine Hülsenfrüchte."
         },
@@ -641,14 +856,30 @@
           "text": "Obst und Gemüse gemeinsam",
           "korrekt": false,
           "erklaerung": "Die DGE ordnet sie der Gruppe Getreide/Getreideprodukte zu."
+        },
+        {
+          "text": "Speisefette und Speiseöle",
+          "korrekt": false,
+          "erklaerung": "Die DGE ordnet die Kartoffel bei Getreide und Getreideprodukten ein."
+        },
+        {
+          "text": "Milch und Milchprodukte",
+          "korrekt": false,
+          "erklaerung": "Die Kartoffel steht in der Gruppe Getreide und Getreideprodukte."
+        },
+        {
+          "text": "Süßwaren und Snacks",
+          "korrekt": false,
+          "erklaerung": "Die Kartoffel steht bei der DGE in der Gruppe Getreide und Getreideprodukte."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 23",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1
+      "version": 2
     }
   ]
 }

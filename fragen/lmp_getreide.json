@@ -37,14 +37,25 @@
           "text": "Mais – Hordeum",
           "korrekt": false,
           "erklaerung": "Mais heißt Zea mays; Hordeum ist die Gerste."
+        },
+        {
+          "text": "Hafer – Secale",
+          "korrekt": false,
+          "erklaerung": "Secale ist der Roggen. Hafer gehört zur Gattung Avena."
+        },
+        {
+          "text": "Weizen – Avena",
+          "korrekt": false,
+          "erklaerung": "Avena ist der Hafer. Weizen gehört zur Gattung Triticum."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 6",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "22"
       ]
@@ -69,14 +80,30 @@
           "text": "Reis",
           "korrekt": false,
           "erklaerung": "Reis ist ein Selbstbefruchter."
+        },
+        {
+          "text": "Gerste",
+          "korrekt": false,
+          "erklaerung": "Gerste ist ein Selbstbefruchter."
+        },
+        {
+          "text": "Hafer",
+          "korrekt": false,
+          "erklaerung": "Hafer ist ein Selbstbefruchter."
+        },
+        {
+          "text": "Dinkel",
+          "korrekt": false,
+          "erklaerung": "Dinkel ist eine Weizenart und wie Weizen ein Selbstbefruchter."
         }
       ],
+      "zeigen": 3,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folien 8, 10, 13",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "23"
       ]
@@ -106,14 +133,30 @@
           "text": "Ein Pseudogetreide aus Südamerika",
           "korrekt": false,
           "erklaerung": "Triticale ist ein echtes Getreide aus der Familie der Süßgräser."
+        },
+        {
+          "text": "Eine Kreuzung aus Roggen und Hafer",
+          "korrekt": false,
+          "erklaerung": "Triticale ist eine Kreuzung aus Weizen (Triticum) und Roggen (Secale)."
+        },
+        {
+          "text": "Eine Kreuzung aus Gerste und Roggen",
+          "korrekt": false,
+          "erklaerung": "Gerste ist nicht beteiligt. Triticale entsteht aus Weizen und Roggen."
+        },
+        {
+          "text": "Eine alte Hartweizensorte aus Nordafrika",
+          "korrekt": false,
+          "erklaerung": "Triticale ist keine Weizensorte, sondern eine Hybridform aus Weizen und Roggen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 11",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "22"
       ]
@@ -143,14 +186,30 @@
           "text": "Die Spelzen werden durch Quetschen und Reiben entfernt",
           "korrekt": false,
           "erklaerung": "Das ist die Entspelzung in der Schälmüllerei."
+        },
+        {
+          "text": "Der Reis wird vorgekocht und anschließend gefriergetrocknet",
+          "korrekt": false,
+          "erklaerung": "Das beschreibt eher Schnellkochreis. Beim Parboiling werden Vitamine ins Korninnere gedrückt."
+        },
+        {
+          "text": "Die Keimlinge werden entfernt, damit der Reis länger lagerfähig ist",
+          "korrekt": false,
+          "erklaerung": "Beim Parboiling bleibt das Korn ganz. Dampf und Druck verlagern Nährstoffe nach innen."
+        },
+        {
+          "text": "Der Reis wird mit Vitaminen besprüht und dann getrocknet",
+          "korrekt": false,
+          "erklaerung": "Das wäre eine Anreicherung. Beim Parboiling stammen die Vitamine aus dem Korn selbst."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 14",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "26"
       ]
@@ -185,14 +244,25 @@
           "text": "Hauptanbauland von Mais ist Deutschland",
           "korrekt": false,
           "erklaerung": "Hauptanbauländer sind USA, China und Brasilien."
+        },
+        {
+          "text": "Mais ist eine C₃-Pflanze wie der Weizen",
+          "korrekt": false,
+          "erklaerung": "Mais ist eine C₄-Pflanze."
+        },
+        {
+          "text": "Mais enthält viel Gluten und ist gut backfähig",
+          "korrekt": false,
+          "erklaerung": "Mais ist glutenfrei und nicht backfähig."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 16",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "25"
       ]
@@ -222,14 +292,30 @@
           "text": "Getreidearten mit besonders hohem Glutengehalt",
           "korrekt": false,
           "erklaerung": "Pseudogetreide sind glutenfrei."
+        },
+        {
+          "text": "Körnerfrüchte von Süßgräsern, die als Tierfutter dienen",
+          "korrekt": false,
+          "erklaerung": "Pseudogetreide stammt gerade nicht von Süßgräsern."
+        },
+        {
+          "text": "Wildformen von Getreide, die nicht kultiviert werden",
+          "korrekt": false,
+          "erklaerung": "Pseudogetreide sind keine Wildformen, sondern Nicht-Süßgräser wie Buchweizen oder Quinoa."
+        },
+        {
+          "text": "Industriell hergestellter Getreideersatz aus reiner Stärke",
+          "korrekt": false,
+          "erklaerung": "Pseudogetreide sind natürliche Körnerfrüchte, keine industriellen Erzeugnisse."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 17",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "27"
       ]
@@ -259,14 +345,30 @@
           "text": "Süßgräser",
           "korrekt": false,
           "erklaerung": "Buchweizen ist ein Pseudogetreide und gehört nicht zu den Süßgräsern."
+        },
+        {
+          "text": "Nachtschattengewächse",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Kartoffel und Tomate."
+        },
+        {
+          "text": "Kreuzblütler",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Kohl und Raps."
+        },
+        {
+          "text": "Doldengewächse",
+          "korrekt": false,
+          "erklaerung": "Dazu gehören z. B. Möhre und Sellerie."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 18",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "28"
       ]
@@ -296,14 +398,30 @@
           "text": "etwa 5,5 %",
           "korrekt": false,
           "erklaerung": "Das ist der Anteil der Fruchtschale."
+        },
+        {
+          "text": "etwa 97 %",
+          "korrekt": false,
+          "erklaerung": "Zu hoch: Schale und Keimling machen zusammen gut 10 % aus."
+        },
+        {
+          "text": "etwa 75 %",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig. Endosperm (82 %) und Aleuronschicht (8 %) ergeben etwa 90 %."
+        },
+        {
+          "text": "etwa 8 %",
+          "korrekt": false,
+          "erklaerung": "8 % ist nur der Anteil der Aleuronschicht."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 21",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "30"
       ]
@@ -333,14 +451,30 @@
           "text": "Die Spelzen werden durch Quetschen und Abreiben entfernt",
           "korrekt": false,
           "erklaerung": "Das geschieht in der Schälmüllerei."
+        },
+        {
+          "text": "Das Getreide wird gewaschen und anschließend getrocknet",
+          "korrekt": false,
+          "erklaerung": "Das gehört nicht zur Schwarzreinigung. Sie entfernt groben Besatz trocken, z. B. mit Sieben und Magneten."
+        },
+        {
+          "text": "Das Korn wird zu Schrot vermahlen und gesiebt",
+          "korrekt": false,
+          "erklaerung": "Vermahlen folgt erst nach der Reinigung."
+        },
+        {
+          "text": "Das Getreide wird stark erhitzt, um Schädlinge abzutöten",
+          "korrekt": false,
+          "erklaerung": "Die Schwarzreinigung entfernt groben Besatz wie Steine, Stroh und Unkrautsamen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 24",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "32"
       ]
@@ -375,14 +509,25 @@
           "text": "Eine Glutenunverträglichkeit (Zöliakie)",
           "korrekt": false,
           "erklaerung": "Zöliakie wird durch Gliadine ausgelöst, nicht durch Mutterkorn."
+        },
+        {
+          "text": "Blausucht durch Bildung von Methämoglobin",
+          "korrekt": false,
+          "erklaerung": "Das ist eine Folge von Nitrit, nicht von Mutterkorn."
+        },
+        {
+          "text": "Nierensteine durch Calciumoxalat",
+          "korrekt": false,
+          "erklaerung": "Das hängt mit Oxalsäure zusammen, nicht mit Mutterkorn."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 26",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "33"
       ]
@@ -412,14 +557,30 @@
           "text": "Schrot",
           "korrekt": false,
           "erklaerung": "Schrot ist gröber als 500 µm."
+        },
+        {
+          "text": "Graupen",
+          "korrekt": false,
+          "erklaerung": "Graupen sind geschliffene Gersten- oder Weizenkörner, viel größer als 500 µm."
+        },
+        {
+          "text": "Feinstmehl",
+          "korrekt": false,
+          "erklaerung": "Feinstmehl ist noch feiner als Mehl (bis 120 µm)."
+        },
+        {
+          "text": "Kleie",
+          "korrekt": false,
+          "erklaerung": "Kleie ist die Schalenfraktion, keine Partikelgrößenklasse. 200–500 µm entspricht Grieß."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 29",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "34"
       ]
@@ -431,7 +592,7 @@
       "frage": "Wie wird die Mehltype in Deutschland bestimmt?",
       "optionen": [
         {
-          "text": "Über die Asche in mg nach Verbrennen von 100 g wasserfreiem Mehl",
+          "text": "Über die Asche in mg je 100 g wasserfreies Mehl",
           "korrekt": true,
           "erklaerung": "Bei 900 °C verbrennen; der Rest sind die Mineralstoffe."
         },
@@ -449,14 +610,30 @@
           "text": "Über den Proteingehalt in mg pro 100 g Mehl",
           "korrekt": false,
           "erklaerung": "Die Type beruht auf dem Mineralstoffgehalt."
+        },
+        {
+          "text": "Über den Glutengehalt in g pro 100 g Mehl",
+          "korrekt": false,
+          "erklaerung": "Die Type misst den Mineralstoffgehalt (Asche), nicht das Gluten."
+        },
+        {
+          "text": "Über die Asche in mg je 1 kg feuchtes Mehl",
+          "korrekt": false,
+          "erklaerung": "Bezugsgröße sind 100 g wasserfreies Mehl, nicht 1 kg."
+        },
+        {
+          "text": "Über den Wassergehalt des Mehls nach dem Mahlen",
+          "korrekt": false,
+          "erklaerung": "Die Type beruht auf der Asche, bezogen auf wasserfreies Mehl."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "36"
       ]
@@ -486,14 +663,30 @@
           "text": "Type 1050",
           "korrekt": false,
           "erklaerung": "Type 1050 umfasst 0,91–1,20 % Mineralstoffe."
+        },
+        {
+          "text": "Type 1600",
+          "korrekt": false,
+          "erklaerung": "Type 1600 hat etwa 1,6 % Mineralstoffe."
+        },
+        {
+          "text": "Type 630",
+          "korrekt": false,
+          "erklaerung": "Type 630 gibt es bei Dinkelmehl. 0,55 % passt zu Weizenmehl Type 550."
+        },
+        {
+          "text": "Type 997",
+          "korrekt": false,
+          "erklaerung": "Type 997 ist ein Roggenmehl mit etwa 1 % Mineralstoffen."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 3,
       "niveau": "anwenden",
       "quelle": "Folie 30",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "36"
       ]
@@ -523,14 +716,30 @@
           "text": "mindestens 10 % des Getreides",
           "korrekt": false,
           "erklaerung": "Das gilt für jede weitere Getreideart, z. B. beim Mehrkornbrot."
+        },
+        {
+          "text": "mindestens 70 % des Getreides",
+          "korrekt": false,
+          "erklaerung": "Für Brote aus einem Brotgetreide gelten mindestens 90 %."
+        },
+        {
+          "text": "mindestens 80 % des Getreides",
+          "korrekt": false,
+          "erklaerung": "Zu niedrig. Vorgeschrieben sind mindestens 90 %."
+        },
+        {
+          "text": "100 % des Getreides",
+          "korrekt": false,
+          "erklaerung": "Laut Leitsätzen genügen mindestens 90 %."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 32",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "37"
       ]
@@ -565,14 +774,25 @@
           "text": "Weinstein-Backpulver – chemisches Backtriebmittel",
           "korrekt": false,
           "erklaerung": "Die Folie führt es bei den natürlichen Backtriebmitteln auf."
+        },
+        {
+          "text": "Hefe – chemisches Backtriebmittel",
+          "korrekt": false,
+          "erklaerung": "Hefe lockert biologisch durch Gärung, sie ist kein chemisches Backtriebmittel."
+        },
+        {
+          "text": "Natron – natürliches Backtriebmittel",
+          "korrekt": false,
+          "erklaerung": "Natron (NaHCO₃) ist ein chemisches Backtriebmittel."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 36",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "38"
       ]
@@ -602,14 +822,25 @@
           "text": "Hauptrohstoffe von Teigen sind vor allem Eier und Stärke",
           "korrekt": false,
           "erklaerung": "Eier sind typisch für Massen; Teige bestehen v. a. aus Mehl, Zucker und Fett."
+        },
+        {
+          "text": "Teige werden in Formen gefüllt, weil sie kaum standfähig sind",
+          "korrekt": false,
+          "erklaerung": "Das trifft auf Massen zu. Teige sind elastisch bis plastisch und formbar."
+        },
+        {
+          "text": "Massen sind fest und werden vor dem Backen lange gelagert",
+          "korrekt": false,
+          "erklaerung": "Massen sind schaumig bis weich und werden sofort gebacken."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 38",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "39"
       ]
@@ -639,14 +870,30 @@
           "text": "Leucin",
           "korrekt": false,
           "erklaerung": "Die Folie nennt Leucin nicht als limitierend für Getreide."
+        },
+        {
+          "text": "Valin",
+          "korrekt": false,
+          "erklaerung": "Valin ist im Maisprotein nicht limitierend. Neben Lysin fehlt vor allem Tryptophan."
+        },
+        {
+          "text": "Phenylalanin",
+          "korrekt": false,
+          "erklaerung": "Phenylalanin ist im Maisprotein ausreichend vorhanden."
+        },
+        {
+          "text": "Histidin",
+          "korrekt": false,
+          "erklaerung": "Histidin ist bei Mais nicht limitierend. Zusätzlich limitierend ist Tryptophan."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "wissen",
       "quelle": "Folie 47",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "43"
       ]
@@ -676,14 +923,30 @@
           "text": "Süße durch den Abbau von Stärke zu Maltose",
           "korrekt": false,
           "erklaerung": "Das leisten die Amylasen."
+        },
+        {
+          "text": "Bräunung der Kruste durch die Maillard-Reaktion",
+          "korrekt": false,
+          "erklaerung": "Die Krustenbräunung entsteht aus Zucker und Aminosäuren beim Backen, nicht durch Glutenin."
+        },
+        {
+          "text": "Längere Haltbarkeit durch Hemmung von Schimmelpilzen",
+          "korrekt": false,
+          "erklaerung": "Glutenin bestimmt die Teigeigenschaften, nicht die Haltbarkeit."
+        },
+        {
+          "text": "Eine mürbe Struktur durch die Einlagerung von Fett",
+          "korrekt": false,
+          "erklaerung": "Mürbe wird Gebäck durch Fett. Glutenin sorgt für Dehnwiderstand und Elastizität."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folie 51",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "45"
       ]
@@ -713,14 +976,30 @@
           "text": "Es enthält mehr Mehlkörper als Type 405",
           "korrekt": false,
           "erklaerung": "Der Mehlkörper ist am vitaminärmsten; mehr Randschichten bringen die Vitamine."
+        },
+        {
+          "text": "Es wird bei niedrigerer Temperatur gemahlen",
+          "korrekt": false,
+          "erklaerung": "Entscheidend ist der höhere Ausmahlungsgrad: mehr vitaminreiche Randschichten."
+        },
+        {
+          "text": "Es wird aus Dinkel statt aus Weichweizen gemahlen",
+          "korrekt": false,
+          "erklaerung": "Beide sind Weizenmehle. Der Unterschied liegt im Ausmahlungsgrad."
+        },
+        {
+          "text": "Es enthält mehr Wasser, das die Vitamine schützt",
+          "korrekt": false,
+          "erklaerung": "Die Type bezieht sich auf wasserfreies Mehl. Mehr Vitamin B₁ kommt aus den Randschichten."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 55–56",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "35",
         "47"
@@ -756,14 +1035,25 @@
           "text": "Weißbrot enthält mehr Phytinsäure als Vollkornbrot",
           "korrekt": false,
           "erklaerung": "Weizenweißbrot ca. 20 mg, Weizenvollkornbrot ca. 400 mg pro 100 g."
+        },
+        {
+          "text": "Sie kommt vor allem in tierischen Lebensmitteln vor",
+          "korrekt": false,
+          "erklaerung": "Phytinsäure steckt in Samen, z. B. in Getreide und Leguminosen."
+        },
+        {
+          "text": "Sie bindet vor allem Natrium und Chlorid",
+          "korrekt": false,
+          "erklaerung": "Sie bindet zweiwertige Mineralstoffe wie Eisen und Zink."
         }
       ],
+      "zeigen": 5,
       "schwierigkeit": 2,
       "niveau": "verstehen",
       "quelle": "Folien 57–58",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "48"
       ]
@@ -793,14 +1083,30 @@
           "text": "250 g",
           "korrekt": false,
           "erklaerung": "250 g ist die DGE-Empfehlung für Kartoffeln pro Woche."
+        },
+        {
+          "text": "500–550 g",
+          "korrekt": false,
+          "erklaerung": "Zu viel. Die DGE empfiehlt 280–320 g Getreide pro Tag."
+        },
+        {
+          "text": "200–240 g",
+          "korrekt": false,
+          "erklaerung": "Zu wenig. Empfohlen sind 280–320 g."
+        },
+        {
+          "text": "350–400 g",
+          "korrekt": false,
+          "erklaerung": "Die Empfehlung liegt bei 280–320 g pro Tag."
         }
       ],
+      "zeigen": 4,
       "schwierigkeit": 1,
       "niveau": "wissen",
       "quelle": "Folie 61",
       "beleg": "material",
       "status": "entwurf",
-      "version": 1,
+      "version": 2,
       "katalog": [
         "49"
       ]

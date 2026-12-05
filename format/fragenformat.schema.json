@@ -101,7 +101,7 @@
         "optionen": {
           "type": "array",
           "minItems": 2,
-          "maxItems": 6,
+          "maxItems": 10,
           "items": {
             "type": "object",
             "required": [
@@ -123,7 +123,14 @@
                 "minLength": 5
               }
             }
-          }
+          },
+          "description": "Bis zu 6 Optionen werden gezeigt. Mehr nur zusammen mit \"zeigen\": Dann zeigt die App alle richtigen und zufällig gewählte falsche."
+        },
+        "zeigen": {
+          "type": "integer",
+          "minimum": 2,
+          "maximum": 6,
+          "description": "Optional: so viele Optionen zeigt die App pro Durchgang (alle richtigen plus zufällig gewählte falsche, möglichst andere als beim letzten Mal). Muss kleiner sein als die Zahl der Optionen. Ohne Angabe: alle Optionen."
         },
         "schwierigkeit": {
           "enum": [
